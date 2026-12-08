@@ -1,9 +1,0 @@
-{
-  "profiles": {
-    "NeoAxis.Player": {
-      "commandName": "Project",
-      "commandLineArgs": "-pl__ay \"Samples\\Starter Content\\Scenes\\Vehicle.scene\"",
-      "nativeDebugging": true
-    }
-  }
-}

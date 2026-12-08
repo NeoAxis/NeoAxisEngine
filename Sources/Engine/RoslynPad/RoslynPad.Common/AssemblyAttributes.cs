@@ -1,4 +1,4 @@
-﻿using System.Runtime.CompilerServices;
+using System.Runtime.CompilerServices;
 
 [assembly: InternalsVisibleTo( "RoslynPad" )]
 [assembly: InternalsVisibleTo( "RoslynPad.NetCore" )]
@@ -8,5 +8,5 @@
 [assembly: InternalsVisibleTo( "RoslynPad.Editor.Windows" )]
 [assembly: InternalsVisibleTo( "RoslynPad.Hosting" )]
 
-[assembly: InternalsVisibleTo( "NeoAxis.Core" )]
-[assembly: InternalsVisibleTo( "NeoAxis.Core.Editor" )]
+[assembly: InternalsVisibleTo( "Dream.Core" )]
+[assembly: InternalsVisibleTo( "Dream.Core.Editor" )]

@@ -1,4 +1,4 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
 .component "Base\\Material templates\\Vegetation.material"
 {
@@ -9,15 +9,15 @@
 	SubsurfacePower = 5
 	SubsurfaceColor = 0.4291765 0.5960785 0.2761569
 	Bendability = 0.2
-	.component NeoAxis.FlowGraph
+	.component Dream.FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = 0 0
 		Specialization
 		{
-			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = "Node "
 			Position = 10 -7

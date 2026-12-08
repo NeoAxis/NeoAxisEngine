@@ -1,15 +1,15 @@
-// Made with NeoAxis Engine 2024.1.
+// Made with Dream Engine 2024.1.
 
-.component NeoAxis.Import3D
+.component Dream.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1149, 842\"><KW V=\"1\" A=\"27804A9B963C49D87BA2621EEA3382F6\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"D0C2107AFDC94F9A8088AAE50487B0F3\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"27804A9B963C49D87BA2621EEA3382F6\"><KP UN=\"5851650EA50F40A9F8A10B612104CB9E\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"27804A9B963C49D87BA2621EEA3382F6\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP><KP UN=\"F2056416E8714CEDCFB1C4E74EFAC886\" S=\"False\"><CPD ObjPath=\"$Materials\\$Weapon\\$Weapon shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	Rotation = 0 0 0.707106781186548 0.707106781186548
 	Scale = 0.01
 	CenterBySize = True
-	.component NeoAxis.Component
+	.component Dream.Component
 	{
 		Name = Materials
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Weapon
 			BaseColor
@@ -36,15 +36,15 @@
 			{
 				GetByReference = "this:$Weapon shader graph\\$Node Texture Sample Emissive\\$Shader Texture Sample\\RGBA"
 			}
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Weapon shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Weapon
 					Position = 10 -7
@@ -53,7 +53,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample Base Color
 					Position = -20 -18
@@ -61,7 +61,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -72,7 +72,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample Metallic
 					Position = -20 -9
@@ -80,7 +80,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -91,7 +91,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample Normal
 					Position = -20 0
@@ -99,7 +99,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -110,7 +110,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample Emissive
 					Position = -20 9
@@ -118,7 +118,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -132,12 +132,12 @@
 			}
 		}
 	}
-	.component NeoAxis.Mesh
+	.component Dream.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "0.799221183688939 -0.878022815997603 0.78048909851149; -0.273505962298175 0.128799476827198 0.862369960905434 0.406107416682273; 1 1 1"
 		EditorDisplayPivot = False
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = defaultMaterial
 			VertexStructure
@@ -193,7 +193,7 @@
 				GetByReference = "root:$Materials\\$Weapon"
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -201,10 +201,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = defaultMaterial
 					VertexStructure
@@ -262,7 +262,7 @@
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 2
 			Distance = 0
@@ -270,10 +270,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 2\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = defaultMaterial
 					VertexStructure
@@ -331,7 +331,7 @@
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 3
 			Distance = 0
@@ -339,10 +339,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 3\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = defaultMaterial
 					VertexStructure
@@ -390,13 +390,13 @@
 				}
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Definition
 			Transform = "0 0 0; 0 0 0 1; 1 1 1"
 			MotionType = Dynamic
 			Mass = 3.5
-			.component NeoAxis.CollisionShape_Mesh
+			.component Dream.CollisionShape_Mesh
 			{
 				Name = Shape 1
 				ShapeType = Convex

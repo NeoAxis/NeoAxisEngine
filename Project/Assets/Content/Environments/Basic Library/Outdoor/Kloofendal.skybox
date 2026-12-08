@@ -1,4 +1,4 @@
-.component NeoAxis.Component_Skybox
+.component Dream.Component_Skybox
 {
 	Multiplier = "1 1 1; 2"
 	Cubemap

@@ -1,7 +1,7 @@
 $input a_position, a_color0, a_texcoord0
 $output v_color0, v_texCoord0
 
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 #include "Common.sh"
 
 uniform vec4 u_canvasColorMultiplier;

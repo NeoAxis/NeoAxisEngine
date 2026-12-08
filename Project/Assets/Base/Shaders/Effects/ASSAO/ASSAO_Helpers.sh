@@ -1,4 +1,4 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 
 void CalculateRadiusParameters(float startEffectRadius, float effectSamplingRadiusNearLimitRec, const float pixCenterLength, const vec2 pixelDirRBViewspaceSizeAtCenterZ, out float pixLookupRadiusMod, out float effectRadius, out float falloffCalcMulSq)
 {

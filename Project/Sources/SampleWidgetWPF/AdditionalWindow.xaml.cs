@@ -1,4 +1,4 @@
-﻿// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +12,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
-using NeoAxis;
+using Dream;
 
 namespace SampleWidgetWPF
 {
@@ -33,7 +33,7 @@ namespace SampleWidgetWPF
 			Close();
 		}
 
-		private void WidgetControl1_ViewportCreated( NeoAxis.Editor.EngineViewportControl sender )
+		private void WidgetControl1_ViewportCreated( Dream.Editor.EngineViewportControl sender )
 		{
 			var scene = Scene.GetFirst();
 
@@ -66,7 +66,7 @@ namespace SampleWidgetWPF
 
 				var camera = (Camera)defaultCamera.Clone();
 				//camera = new Camera();
-				//camera.Transform = new NeoAxis.Transform( position, Quaternion.LookAt( ( lookTo - position ).GetNormalize(), up ) );
+				//camera.Transform = new Dream.Transform( position, Quaternion.LookAt( ( lookTo - position ).GetNormalize(), up ) );
 				//camera.FixedUp = up;
 				viewport.CameraSettings = new Viewport.CameraSettingsClass( viewport, camera );
 

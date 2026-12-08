@@ -1,15 +1,15 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.Import3D
+.component Dream.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1145, 842\"><KW V=\"1\" A=\"FAA9B86E97A04490BE91698FA6EACD5F\"><CGD /><WS UN=\"E4339CF3388B436E92B9CCE2505A8DB2\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"6BAA00B6F65F4E172C835CB4F01547FD\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"FAA9B86E97A04490BE91698FA6EACD5F\"><KP UN=\"AB7F4C1608404C5D46B3DC830A1BB899\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"302C6C8CFECA4F8BD0996C58D57F6DBB\" S=\"False\"><CPD ObjPath=\"$Materials\\$blinn2\\$blinn2 shader graph\" /></KP><KP UN=\"6C8EB2E83C3941F224B384C93B29276F\" S=\"False\"><CPD ObjPath=\"$Materials\\$Default_Material\\$Default_Material shader graph\" /></KP><KP UN=\"FAA9B86E97A04490BE91698FA6EACD5F\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	Position = 0 0 -1.2
 	Rotation = 0 0 0.707106781186547 0.707106781186548
 	LODLevels = 2
-	.component NeoAxis.Component
+	.component Dream.Component
 	{
 		Name = Materials
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = blinn2
 			Opacity = 0
@@ -17,15 +17,15 @@
 			{
 				GetByReference = "this:$blinn2 shader graph\\$Node Texture Sample 1\\$Texture Sample\\RGBA"
 			}
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = blinn2 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node blinn2
 					Position = 10 -7
@@ -34,7 +34,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 1
 					Position = -14 -7
@@ -42,7 +42,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -55,22 +55,22 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Default_Material
 			BaseColor
 			{
 				GetByReference = "this:$Default_Material shader graph\\$Node Texture Sample 1\\$Texture Sample\\RGBA"
 			}
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Default_Material shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Default_Material
 					Position = 10 -7
@@ -79,7 +79,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 1
 					Position = -16 -7
@@ -87,7 +87,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -101,12 +101,12 @@
 			}
 		}
 	}
-	.component NeoAxis.Mesh
+	.component Dream.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "10.944856066164 -9.19111456658979 6.81337112760774; -0.225282045103808 0.08391098214634 0.909624005825957 0.338808375419235; 1 1 1"
 		EditorDisplayPivot = False
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = Geometry
 			VertexStructure
@@ -167,24 +167,24 @@
 			{
 				GetByReference = "this:$Material"
 			}
-			.component NeoAxis.MultiMaterial
+			.component Dream.MultiMaterial
 			{
 				Name = Material
 				Materials
 				{
 					Count = 2
-					0 "NeoAxis.Reference<NeoAxis.Material>"
+					0 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$blinn2"
 					}
-					1 "NeoAxis.Reference<NeoAxis.Material>"
+					1 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$Default_Material"
 					}
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -192,10 +192,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Geometry
 					VertexStructure
@@ -240,17 +240,17 @@
 							.elementsZip = True
 						}
 					}
-					.component NeoAxis.MultiMaterial
+					.component Dream.MultiMaterial
 					{
 						Name = Material
 						Materials
 						{
 							Count = 2
-							0 "NeoAxis.Reference<NeoAxis.Material>"
+							0 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$blinn2"
 							}
-							1 "NeoAxis.Reference<NeoAxis.Material>"
+							1 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Default_Material"
 							}

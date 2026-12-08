@@ -1,0 +1,43 @@
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.IO.Compression;
+using Dream.Editor;
+
+namespace Dream
+{
+	public class Item2DAssemblyRegistration : AssemblyRegistration
+	{
+		public override void OnRegister()
+		{
+			ResourceManager.RegisterType( "Item 2D Type", new string[] { "item2dtype" }, typeof( Resource ) );
+
+			if( EngineApp.IsEditor )
+			{
+				SceneEditorUtility.CreateObjectWhatTypeWillCreatedEvent += Scene_DocumentWindow_CreateObjectWhatTypeWillCreatedEvent;
+				SceneEditorUtility.CreateObjectByCreationDataEvent += Scene_DocumentWindow_CreateObjectByCreationDataEvent;
+
+				EditorAPI.PreviewImagesManager_RegisterResourceType( "Item 2D Type" );
+
+				//Product_Store.CreateScreenshot += Product_Store_CreateScreenshot;
+			}
+		}
+
+		private void Scene_DocumentWindow_CreateObjectWhatTypeWillCreatedEvent( Metadata.TypeInfo objectType, string referenceToObject, ref Metadata.TypeInfo type )
+		{
+			if( MetadataManager.GetTypeOfNetType( typeof( Item2DType ) ).IsAssignableFrom( objectType ) )
+				type = MetadataManager.GetTypeOfNetType( typeof( Item2D ) );
+		}
+
+		private void Scene_DocumentWindow_CreateObjectByCreationDataEvent( Metadata.TypeInfo objectType, string referenceToObject, object anyData, Component createTo, ref Component newObject )
+		{
+			if( newObject == null && MetadataManager.GetTypeOfNetType( typeof( Item2DType ) ).IsAssignableFrom( objectType ) )
+			{
+				var obj = createTo.CreateComponent<Item2D>( enabled: false );
+				newObject = obj;
+				obj.ItemType = new Reference<Item2DType>( null, referenceToObject );
+			}
+		}
+	}
+}

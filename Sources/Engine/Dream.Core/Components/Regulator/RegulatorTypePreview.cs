@@ -1,0 +1,42 @@
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
+using System;
+using System.Text;
+using System.Collections.Generic;
+
+namespace Dream.Editor
+{
+	public class RegulatorTypePreview : CanvasBasedPreview
+	{
+		Regulator objectInSpace;
+
+		//
+
+		public RegulatorType RegulatorType
+		{
+			get { return ObjectOfPreview as RegulatorType; }
+		}
+
+		void CreateObject()
+		{
+			objectInSpace?.Dispose();
+
+			objectInSpace = Scene.CreateComponent<Regulator>( enabled: false );
+			objectInSpace.RegulatorType = RegulatorType;
+			objectInSpace.Enabled = true;
+		}
+
+		protected override void OnCreate()
+		{
+			base.OnCreate();
+
+			if( RegulatorType != null )
+			{
+				var scene = CreateScene( false );
+				CreateObject();
+				scene.Enabled = true;
+
+				SetCameraByBounds( scene.CalculateTotalBoundsOfObjectsInSpace(), 0.5 );
+			}
+		}
+	}
+}

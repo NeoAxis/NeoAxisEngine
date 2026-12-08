@@ -1,6 +1,6 @@
 $input v_texCoord0
 
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 
 // Source:
 // BSD-2-Clause license

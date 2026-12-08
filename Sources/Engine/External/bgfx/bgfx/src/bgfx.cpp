@@ -6432,7 +6432,7 @@ void Fatal2(const char* text)
 	//!!!!!!dr
 	char tempBuffer[4096];
 	sprintf(tempBuffer, "ShaderC: Fatal: %s\n", text);
-	__android_log_write(ANDROID_LOG_ERROR, "NeoAxis Engine", tempBuffer);
+	__android_log_write(ANDROID_LOG_ERROR, "Dream Engine", tempBuffer);
 #elif BX_PLATFORM_WINDOWS
 	MessageBoxA(NULL, text, "Fatal", MB_OK | MB_ICONEXCLAMATION);
 #endif

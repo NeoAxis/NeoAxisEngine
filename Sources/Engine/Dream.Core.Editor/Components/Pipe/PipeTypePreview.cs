@@ -1,0 +1,66 @@
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
+using System;
+using System.Text;
+using System.Collections.Generic;
+
+namespace Dream.Editor
+{
+	public class PipeTypePreview : CanvasBasedPreview
+	{
+		Pipe objectInSpace;
+
+		//
+
+		public PipeType PipeType
+		{
+			get { return ObjectOfPreview as PipeType; }
+		}
+
+		void CreateObject()
+		{
+			objectInSpace?.Dispose();
+
+			objectInSpace = Scene.CreateComponent<Pipe>( enabled: false );
+			objectInSpace.PipeType = PipeType;
+
+			var panelLength = PipeType.OutsideDiameter.Value * 20;
+
+			{
+				var point = objectInSpace.CreateComponent<PipePoint>();
+				point.Transform = new Transform( new Vector3( panelLength, 0, 0 ) );
+			}
+
+			{
+				var point = objectInSpace.CreateComponent<PipePoint>();
+				point.Transform = new Transform( new Vector3( panelLength, panelLength, 0 ) );
+			}
+
+			{
+				var point = objectInSpace.CreateComponent<PipePoint>();
+				point.Transform = new Transform( new Vector3( panelLength * 2, panelLength, 0 ) );
+				point.Specialty = PipePoint.SpecialtyEnum.Socket;
+			}
+
+			{
+				var point = objectInSpace.CreateComponent<PipePoint>();
+				point.Transform = new Transform( new Vector3( panelLength * 3, panelLength, 0 ) );
+			}
+
+			objectInSpace.Enabled = true;
+		}
+
+		protected override void OnCreate()
+		{
+			base.OnCreate();
+
+			if( PipeType != null )
+			{
+				var scene = CreateScene( false );
+				CreateObject();
+				scene.Enabled = true;
+
+				SetCameraByBounds( scene.CalculateTotalBoundsOfObjectsInSpace(), 0.5 );
+			}
+		}
+	}
+}

@@ -1,1 +1,1 @@
-Project\Binaries\NeoAxis.Player.exe
+Project\Binaries\Dream.Player.exe

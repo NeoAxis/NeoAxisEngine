@@ -1,9 +1,9 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.ComponentModel;
-using NeoAxis;
+using Dream;
 
 namespace Project
 {
@@ -75,7 +75,7 @@ namespace Project
 			base.OnAddedToParent();
 		}
 
-		protected override void OnRemovedFromParent( NeoAxis.Component oldParent )
+		protected override void OnRemovedFromParent( Dream.Component oldParent )
 		{
 			DestroyLoadedObject();
 
@@ -550,7 +550,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonMenu_Click( NeoAxis.UIButton sender )
+		public void ButtonMenu_Click( Dream.UIButton sender )
 		{
 			OpenOrCloseMenu();
 		}

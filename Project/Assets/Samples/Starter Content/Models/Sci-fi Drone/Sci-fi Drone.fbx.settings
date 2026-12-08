@@ -1,15 +1,15 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.Import3D
+.component Dream.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1145, 842\"><KW V=\"1\" A=\"4B32F70571634CA708A97A7253E2807E\"><CGD /><WS UN=\"D4E97CA70E0D47C246B760690F659AA2\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"8BBF1E14F1464C261BB1299FA145AB72\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"4B32F70571634CA708A97A7253E2807E\"><KP UN=\"958A98C5F7444FCAFFAD08998EBAD036\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"4B32F70571634CA708A97A7253E2807E\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP><KP UN=\"2B29DF32151247D366A93BA51F5843EA\" S=\"False\"><CPD ObjPath=\"$Materials\\$Sci-fi Drone Yellow\\$M_0_0 shader graph\" /></KP><KP UN=\"44F3DEDCE2B9428EF8B68ABA261CD5EC\" S=\"False\"><CPD ObjPath=\"$Materials\\$Sci-fi Drone Red\\$M_0_0 shader graph\" /></KP><KP UN=\"63508542A4834E949B860D826019AD6A\" S=\"False\"><CPD ObjPath=\"$Materials\\$Sci-fi Drone Blue\\$M_0_0 shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	Position = 0.07 0 -0.5
 	Rotation = 0 0 0.707106781186547 0.707106781186548
 	Scale = 0.13
-	.component NeoAxis.Component
+	.component Dream.Component
 	{
 		Name = Materials
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Sci-fi Drone Yellow
 			BlendMode = Masked
@@ -41,16 +41,16 @@
 			{
 				GetByReference = "this:$M_0_0 shader graph\\$Node Texture Sample 6\\$Texture Sample\\R"
 			}
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = M_0_0 shader graph
 				EditorScrollPosition = 9.36998063573147 5.11951421831512
 				EditorZoomIndex = 5
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node M_0_0
 					Position = 10 -7
@@ -59,7 +59,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 1
 					Position = -21 -26
@@ -67,7 +67,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -78,7 +78,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 2
 					Position = -21 -17
@@ -86,7 +86,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -97,7 +97,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 3
 					Position = -21 -8
@@ -105,7 +105,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -116,7 +116,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 4
 					Position = -21 1
@@ -124,7 +124,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -135,7 +135,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 5
 					Position = -21 10
@@ -143,7 +143,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -154,7 +154,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 6
 					Position = -21 19
@@ -162,7 +162,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -173,7 +173,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 7
 					Position = -21 28
@@ -181,7 +181,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -194,7 +194,7 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Sci-fi Drone Red
 			BlendMode = Masked
@@ -226,16 +226,16 @@
 			{
 				GetByReference = "this:$M_0_0 shader graph\\$Node Texture Sample 6\\$Texture Sample\\R"
 			}
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = M_0_0 shader graph
 				EditorScrollPosition = 4.68137228639997 3.96498637569881
 				EditorZoomIndex = 5
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node M_0_0
 					Position = 10 -7
@@ -244,7 +244,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 1
 					Position = -21 -26
@@ -252,7 +252,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -263,7 +263,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 2
 					Position = -21 -17
@@ -271,7 +271,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -282,7 +282,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 3
 					Position = -21 -8
@@ -290,7 +290,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -301,7 +301,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 4
 					Position = -21 1
@@ -309,7 +309,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -320,7 +320,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 5
 					Position = -21 10
@@ -328,7 +328,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -339,7 +339,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 6
 					Position = -21 19
@@ -347,7 +347,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -358,7 +358,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 7
 					Position = -21 28
@@ -366,7 +366,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -379,7 +379,7 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Sci-fi Drone Blue
 			BlendMode = Masked
@@ -411,16 +411,16 @@
 			{
 				GetByReference = "this:$M_0_0 shader graph\\$Node Texture Sample 6\\$Texture Sample\\R"
 			}
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = M_0_0 shader graph
 				EditorScrollPosition = 3.25420136144367 5.87955217852412
 				EditorZoomIndex = 5
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node M_0_0
 					Position = 10 -7
@@ -429,7 +429,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 1
 					Position = -21 -26
@@ -437,7 +437,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -448,7 +448,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 2
 					Position = -21 -17
@@ -456,7 +456,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -467,7 +467,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 3
 					Position = -21 -8
@@ -475,7 +475,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -486,7 +486,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 4
 					Position = -21 1
@@ -494,7 +494,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -505,7 +505,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 5
 					Position = -21 10
@@ -513,7 +513,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -524,7 +524,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 6
 					Position = -21 19
@@ -532,7 +532,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -543,7 +543,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample 7
 					Position = -21 28
@@ -551,7 +551,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -565,7 +565,7 @@
 			}
 		}
 	}
-	.component NeoAxis.Mesh
+	.component Dream.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "1.34932839725724 -1.13284124065425 0.906746465950283; -0.2191854566202 0.0785722056997891 0.915470996498287 0.328172208860071; 1 1 1"
@@ -573,7 +573,7 @@
 		{
 			GetByReference = "this:$Skeleton"
 		}
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = Object013 + 13 merged
 			VertexStructure
@@ -641,34 +641,34 @@
 				GetByReference = "root:$Materials\\$Sci-fi Drone Yellow"
 			}
 		}
-		.component NeoAxis.Skeleton
+		.component Dream.Skeleton
 		{
 			Name = Skeleton
-			.component NeoAxis.SkeletonBone
+			.component Dream.SkeletonBone
 			{
 				Name = Object013
 				Transform = "0.07 0 -0.499999949615479; 0.0000001903656281 -0.00000014680917038 0.707106612599118 0.707106949773896; 0.003302 0.00330199940955639 0.00330199940955639"
-				.component NeoAxis.SkeletonBone
+				.component Dream.SkeletonBone
 				{
 					Name = Bone001
 					Transform = "0.070000037689855 0.00771926799240204 -0.177056785541708; 0.70691040258944 -0.0166645056952407 0.706910367307037 -0.0166646138926646; 0.0033019998044964 0.00330200039231806 0.00330199921274189"
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone002
 						Transform = "0.0700000445738933 -0.00085796025622421 0.00476763833625837; 0.706910413422263 -0.0166640461587728 0.706910378139954 -0.016664154356442; 0.00330200019812538 0.00330200078594726 0.00330199921274189"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone003
 							Transform = "0.0700000452664088 -0.00147063500774486 0.0177512897391957; 0.645575272936176 -0.288500498196714 0.645574467718102 -0.288502333495231; 0.00330200032770809 0.00330200026273545 0.00330199921274189"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone004
 								Transform = "0.0700004628309893 -0.153375813613217 0.153766820435984; 0.645575272936113 -0.288500498196852 0.645574467718164 -0.288502333495093; 0.00330200032770809 0.00330200026273545 0.00330199921274189"
-								.component NeoAxis.SkeletonBone
+								.component Dream.SkeletonBone
 								{
 									Name = Bone005
 									Transform = "0.0700004896141384 -0.163067017952534 0.162444288492975; -0.0967432539570945 0.707099277245467 -0.700456978177479 -0.00337403819506777; 0.00330199885864652 0.00330200037785721 0.00330200096031091"
-									.component NeoAxis.SkeletonBone
+									.component Dream.SkeletonBone
 									{
 										Name = Bone006
 										Transform = "-0.220165004969106 -0.202126291733313 0.203932192751536; -0.0967431895959049 0.707099285889489 -0.7004569786368 -0.00337397672174516; 0.00330199885864648 0.00330200037785725 0.00330200096031091"
@@ -676,19 +676,19 @@
 								}
 							}
 						}
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone007
 							Transform = "0.0700000452610699 -0.0014700633216414 0.0177513671476062; -0.246165157317493 0.67603205860281 -0.259665775644056 0.644171572982001; 0.00330200006380656 0.00330200012997256 0.00330199921577717"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone008
 								Transform = "0.0585122289982009 -0.158279427811697 -0.156856749797322; -0.24616519832835 0.676032045613739 -0.259665813238988 0.644171555786988; 0.00330200045743571 0.00330199993315795 0.00330199901896268"
-								.component NeoAxis.SkeletonBone
+								.component Dream.SkeletonBone
 								{
 									Name = Bone009
 									Transform = "0.0578762101844636 -0.166960830865666 -0.166523461594539; -0.00309572764565509 -0.701148078412321 0.70709895774576 -0.0916125609511398; 0.00330199946204005 0.00330200070172562 0.00330200022986322"
-									.component NeoAxis.SkeletonBone
+									.component Dream.SkeletonBone
 									{
 										Name = Bone010
 										Transform = "-0.219408110280365 -0.20227505414613 -0.203989050760804; -0.00309578900871398 -0.701148051362059 0.707098983573885 -0.0916125665533557; 0.00330199946204004 0.00330200070172564 0.0033020002298632"
@@ -696,19 +696,19 @@
 								}
 							}
 						}
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone003(mirrored)
 							Transform = "0.0699999948820915 -0.00147063500775305 0.0177512897391979; 0.645575274088264 0.288500456687073 0.645576088061453 0.288498746598287; 0.00330199973726165 0.00330199967229449 0.00330199921274189"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone004(mirrored)
 								Transform = "0.0699995371109065 0.150433755893592 0.153767721029771; 0.645575222500171 0.288500649083669 0.64557600208204 0.288498862036236; 0.0033019995404474 0.00330199947547969 0.00330199921274189"
-								.component NeoAxis.SkeletonBone
+								.component Dream.SkeletonBone
 								{
 									Name = Bone005(mirrored)
 									Transform = "0.0699995111205889 0.160124913288917 0.162445236865306; 0.0967409822579289 0.707097874161287 0.700458694549173 -0.00337625703963269; 0.00330199961667064 0.00330199960637073 0.00330200058014365"
-									.component NeoAxis.SkeletonBone
+									.component Dream.SkeletonBone
 									{
 										Name = Bone006(mirrored)
 										Transform = "-0.220166175255411 0.199182301979376 0.203933519596507; 0.0967408169310242 0.70709771923909 0.700458874759535 -0.00337605239410316; 0.00330199961667065 0.00330199960637073 0.0033020001865145"
@@ -716,19 +716,19 @@
 								}
 							}
 						}
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone007(mirrored)
 							Transform = "0.0699999948820002 -0.00147006566582843 0.0177513165964754; 0.246165023458096 0.676032006554794 0.259669556611443 0.644170154634639; 0.00330199986699415 0.00330200052359891 0.00330199901896331"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone008(mirrored)
 								Transform = "0.0585112840902389 0.155340234751391 -0.156855814317585; 0.246165072544622 0.676032041102315 0.259669464780014 0.644170136638188; 0.00330200065425223 0.00330200091722809 0.00330200059347913"
-								.component NeoAxis.SkeletonBone
+								.component Dream.SkeletonBone
 								{
 									Name = Bone009(mirrored)
 									Transform = "0.0578752648544243 0.164021670605943 -0.166522497672947; -0.00309741343003322 0.701145966146045 0.707101302746451 0.0916105251018803; 0.00330199938890919 0.00330199990549987 0.00330199972151702"
-									.component NeoAxis.SkeletonBone
+									.component Dream.SkeletonBone
 									{
 										Name = Bone010(mirrored)
 										Transform = "-0.219409226832865 0.199334503525848 -0.203987893457437; -0.00309776374985807 0.701145986067612 0.707101236106304 0.0916108751511134; 0.00330199978253807 0.0033020010863872 0.00330200011514606"
@@ -737,135 +737,135 @@
 							}
 						}
 					}
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone011
 						Transform = "0.0699999607918093 -0.00085808530628954 0.00476768287772611; -0.257919856963067 0.658383708769389 -0.658382672989994 -0.257954511951307; 0.00330199928837541 0.00330199874347936 0.00330200039362907"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone012
 							Transform = "-0.0705920398849015 -0.00084943907550873 0.134913498932669; -0.0816437256648862 0.704975064363361 -0.699349070150033 -0.0851783564410086; 0.0033019993011298 0.00330200030538253 0.00330199999985827"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone013
 								Transform = "-0.242605036825126 -0.00013734501601828 0.176370112786243; -0.0700761640351416 0.706218714658617 -0.700651414521759 -0.0737025396554779; 0.00330199967053961 0.0033020007232308 0.00330199999985827"
 							}
 						}
 					}
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone011(mirrored)
 						Transform = "0.069999946621166 -0.00085808530629184 0.00476768287772666; 0.257955144762486 0.658384208767245 -0.658382109533762 0.257919386068025; 0.00330199889474659 0.00330199933392269 0.00330199999999995"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone012(mirrored)
 							Transform = "-0.0705920593655232 -0.00084884003503166 -0.125378167947766; -0.0851785777152701 -0.699350727597158 0.704973383290832 -0.0816437209234831; 0.00330199914226736 0.00330200066097337 0.00330200039357351"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone013(mirrored)
 								Transform = "-0.242604972234424 -0.00013652080314275 -0.16683476786265; -0.0737029248137074 -0.700653066105958 0.706217012987469 -0.0700762986732272; 0.00330199953971185 0.0033019994762704 0.00330199960631526"
 							}
 						}
 					}
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone014
 						Transform = "0.0699999607918093 -0.00085808530628954 0.00476768287772611; -0.172078924497545 0.707169215369385 -0.685782474667194 0.00172088118273256; 0.0033019989226388 0.00330200016251596 0.00330199993077257"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone015
 							Transform = "-0.119814941684405 -0.0504394270942945 0.051895738395734; -0.114846243001873 0.714187987850014 -0.690467792976627 -0.00030681078623869; 0.00330199926436361 0.00330199958552769 0.00330199977240678"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone016
 								Transform = "-0.209583878070347 -0.0655253869248898 0.0665586538058847; -0.090029355445187 0.706716332430116 -0.701351626848465 -0.0235083434698925; 0.00330199924066972 0.00330199958603473 0.00330199979559362"
 							}
 						}
 					}
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone014(mirrored)
 						Transform = "0.0699999970056785 -0.00085808530628365 0.00476768287772444; 0.00172040500278476 -0.685783751039448 0.707167938519143 -0.17207908984735; 0.00330199911945326 0.00330199937525771 0.00330199993077276"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone015(mirrored)
 							Transform = "-0.119814929281882 -0.0504392700240933 -0.0423606552483383; -0.00030697327693681 -0.69046922205115 0.71418661549096 -0.114846188285508; 0.00330199886303564 0.00330199939510214 0.0033020007577896"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone016(mirrored)
 								Transform = "-0.20958386719695 -0.0655252630428848 -0.0570236150963752; -0.0235083187824537 -0.701352784460968 0.706715207416009 -0.0900291625520019; 0.00330199963079627 0.00330199978961446 0.00330200018595976"
 							}
 						}
 					}
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone014(mirrored)
 						Transform = "0.0699999970056785 -0.00085808530628365 0.00476768287772444; 0.172075957769962 0.707168591081752 0.68578387088824 0.00171766961509943; 0.00330199931626283 0.00330199937525787 0.00330200032440664"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone015(mirrored)
 							Transform = "-0.119815391964164 0.0487214970474235 0.0518959486388423; 0.11484305896147 0.714187233742396 0.690469101112845 -0.00031007839869511; 0.00330200004400657 0.00330199919956549 0.00330200016598417"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone016(mirrored)
 								Transform = "-0.209584478167267 0.0638065365154284 0.0665588722088681; 0.0900260412420655 0.706715576164362 0.701352719817205 -0.0235112060712667; 0.00330199982124686 0.00330199900344324 0.00330199920716436"
 							}
 						}
 					}
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone014(mirrored)(mirrored)
 						Transform = "0.0699999970056757 -0.00085808687905112 0.00476768280353101; 0.00171774557985425 0.685782377770655 0.707170025394508 0.172076013107952; 0.00330199911944853 0.00330199976888675 0.0033020003244066"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone015(mirrored)(mirrored)
 							Transform = "-0.119815334893714 0.0487216796964141 -0.0423604596733652; -0.0003097885220269 0.690468010360305 0.714188260731138 0.114843227703107; 0.00330199945872509 0.00330199939254663 0.00330200016465551"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone016(mirrored)(mirrored)
 								Transform = "-0.209584423137774 0.0638069561811692 -0.0570233409631526; -0.0235111206209034 0.701351451987507 0.706716807930535 0.0900262562842386; 0.00330199904445458 0.00330199978685709 0.00330200018461554"
 							}
 						}
 					}
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone017
 						Transform = "0.0699999592173642 -0.00085792940242302 0.00476965741372848; 0.254032140694245 -0.652555632534885 0.659872374035504 -0.272410240080685; 0.00330199958010646 0.0033019996059089 0.00330199963309753"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone018
 							Transform = "-0.072423570187486 -0.137078400866848 0.00077438826202292; 0.0774250038071582 -0.693851424689631 0.711815496330353 -0.0767741902775685; 0.00330199946503861 0.00330200000037737 0.00330200014095482"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone019
 								Transform = "-0.2418312228096 -0.174690447560759 0.00141027610357303; 0.111734357673459 -0.689289537911876 0.710673048233512 -0.0856691059505534; 0.00330199910521761 0.00330199960648091 0.00330200010741418"
 							}
 						}
 					}
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone017(mirrored)
 						Transform = "0.0699999970057403 -0.00085792940241688 0.00476965741372681; 0.254032424175882 0.65255502345495 0.659872964200661 0.272410005180723; 0.00330200056417878 0.00330199940909437 0.00330199982991235"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone018(mirrored)
 							Transform = "-0.0724235724347795 0.135362536601874 0.00077459525762191; 0.0774250668120281 0.693850753265687 0.711816145635492 0.0767742396954386; 0.00330199925296857 0.00330199901787298 0.00330200015464222"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone019(mirrored)
 								Transform = "-0.24183112072442 0.172974592345649 0.00141063867312285; 0.111734316366589 0.689288830472493 0.710673745961262 0.0856691209443602; 0.00330199972064661 0.00330200020221116 0.00330199988032736"
 							}
 						}
 					}
-					.component NeoAxis.SkeletonBone
+					.component Dream.SkeletonBone
 					{
 						Name = Bone020
 						Transform = "0.0699999670897739 -0.00085875414475596 0.00477430947859336; 0.00792683192254425 0.707063600517365 -0.707061128560823 0.00792405718747031; 0.00330200039392549 0.00330200059014683 0.00330200039362907"
-						.component NeoAxis.SkeletonBone
+						.component Dream.SkeletonBone
 						{
 							Name = Bone021
 							Transform = "-0.102185953140239 -0.00085805332124189 0.00091036685174872; 0.00161470579429536 0.707105308982443 -0.707104991093955 -0.00141644063013066; 0.00330199996182082 0.00330200012980139 0.00330199983201201"
-							.component NeoAxis.SkeletonBone
+							.component Dream.SkeletonBone
 							{
 								Name = Bone022
 								Transform = "-0.309832230194048 0.00003195598912293 0.00085217272943428; 0.00161470571561513 0.707105308982623 -0.707104991094095 -0.0014164405602122; 0.00330199976500148 0.00330200012980139 0.00330199983201201"
@@ -875,10 +875,10 @@
 				}
 			}
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Animations
-			.component NeoAxis.SkeletonAnimationTrack
+			.component Dream.SkeletonAnimationTrack
 			{
 				Name = Track Take 001
 				KeyFrames
@@ -891,7 +891,7 @@
 					}
 				}
 			}
-			.component NeoAxis.SkeletonAnimation
+			.component Dream.SkeletonAnimation
 			{
 				Name = Take 001
 				Length = 3.3333332538604736
@@ -902,7 +902,7 @@
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -910,10 +910,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Object013 + 13 merged
 					VertexStructure
@@ -983,7 +983,7 @@
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 2
 			Distance = 0
@@ -991,10 +991,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 2\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Object013 + 13 merged
 					VertexStructure
@@ -1064,7 +1064,7 @@
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 3
 			Distance = 0
@@ -1072,10 +1072,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 3\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Object013 + 13 merged
 					VertexStructure

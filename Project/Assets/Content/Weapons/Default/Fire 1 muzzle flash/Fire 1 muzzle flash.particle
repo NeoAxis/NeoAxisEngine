@@ -1,11 +1,11 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.ParticleSystem
+.component Dream.ParticleSystem
 {
 	Looping = False
 	SimulationSpace = Local
 	MaxParticles = 200
-	.component NeoAxis.ParticleEmitter
+	.component Dream.ParticleEmitter
 	{
 		Name = Emitter
 		CastShadows = False
@@ -172,12 +172,12 @@
 				Range = 1 1 1 1 1 1 1 1
 			}
 		}
-		.component NeoAxis.ParticleEmitterShape_Point
+		.component Dream.ParticleEmitterShape_Point
 		{
 			Name = Point Shape
 			Transform = "0.05 0 0; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.ParticleColorMultiplierByTime
+		.component Dream.ParticleColorMultiplierByTime
 		{
 			Name = Color Multiplier By Time
 			Channels = Alpha
@@ -219,7 +219,7 @@
 				}
 			}
 		}
-		.component NeoAxis.ParticleSizeMultiplierByTime
+		.component Dream.ParticleSizeMultiplierByTime
 		{
 			Name = Size Multiplier By Time
 			Type = Curve

@@ -8,20 +8,20 @@
 
 
         {
-            "name": "NeoAxis.Editor",
+            "name": "Dream.Editor",
             "type": "coreclr",
             "request": "launch",
-            "program": "${workspaceFolder}/Project/Binaries/NeoAxis.Editor.exe",
+            "program": "${workspaceFolder}/Project/Binaries/Dream.Editor.exe",
             "args": [],
             "cwd": "${workspaceFolder}",
             "stopAtEntry": false,
             "console": "internalConsole"
         },
         {
-            "name": "NeoAxis.Player",
+            "name": "Dream.Player",
             "type": "coreclr",
             "request": "launch",
-            "program": "${workspaceFolder}/Project/Binaries/NeoAxis.Player.exe",
+            "program": "${workspaceFolder}/Project/Binaries/Dream.Player.exe",
             "args": [],
             "cwd": "${workspaceFolder}",
             "stopAtEntry": false,

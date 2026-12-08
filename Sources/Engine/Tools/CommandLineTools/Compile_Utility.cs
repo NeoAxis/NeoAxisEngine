@@ -1,5 +1,5 @@
-﻿// Copyright 2006–2026 Ivan Efimov. All rights reserved.
-using NeoAxis;
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
+using Dream;
 using System.Text;
 
 namespace CommandLineTools

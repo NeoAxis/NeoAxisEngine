@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2026.2.
+// Made with Dream Engine 2026.2.
 
-.component NeoAxis.Product_iOS
+.component Dream.Product_iOS
 {
 	Name = Full Project
 	SortOrder = -2700

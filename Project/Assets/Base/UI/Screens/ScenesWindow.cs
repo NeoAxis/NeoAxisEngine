@@ -1,8 +1,8 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.IO;
-using NeoAxis;
+using Dream;
 
 namespace Project
 {
@@ -104,12 +104,12 @@ namespace Project
 			}
 		}
 
-		public void List_ItemMouseDoubleClick( NeoAxis.UIControl sender, NeoAxis.EMouseButtons button, ref bool handled )
+		public void List_ItemMouseDoubleClick( Dream.UIControl sender, Dream.EMouseButtons button, ref bool handled )
 		{
 			ButtonLoad_Click( null );
 		}
 
-		public void List_KeyDown( NeoAxis.UIControl sender, NeoAxis.KeyEvent e, ref bool handled )
+		public void List_KeyDown( Dream.UIControl sender, Dream.KeyEvent e, ref bool handled )
 		{
 			if( e.Key == EKeys.Return )
 				ButtonLoad_Click( null );
@@ -126,7 +126,7 @@ namespace Project
 			return base.OnKeyDown( e );
 		}
 
-		public void CheckUnloadResources_Click( NeoAxis.UICheck sender )
+		public void CheckUnloadResources_Click( Dream.UICheck sender )
 		{
 			unloadResources = sender.Checked.Value == UICheck.CheckValue.Checked;
 		}

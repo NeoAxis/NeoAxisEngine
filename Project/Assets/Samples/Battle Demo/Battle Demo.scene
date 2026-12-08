@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2026.1.
+// Made with Dream Engine 2026.1.
 
-.component NeoAxis.Scene
+.component Dream.Scene
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1192, 963\"><KW V=\"1\" A=\"91347C196EB94D335DAA0C01081CFA07\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"09D1E3FB94E343984B80D4CE74E66D1D\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"91347C196EB94D335DAA0C01081CFA07\"><KP UN=\"91347C196EB94D335DAA0C01081CFA07\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"E6327D03DC9F4F3A6DA84782301DADDC\" S=\"False\"><CPD ObjPath=\"$Material\\$Shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	SoundAttenuationFar = 300
@@ -20,13 +20,13 @@
 	{
 		GetByReference = "root:$Camera general view"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "-12.9937130874539 -152.396763441313 58.2348832774704; -0.24588865693759 0.244823152603647 0.66461274629705 0.661732793352523; 1 1 1"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor 2D
 		Visible = False
@@ -36,7 +36,7 @@
 		FixedUp = 0 1 0
 		FarClipPlane = 100
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Ambient Light
 		Transform = "119.065132302725 -250.236741218282 0.8606866051066; 0.177025544047126 0 0 0.98420625722194; 1 1 1"
@@ -44,7 +44,7 @@
 		Brightness = 30000
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Directional Light
 		Transform = "92.5035662834991 -254.933892548874 22.8055842838911; -0.48553441582008 -0.67324283509012 0.472744885192886 -0.295825437679109; 1 1 1"
@@ -55,67 +55,67 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.RenderingPipeline_Basic
+	.component Dream.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
 		MinimumVisibleSizeOfObjects = 2
 		ShadowIntensity = 0.5
 		ShadowDirectionalDistance = 300
 		ShadowPointSpotlightDistance = 300
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Background Effects
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Scene Effects
-			.component NeoAxis.RenderingEffect_AmbientOcclusion
+			.component Dream.RenderingEffect_AmbientOcclusion
 			{
 				Name = Ambient Occlusion
 			}
-			.component NeoAxis.RenderingEffect_Bloom
+			.component Dream.RenderingEffect_Bloom
 			{
 				Name = Bloom
 			}
-			.component NeoAxis.RenderingEffect_LensEffects
+			.component Dream.RenderingEffect_LensEffects
 			{
 				Name = Lens Effects
 			}
-			.component NeoAxis.RenderingEffect_ToneMapping
+			.component Dream.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 			}
-			.component NeoAxis.RenderingEffect_ToLDR
+			.component Dream.RenderingEffect_ToLDR
 			{
 				Name = To LDR
 			}
-			.component NeoAxis.RenderingEffect_Antialiasing
+			.component Dream.RenderingEffect_Antialiasing
 			{
 				Name = Antialiasing
 			}
-			.component NeoAxis.RenderingEffect_ResolutionUpscale
+			.component Dream.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component NeoAxis.RenderingEffect_Sharpen
+			.component Dream.RenderingEffect_Sharpen
 			{
 				Name = Sharpen
 			}
-			.component NeoAxis.RenderingEffect_MotionBlur
+			.component Dream.RenderingEffect_MotionBlur
 			{
 				Name = Motion Blur
 			}
-			.component NeoAxis.RenderingEffect_Precipitation
+			.component Dream.RenderingEffect_Precipitation
 			{
 				Name = Precipitation
 			}
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Final Image Effects
 		}
 	}
-	.component NeoAxis.GameMode
+	.component Dream.GameMode
 	{
 		Name = Game Mode
 		UseBuiltInCamera = ThirdPerson
@@ -127,11 +127,11 @@
 		ScreenFadingTargetColor = 0 0 0 0
 		ScreenFadingSpeed = 0
 	}
-	.component NeoAxis.GameLogic
+	.component Dream.GameLogic
 	{
 		Name = Game Logic
 	}
-	.component NeoAxis.Material
+	.component Dream.Material
 	{
 		Name = Material
 		Reflectance = 0
@@ -139,15 +139,15 @@
 		{
 			GetByReference = "this:$Shader graph\\$Node Texture Sample 1\\$Texture Sample\\RGBA"
 		}
-		.component NeoAxis.FlowGraph
+		.component Dream.FlowGraph
 		{
 			Name = Shader graph
 			EditorScrollPosition = 0 0
 			Specialization
 			{
-				GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+				GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Material
 				Position = 10 -7
@@ -156,7 +156,7 @@
 					GetByReference = "this:..\\.."
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Texture Sample 1
 				Position = -18 -6
@@ -164,7 +164,7 @@
 				{
 					GetByReference = "this:$Texture Sample"
 				}
-				.component NeoAxis.ShaderTextureSample
+				.component Dream.ShaderTextureSample
 				{
 					Name = Texture Sample
 					Location2 = 0 0
@@ -177,7 +177,7 @@
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Ground
 		CanBeSelected = False
@@ -198,10 +198,10 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 600 600
@@ -209,12 +209,12 @@
 			}
 		}
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera general view
 		Transform = "-14.71137983362 -138.884628895554 22.2969411567489; -0.203117933708336 0.203448258057053 0.676705720247961 0.677806225615621; 1 1 1"
 	}
-	.component NeoAxis.GroupOfObjects
+	.component Dream.GroupOfObjects
 	{
 		Name = Group Of Objects
 		Objects = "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"
@@ -223,16 +223,16 @@
 		BaseObjects
 		{
 			Count = 2
-			0 "NeoAxis.Reference<NeoAxis.Component>"
+			0 "Dream.Reference<Dream.Component>"
 			{
 				GetByReference = "root:$Ground"
 			}
-			1 "NeoAxis.Reference<NeoAxis.Component>"
+			1 "Dream.Reference<Dream.Component>"
 			{
 				GetByReference = "root:$Terrain"
 			}
 		}
-		.component NeoAxis.GroupOfObjectsElement_Surface
+		.component Dream.GroupOfObjectsElement_Surface
 		{
 			Name = Surface Quercus robur
 			Collision = True
@@ -242,7 +242,7 @@
 			}
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 21
 		Transform = "-118.023361236504 47.3471084677125 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -258,19 +258,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 18
 		Transform = "-182.736400711492 72.3230370982367 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -286,19 +286,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 7
 		Transform = "-112.638774991107 72.745472736332 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -314,19 +314,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 22
 		Transform = "-177.351814466095 97.7214013668562 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -342,19 +342,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 11
 		Transform = "-112.842728897758 103.863787708126 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -370,19 +370,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 23
 		Transform = "-177.555768372747 128.839716338651 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -398,19 +398,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 4
 		Transform = "-137.909703310658 44.6628615575176 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -426,19 +426,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 24
 		Transform = "-202.622742785646 69.6387901880418 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -454,19 +454,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 8
 		Transform = "-132.525117065261 70.0612258261371 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -482,19 +482,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 26
 		Transform = "-197.23815654025 95.0371544566613 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -510,19 +510,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 15
 		Transform = "-132.729070971913 101.179540797932 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -538,19 +538,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 27
 		Transform = "-197.442110446901 126.155469428456 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -566,19 +566,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 3
 		Transform = "-124.69452257332 59.1530740054367 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -594,19 +594,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 28
 		Transform = "-189.407562048308 84.1290026359609 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -622,19 +622,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 9
 		Transform = "-119.309936327923 84.5514382740562 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -650,19 +650,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 29
 		Transform = "-184.022975802911 109.52736690458 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -678,19 +678,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 16
 		Transform = "-119.513890234574 115.669753245851 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -706,19 +706,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 30
 		Transform = "-184.226929709563 140.645681876375 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -734,19 +734,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 6
 		Transform = "-144.580864647474 56.4688270952418 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -762,19 +762,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 31
 		Transform = "-209.293904122462 81.444755725766 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -790,19 +790,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 10
 		Transform = "-139.196278402077 81.8671913638613 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -818,19 +818,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 32
 		Transform = "-203.909317877065 106.843119994386 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -846,19 +846,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 17
 		Transform = "-139.400232308728 112.985506335656 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -874,19 +874,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 33
 		Transform = "-204.113271783717 137.96143496618 0.78458330162495; -0.00000575287276661 -0.0004657493554987 -0.00000042480064621 0.999999940395355; 1 1 1"
@@ -902,19 +902,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 14
 		Transform = "90.5192098729756 45.0463076927699 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -930,19 +930,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 38
 		Transform = "158.675636475854 31.9443822507288 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -958,19 +958,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 13
 		Transform = "98.0618025674085 81.5872206213053 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -986,19 +986,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 39
 		Transform = "166.218229170287 68.4852951792642 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1014,19 +1014,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 34
 		Transform = "103.772457466061 125.337891545065 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1042,19 +1042,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 40
 		Transform = "190.766447754999 121.590957257019 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1070,19 +1070,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 5
 		Transform = "92.0234498567555 62.7543262189468 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1098,19 +1098,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 41
 		Transform = "160.179876459634 49.6524007769058 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1126,19 +1126,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 19
 		Transform = "99.5660425511885 99.2952391474822 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1154,19 +1154,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 42
 		Transform = "172.882266261851 91.7872704894047 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1182,19 +1182,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 35
 		Transform = "105.276697449841 143.045910071242 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1210,19 +1210,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 43
 		Transform = "192.270687738779 139.298975783196 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1238,19 +1238,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 2
 		Transform = "102.373205513728 51.6724439130136 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1266,19 +1266,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 44
 		Transform = "170.529632116607 38.5705184709725 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1294,19 +1294,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 20
 		Transform = "109.915798208161 88.213356841549 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1322,19 +1322,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 45
 		Transform = "183.232021918823 80.7053881834714 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1350,19 +1350,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 36
 		Transform = "115.626453106813 131.964027765309 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1378,19 +1378,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 46
 		Transform = "202.620443395752 128.217093477263 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1406,19 +1406,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 12
 		Transform = "103.877445497508 69.3804624391905 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1434,19 +1434,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 47
 		Transform = "172.033872100387 56.2785369971494 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1462,19 +1462,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 25
 		Transform = "111.420038191941 105.921375367726 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1490,19 +1490,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 48
 		Transform = "184.736261902603 98.4134067096483 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1518,19 +1518,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 37
 		Transform = "117.130693090593 149.672046291486 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1546,19 +1546,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Vehicle
+	.component Dream.Vehicle
 	{
 		Name = Vehicle 49
 		Transform = "204.124683379532 145.92511200344 0.78458330162495; 0.0004657493554987 -0.00000575287276661 0.999999940395355 0.00000042480064627; 1 1 1"
@@ -1574,19 +1574,19 @@
 		}
 		VehicleType
 		{
-			GetByReference = "Content\\Vehicles\\NeoAxis\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Ferret Scout Car.vehicletype"
 		}
 		ObjectsOnSeats
 		{
 			Count = 0
 		}
-		.component NeoAxis.VehicleAI
+		.component Dream.VehicleAI
 		{
 			Name = Vehicle AI
 			CombatMode = True
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 10
 		Transform = "35.08475255571 -42.0774334732418 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -1601,11 +1601,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -1614,7 +1614,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -1625,9 +1625,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -1638,14 +1638,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 11
 		Transform = "36.2375598707272 -51.7087833339027 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -1660,11 +1660,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -1673,7 +1673,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -1684,9 +1684,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -1697,14 +1697,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 12
 		Transform = "42.5892071927898 -55.4378808985295 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -1719,11 +1719,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -1732,7 +1732,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -1743,9 +1743,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -1756,14 +1756,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 17
 		Transform = "59.4487564404568 -41.1305523395815 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -1778,11 +1778,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -1791,7 +1791,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -1802,9 +1802,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -1815,14 +1815,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 13
 		Transform = "48.9783978351342 -38.9449521991429 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -1837,11 +1837,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -1850,7 +1850,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -1861,9 +1861,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -1874,14 +1874,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 14
 		Transform = "55.4291248644605 -64.4198652625854 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -1896,11 +1896,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -1909,7 +1909,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -1920,9 +1920,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -1933,14 +1933,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 15
 		Transform = "50.3967434776278 -76.4304016455801 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -1955,11 +1955,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -1968,7 +1968,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -1979,9 +1979,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -1992,14 +1992,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 21
 		Transform = "47.0938000536516 -33.0125613264799 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -2014,11 +2014,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2027,7 +2027,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2038,9 +2038,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -2051,14 +2051,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 16
 		Transform = "41.7894936657756 -71.9637915936256 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -2073,11 +2073,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2086,7 +2086,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2097,9 +2097,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -2110,14 +2110,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 18
 		Transform = "61.1067531607532 -56.699177823619 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -2132,11 +2132,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2145,7 +2145,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2156,9 +2156,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667946 -0.140000000000001 1.4250582770125
@@ -2169,14 +2169,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 26
 		Transform = "-6.38561649700544 -126.253450714346 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -2191,11 +2191,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2204,7 +2204,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Medieval Sword\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Medieval Sword\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2215,9 +2215,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Medieval Sword\\Medieval Sword.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Medieval Sword\\Medieval Sword.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = -0.178135469555855 -0.422997087240219 0.946549654006958
@@ -2228,7 +2228,7 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			AllowRun = False
@@ -2236,7 +2236,7 @@
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 28
 		Transform = "-2.64218750517049 -119.212819968838 0.189650127446534; 0 0 1 0.00000000000000006; 1 1 1"
@@ -2251,11 +2251,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2264,7 +2264,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Medieval Sword\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Medieval Sword\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2275,9 +2275,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Medieval Sword\\Medieval Sword.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Medieval Sword\\Medieval Sword.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = -0.178135469555855 -0.422997087240219 0.946549654006958
@@ -2288,7 +2288,7 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			AllowRun = False
@@ -2296,7 +2296,7 @@
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 3
 		Transform = "-70.1772903256251 -36.578471996443 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2311,11 +2311,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2324,7 +2324,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2335,9 +2335,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2348,14 +2348,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 2
 		Transform = "-70.1772903256251 -45.8057062380289 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2370,11 +2370,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2383,7 +2383,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2394,9 +2394,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2407,14 +2407,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 4
 		Transform = "-77.3593432849626 -44.8878903877067 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2429,11 +2429,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2442,7 +2442,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2453,9 +2453,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2466,14 +2466,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 5
 		Transform = "-71.6803879348204 -50.545635258884 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2488,11 +2488,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2501,7 +2501,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2512,9 +2512,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2525,14 +2525,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 6
 		Transform = "-81.9195591913957 -65.7835847384667 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2547,11 +2547,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2560,7 +2560,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2571,9 +2571,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2584,14 +2584,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 19
 		Transform = "-78.7417115503358 -78.3534078201967 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2606,11 +2606,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2619,7 +2619,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2630,9 +2630,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2643,14 +2643,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 7
 		Transform = "-90.6848859579127 -58.7335437387869 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2665,11 +2665,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2678,7 +2678,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2689,9 +2689,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2702,14 +2702,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 20
 		Transform = "-87.5070383168528 -71.3033668205167 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2724,11 +2724,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2737,7 +2737,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2748,9 +2748,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2761,14 +2761,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 8
 		Transform = "-91.0412657434549 -49.6440140262094 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2783,11 +2783,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2796,7 +2796,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2807,9 +2807,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2820,14 +2820,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 9
 		Transform = "-80.8795017625299 -33.979265278661 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2842,11 +2842,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2855,7 +2855,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2866,9 +2866,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Colt xm177e1\\Colt xm177e1.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Colt xm177e1\\Colt xm177e1.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0.447963070667953 -0.140000000000001 1.4250582770125
@@ -2879,14 +2879,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 27
 		Transform = "-25.0736174504331 -119.292888860403 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2901,11 +2901,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2914,7 +2914,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Medieval Sword\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Medieval Sword\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2925,9 +2925,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Medieval Sword\\Medieval Sword.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Medieval Sword\\Medieval Sword.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = -0.178135469555855 -0.422997087240219 0.946549654006958
@@ -2938,7 +2938,7 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			AllowRun = False
@@ -2946,7 +2946,7 @@
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 29
 		Transform = "-22.8521358537392 -126.126063375814 0.189650127446534; 0 0 0 1; 1 1 1"
@@ -2961,11 +2961,11 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			Transform
@@ -2974,7 +2974,7 @@
 			}
 			Mesh
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Medieval Sword\\Data\\scene.gltf|$Mesh"
+				GetByReference = "Content\\Weapons\\Dream\\Medieval Sword\\Data\\scene.gltf|$Mesh"
 			}
 			SpecialEffects
 			{
@@ -2985,9 +2985,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Weapons\\NeoAxis\\Medieval Sword\\Medieval Sword.weapontype"
+				GetByReference = "Content\\Weapons\\Dream\\Medieval Sword\\Medieval Sword.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = -0.178135469555855 -0.422997087240219 0.946549654006958
@@ -2998,7 +2998,7 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			AllowRun = False
@@ -3006,7 +3006,7 @@
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Polar bear 3
 		Transform = "-91.4660465560951 -94.8684535160895 0.62244439229606; 0 0 0 1; 1 1 1"
@@ -3023,13 +3023,13 @@
 		}
 		CharacterType
 		{
-			GetByReference = "Content\\Characters\\NeoAxis\\Polar bear\\Polar bear.charactertype"
+			GetByReference = "Content\\Characters\\Dream\\Polar bear\\Polar bear.charactertype"
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			ScreenLabel = NeverDisplay
@@ -3046,9 +3046,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Characters\\NeoAxis\\Polar bear\\Weapon.weapontype"
+				GetByReference = "Content\\Characters\\Dream\\Polar bear\\Weapon.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0 0 0.75
@@ -3058,14 +3058,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Polar bear 4
 		Transform = "-77.1868141144908 -100.747657483818 0.62244439229606; 0 0 0 1; 1 1 1"
@@ -3082,13 +3082,13 @@
 		}
 		CharacterType
 		{
-			GetByReference = "Content\\Characters\\NeoAxis\\Polar bear\\Polar bear.charactertype"
+			GetByReference = "Content\\Characters\\Dream\\Polar bear\\Polar bear.charactertype"
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			ScreenLabel = NeverDisplay
@@ -3105,9 +3105,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Characters\\NeoAxis\\Polar bear\\Weapon.weapontype"
+				GetByReference = "Content\\Characters\\Dream\\Polar bear\\Weapon.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0 0 0.75
@@ -3117,14 +3117,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Polar bear 5
 		Transform = "42.9662319229515 -97.2194291508901 0.62244439229606; 0 0 1 0.00000000000000006; 1 1 1"
@@ -3141,13 +3141,13 @@
 		}
 		CharacterType
 		{
-			GetByReference = "Content\\Characters\\NeoAxis\\Polar bear\\Polar bear.charactertype"
+			GetByReference = "Content\\Characters\\Dream\\Polar bear\\Polar bear.charactertype"
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			ScreenLabel = NeverDisplay
@@ -3164,9 +3164,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Characters\\NeoAxis\\Polar bear\\Weapon.weapontype"
+				GetByReference = "Content\\Characters\\Dream\\Polar bear\\Weapon.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0 0 0.75
@@ -3176,14 +3176,14 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Polar bear 6
 		Transform = "51.2025911012822 -105.684090096637 0.62244439229606; 0 0 1 0.00000000000000006; 1 1 1"
@@ -3200,13 +3200,13 @@
 		}
 		CharacterType
 		{
-			GetByReference = "Content\\Characters\\NeoAxis\\Polar bear\\Polar bear.charactertype"
+			GetByReference = "Content\\Characters\\Dream\\Polar bear\\Polar bear.charactertype"
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.Weapon
+		.component Dream.Weapon
 		{
 			Name = Weapon
 			ScreenLabel = NeverDisplay
@@ -3223,9 +3223,9 @@
 			}
 			WeaponType
 			{
-				GetByReference = "Content\\Characters\\NeoAxis\\Polar bear\\Weapon.weapontype"
+				GetByReference = "Content\\Characters\\Dream\\Polar bear\\Weapon.weapontype"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = 0 0 0.75
@@ -3235,7 +3235,7 @@
 				}
 			}
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			CombatMode = True

@@ -1,4 +1,4 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 
 #if GLSL || SPIRV_GLSL
 void clip(float v)

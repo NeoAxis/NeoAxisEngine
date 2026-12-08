@@ -1,0 +1,42 @@
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
+using System;
+using System.Collections.Generic;
+using Dream.Editor;
+
+namespace Dream
+{
+	/// <summary>
+	/// The class is intended to register 2D weapon resource.
+	/// </summary>
+	public class Weapon2DAssemblyRegistration : AssemblyRegistration
+	{
+		public override void OnRegister()
+		{
+			ResourceManager.RegisterType( "Weapon 2D Type", new string[] { "weapon2dtype" }, typeof( Resource ) );
+
+			if( EngineApp.IsEditor )
+			{
+				SceneEditorUtility.CreateObjectWhatTypeWillCreatedEvent += Scene_DocumentWindow_CreateObjectWhatTypeWillCreatedEvent;
+				SceneEditorUtility.CreateObjectByCreationDataEvent += Scene_DocumentWindow_CreateObjectByCreationDataEvent;
+
+				EditorAPI.PreviewImagesManager_RegisterResourceType( "Weapon 2D Type" );
+			}
+		}
+
+		private void Scene_DocumentWindow_CreateObjectWhatTypeWillCreatedEvent( Metadata.TypeInfo objectType, string referenceToObject, ref Metadata.TypeInfo type )
+		{
+			if( MetadataManager.GetTypeOfNetType( typeof( Weapon2DType ) ).IsAssignableFrom( objectType ) )
+				type = MetadataManager.GetTypeOfNetType( typeof( Weapon2D ) );
+		}
+
+		private void Scene_DocumentWindow_CreateObjectByCreationDataEvent( Metadata.TypeInfo objectType, string referenceToObject, object anyData, Component createTo, ref Component newObject )
+		{
+			if( newObject == null && MetadataManager.GetTypeOfNetType( typeof( Weapon2DType ) ).IsAssignableFrom( objectType ) )
+			{
+				var obj = createTo.CreateComponent<Weapon2D>( enabled: false );
+				newObject = obj;
+				obj.WeaponType = new Reference<Weapon2DType>( null, referenceToObject );
+			}
+		}
+	}
+}

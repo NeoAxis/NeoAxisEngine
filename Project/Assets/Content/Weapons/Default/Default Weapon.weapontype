@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2026.2.
+// Made with Dream Engine 2026.2.
 
-.component NeoAxis.WeaponType
+.component Dream.WeaponType
 {
 	EditorCameraTransform = "0.374120197068082 -0.856431777306879 0.115118709460947; -0.069926174798065 0.0496493829110798 0.812369125003964 0.576802976409583; 1 1 1"
 	Mode1BulletTransform = "0.39 0 0.095; 0 0 0 1; 1 1 1"

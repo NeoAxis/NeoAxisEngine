@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.Character2DType
+.component Dream.Character2DType
 {
 	Height = 0.94
 	WalkUpHeight = 0.3

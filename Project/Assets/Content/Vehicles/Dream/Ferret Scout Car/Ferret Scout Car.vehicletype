@@ -1,0 +1,375 @@
+// Made with Dream Engine 2024.2.
+
+.component Dream.VehicleType
+{
+	EditorCameraTransform = "2.5442865583916 4.10209212606087 3.04844422465097; -0.264891338640395 -0.153677455805109 0.823415012282134 -0.477706537362616; 1 1 1"
+	EngineMaxRPM = 5000
+	LightPairs = True
+	EditorDisplayPhysics = False
+	Mesh
+	{
+		GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Data\\Body.gltf|$Mesh"
+	}
+	EngineNormalizedTorque
+	{
+		Count = 3
+		0
+		{
+			Value
+			{
+				Point = 0
+				Value = 0.8
+			}
+		}
+		1
+		{
+			Value
+			{
+				Point = 0.66
+				Value = 1
+			}
+		}
+		2
+		{
+			Value
+			{
+				Point = 1
+				Value = 0.8
+			}
+		}
+	}
+	TransmissionGearRatios
+	{
+		Value
+		{
+			Length = 5
+			.elements = 2.66 1.78 1.3 1 0.74
+		}
+	}
+	TransmissionReverseGearRatios
+	{
+		Value
+		{
+			Length = 1
+			.elements = -2.9
+		}
+	}
+	MotorOnSound
+	{
+		GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Sounds\\MotorOn.ogg"
+	}
+	MotorOffSound
+	{
+		GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Sounds\\MotorOff.ogg"
+	}
+	GearSounds
+	{
+		Count = 3
+		0 "Dream.Reference<Dream.Sound>"
+		{
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Sounds\\MotorRun.ogg"
+		}
+		1 "Dream.Reference<Dream.Sound>"
+		{
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Sounds\\MotorIdle.ogg"
+		}
+		2 "Dream.Reference<Dream.Sound>"
+		{
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Sounds\\MotorRun.ogg"
+		}
+	}
+	GearUpSound
+	{
+		GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Sounds\\GearUp.ogg"
+	}
+	GearDownSound
+	{
+		GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Sounds\\GearDown.ogg"
+	}
+	TurretTurnSound
+	{
+		GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Sounds\\TurretTurn.ogg"
+	}
+	.component Dream.VehicleTypeWheel
+	{
+		Name = Wheel Front
+		Position = 1.21 0.69 -0.34
+		Diameter = 0.86
+		Width = 0.22
+		SuspensionMinLength = 0.35
+		SuspensionMaxLength = 0.55
+		MaxSteeringAngle = 35
+		SteeringTime = 1
+		Mesh
+		{
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Data\\Wheel.gltf|$Mesh"
+		}
+		LongitudinalFriction
+		{
+			Count = 3
+			0
+			{
+				Value
+				{
+					Point = 0
+					Value = 0
+				}
+			}
+			1
+			{
+				Value
+				{
+					Point = 0.06
+					Value = 2.6
+				}
+			}
+			2
+			{
+				Value
+				{
+					Point = 0.2
+					Value = 2
+				}
+			}
+		}
+		LateralFriction
+		{
+			Count = 3
+			0
+			{
+				Value
+				{
+					Point = 0
+					Value = 0
+				}
+			}
+			1
+			{
+				Value
+				{
+					Point = 3
+					Value = 2.6
+				}
+			}
+			2
+			{
+				Value
+				{
+					Point = 20
+					Value = 2
+				}
+			}
+		}
+	}
+	.component Dream.VehicleTypeWheel
+	{
+		Name = Wheel Rear
+		Position = -1.02 0.69 -0.34
+		Diameter = 0.86
+		Width = 0.22
+		SuspensionMinLength = 0.35
+		SuspensionMaxLength = 0.55
+		Mesh
+		{
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Data\\Wheel.gltf|$Mesh"
+		}
+		LongitudinalFriction
+		{
+			Count = 3
+			0
+			{
+				Value
+				{
+					Point = 0
+					Value = 0
+				}
+			}
+			1
+			{
+				Value
+				{
+					Point = 0.06
+					Value = 2.6
+				}
+			}
+			2
+			{
+				Value
+				{
+					Point = 0.2
+					Value = 2
+				}
+			}
+		}
+		LateralFriction
+		{
+			Count = 3
+			0
+			{
+				Value
+				{
+					Point = 0
+					Value = 0
+				}
+			}
+			1
+			{
+				Value
+				{
+					Point = 3
+					Value = 2.6
+				}
+			}
+			2
+			{
+				Value
+				{
+					Point = 20
+					Value = 2
+				}
+			}
+		}
+	}
+	.component Dream.SeatItem
+	{
+		Name = Seat
+		Transform = "1.2 0 0.2; 0 -0 0 1; 1 1 1"
+		SpineAngle = 30
+		LegsAngle = 30
+		ExitTransform = "0.5 1.6 -0.9; 0 0 0 1; 1 1 1"
+		DisplayObject = False
+	}
+	.component Dream.Turret
+	{
+		Name = Turret
+		Transform = "0.18 0 0.64; 0 0 0 1; 1 1 1"
+		Collision = True
+		Mesh
+		{
+			GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Data\\Turret.gltf|$Mesh"
+		}
+		SpecialEffects
+		{
+			Value
+			{
+				Count = 0
+			}
+		}
+		.component Dream.Constraint_SixDOF
+		{
+			Name = Constraint SixDOF
+			NetworkMode = False
+			Transform = "0.18 0 0.64; 0 0 0 1; 1 1 1"
+			CollisionsBetweenLinkedBodies = False
+			AngularZAxis = Free
+			AngularZAxisFriction = 5
+			AngularZAxisMotor = Position
+			AngularZAxisMotorDamping = 2
+			AngularZAxisMotorLimit = -300 300
+			BodyB
+			{
+				GetByReference = "this:.."
+			}
+		}
+		.component Dream.Weapon
+		{
+			Name = Weapon
+			Transform = "0.55 -0.15 0.78; 0 0 0 1; 1 1 1"
+			Collision = True
+			Mesh
+			{
+				GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Data\\Weapon.gltf|$Mesh"
+			}
+			SpecialEffects
+			{
+				Value
+				{
+					Count = 0
+				}
+			}
+			WeaponType
+			{
+				GetByReference = "Content\\Vehicles\\Dream\\Ferret Scout Car\\Machine gun\\Machine gun.weapontype"
+			}
+			.component Dream.Constraint_SixDOF
+			{
+				Name = Constraint SixDOF
+				NetworkMode = False
+				Transform = "0.55 -0.15 0.78; 0 -0 0 1; 1 1 1"
+				CollisionsBetweenLinkedBodies = False
+				AngularYAxis = Limited
+				AngularYAxisLimit = -25 25
+				AngularYAxisFriction = 5
+				AngularYAxisMotor = Position
+				AngularYAxisMotorFrequency = 20
+				AngularYAxisMotorDamping = 2
+				AngularYAxisMotorLimit = -100 100
+				BodyA
+				{
+					GetByReference = "this:..\\.."
+				}
+				BodyB
+				{
+					GetByReference = "this:.."
+				}
+			}
+		}
+	}
+	.component Dream.Light
+	{
+		Name = Headlight Low Left
+		Transform = "1.58 0.53 0.26085662047027; 0 0.0871557427476582 0 0.996194698091746; 1 1 1"
+		Type = Spotlight
+		Brightness = 250000
+		Color = 0.987098 1 0.683647
+		AttenuationFar = 43.263999999999996
+		SpotlightInnerAngle = 63
+		SpotlightOuterAngle = 66
+		StartDistance = 0.3
+		ShadowNearClipDistance = 0.2
+		FlareColor = "0.987098 1 0.812; 1.5"
+		FlareSize = 0.4 0.4
+		FlareSizeFadeByDistance = True
+		FlareDepthCheckOffset = 0.05
+		FlareImage
+		{
+			GetByReference = "Base\\Images\\Lens flares\\sun2.png"
+		}
+	}
+	.component Dream.Light
+	{
+		Name = Brake Rear
+		Transform = "-1.50212579014837 0.844620318093999 0.0961017863983141; 0 0 1 0.00000000000000006; 1 1 1"
+		Type = Spotlight
+		Brightness = 200000
+		Color = 1 0 0
+		AttenuationFar = 1.5
+		SpotlightInnerAngle = 160
+		SpotlightOuterAngle = 180
+		FlareColor = "1 0.1416078 0.08333334; 2"
+		FlareSize = 0.3 0.3
+		FlareSizeFadeByDistance = True
+		FlareImage
+		{
+			GetByReference = "Base\\Images\\Lens flares\\sun2.png"
+		}
+	}
+	.component Dream.Light
+	{
+		Name = Left Turn Rear
+		Transform = "-1.50212579014837 0.844620318093999 0.0270268388175808; 0 0 1 0.00000000000000006; 1 1 1"
+		Type = Spotlight
+		Brightness = 300000
+		Color = 1 0.5490196 0
+		AttenuationFar = 2
+		SpotlightInnerAngle = 160
+		SpotlightOuterAngle = 180
+		FlareColor = "0.9920784 1 0.4977647; 1.5"
+		FlareSize = 0.3 0.3
+		FlareSizeFadeByDistance = True
+		FlareImage
+		{
+			GetByReference = "Base\\Images\\Lens flares\\sun2.png"
+		}
+	}
+}

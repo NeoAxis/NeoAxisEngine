@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2026.1.
+// Made with Dream Engine 2026.1.
 
-.component NeoAxis.Scene
+.component Dream.Scene
 {
 	BackgroundColor = 0 0 0
 	BackgroundColorAffectLighting = 0
@@ -16,13 +16,13 @@
 	{
 		GetByReference = "this:$Camera Editor 2D"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "-2.77236623614367 21.0672306654661 6.15728519345485; 0.207913319409295 0.330600330957842 -0.490090221494516 0.779286242389939; 1 1 1"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor 2D
 		Visible = False
@@ -32,7 +32,7 @@
 		FixedUp = 0 1 0
 		FarClipPlane = 100
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Enabled = False
 		Name = Ambient Light
@@ -41,7 +41,7 @@
 		Brightness = 10000
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Enabled = False
 		Name = Directional Light
@@ -54,63 +54,63 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.RenderingPipeline_Basic
+	.component Dream.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
 		LODScale = 2
 		ShadowDirectionalDistance = 70
 		ShadowPointSpotlightDistance = 70
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Background Effects
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Scene Effects
-			.component NeoAxis.RenderingEffect_AmbientOcclusion
+			.component Dream.RenderingEffect_AmbientOcclusion
 			{
 				Enabled = False
 				Name = Ambient Occlusion
 			}
-			.component NeoAxis.RenderingEffect_LensEffects
+			.component Dream.RenderingEffect_LensEffects
 			{
 				Name = Lens Effects
 			}
-			.component NeoAxis.RenderingEffect_ToneMapping
+			.component Dream.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 			}
-			.component NeoAxis.RenderingEffect_ToLDR
+			.component Dream.RenderingEffect_ToLDR
 			{
 				Name = To LDR
 			}
-			.component NeoAxis.RenderingEffect_Antialiasing
+			.component Dream.RenderingEffect_Antialiasing
 			{
 				Name = Antialiasing
 			}
-			.component NeoAxis.RenderingEffect_ResolutionUpscale
+			.component Dream.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component NeoAxis.RenderingEffect_Sharpen
+			.component Dream.RenderingEffect_Sharpen
 			{
 				Name = Sharpen
 			}
-			.component NeoAxis.RenderingEffect_MotionBlur
+			.component Dream.RenderingEffect_MotionBlur
 			{
 				Name = Motion Blur
 			}
-			.component NeoAxis.RenderingEffect_Precipitation
+			.component Dream.RenderingEffect_Precipitation
 			{
 				Name = Precipitation
 			}
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Final Image Effects
 		}
 	}
-	.component NeoAxis.GameMode
+	.component Dream.GameMode
 	{
 		Name = Game Mode
 		UseBuiltInCamera = ThirdPerson
@@ -127,16 +127,16 @@
 			GetByReference = "this:..\\$Character"
 		}
 	}
-	.component NeoAxis.GameLogic
+	.component Dream.GameLogic
 	{
 		Name = Game Logic
 	}
-	.component NeoAxis.SpawnPoint
+	.component Dream.SpawnPoint
 	{
 		Name = Spawn Point
 		Transform = "-2.979336343466 19.2413665969031 1.01037293260374; 0 0 0.707106781186548 -0.707106781186548; 1 1 1"
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Ground
 		CanBeSelected = False
@@ -155,10 +155,10 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 100 100
@@ -166,12 +166,12 @@
 				UVTilesPerUnit = 0.25 0.25
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Body
 			Transform = "0 0 0.487588211884837; 0 0 0 1; 1 1 1"
 			MaterialFriction = 0.2
-			.component NeoAxis.CollisionShape_Mesh
+			.component Dream.CollisionShape_Mesh
 			{
 				Mesh
 				{
@@ -186,19 +186,19 @@
 			}
 		}
 	}
-	.component NeoAxis.GroupOfObjects
+	.component Dream.GroupOfObjects
 	{
 		Name = Group Of Objects
 		BaseObjects
 		{
 			Count = 1
-			0 "NeoAxis.Reference<NeoAxis.Component>"
+			0 "Dream.Reference<Dream.Component>"
 			{
 				GetByReference = "root:$Ground"
 			}
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character
 		Transform = "-0.49814640100979 18.9020885846187 0.51625559088811; 0 0 -0.70710676908493 0.707106828689575; 1 1 1"
@@ -210,22 +210,22 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.CharacterInputProcessing
+		.component Dream.CharacterInputProcessing
 		{
 			Name = Character Input Processing
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			NetworkMode = False
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.SurfaceArea
+	.component Dream.SurfaceArea
 	{
 		Name = Surface Area 2
 		Transform = "-0.2576283708879 16.925888616327 3.28580856814417; 0 0 0 1; 1 1 1"
@@ -234,7 +234,7 @@
 		{
 			GetByReference = "Content\\Constructors\\Rooms\\Wood style rooms\\Ceiling.surface"
 		}
-		.component NeoAxis.GroupOfObjects
+		.component Dream.GroupOfObjects
 		{
 			Name = Group Of Objects
 			ObjectsSerialize = False
@@ -243,7 +243,7 @@
 			{
 				Count = 0
 			}
-			.component NeoAxis.GroupOfObjectsElement_Surface
+			.component Dream.GroupOfObjectsElement_Surface
 			{
 				Name = Surface
 				AutoAlign = False
@@ -254,38 +254,38 @@
 				}
 			}
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 1
 			Transform = "-4.5 7.5 3.28580874852538; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 2
 			Transform = "-4.5 20.5 3.28580874852538; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 3
 			Transform = "3.5 20.5 3.28580874852538; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 4
 			Transform = "3.5 13.5 3.28580874852538; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 5
 			Transform = "9.5 13.5 3.28580874852538; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 6
 			Transform = "9.5 7.5 3.28580874852538; 0 0 0 1; 1 1 1"
 		}
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Light 3
 		Transform = "-0.331504629760971 16.5 2.81644912329719; 0 0 0 1; 1 1 1"
@@ -294,7 +294,7 @@
 		AttenuationFar = 30
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.SurfaceArea
+	.component Dream.SurfaceArea
 	{
 		Name = Surface Area
 		Transform = "-0.2576283708879 16.925888616327 0.499999819618794; 0 0 0 1; 1 1 1"
@@ -303,7 +303,7 @@
 		{
 			GetByReference = "Content\\Constructors\\Rooms\\Wood style rooms\\Floor.surface"
 		}
-		.component NeoAxis.GroupOfObjects
+		.component Dream.GroupOfObjects
 		{
 			Name = Group Of Objects
 			ObjectsSerialize = False
@@ -312,7 +312,7 @@
 			{
 				Count = 0
 			}
-			.component NeoAxis.GroupOfObjectsElement_Surface
+			.component Dream.GroupOfObjectsElement_Surface
 			{
 				Name = Surface
 				AutoAlign = False
@@ -323,38 +323,38 @@
 				}
 			}
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 1
 			Transform = "-4.5 7.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 2
 			Transform = "-4.5 20.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 3
 			Transform = "3.5 20.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 4
 			Transform = "3.5 13.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 5
 			Transform = "9.5 13.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 6
 			Transform = "9.5 7.5 0.5; 0 0 0 1; 1 1 1"
 		}
 	}
-	.component NeoAxis.Fence
+	.component Dream.Fence
 	{
 		Name = Wall
 		Transform = "-4.5 20.5 0.5; 0 0 0 1; 1 1 1"
@@ -362,79 +362,79 @@
 		{
 			GetByReference = "Content\\Constructors\\Rooms\\Wood style rooms\\Wall.fencetype"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point
 			Transform = "-1.91408559119414 20.5 0.5; 0 0 0 1; 1 1 1"
 			PanelMeshEnable = False
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 7
 			Transform = "0.861876611073262 20.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 8
 			Transform = "3.5 20.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 2
 			Transform = "3.5 13.75 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 9
 			Transform = "1.25 13.75 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 10
 			Transform = "1.25 13.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 3
 			Transform = "9.5 13.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 4
 			Transform = "9.5 7.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 5
 			Transform = "-4.5 7.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 11
 			Transform = "-4.5 13.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 12
 			Transform = "-2.25 13.5 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 13
 			Transform = "-2.25 13.75 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 14
 			Transform = "-4.5 13.75 0.5; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 6
 			Transform = "-4.5 20.5 0.5; 0 0 0 1; 1 1 1"
 		}
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Light 2
 		Transform = "6.16849537023903 10.5 3; 0 0 0 1; 1 1 1"
@@ -443,7 +443,7 @@
 		AttenuationFar = 30
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Light 7
 		Transform = "-1.58150462976097 10.5 3; 0 0 0 1; 1 1 1"
@@ -452,108 +452,108 @@
 		AttenuationFar = 30
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 3
 		Transform = "3.5 20.5 3.28580874852538; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.FencePoint
+	.component Dream.FencePoint
 	{
 		Name = Fence Point 8
 		Transform = "3.5 20.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 3
 		Transform = "3.5 20.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.FencePoint
+	.component Dream.FencePoint
 	{
 		Name = Fence Point 7
 		Transform = "1.5 20.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.FencePoint
+	.component Dream.FencePoint
 	{
 		Name = Fence Point
 		Transform = "-2.5 20.5 0.5; 0 0 0 1; 1 1 1"
 		PanelMeshEnable = False
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 2
 		Transform = "-4.5 20.5 3.28580874852538; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 5
 		Transform = "9.5 13.5 3.28580874852538; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.FencePoint
+	.component Dream.FencePoint
 	{
 		Name = Fence Point 6
 		Transform = "-4.5 20.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 2
 		Transform = "-4.5 20.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 4
 		Transform = "3.5 13.5 3.28580874852538; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.FencePoint
+	.component Dream.FencePoint
 	{
 		Name = Fence Point 3
 		Transform = "9.5 13.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 5
 		Transform = "9.5 13.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.FencePoint
+	.component Dream.FencePoint
 	{
 		Name = Fence Point 2
 		Transform = "3.5 13.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 4
 		Transform = "3.5 13.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 6
 		Transform = "9.5 7.5 3.28580874852538; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.FencePoint
+	.component Dream.FencePoint
 	{
 		Name = Fence Point 4
 		Transform = "9.5 7.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 6
 		Transform = "9.5 7.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 1
 		Transform = "-4.5 7.5 3.28580874852538; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.FencePoint
+	.component Dream.FencePoint
 	{
 		Name = Fence Point 5
 		Transform = "-4.5 7.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.AreaPoint
+	.component Dream.AreaPoint
 	{
 		Name = Point 1
 		Transform = "-4.5 7.5 0.5; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.Gate
+	.component Dream.Gate
 	{
 		Name = Hinge Side Dynamic Gate
 		Transform = "-0.5 20.5 0.5; 0 0 0 1; 1.2 1.2 1.2"
@@ -568,10 +568,10 @@
 		}
 		GateType
 		{
-			GetByReference = "Content\\Gates\\NeoAxis\\Hinge Side Dynamic Gate\\Hinge Side Dynamic Gate.gatetype"
+			GetByReference = "Content\\Gates\\Dream\\Hinge Side Dynamic Gate\\Hinge Side Dynamic Gate.gatetype"
 		}
 	}
-	.component NeoAxis.Seat
+	.component Dream.Seat
 	{
 		Name = Seat
 		Transform = "-2.58868034572248 8.75 0.867918159859089; 0 0 0.5 0.866025403784439; 1 1 1"
@@ -588,7 +588,7 @@
 			Count = 0
 		}
 	}
-	.component NeoAxis.Seat
+	.component Dream.Seat
 	{
 		Name = Seat 2
 		Transform = "2.41131965427752 8.33526656913345 0.867918159859089; 0 0 0.707106781186547 0.707106781186548; 1 1 1"
@@ -605,7 +605,7 @@
 			Count = 0
 		}
 	}
-	.component NeoAxis.Seat
+	.component Dream.Seat
 	{
 		Name = Seat 3
 		Transform = "4.16131965427752 8.33526656913345 0.867918159859089; 0 0 0.707106781186547 0.707106781186548; 1 1 1"

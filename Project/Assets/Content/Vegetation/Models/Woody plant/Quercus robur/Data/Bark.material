@@ -1,4 +1,4 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
 .component "Base\\Material templates\\Vegetation.material"
 {
@@ -21,15 +21,15 @@
 	{
 		GetByReference = "this:$Shader graph\\$Node Texture Sample 4\\$Texture Sample\\R"
 	}
-	.component NeoAxis.FlowGraph
+	.component Dream.FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = 0 0
 		Specialization
 		{
-			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = "Node "
 			Position = 10 -7
@@ -38,7 +38,7 @@
 				GetByReference = "this:..\\.."
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Texture Sample 1
 			Position = -20 -19
@@ -46,7 +46,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component NeoAxis.ShaderTextureSample
+			.component Dream.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0
@@ -57,7 +57,7 @@
 				}
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Texture Sample 2
 			Position = -20 -10
@@ -65,7 +65,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component NeoAxis.ShaderTextureSample
+			.component Dream.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0
@@ -76,7 +76,7 @@
 				}
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Texture Sample 3
 			Position = -20 -1
@@ -84,7 +84,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component NeoAxis.ShaderTextureSample
+			.component Dream.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0
@@ -95,7 +95,7 @@
 				}
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Texture Sample 4
 			Position = -20 8
@@ -103,7 +103,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component NeoAxis.ShaderTextureSample
+			.component Dream.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0
@@ -114,7 +114,7 @@
 				}
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Texture Sample 5
 			Position = -5 14
@@ -122,7 +122,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component NeoAxis.ShaderTextureSample
+			.component Dream.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0

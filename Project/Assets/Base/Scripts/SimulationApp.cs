@@ -1,10 +1,10 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Threading;
-using NeoAxis;
+using Dream;
 
 namespace Project
 {
@@ -350,7 +350,7 @@ namespace Project
 			set
 			{
 				networkLogging = value;
-				NeoAxis.Networking.NetworkCommonSettings.NetworkLogging = networkLogging;
+				Dream.Networking.NetworkCommonSettings.NetworkLogging = networkLogging;
 			}
 		}
 

@@ -1,4 +1,4 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 #if !CLIENT
 using System;
 using System.Collections.Generic;
@@ -7,8 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
-using NeoAxis;
-using NeoAxis.Networking;
+using Dream;
+using Dream.Networking;
 
 namespace Project
 {
@@ -186,7 +186,7 @@ namespace Project
 			var databaseReadOnly = true;
 			var projectDirectory = "";
 
-			serverNode = new SimulationAppServerNode( "NeoAxis Project Server", EngineInfo.Version, 100000, ConnectionDefaultMaxLifetime, ConnectionKeepAliveTime, ConnectionAllowReconnect, fullPathToDatabase, databaseReadOnly, projectDirectory, out error );
+			serverNode = new SimulationAppServerNode( "Dream Project Server", EngineInfo.Version, 100000, ConnectionDefaultMaxLifetime, ConnectionKeepAliveTime, ConnectionAllowReconnect, fullPathToDatabase, databaseReadOnly, projectDirectory, out error );
 			if( !string.IsNullOrEmpty( error ) )
 			{
 				serverNode.Dispose();

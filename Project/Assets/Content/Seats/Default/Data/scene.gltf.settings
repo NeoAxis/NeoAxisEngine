@@ -1,16 +1,16 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.Import3D
+.component Dream.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1145, 842\"><KW V=\"1\" A=\"10F29DCAF13442E512ADCA7F5046A588\"><CGD /><WS UN=\"D13808F9A0E340069AB31D96D7F5CD24\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"DDDE1B665B384DCBBA9600D6C0231ADF\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"10F29DCAF13442E512ADCA7F5046A588\"><KP UN=\"B333EC4D67F5486B718F1F95CFD88E4A\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"EADDC3D636F84CA24B8C52DABEA52091\" S=\"False\"><CPD ObjPath=\"$Materials\\$Lapo_Sofa\\$Lapo_Sofa shader graph\" /></KP><KP UN=\"10F29DCAF13442E512ADCA7F5046A588\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	Rotation = 0 0 0.707106781186548 0.707106781186548
 	Scale = 0.01
 	CenterBySize = True
 	LODScale = 2
-	.component NeoAxis.Component
+	.component Dream.Component
 	{
 		Name = Materials
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Lapo_Sofa
 			BaseColor
@@ -33,15 +33,15 @@
 			{
 				GetByReference = "this:$Lapo_Sofa shader graph\\$Node Texture Sample Metallic\\$Shader Texture Sample\\R"
 			}
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Lapo_Sofa shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Lapo_Sofa
 					Position = 10 -7
@@ -50,7 +50,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample Base Color
 					Position = -20 -13
@@ -58,7 +58,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -69,7 +69,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample Metallic
 					Position = -20 -4
@@ -77,7 +77,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -88,7 +88,7 @@
 						}
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample Normal
 					Position = -20 5
@@ -96,7 +96,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -110,13 +110,13 @@
 			}
 		}
 	}
-	.component NeoAxis.Mesh
+	.component Dream.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "1.20417871341051 -0.497255732581219 0.751052409965332; -0.296107914586161 0.067868879771673 0.928659292802474 0.2128516759849; 1 1 1"
 		LODScale = 2
 		EditorDisplayCollision = True
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = Cube.010_Lapo_Sofa_0
 			VertexStructure
@@ -171,7 +171,7 @@
 				GetByReference = "root:$Materials\\$Lapo_Sofa"
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -179,10 +179,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Cube.010_Lapo_Sofa_0
 					VertexStructure
@@ -240,7 +240,7 @@
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 2
 			Distance = 0
@@ -248,10 +248,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 2\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Cube.010_Lapo_Sofa_0
 					VertexStructure
@@ -309,7 +309,7 @@
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 3
 			Distance = 0
@@ -317,10 +317,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 3\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Cube.010_Lapo_Sofa_0
 					VertexStructure
@@ -368,11 +368,11 @@
 				}
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Definition
 			Transform = "0 0 0; 0 0 0 1; 1 1 1"
-			.component NeoAxis.CollisionShape_Mesh
+			.component Dream.CollisionShape_Mesh
 			{
 				Name = Shape
 				Mesh

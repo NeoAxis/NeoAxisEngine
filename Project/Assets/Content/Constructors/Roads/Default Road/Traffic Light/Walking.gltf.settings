@@ -1,28 +1,28 @@
-// Made with NeoAxis Engine 2024.1.
+// Made with Dream Engine 2024.1.
 
-.component NeoAxis.Import3D
+.component Dream.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1149, 842\"><KW V=\"1\" A=\"B506FF800F2E402D0FA80D85218BB734\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"65303A3A76B749086D8B3300C7494748\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"B506FF800F2E402D0FA80D85218BB734\"><KP UN=\"CCEF0A38448D4F7BACAA847535BBD91D\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"B506FF800F2E402D0FA80D85218BB734\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	Position = -0.07 0 0
 	Rotation = 0 0 0.707106781186548 0.707106781186548
 	Scale = 4
-	.component NeoAxis.Component
+	.component Dream.Component
 	{
 		Name = Materials
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = PLANES
 			BaseColor = 0.3176471 0.3176471 0.3176471
 			Metallic = 1
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = PLANES shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node PLANES
 					Position = 10 -7
@@ -33,20 +33,20 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Material.014
 			BaseColor = 0.3176471 0.3176471 0.3176471
 			Metallic = 1
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Material.014 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Material.014
 					Position = 10 -7
@@ -57,20 +57,20 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Material.004
 			BaseColor = 0.3176471 0.3176471 0.3176471
 			Metallic = 1
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Material.004 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Material.004
 					Position = 10 -7
@@ -81,20 +81,20 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Material.015
 			BaseColor = 0.3176471 0.3176471 0.3176471
 			Metallic = 1
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Material.015 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Material.015
 					Position = 10 -7
@@ -105,20 +105,20 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = METAL
 			BaseColor = 0.3176471 0.3176471 0.3176471
 			Metallic = 1
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = METAL shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node METAL
 					Position = 10 -7
@@ -129,20 +129,20 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Material.007
 			TwoSided = True
 			BaseColor = 0.01078431 0.1882353 0.0305098
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Material.007 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Material.007
 					Position = 10 -7
@@ -153,20 +153,20 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Material.006
 			TwoSided = True
 			BaseColor = 0.2 0.0025098 0.0025098
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Material.006 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Material.006
 					Position = 10 -7
@@ -178,11 +178,11 @@
 			}
 		}
 	}
-	.component NeoAxis.Mesh
+	.component Dream.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "1.60120209169881 -1.60902278680119 3.48762306726128; -0.141364456926179 0.0657643135840449 0.895600160561125 0.416643130004171; 1 1 1"
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = Geometry
 			VertexStructure
@@ -243,32 +243,32 @@
 			{
 				GetByReference = "this:$Material"
 			}
-			.component NeoAxis.MultiMaterial
+			.component Dream.MultiMaterial
 			{
 				Name = Material
 				Materials
 				{
 					Count = 4
-					0 "NeoAxis.Reference<NeoAxis.Material>"
+					0 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$PLANES"
 					}
-					1 "NeoAxis.Reference<NeoAxis.Material>"
+					1 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$Material.004"
 					}
-					2 "NeoAxis.Reference<NeoAxis.Material>"
+					2 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$METAL"
 					}
-					3 "NeoAxis.Reference<NeoAxis.Material>"
+					3 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$Material.006"
 					}
 				}
 			}
 		}
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = Geometry 2
 			VertexStructure
@@ -317,40 +317,40 @@
 			{
 				GetByReference = "this:$Material"
 			}
-			.component NeoAxis.MultiMaterial
+			.component Dream.MultiMaterial
 			{
 				Name = Material
 				Materials
 				{
 					Count = 6
-					0 "NeoAxis.Reference<NeoAxis.Material>"
+					0 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$PLANES"
 					}
-					1 "NeoAxis.Reference<NeoAxis.Material>"
+					1 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$Material.014"
 					}
-					2 "NeoAxis.Reference<NeoAxis.Material>"
+					2 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$Material.015"
 					}
-					3 "NeoAxis.Reference<NeoAxis.Material>"
+					3 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$METAL"
 					}
-					4 "NeoAxis.Reference<NeoAxis.Material>"
+					4 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$Material.007"
 					}
-					5 "NeoAxis.Reference<NeoAxis.Material>"
+					5 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "root:$Materials\\$Material.006"
 					}
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -358,10 +358,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Geometry
 					VertexStructure
@@ -422,32 +422,32 @@
 					{
 						GetByReference = "this:$Material"
 					}
-					.component NeoAxis.MultiMaterial
+					.component Dream.MultiMaterial
 					{
 						Name = Material
 						Materials
 						{
 							Count = 4
-							0 "NeoAxis.Reference<NeoAxis.Material>"
+							0 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$PLANES"
 							}
-							1 "NeoAxis.Reference<NeoAxis.Material>"
+							1 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.004"
 							}
-							2 "NeoAxis.Reference<NeoAxis.Material>"
+							2 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$METAL"
 							}
-							3 "NeoAxis.Reference<NeoAxis.Material>"
+							3 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.006"
 							}
 						}
 					}
 				}
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Geometry 2
 					VertexStructure
@@ -496,33 +496,33 @@
 					{
 						GetByReference = "this:$Material"
 					}
-					.component NeoAxis.MultiMaterial
+					.component Dream.MultiMaterial
 					{
 						Name = Material
 						Materials
 						{
 							Count = 6
-							0 "NeoAxis.Reference<NeoAxis.Material>"
+							0 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$PLANES"
 							}
-							1 "NeoAxis.Reference<NeoAxis.Material>"
+							1 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.014"
 							}
-							2 "NeoAxis.Reference<NeoAxis.Material>"
+							2 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.015"
 							}
-							3 "NeoAxis.Reference<NeoAxis.Material>"
+							3 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$METAL"
 							}
-							4 "NeoAxis.Reference<NeoAxis.Material>"
+							4 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.007"
 							}
-							5 "NeoAxis.Reference<NeoAxis.Material>"
+							5 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.006"
 							}
@@ -531,7 +531,7 @@
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 2
 			Distance = 0
@@ -539,10 +539,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 2\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Geometry
 					VertexStructure
@@ -603,32 +603,32 @@
 					{
 						GetByReference = "this:$Material"
 					}
-					.component NeoAxis.MultiMaterial
+					.component Dream.MultiMaterial
 					{
 						Name = Material
 						Materials
 						{
 							Count = 4
-							0 "NeoAxis.Reference<NeoAxis.Material>"
+							0 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$PLANES"
 							}
-							1 "NeoAxis.Reference<NeoAxis.Material>"
+							1 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.004"
 							}
-							2 "NeoAxis.Reference<NeoAxis.Material>"
+							2 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$METAL"
 							}
-							3 "NeoAxis.Reference<NeoAxis.Material>"
+							3 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.006"
 							}
 						}
 					}
 				}
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Geometry 2
 					VertexStructure
@@ -677,33 +677,33 @@
 					{
 						GetByReference = "this:$Material"
 					}
-					.component NeoAxis.MultiMaterial
+					.component Dream.MultiMaterial
 					{
 						Name = Material
 						Materials
 						{
 							Count = 6
-							0 "NeoAxis.Reference<NeoAxis.Material>"
+							0 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$PLANES"
 							}
-							1 "NeoAxis.Reference<NeoAxis.Material>"
+							1 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.014"
 							}
-							2 "NeoAxis.Reference<NeoAxis.Material>"
+							2 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.015"
 							}
-							3 "NeoAxis.Reference<NeoAxis.Material>"
+							3 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$METAL"
 							}
-							4 "NeoAxis.Reference<NeoAxis.Material>"
+							4 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.007"
 							}
-							5 "NeoAxis.Reference<NeoAxis.Material>"
+							5 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.006"
 							}
@@ -712,7 +712,7 @@
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 3
 			Distance = 0
@@ -720,10 +720,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 3\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Geometry
 					VertexStructure
@@ -768,49 +768,49 @@
 							.elementsZip = True
 						}
 					}
-					.component NeoAxis.MultiMaterial
+					.component Dream.MultiMaterial
 					{
 						Name = Material
 						Materials
 						{
 							Count = 10
-							0 "NeoAxis.Reference<NeoAxis.Material>"
+							0 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$PLANES"
 							}
-							1 "NeoAxis.Reference<NeoAxis.Material>"
+							1 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$PLANES"
 							}
-							2 "NeoAxis.Reference<NeoAxis.Material>"
+							2 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.014"
 							}
-							3 "NeoAxis.Reference<NeoAxis.Material>"
+							3 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.004"
 							}
-							4 "NeoAxis.Reference<NeoAxis.Material>"
+							4 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.015"
 							}
-							5 "NeoAxis.Reference<NeoAxis.Material>"
+							5 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$METAL"
 							}
-							6 "NeoAxis.Reference<NeoAxis.Material>"
+							6 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$METAL"
 							}
-							7 "NeoAxis.Reference<NeoAxis.Material>"
+							7 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.007"
 							}
-							8 "NeoAxis.Reference<NeoAxis.Material>"
+							8 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.006"
 							}
-							9 "NeoAxis.Reference<NeoAxis.Material>"
+							9 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "root:$Materials\\$Material.006"
 							}

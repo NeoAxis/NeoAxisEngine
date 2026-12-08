@@ -1,4 +1,4 @@
-﻿using Microsoft.CodeAnalysis;
+using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp;
 using Microsoft.CodeAnalysis.Host;
 using Microsoft.CodeAnalysis.Host.Mef;
@@ -230,7 +230,7 @@ namespace RoslynPad.Roslyn
 			if( !args.IsCSharpScript )
 				usingNamespaces = new List<string>();
 			else
-				usingNamespaces = NeoAxisCoreExchange.Instance.CSharpScriptUsingNamespaces;
+				usingNamespaces = DreamCoreExchange.Instance.CSharpScriptUsingNamespaces;
 
 			var result = new CSharpCompilationOptions(
 				OutputKind.DynamicallyLinkedLibrary,
@@ -266,18 +266,18 @@ namespace RoslynPad.Roslyn
 			if( workspace.workspaceType == WorkspaceImpl.WorkspaceType.Project )
 			{
 				referenceNames = new List<string>();
-				if( NeoAxisCoreExchange.Instance.GetProjectData( out _, out var referenceNames2 ) )
+				if( DreamCoreExchange.Instance.GetProjectData( out _, out var referenceNames2 ) )
 				{
 					foreach( var referenceName in referenceNames2 )
 					{
-						var fullPath = NeoAxisCoreExchange.Instance.ResolveAssemblyName( referenceName );
+						var fullPath = DreamCoreExchange.Instance.ResolveAssemblyName( referenceName );
 						if( File.Exists( fullPath ) )
 							referenceNames.Add( fullPath );
 					}
 				}
 			}
 			else
-				referenceNames = NeoAxisCoreExchange.Instance.CSharpScriptReferenceAssemblies;
+				referenceNames = DreamCoreExchange.Instance.CSharpScriptReferenceAssemblies;
 
 			//!!!!RoslynHostReferences class is too complex
 			var references1 = RoslynHostReferences.Default.With( assemblyPathReferences: referenceNames );
@@ -388,7 +388,7 @@ namespace RoslynPad.Roslyn
 					workspace.project = project.Id;
 
 					//create project file documents
-					if( NeoAxisCoreExchange.Instance.GetProjectData( out var csFiles, out var references ) )
+					if( DreamCoreExchange.Instance.GetProjectData( out var csFiles, out var references ) )
 					{
 						foreach( var csFile in csFiles )
 							OnAddCsFileToProject( csFile );

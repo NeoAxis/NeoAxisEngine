@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.Weapon2DType
+.component Dream.Weapon2DType
 {
 	FiringBeginSound
 	{

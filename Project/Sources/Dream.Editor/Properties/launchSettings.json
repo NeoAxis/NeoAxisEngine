@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Dream.Editor": {
+      "commandName": "Project",
+      "nativeDebugging": true
+    }
+  }
+}

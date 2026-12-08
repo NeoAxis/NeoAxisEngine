@@ -1,9 +1,9 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Text;
 using System.Collections.Generic;
 
-namespace NeoAxis
+namespace Dream
 {
 	public static class ShaderFunctions
 	{

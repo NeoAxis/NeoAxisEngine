@@ -1,8 +1,8 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.IO;
-using NeoAxis;
+using Dream;
 
 namespace Project
 {
@@ -77,7 +77,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonClose_Click( NeoAxis.UIButton sender )
+		public void ButtonClose_Click( Dream.UIButton sender )
 		{
 			Dispose();
 		}
@@ -162,17 +162,17 @@ namespace Project
 			return "";
 		}
 
-		public void EditPort_TextChanged( NeoAxis.UIControl obj )
+		public void EditPort_TextChanged( Dream.UIControl obj )
 		{
 			//lastPort = GetPort();
 		}
 
-		public void EditPassword_TextChanged( NeoAxis.UIControl obj )
+		public void EditPassword_TextChanged( Dream.UIControl obj )
 		{
 			//lastPassword = GetPassword();
 		}
 
-		public void ButtonStart_Click( NeoAxis.UIButton sender )
+		public void ButtonStart_Click( Dream.UIButton sender )
 		{
 			lastPort = GetPort();
 			lastPassword = GetPassword();
@@ -188,22 +188,22 @@ namespace Project
 			}
 		}
 
-		public void ButtonStop_Click( NeoAxis.UIButton sender )
+		public void ButtonStop_Click( Dream.UIButton sender )
 		{
 			RunServer.Stop();
 		}
 
-		public void ButtonChangeScene_Click( NeoAxis.UIButton sender )
+		public void ButtonChangeScene_Click( Dream.UIButton sender )
 		{
 			//!!!!
 		}
 
-		public void ListScenes_ItemMouseDoubleClick( NeoAxis.UIControl sender, NeoAxis.EMouseButtons button, ref bool handled )
+		public void ListScenes_ItemMouseDoubleClick( Dream.UIControl sender, Dream.EMouseButtons button, ref bool handled )
 		{
 			ButtonStart_Click( null );
 		}
 
-		public void ListScenes_KeyDown( NeoAxis.UIControl sender, NeoAxis.KeyEvent e, ref bool handled )
+		public void ListScenes_KeyDown( Dream.UIControl sender, Dream.KeyEvent e, ref bool handled )
 		{
 			if( e.Key == EKeys.Return )
 				ButtonStart_Click( null );

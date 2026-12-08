@@ -1,26 +1,26 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.Import3D
+.component Dream.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1149, 842\"><KW V=\"1\" A=\"847EFB4B97B745B8209D23662B119B58\"><CGD /><WS UN=\"01334324312446B880ADCD97CF1FA9BF\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"E243A9AF339947C35CAD9654528EC4CD\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"847EFB4B97B745B8209D23662B119B58\"><KP UN=\"1865B66CB361479370B06F4541AE2952\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"BC1A6A09B3EE4F4A14915C74F20B6F8E\" S=\"False\"><CPD ObjPath=\"$Materials\\$Material.002\\$Material.002 shader graph\" /></KP><KP UN=\"42C1F1DC81E046E556B5A0D78D2AE5B0\" S=\"False\"><CPD ObjPath=\"$Materials\\$Material.003\\$Material.003 shader graph\" /></KP><KP UN=\"79957D81D8794B828284CFF488C09C51\" S=\"False\"><CPD ObjPath=\"$Materials\\$Material.004\\$Material.004 shader graph\" /></KP><KP UN=\"847EFB4B97B745B8209D23662B119B58\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	LODLevels = 2
 	LODVoxelGrid = _75
-	.component NeoAxis.Component
+	.component Dream.Component
 	{
 		Name = Materials
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Material.002
 			BaseColor = 0.6 0.6 0.6
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Material.002 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Material.002
 					Position = 10 -7
@@ -31,19 +31,19 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Material.003
 			BaseColor = 0 0 0
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Material.003 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Material.003
 					Position = 10 -7
@@ -54,21 +54,21 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Material.004
 			BlendMode = Transparent
 			BaseColor = 0.8 0.8 0.8
 			Opacity = 0.7
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Material.004 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Material.004
 					Position = 10 -7
@@ -80,11 +80,11 @@
 			}
 		}
 	}
-	.component NeoAxis.Mesh
+	.component Dream.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "6.45075052355213 1.8276250246323 2.20586784259436; -0.0685014852592319 -0.00727748735830956 0.992041791949039 -0.105392920642563; 1 1 1"
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = Geometry
 			VertexStructure
@@ -145,28 +145,28 @@
 			{
 				GetByReference = "this:$Material"
 			}
-			.component NeoAxis.MultiMaterial
+			.component Dream.MultiMaterial
 			{
 				Name = Material
 				Materials
 				{
 					Count = 3
-					0 "NeoAxis.Reference<NeoAxis.Material>"
+					0 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\White Bricks.material"
 					}
-					1 "NeoAxis.Reference<NeoAxis.Material>"
+					1 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Frame.material"
 					}
-					2 "NeoAxis.Reference<NeoAxis.Material>"
+					2 "Dream.Reference<Dream.Material>"
 					{
 						GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Glass.material"
 					}
 				}
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -174,10 +174,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Geometry
 					VertexStructure
@@ -222,21 +222,21 @@
 							.elementsZip = True
 						}
 					}
-					.component NeoAxis.MultiMaterial
+					.component Dream.MultiMaterial
 					{
 						Name = Material
 						Materials
 						{
 							Count = 3
-							0 "NeoAxis.Reference<NeoAxis.Material>"
+							0 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\White Bricks.material"
 							}
-							1 "NeoAxis.Reference<NeoAxis.Material>"
+							1 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Frame.material"
 							}
-							2 "NeoAxis.Reference<NeoAxis.Material>"
+							2 "Dream.Reference<Dream.Material>"
 							{
 								GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Glass masked.material"
 							}

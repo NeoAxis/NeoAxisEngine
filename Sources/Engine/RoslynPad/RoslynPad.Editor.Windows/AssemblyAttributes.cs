@@ -1,4 +1,4 @@
-﻿using System.Runtime.CompilerServices;
+using System.Runtime.CompilerServices;
 using System.Windows;
 
 [assembly: ThemeInfo(
@@ -8,5 +8,5 @@ using System.Windows;
 
 [assembly: InternalsVisibleTo( "RoslynPad" )]
 
-[assembly: InternalsVisibleTo( "NeoAxis.Core" )]
-[assembly: InternalsVisibleTo( "NeoAxis.Core.Editor" )]
+[assembly: InternalsVisibleTo( "Dream.Core" )]
+[assembly: InternalsVisibleTo( "Dream.Core.Editor" )]

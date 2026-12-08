@@ -1,6 +1,6 @@
 $input v_texCoord0
 
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 #include "../../Common.sh"
 
 SAMPLER2D(s_sourceTexture, 0);

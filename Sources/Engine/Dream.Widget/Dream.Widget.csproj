@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows8.0</TargetFramework>
+	<CheckEolTargetFramework>false</CheckEolTargetFramework>
+	<UseWindowsForms>true</UseWindowsForms>
+	<UseWPF>true</UseWPF>
+	<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputType>Library</OutputType>
+	<SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>..\..\..\Project\Binaries\</OutputPath>
+    <DocumentationFile>..\..\..\Project\Binaries\Dream.Widget.xml</DocumentationFile>
+    <NoWarn>CS1591;CA1416</NoWarn>
+    <CodeAnalysisRuleSet />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <Optimize>True</Optimize>
+    <DebugOptimization>True</DebugOptimization>
+    <DebugType>portable</DebugType>
+    <OutputPath>..\..\..\Project\Binaries\</OutputPath>
+    <DocumentationFile>..\..\..\Project\Binaries\Dream.Widget.xml</DocumentationFile>
+    <NoWarn>CS1591;CA1416</NoWarn>
+    <CodeAnalysisRuleSet />
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="WidgetControlWinForms.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Dream.Core.Editor\Dream.Core.Editor.csproj" />
+    <ProjectReference Include="..\Dream.Core\Dream.Core.csproj" />
+  </ItemGroup>
+</Project>

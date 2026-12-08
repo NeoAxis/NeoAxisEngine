@@ -1,10 +1,10 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Threading.Tasks;
-using NeoAxis;
-using NeoAxis.Networking;
+using Dream;
+using Dream.Networking;
 
 namespace Project
 {
@@ -429,7 +429,7 @@ namespace Project
 			SimulationApp.PlayFile( playFile );
 		}
 
-		public void ButtonMultiplayerCreate_Click( NeoAxis.UIButton sender )
+		public void ButtonMultiplayerCreate_Click( Dream.UIButton sender )
 		{
 			if( multiplayerCreateWindow != null && multiplayerCreateWindow.Disposed )
 				multiplayerCreateWindow = null;
@@ -447,7 +447,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonMultiplayerJoin_Click( NeoAxis.UIButton sender )
+		public void ButtonMultiplayerJoin_Click( Dream.UIButton sender )
 		{
 			if( multiplayerJoinWindow != null && multiplayerJoinWindow.Disposed )
 				multiplayerJoinWindow = null;
@@ -465,7 +465,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonFullscreen_Click( NeoAxis.UIButton sender )
+		public void ButtonFullscreen_Click( Dream.UIButton sender )
 		{
 			SimulationApp.WindowedMode = SimulationApp.WindowedMode != WindowedModeEnum.Windowed ? WindowedModeEnum.Windowed : WindowedModeEnum.Fullscreen;
 			EngineApp.SetWindowedMode( SimulationApp.WindowedMode, EngineApp.WindowedModeSize );

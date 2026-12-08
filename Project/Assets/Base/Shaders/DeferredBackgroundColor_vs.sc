@@ -1,6 +1,6 @@
 $input a_position
 
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 #include "Common.sh"
 
 void main()

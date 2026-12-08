@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2026.2.
+// Made with Dream Engine 2026.2.
 
-.component NeoAxis.Scene
+.component Dream.Scene
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1171, 963\"><KW V=\"1\" A=\"0EAFB7E54B5D491992BC9D771168F12D\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"F90B5B3210FD48D68BB309247110F89B\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"0EAFB7E54B5D491992BC9D771168F12D\"><KP UN=\"0EAFB7E54B5D491992BC9D771168F12D\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"271F2319475A4C7E3493DBEC73D9163D\" S=\"False\"><CPD ObjPath=\"$Pathfinding Geometry\\$C# Script\" /></KP><KP UN=\"251265786676460F9E85B5DF6840C55D\" S=\"False\"><CPD ObjPath=\"$Default Gate\\$C# Script\" /></KP><KP UN=\"1CEB392FBD0F4C168BAB708D36FDC797\" S=\"False\"><CPD ObjPath=\"$Box 12\\$C# Script\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	DisplayDevelopmentDataInSimulation = True
@@ -12,19 +12,19 @@
 	{
 		GetByReference = "this:$Camera Editor"
 	}
-	.component NeoAxis.Pathfinding
+	.component Dream.Pathfinding
 	{
 		Name = Pathfinding
 		Transform = "2.19139398111215 -0.466231364738514 0.0000009999999957; 0 0 0 1; 1 1 1"
 		ShowNavMesh = True
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "-4.90326463897481 -6.9538869852933 11.4331173475269; -0.100853325569813 0.303359311870908 0.298922551895436 0.89913683196221; 1 1 1"
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Ambient Light
 		Transform = "26.224965607056 -26.5945283066513 0.256272425687111; 0.177025544047126 0 0 0.98420625722194; 1 1 1"
@@ -32,46 +32,46 @@
 		Brightness = 30000
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.RenderingPipeline_Basic
+	.component Dream.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
 		ShadowDirectionalLightCascades = 1
 		ShadowSpotlightTextureSize = _2048
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Background Effects
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Scene Effects
-			.component NeoAxis.RenderingEffect_Bloom
+			.component Dream.RenderingEffect_Bloom
 			{
 				Enabled = False
 				Name = Bloom
 			}
-			.component NeoAxis.RenderingEffect_ToneMapping
+			.component Dream.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 			}
-			.component NeoAxis.RenderingEffect_Antialiasing
+			.component Dream.RenderingEffect_Antialiasing
 			{
 				Name = Antialiasing
 			}
-			.component NeoAxis.RenderingEffect_ResolutionUpscale
+			.component Dream.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component NeoAxis.RenderingEffect_Sharpen
+			.component Dream.RenderingEffect_Sharpen
 			{
 				Name = Sharpen
 			}
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Final Image Effects
 		}
 	}
-	.component NeoAxis.GameMode
+	.component Dream.GameMode
 	{
 		Name = Game Mode
 		CutsceneStarted = False
@@ -81,7 +81,7 @@
 		ScreenFadingTargetColor = 0 0 0 0
 		ScreenFadingSpeed = 0
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Light 2
 		Transform = "-16.276133519817 -13.7764744895929 22.8055842838911; -0.800753779408636 -0.218616030310482 0.553641801455134 0.066941554624803; 1 1 1"
@@ -93,7 +93,7 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Ground
 		CanBeSelected = False
@@ -114,24 +114,24 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 300 300
 				UVTilesPerUnit = 0.25 0.25
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Body
 			Transform
 			{
 				GetByReference = "this:..\\Transform"
 			}
-			.component NeoAxis.CollisionShape_Mesh
+			.component Dream.CollisionShape_Mesh
 			{
 				Mesh
 				{
@@ -145,12 +145,12 @@
 				}
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box2
 		Transform = "14.6704853474172 24.8245839364578 1.03403033585505; 0 0 0 1; 18.0629817901379 1 2.12915707286447"
@@ -169,20 +169,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box 3
 		Transform = "6.31746858850772 15.9037956680714 1.03403033585505; 0 0 0 1; 1.22292558509003 1 2.12915707286447"
@@ -201,20 +201,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box 7
 		Transform = "20.7527811035287 15.9037956680714 1.03403033585505; 0 0 0 1; 1.22292558509003 1 2.12915707286447"
@@ -233,20 +233,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box 8
 		Transform = "13.446115080778 15.9037956680714 1.45222219079864; 0 0 0 1; 1.22292558509003 1 3.03407980566034"
@@ -265,20 +265,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box5
 		Transform = "6.40277881198005 9.60993301872733 1.28932122636793; 0.429031556669808 -0.562078218205866 0.429031556669808 -0.562078218205866; 11.2461963701335 1 3.12226750481345"
@@ -297,20 +297,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box 6
 		Transform = "20.4667272949173 6.76515671686724 1.28152729833921; 0.429031556669808 -0.562078218205866 0.429031556669808 -0.562078218205866; 11.2461963701335 1 3.12226750481345"
@@ -329,20 +329,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box 4
 		Transform = "20.4615761886665 17.6754947832062 2.74967054329468; -0.5 0.5 -0.5 0.5; 11.2461963701335 1 3.14911815784433"
@@ -361,20 +361,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box 5
 		Transform = "6.40188980319922 20.5095284704095 2.74967054329468; -0.5 0.5 -0.5 0.5; 11.2461963701335 1 3.14911815784433"
@@ -393,20 +393,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box7
 		Transform = "14.9995451828357 24.692493811037 2.74967054329468; -0.707106781186548 0 -0 0.707106781186548; 14.1006504848233 1 3.05144344608939"
@@ -425,20 +425,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box 2
 		Transform = "105.975441759029 18.2421144495465 1.03403033585505; 0 0 -0.6288253600853 0.777546568710577; 18.0629817901379 1 2.12915707286447"
@@ -453,20 +453,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Cylinder
 		Transform = "15.274798318126 -3.97249796769365 0.499999999999976; 0 0 0 1; 1 1 1"
@@ -486,20 +486,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Cylinder
+			.component Dream.MeshGeometry_Cylinder
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Cylinder 6
 		Transform = "15.4274498728072 -2.81365760751332 0.499999999999976; 0 0 0 1; 1 1 1"
@@ -519,20 +519,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Cylinder
+			.component Dream.MeshGeometry_Cylinder
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Cylinder 7
 		Transform = "8.03982410004183 0.684644960411553 0.499999999999976; 0 0 0 1; 1 1 1"
@@ -552,20 +552,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Cylinder
+			.component Dream.MeshGeometry_Cylinder
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Cylinder 8
 		Transform = "8.08023108590548 1.520564969206 0.499999999999976; 0 0 0 1; 1 1 1"
@@ -585,20 +585,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Cylinder
+			.component Dream.MeshGeometry_Cylinder
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Cylinder 2
 		Transform = "14.8982399352998 -5.10248299580507 0.499999999999976; 0 0 0 1; 1 1 1"
@@ -618,20 +618,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Cylinder
+			.component Dream.MeshGeometry_Cylinder
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Cylinder 3
 		Transform = "14.9026308834459 -6.11244696620073 0.499999999999976; 0 0 0 1; 1 1 1"
@@ -651,20 +651,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Cylinder
+			.component Dream.MeshGeometry_Cylinder
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Cylinder 4
 		Transform = "14.7922628144623 -6.97883185737782 0.499999999999976; 0 0 0 1; 1 1 1"
@@ -684,20 +684,20 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Cylinder
+			.component Dream.MeshGeometry_Cylinder
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Cylinder 5
 		Transform = "15.3184443992269 -7.73985656989752 0.499999999999976; 0 0 0 1; 1 1 1"
@@ -717,34 +717,34 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Cylinder
+			.component Dream.MeshGeometry_Cylinder
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 		}
 	}
-	.component NeoAxis.PathfindingGeometry
+	.component Dream.PathfindingGeometry
 	{
 		Name = Pathfinding Geometry
 		Transform = "0.394342446902076 10.1148319236075 0.731263671513787; 0 0 0.994797260415041 0.101874484885713; 4.15252983573404 1.15296445480089 1.89621720410855"
 		Dynamic = True
-		.component NeoAxis.CSharpScript
+		.component Dream.CSharpScript
 		{
 			Name = C# Script
 			NetworkMode = False
-			Code = "public void PathfindingGeometry_UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar obj = (ObjectInSpace)sender;\r\n\tvar sourceTransform = obj.Transform.Value;\r\n\tvar rotation = Quaternion.FromRotateByZ( EngineApp.EngineTime * 0.2 );\r\n\tobj.Transform = new Transform( sourceTransform.Position, rotation, sourceTransform.Scale ); \r\n}\r\n"
+			Code = "public void PathfindingGeometry_UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar obj = (ObjectInSpace)sender;\r\n\tvar sourceTransform = obj.Transform.Value;\r\n\tvar rotation = Quaternion.FromRotateByZ( EngineApp.EngineTime * 0.2 );\r\n\tobj.Transform = new Transform( sourceTransform.Position, rotation, sourceTransform.Scale ); \r\n}\r\n"
 			__parameter_Delta = 0
 			Exit
 			{
 			}
-			.component NeoAxis.EventHandlerComponent
+			.component Dream.EventHandlerComponent
 			{
 				Name = Event Handler UpdateEvent
 				WhenEnable = Editor, Simulation, Instance
@@ -754,7 +754,7 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\method:PathfindingGeometry_UpdateEvent(NeoAxis.Component,System.Single)"
+					GetByReference = "this:..\\method:PathfindingGeometry_UpdateEvent(Dream.Component,System.Single)"
 				}
 				HandlerFlow
 				{
@@ -762,13 +762,13 @@
 			}
 		}
 	}
-	.component NeoAxis.PathfindingGeometry
+	.component Dream.PathfindingGeometry
 	{
 		Name = Pathfinding Geometry 2
 		Transform = "-2.78211324175406 3.43080953810502 0.50000000002415; 0 0 0 1; 3.2719221090574 3.2719221090574 1.33591053701134"
 		Shape = Cylinder
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character 2
 		Transform = "-2.82495743084821 7.89016032365203 -0.00999986033624012; 0 0 -0.59553074836731 0.803332507610321; 1 1 1"
@@ -780,21 +780,21 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.CharacterInputProcessing
+		.component Dream.CharacterInputProcessing
 		{
 			Name = Character Input Processing
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			TurningSpeedOverride = 70
 			LookingForFoodModeIdleTime = 10
 			DebugVisualization = True
-			.component NeoAxis.CharacterAITask_MoveToObject
+			.component Dream.CharacterAITask_MoveToObject
 			{
 				Name = Move To Object
 				Target
@@ -802,7 +802,7 @@
 					GetByReference = "this:..\\..\\..\\$Object In Space"
 				}
 			}
-			.component NeoAxis.CharacterAITask_TurnToObject
+			.component Dream.CharacterAITask_TurnToObject
 			{
 				Name = Turn To Object 2
 				Target
@@ -810,7 +810,7 @@
 					GetByReference = "this:..\\..\\..\\$Object In Space 2"
 				}
 			}
-			.component NeoAxis.CharacterAITask_MoveToObject
+			.component Dream.CharacterAITask_MoveToObject
 			{
 				Name = Move To Object 2
 				Target
@@ -820,17 +820,17 @@
 			}
 		}
 	}
-	.component NeoAxis.ObjectInSpace
+	.component Dream.ObjectInSpace
 	{
 		Name = Object In Space 2
 		Transform = "12.4283790828342 -7.79764560044993 0; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.ObjectInSpace
+	.component Dream.ObjectInSpace
 	{
 		Name = Object In Space
 		Transform = "-2.68799793314361 -0.188818147171295 0; 0 0 0 1; 1 1 1"
 	}
-	.component NeoAxis.Gate
+	.component Dream.Gate
 	{
 		Name = Default Gate
 		Transform = "7.15930837444816 -1.43512183146008 0.00916243526446436; 0 0 -0.723561675885963 0.690259734584813; 1 1 1"
@@ -846,7 +846,7 @@
 		{
 			GetByReference = "Content\\Gates\\Default\\Default Gate.gatetype"
 		}
-		.component NeoAxis.PathfindingGeometry
+		.component Dream.PathfindingGeometry
 		{
 			Name = Pathfinding Geometry
 			Dynamic = True
@@ -854,7 +854,7 @@
 			{
 				GetByReference = "this:$Attach Transform Offset\\Result"
 			}
-			.component NeoAxis.TransformOffset
+			.component Dream.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = -0.00000000000000044 0.00000000000000178 0.873421256230196
@@ -866,16 +866,16 @@
 				}
 			}
 		}
-		.component NeoAxis.CSharpScript
+		.component Dream.CSharpScript
 		{
 			Name = C# Script
 			NetworkMode = False
-			Code = "public void DefaultGate_UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar gate = sender as Gate;\r\n\r\n\t//update opened gate state\r\n\tif( EngineApp.EngineTime % 10 < 5 )\r\n\t\tgate.DesiredState = 0;\r\n\telse\r\n\t\tgate.DesiredState = 1;\r\n\t\r\n\t//update pathfinding geometry\r\n\tvar pathfindingGeometry = sender.GetComponent<PathfindingGeometry>();\t\r\n\tif( pathfindingGeometry != null )\r\n\t\tpathfindingGeometry.Enabled = !gate.IsOpen;\r\n}\r\n"
+			Code = "public void DefaultGate_UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar gate = sender as Gate;\r\n\r\n\t//update opened gate state\r\n\tif( EngineApp.EngineTime % 10 < 5 )\r\n\t\tgate.DesiredState = 0;\r\n\telse\r\n\t\tgate.DesiredState = 1;\r\n\t\r\n\t//update pathfinding geometry\r\n\tvar pathfindingGeometry = sender.GetComponent<PathfindingGeometry>();\t\r\n\tif( pathfindingGeometry != null )\r\n\t\tpathfindingGeometry.Enabled = !gate.IsOpen;\r\n}\r\n"
 			__parameter_Delta = 0
 			Exit
 			{
 			}
-			.component NeoAxis.EventHandlerComponent
+			.component Dream.EventHandlerComponent
 			{
 				Name = Event Handler UpdateEvent
 				WhenEnable = Editor, Simulation, Instance
@@ -885,7 +885,7 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\method:DefaultGate_UpdateEvent(NeoAxis.Component,System.Single)"
+					GetByReference = "this:..\\method:DefaultGate_UpdateEvent(Dream.Component,System.Single)"
 				}
 				HandlerFlow
 				{
@@ -893,49 +893,49 @@
 			}
 		}
 	}
-	.component NeoAxis.Text2D
+	.component Dream.Text2D
 	{
 		Name = Text 2D
 		ScreenLabel = NeverDisplay
 		Transform = "2.19139398111215 -0.466231364738514 1.60224529844258; 0 0 0 1; 1 1 1"
 		Text = Pathfinding component
 	}
-	.component NeoAxis.Text2D
+	.component Dream.Text2D
 	{
 		Name = Text 2D 2
 		ScreenLabel = NeverDisplay
 		Transform = "1.0943496274428 10.1148319236075 1.78017867679504; 0 0 0 1; 1 1 1"
 		Text = PathfindingGeometry, Dynamic mode
 	}
-	.component NeoAxis.Text2D
+	.component Dream.Text2D
 	{
 		Name = Text 2D 6
 		ScreenLabel = NeverDisplay
 		Transform = "13.4319093409641 15.9386822708643 6.03865454988037; 0 0 0 1; 1 1 1"
 		Text = Component with PathfindingGeometryTag, Dynamic mode
 	}
-	.component NeoAxis.Text2D
+	.component Dream.Text2D
 	{
 		Name = Text 2D 4
 		ScreenLabel = NeverDisplay
 		Transform = "16.3573073555777 -4.68765637996025 2.08894036524013; 0 0 0 1; 1 1 1"
 		Text = Component with PathfindingGeometryTag
 	}
-	.component NeoAxis.Text2D
+	.component Dream.Text2D
 	{
 		Name = Text 2D 3
 		ScreenLabel = NeverDisplay
 		Transform = "-2.78211324175406 3.43080953810502 2; 0 0 0 1; 1 1 1"
 		Text = PathfindingGeometry
 	}
-	.component NeoAxis.Text2D
+	.component Dream.Text2D
 	{
 		Name = Text 2D 5
 		ScreenLabel = NeverDisplay
 		Transform = "7.15930837444816 -1.43512183146008 3.42343612542357; 0 0 0 1; 1 1 1"
 		Text = PathfindingGeometry attached to Gate
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box 12
 		Transform = "13.4319093409641 15.9386822708643 3.1564426765639; 0 0 0.994797260415041 0.101874484885713; 10.8285965707618 2.72365524010907 0.172804437534095"
@@ -954,45 +954,45 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
-			.component NeoAxis.MeshModifier_BoxUV
+			.component Dream.MeshModifier_BoxUV
 			{
 				Name = Box UV
 				Tiles = 5 1 1
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Body
 			Transform = "13.4319093409641 15.9386822708643 2.15803149044287; 0.00000001338989491 0.00010743822679809 0.00000041367072734 0.999999994228428; 10.8285965707618 2 0.172804437534095"
 			MotionType = Kinematic
 			Mass = 200
 			MaterialFriction = 1
-			.component NeoAxis.CollisionShape_Box
+			.component Dream.CollisionShape_Box
 			{
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 			Dynamic = True
 		}
-		.component NeoAxis.CSharpScript
+		.component Dream.CSharpScript
 		{
 			Name = C# Script
 			NetworkMode = False
-			Code = "public void Box12_UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\t\r\n\tvar obj = (ObjectInSpace)sender;\r\n\tvar sourceTransform = obj.Transform.Value;\r\n\tvar rotation = Quaternion.FromRotateByZ( EngineApp.EngineTime * 0.2 );\r\n\tobj.Transform = new Transform( sourceTransform.Position, rotation, sourceTransform.Scale ); \r\n}\r\n"
+			Code = "public void Box12_UpdateEvent(Dream.Component sender, float delta)\r\n{\t\r\n\tvar obj = (ObjectInSpace)sender;\r\n\tvar sourceTransform = obj.Transform.Value;\r\n\tvar rotation = Quaternion.FromRotateByZ( EngineApp.EngineTime * 0.2 );\r\n\tobj.Transform = new Transform( sourceTransform.Position, rotation, sourceTransform.Scale ); \r\n}\r\n"
 			__parameter_Delta = 0
 			Exit
 			{
 			}
-			.component NeoAxis.EventHandlerComponent
+			.component Dream.EventHandlerComponent
 			{
 				Name = Event Handler UpdateEvent
 				WhenEnable = Editor, Simulation, Instance
@@ -1002,7 +1002,7 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\method:Box12_UpdateEvent(NeoAxis.Component,System.Single)"
+					GetByReference = "this:..\\method:Box12_UpdateEvent(Dream.Component,System.Single)"
 				}
 				HandlerFlow
 				{
@@ -1010,12 +1010,12 @@
 			}
 		}
 	}
-	.component NeoAxis.Building
+	.component Dream.Building
 	{
 		Name = Building
 		Transform = "34 2 0; 0 0 -0.707106781186548 0.707106781186548; 1 1 1"
 		Size = 2 2 1
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Side 1 Floor Window
 			Levels = 0 0
@@ -1025,7 +1025,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Window level 1.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Side 1 Floor Wall
 			Sides = MinusX, PlusX
@@ -1034,7 +1034,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Wall.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Side 2+ Floor Window
 			Levels = 1 10000
@@ -1044,7 +1044,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Window level 2+.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Roof
 			ElementType = Roof
@@ -1053,7 +1053,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Roof.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Roof Edge
 			ElementType = RoofEdge
@@ -1062,7 +1062,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Roof side.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Roof Corner
 			ElementType = RoofCorner
@@ -1071,7 +1071,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Roof corner.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Cell Level 1 1
 			ElementType = Cell
@@ -1082,7 +1082,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 2.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Cell Level 1 2
 			ElementType = Cell
@@ -1093,7 +1093,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 3.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Cell Level 1 3
 			ElementType = Cell
@@ -1105,7 +1105,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 2.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Cell Level 2+ 1
 			ElementType = Cell
@@ -1116,7 +1116,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 4.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Cell Level 2+ 2
 			ElementType = Cell
@@ -1128,7 +1128,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 2.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Cell Level 2+ 3
 			ElementType = Cell
@@ -1140,7 +1140,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 3.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.BuildingElement
+		.component Dream.BuildingElement
 		{
 			Name = Element Cell Level 2+ 4
 			ElementType = Cell
@@ -1153,32 +1153,32 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 3.obj|$Mesh"
 			}
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 			Walkable = False
 		}
 	}
-	.component NeoAxis.Fence
+	.component Dream.Fence
 	{
 		Name = Fence
 		Transform = "7.42867444553915 -2.58692331812334 0; 0 0 0 1; 1 1 1"
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point
 			Transform = "7.42867444553915 -8 0; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 2
 			Transform = "10 -8 0; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.FencePoint
+		.component Dream.FencePoint
 		{
 			Name = Fence Point 3
 			Transform = "10 -10 0; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.PathfindingGeometryTag
+		.component Dream.PathfindingGeometryTag
 		{
 			Name = Pathfinding Geometry Tag
 			Walkable = False

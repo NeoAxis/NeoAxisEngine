@@ -1,10 +1,10 @@
-﻿// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
-using NeoAxis;
+using Dream;
 
 namespace SampleWidgetWinForms
 {
@@ -14,7 +14,7 @@ namespace SampleWidgetWinForms
 		{
 			InitializeComponent();
 
-			base.Font = new Font( new FontFamily( "Microsoft Sans Serif" ), 8f );
+			base.Font = new Font( "Segoe UI", 9 ); //new Font( new FontFamily( "Microsoft Sans Serif" ), 8f );
 		}
 
 		protected override void OnLoad( EventArgs e )

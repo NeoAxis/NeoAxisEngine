@@ -1,8 +1,8 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
-using NeoAxis;
+using Dream;
 
 namespace Project
 {
@@ -27,12 +27,12 @@ namespace Project
 
 		//
 
-		protected override void OnBeforeRenderUIWithChildren( NeoAxis.Component component, CanvasRenderer renderer )
+		protected override void OnBeforeRenderUIWithChildren( Dream.Component component, CanvasRenderer renderer )
 		{
 			base.OnBeforeRenderUIWithChildren( component, renderer );
 		}
 
-		protected override void OnAfterRenderUIWithChildren( NeoAxis.Component component, CanvasRenderer renderer )
+		protected override void OnAfterRenderUIWithChildren( Dream.Component component, CanvasRenderer renderer )
 		{
 			base.OnAfterRenderUIWithChildren( component, renderer );
 		}
@@ -413,7 +413,7 @@ namespace Project
 				return r;
 			}
 
-			//!!!!тут?
+			//!!!!пїЅпїЅпїЅ?
 			//update scroll bar properties
 			if( scrollBar != null )
 			{
@@ -422,7 +422,7 @@ namespace Project
 
 				scrollBar.Visible = control.AlwaysShowScroll || totalItemsHeight - 0.001 > screenSizeY;
 				if( scrollBar.Visible )
-					scrollBar.ValueRange = new NeoAxis.Range( 0, scrollScreenSizeY );
+					scrollBar.ValueRange = new Dream.Range( 0, scrollScreenSizeY );
 
 				//ensure visible
 				if( control.NeedEnsureVisibleInStyle != -1 )

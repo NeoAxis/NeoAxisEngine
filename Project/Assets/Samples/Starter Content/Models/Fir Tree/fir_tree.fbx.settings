@@ -1,26 +1,26 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.Import3D
+.component Dream.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1146, 842\"><KW V=\"1\" A=\"4D2FFF66AF6D48D425B7433E85B34A84\"><CGD /><WS UN=\"C16155123A8D4DBBD19778F15D492983\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"E6ECD86CC49747DCCCB0705F2D25B419\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"4D2FFF66AF6D48D425B7433E85B34A84\"><KP UN=\"F3BB3684707A46FCC0B1722E200B2454\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"4D2FFF66AF6D48D425B7433E85B34A84\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP><KP UN=\"AB21DC52089D4415F2AB392048E8923E\" S=\"False\"><CPD ObjPath=\"$Materials\\$fir_trunk\\$fir_trunk shader graph\" /></KP><KP UN=\"97D07CB1C66C435B64AC4DF49B6103E3\" S=\"False\"><CPD ObjPath=\"$Materials\\$Fir_Tree_Branch\\$Fir_Tree_Branch shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	MergeGeometries = MergeWithSameFormat
 	LODs = False
 	LODLevels = 2
-	.component NeoAxis.Component
+	.component Dream.Component
 	{
 		Name = Materials
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = fir_trunk
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = fir_trunk shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node fir_trunk
 					Position = 10 -7
@@ -31,22 +31,22 @@
 				}
 			}
 		}
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = Fir_Tree_Branch
 			BaseColor
 			{
 				GetByReference = "this:$Fir_Tree_Branch shader graph\\$Node Texture Sample Base Color\\$Shader Texture Sample\\RGBA"
 			}
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = Fir_Tree_Branch shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Fir_Tree_Branch
 					Position = 10 -7
@@ -55,7 +55,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node Texture Sample Base Color
 					Position = -20 -4
@@ -63,7 +63,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component NeoAxis.ShaderTextureSample
+					.component Dream.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -77,11 +77,11 @@
 			}
 		}
 	}
-	.component NeoAxis.Mesh
+	.component Dream.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "3.96203804116614 -5.47607062420775 5.90460269444475; -0.184345963787723 0.0949359615753094 0.869711177496845 0.447890831087218; 1 1 1"
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = pCylinder2
 			VertexStructure
@@ -137,7 +137,7 @@
 				GetByReference = "Samples\\Starter Content\\Models\\Fir Tree\\Fir tree trunk.material"
 			}
 		}
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = pCylinder2
 			VertexStructure

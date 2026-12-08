@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|ARM">
@@ -221,7 +221,7 @@
   </ItemGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Linux\$(Platform)\libOpenAL.Linux\libOpenAL.so" "$(SolutionDir)Project\Binaries\NeoAxis.Internal\Platforms\Linux\$(Platform)\"</Command>
+      <Command>copy "$(SolutionDir)_build\Linux\$(Platform)\libOpenAL.Linux\libOpenAL.so" "$(SolutionDir)Project\Binaries\Dream.Internal\Platforms\Linux\$(Platform)\"</Command>
     </PostBuildEvent>
     <ClCompile>
       <AdditionalIncludeDirectories>%(ClCompile.AdditionalIncludeDirectories);./;../include;../alc;../common;..;../al</AdditionalIncludeDirectories>
@@ -243,7 +243,7 @@
       <CppLanguageStandard>c++14</CppLanguageStandard>
     </ClCompile>
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Linux\$(Platform)\libOpenAL.Linux\libOpenAL.so" "$(SolutionDir)Project\Binaries\NeoAxis.Internal\Platforms\Linux\$(Platform)\"</Command>
+      <Command>copy "$(SolutionDir)_build\Linux\$(Platform)\libOpenAL.Linux\libOpenAL.so" "$(SolutionDir)Project\Binaries\Dream.Internal\Platforms\Linux\$(Platform)\"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

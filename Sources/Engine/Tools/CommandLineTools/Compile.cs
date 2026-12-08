@@ -1,8 +1,8 @@
-﻿// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System.Text;
 using System.Xml;
 using System.Diagnostics;
-using NeoAxis;
+using Dream;
 
 namespace CommandLineTools
 {

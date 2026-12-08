@@ -211,9 +211,9 @@
 # Documents
 *.pdf binary
 
-# NeoAxis formats
-*.neoaxispackage binary
-*.neoaxisbaking binary
+# Dream Engine formats
+*.dreampackage binary
+*.dreambaking binary
 *.component text eol=crlf
 *.image text eol=crlf
 *.material text eol=crlf

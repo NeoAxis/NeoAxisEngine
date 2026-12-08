@@ -1,9 +1,9 @@
-// Made with NeoAxis Engine 2024.1.
+// Made with Dream Engine 2024.1.
 
-.component NeoAxis.Mesh
+.component Dream.Mesh
 {
 	EditorCameraTransform = "0.729854582827059 -4.23778837083322 3.60928711165181; -0.182579338447929 0.14795924037864 0.755160053418446 0.611969069544811; 1 1 1"
-	.component NeoAxis.MeshGeometry_Door
+	.component Dream.MeshGeometry_Door
 	{
 		Name = Mesh Geometry
 		Axis = 1

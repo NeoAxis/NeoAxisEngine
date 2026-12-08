@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2026.1.
+// Made with Dream Engine 2026.1.
 
-.component NeoAxis.Scene
+.component Dream.Scene
 {
 	RenderingPipeline
 	{
@@ -14,13 +14,13 @@
 	{
 		GetByReference = "this:$Camera Editor 2D"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "2.5765453072469 -3.35514340373116 3.11422120221907; -0.205339502426208 0.20458506761365 0.677994178449274 0.675503170119704; 1 1 1"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor 2D
 		Visible = False
@@ -30,7 +30,7 @@
 		FixedUp = 0 1 0
 		FarClipPlane = 100
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Ambient Light
 		Transform = "18.5822734231225 -5.39737456891382 0.8606866051066; 0.177025544047126 0 0 0.98420625722194; 1 1 1"
@@ -38,7 +38,7 @@
 		Brightness = 30000
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Directional Light
 		Transform = "23.4737008768449 -15.0814890020227 22.8055842838911; -0.48553441582008 -0.67324283509012 0.472744885192886 -0.295825437679109; 1 1 1"
@@ -50,58 +50,58 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.RenderingPipeline_Basic
+	.component Dream.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
 		ShadowIntensity = 0.5
 		ShadowDirectionalDistance = 50
 		ShadowPointSpotlightDistance = 50
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Background Effects
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Scene Effects
-			.component NeoAxis.RenderingEffect_AmbientOcclusion
+			.component Dream.RenderingEffect_AmbientOcclusion
 			{
 				Name = Ambient Occlusion
 			}
-			.component NeoAxis.RenderingEffect_LensEffects
+			.component Dream.RenderingEffect_LensEffects
 			{
 				Name = Lens Effects
 			}
-			.component NeoAxis.RenderingEffect_ToneMapping
+			.component Dream.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 			}
-			.component NeoAxis.RenderingEffect_ToLDR
+			.component Dream.RenderingEffect_ToLDR
 			{
 				Name = To LDR
 			}
-			.component NeoAxis.RenderingEffect_Antialiasing
+			.component Dream.RenderingEffect_Antialiasing
 			{
 				Name = Antialiasing
 			}
-			.component NeoAxis.RenderingEffect_ResolutionUpscale
+			.component Dream.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component NeoAxis.RenderingEffect_Sharpen
+			.component Dream.RenderingEffect_Sharpen
 			{
 				Name = Sharpen
 			}
-			.component NeoAxis.RenderingEffect_MotionBlur
+			.component Dream.RenderingEffect_MotionBlur
 			{
 				Name = Motion Blur
 			}
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Final Image Effects
 		}
 	}
-	.component NeoAxis.GameMode
+	.component Dream.GameMode
 	{
 		Name = Game Mode
 		UseBuiltInCamera = ThirdPerson
@@ -118,16 +118,16 @@
 			GetByReference = "this:..\\$Character"
 		}
 	}
-	.component NeoAxis.GameLogic
+	.component Dream.GameLogic
 	{
 		Name = Game Logic
 	}
-	.component NeoAxis.SpawnPoint
+	.component Dream.SpawnPoint
 	{
 		Name = Spawn Point
 		Transform = "4.49515912893015 -1.55471130674913 1.15; 0 0 0.707106781186548 0.707106781186548; 1 1 1"
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Ground
 		CanBeSelected = False
@@ -144,10 +144,10 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 100 100
@@ -155,19 +155,19 @@
 			}
 		}
 	}
-	.component NeoAxis.GroupOfObjects
+	.component Dream.GroupOfObjects
 	{
 		Name = Group Of Objects
 		BaseObjects
 		{
 			Count = 1
-			0 "NeoAxis.Reference<NeoAxis.Component>"
+			0 "Dream.Reference<Dream.Component>"
 			{
 				GetByReference = "root:$Ground"
 			}
 		}
 	}
-	.component NeoAxis.Character
+	.component Dream.Character
 	{
 		Name = Character
 		Transform = "2.50185359899021 -1.22914356831118 0; 0 0 0.707106781186547 0.707106781186548; 1 1 1"
@@ -179,22 +179,22 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.MeshInSpaceAnimationController
+		.component Dream.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component NeoAxis.CharacterInputProcessing
+		.component Dream.CharacterInputProcessing
 		{
 			Name = Character Input Processing
 		}
-		.component NeoAxis.CharacterAI
+		.component Dream.CharacterAI
 		{
 			Name = Character AI
 			NetworkMode = False
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component NeoAxis.Seat
+	.component Dream.Seat
 	{
 		Name = Seat
 		Transform = "-0.317561462438655 4.33711958486385 0.387419694204862; 0 0 -0.469535767921331 0.882913451388372; 1 1 1"
@@ -211,7 +211,7 @@
 			Count = 0
 		}
 	}
-	.component NeoAxis.Seat
+	.component Dream.Seat
 	{
 		Name = Seat 2
 		Transform = "5.48553096807932 4.26875481206156 0.387419694204862; 0 0 -0.959465602314472 0.281825758182833; 1 1 1"
@@ -228,7 +228,7 @@
 			Count = 0
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Box
 		Color = 1 1 0
@@ -251,19 +251,19 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Box
+			.component Dream.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Body
 			Transform = "4.32009329619258 3.49767053012154 0.313718199505689; 0 0 -0.481344732077802 0.876531373597631; 1 1 0.590758209161098"
-			.component NeoAxis.CollisionShape_Box
+			.component Dream.CollisionShape_Box
 			{
 			}
 		}

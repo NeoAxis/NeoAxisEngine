@@ -1,7 +1,7 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
-using NeoAxis;
+using Dream;
 
 namespace Project
 {
@@ -12,7 +12,7 @@ namespace Project
 			get
 			{
 				if( EngineApp.IsEditor )
-					return NeoAxis.Editor.EditorAPI.DarkTheme;
+					return Dream.Editor.EditorAPI.DarkTheme;
 				return true;
 			}
 		}

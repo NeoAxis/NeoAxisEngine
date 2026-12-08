@@ -1,4 +1,4 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 #include "../Common/bgfx_compute.sh"
 #include "../Common.sh"
 #include "../UniformsFragment.sh"

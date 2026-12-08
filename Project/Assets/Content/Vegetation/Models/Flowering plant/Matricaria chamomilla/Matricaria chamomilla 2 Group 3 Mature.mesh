@@ -1,8 +1,8 @@
-// Made with NeoAxis Engine 2024.1.
+// Made with Dream Engine 2024.1.
 
-.component NeoAxis.Mesh
+.component Dream.Mesh
 {
-	.component NeoAxis.MeshGeometry
+	.component Dream.MeshGeometry
 	{
 		Name = Geometry 1 + 7 merged
 		VertexStructure
@@ -64,7 +64,7 @@
 			GetByReference = "Content\\Vegetation\\Models\\Flowering plant\\Matricaria chamomilla\\Data\\Material.material"
 		}
 	}
-	.component NeoAxis.MeshLevelOfDetail
+	.component Dream.MeshLevelOfDetail
 	{
 		Name = LOD 1
 		Distance = 7
@@ -72,10 +72,10 @@
 		{
 			GetByReference = "this:$Mesh"
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry
+			.component Dream.MeshGeometry
 			{
 				Name = Geometry 1 + 7 merged
 				VertexStructure
@@ -139,7 +139,7 @@
 			}
 		}
 	}
-	.component NeoAxis.MeshLevelOfDetail
+	.component Dream.MeshLevelOfDetail
 	{
 		Name = LOD 2
 		Distance = 14
@@ -147,10 +147,10 @@
 		{
 			GetByReference = "this:$Mesh"
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry
+			.component Dream.MeshGeometry
 			{
 				Name = Geometry 1 + 7 merged
 				VertexStructure
@@ -214,7 +214,7 @@
 			}
 		}
 	}
-	.component NeoAxis.MeshLevelOfDetail
+	.component Dream.MeshLevelOfDetail
 	{
 		Name = LOD 3
 		Distance = 21
@@ -222,10 +222,10 @@
 		{
 			GetByReference = "this:$Mesh"
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry
+			.component Dream.MeshGeometry
 			{
 				Name = Geometry 1 + 7 merged
 				VertexStructure

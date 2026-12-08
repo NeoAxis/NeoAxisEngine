@@ -1,9 +1,9 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using Microsoft.VisualBasic.FileIO;
-using NeoAxis;
-using NeoAxis.Networking;
+using Dream;
+using Dream.Networking;
 
 namespace Project
 {

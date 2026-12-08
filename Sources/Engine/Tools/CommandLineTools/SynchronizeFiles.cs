@@ -1,12 +1,12 @@
-﻿// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System.Text;
 using System.Diagnostics;
 using System.Threading;
 using System.Threading.Tasks;
 using System.IO;
 using System.IO.Compression;
-using NeoAxis;
-using NeoAxis.Networking;
+using Dream;
+using Dream.Networking;
 
 namespace CommandLineTools
 {

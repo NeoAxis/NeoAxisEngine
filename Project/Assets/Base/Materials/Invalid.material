@@ -1,4 +1,4 @@
-.component NeoAxis.Component_Material
+.component Dream.Component_Material
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1195, 842\"><KW V=\"1\" A=\"9BF359D98F0F4183CAA716017CFCA89F\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"442A0CEE78AE4CC1DA94E3F2225C80A4\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"9BF359D98F0F4183CAA716017CFCA89F\"><KP UN=\"F16ED1A712F94AEC8CBF1CFF2DFB5C66\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"9BF359D98F0F4183CAA716017CFCA89F\" S=\"False\"><CPD ObjPath=\"$Shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	BlendMode = Masked
@@ -11,11 +11,11 @@
 	{
 		GetByReference = "this:$Shader graph\\$Node Shader Texture Sample 2\\$Shader Texture Sample\\R"
 	}
-	.component NeoAxis.Component_FlowGraph
+	.component Dream.Component_FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = 28.6503253065932 23.1666661716657
-		.component NeoAxis.Component_FlowGraphNode
+		.component Dream.Component_FlowGraphNode
 		{
 			Name = "Node "
 			Position = 40 15
@@ -24,7 +24,7 @@
 				GetByReference = "this:..\\.."
 			}
 		}
-		.component NeoAxis.Component_FlowGraphNode
+		.component Dream.Component_FlowGraphNode
 		{
 			Name = Node Shader Texture Sample 1
 			Position = 6 14
@@ -32,7 +32,7 @@
 			{
 				GetByReference = "this:$Shader Texture Sample"
 			}
-			.component NeoAxis.Component_ShaderTextureSample
+			.component Dream.Component_ShaderTextureSample
 			{
 				Name = Shader Texture Sample
 				Location2 = 0 0
@@ -43,7 +43,7 @@
 				}
 			}
 		}
-		.component NeoAxis.Component_FlowGraphNode
+		.component Dream.Component_FlowGraphNode
 		{
 			Name = Node Invoke Member 1
 			Position = 22 17
@@ -51,13 +51,13 @@
 			{
 				GetByReference = "this:$Invoke Member"
 			}
-			.component NeoAxis.Component_InvokeMember
+			.component Dream.Component_InvokeMember
 			{
 				Name = Invoke Member
 				__parameter_V2 = 1 0 0
 				Member
 				{
-					GetByReference = "NeoAxis.Vector3|method:op_Multiply(NeoAxis.Vector3,NeoAxis.Vector3)"
+					GetByReference = "Dream.Vector3|method:op_Multiply(Dream.Vector3,Dream.Vector3)"
 				}
 				Exit
 				{
@@ -68,7 +68,7 @@
 				}
 			}
 		}
-		.component NeoAxis.Component_FlowGraphNode
+		.component Dream.Component_FlowGraphNode
 		{
 			Name = Node Shader Texture Sample 2
 			Position = 22 28
@@ -76,7 +76,7 @@
 			{
 				GetByReference = "this:$Shader Texture Sample"
 			}
-			.component NeoAxis.Component_ShaderTextureSample
+			.component Dream.Component_ShaderTextureSample
 			{
 				Name = Shader Texture Sample
 				TextureType = Mask

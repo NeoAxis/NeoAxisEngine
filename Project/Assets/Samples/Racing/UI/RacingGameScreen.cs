@@ -1,4 +1,4 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -6,8 +6,8 @@ using System.ComponentModel;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Linq;
-using NeoAxis;
-using NeoAxis.Cloud;
+using Dream;
+using Dream.Cloud;
 
 namespace Project
 {
@@ -705,7 +705,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonAddBot_Click( NeoAxis.UIButton sender )
+		public void ButtonAddBot_Click( Dream.UIButton sender )
 		{
 			var gameLogic = GameLogic;
 			if( gameLogic != null )
@@ -723,7 +723,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonDeleteBot_Click( NeoAxis.UIButton sender )
+		public void ButtonDeleteBot_Click( Dream.UIButton sender )
 		{
 			var gameLogic = GameLogic;
 			if( gameLogic != null )

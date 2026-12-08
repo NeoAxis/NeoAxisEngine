@@ -1,0 +1,34 @@
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
+using System;
+using System.Text;
+using System.Collections.Generic;
+
+namespace Dream.Editor
+{
+	public partial class Item2DTypePreviewImage : PreviewImageGenerator
+	{
+		public Item2DTypePreviewImage()
+		{
+		}
+
+		protected override void OnUpdate()
+		{
+			var item = ObjectOfPreview as Item2DType;
+
+			//create scene
+			{
+				var scene = CreateScene( false );
+				scene.Enabled = true;
+			}
+
+			//create object
+			{
+				var objectInSpace = Scene.CreateComponent<Item2D>( enabled: false );
+				objectInSpace.ItemType = item;
+				objectInSpace.Enabled = true;
+			}
+
+			SetCameraByBounds( Scene.CalculateTotalBoundsOfObjectsInSpace(), mode2D: true );
+		}
+	}
+}

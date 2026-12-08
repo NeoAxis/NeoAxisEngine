@@ -1,8 +1,8 @@
-.component NeoAxis.Component_SpriteAnimation
+.component Dream.Component_SpriteAnimation
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1180, 842\"><KW V=\"1\" A=\"D8078052F43943E052A03BD4189AD6AC\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"962C665ED75D494619A701EB61268C50\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"D8078052F43943E052A03BD4189AD6AC\"><KP UN=\"B7E653A14921431992A8AD721DD1C670\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"D8078052F43943E052A03BD4189AD6AC\" S=\"False\"><CPD ObjPath=\"$Frame 1\\$Material\\$Shader graph\" /></KP><KP UN=\"53F43E3B9924481EEE8AE5CBBB7D076E\" S=\"False\"><CPD ObjPath=\"$Frame 2\\$Material\\$Shader graph\" /></KP><KP UN=\"BAD314BB5D114AF16BB77A2AF7E0FE16\" S=\"False\"><CPD ObjPath=\"$Frame 3\\$Material\\$Shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	Length = 0.75
-	.component NeoAxis.Component_SpriteAnimationFrame
+	.component Dream.Component_SpriteAnimationFrame
 	{
 		Name = Frame 1
 		TimeInterval = 0 0.25
@@ -10,7 +10,7 @@
 		{
 			GetByReference = "root:$Frame 1\\$Material"
 		}
-		.component NeoAxis.Component_Material
+		.component Dream.Component_Material
 		{
 			Name = Material
 			BlendMode = Transparent
@@ -24,15 +24,15 @@
 			{
 				GetByReference = "this:$Shader graph\\$Node Texture Sample 1\\$Texture Sample\\A"
 			}
-			.component NeoAxis.Component_FlowGraph
+			.component Dream.Component_FlowGraph
 			{
 				Name = Shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.Component_FlowGraphNode
+				.component Dream.Component_FlowGraphNode
 				{
 					Name = Node Material
 					Position = 10 -7
@@ -41,7 +41,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.Component_FlowGraphNode
+				.component Dream.Component_FlowGraphNode
 				{
 					Name = Node Texture Sample 1
 					Position = -16 -9
@@ -49,7 +49,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.Component_ShaderTextureSample
+					.component Dream.Component_ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -63,7 +63,7 @@
 			}
 		}
 	}
-	.component NeoAxis.Component_SpriteAnimationFrame
+	.component Dream.Component_SpriteAnimationFrame
 	{
 		Name = Frame 2
 		TimeInterval = 0.25 0.5
@@ -71,7 +71,7 @@
 		{
 			GetByReference = "root:$Frame 2\\$Material"
 		}
-		.component NeoAxis.Component_Material
+		.component Dream.Component_Material
 		{
 			Name = Material
 			BlendMode = Transparent
@@ -85,15 +85,15 @@
 			{
 				GetByReference = "this:$Shader graph\\$Node Texture Sample 1\\$Texture Sample\\A"
 			}
-			.component NeoAxis.Component_FlowGraph
+			.component Dream.Component_FlowGraph
 			{
 				Name = Shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.Component_FlowGraphNode
+				.component Dream.Component_FlowGraphNode
 				{
 					Name = Node Material
 					Position = 10 -7
@@ -102,7 +102,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.Component_FlowGraphNode
+				.component Dream.Component_FlowGraphNode
 				{
 					Name = Node Texture Sample 1
 					Position = -16 -9
@@ -110,7 +110,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.Component_ShaderTextureSample
+					.component Dream.Component_ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0
@@ -124,7 +124,7 @@
 			}
 		}
 	}
-	.component NeoAxis.Component_SpriteAnimationFrame
+	.component Dream.Component_SpriteAnimationFrame
 	{
 		Name = Frame 3
 		TimeInterval = 0.5 0.75
@@ -132,7 +132,7 @@
 		{
 			GetByReference = "root:$Frame 2\\$Material"
 		}
-		.component NeoAxis.Component_Material
+		.component Dream.Component_Material
 		{
 			Name = Material
 			BlendMode = Transparent
@@ -146,15 +146,15 @@
 			{
 				GetByReference = "this:$Shader graph\\$Node Texture Sample 1\\$Texture Sample\\A"
 			}
-			.component NeoAxis.Component_FlowGraph
+			.component Dream.Component_FlowGraph
 			{
 				Name = Shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.Component_FlowGraphNode
+				.component Dream.Component_FlowGraphNode
 				{
 					Name = Node Material
 					Position = 10 -7
@@ -163,7 +163,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component NeoAxis.Component_FlowGraphNode
+				.component Dream.Component_FlowGraphNode
 				{
 					Name = Node Texture Sample 1
 					Position = -16 -9
@@ -171,7 +171,7 @@
 					{
 						GetByReference = "this:$Texture Sample"
 					}
-					.component NeoAxis.Component_ShaderTextureSample
+					.component Dream.Component_ShaderTextureSample
 					{
 						Name = Texture Sample
 						Location2 = 0 0

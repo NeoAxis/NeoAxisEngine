@@ -1,0 +1,9 @@
+// Made with Dream Engine 2023.1.
+
+.component Dream.Product_Store
+{
+	Name = Iron Pipe 30 cm
+	ShortDescription = Iron pipe 30 cm.
+	ProjectItemCategories = Pipes
+	License = FreeToUseWithDream
+}

@@ -1,11 +1,11 @@
-﻿//!!!!update networking
+//!!!!update networking
 
-//// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+//// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 //using System.Text;
 //using System.Xml;
 //using System.Diagnostics;
-//using NeoAxis;
-//using NeoAxis.Networking;
+//using Dream;
+//using Dream.Networking;
 
 //namespace CommandLineTools
 //{

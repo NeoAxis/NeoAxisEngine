@@ -1,14 +1,14 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.Text;
 using System.ComponentModel;
-using NeoAxis;
+using Dream;
 using System.Threading.Tasks;
 
 namespace Project
 {
-	public class MessageBoxWindow : NeoAxis.UIWindow
+	public class MessageBoxWindow : Dream.UIWindow
 	{
 		ResultDelegate resultHandler;
 		object resultHandlerAnyData;
@@ -47,7 +47,7 @@ namespace Project
 			get { return CoverOtherControlsEnum.AllPreviousInHierarchy; }
 		}
 
-		public void Button_Click( NeoAxis.UIButton sender )
+		public void Button_Click( Dream.UIButton sender )
 		{
 			//close window
 			RemoveFromParent( true );

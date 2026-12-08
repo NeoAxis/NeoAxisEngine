@@ -1,5 +1,5 @@
 //!!!!betauser
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 #ifndef ENABLE_HLSL
 
 /*

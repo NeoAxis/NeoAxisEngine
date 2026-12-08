@@ -1,4 +1,4 @@
-// Made with NeoAxis Engine 2026.2.
+// Made with Dream Engine 2026.2.
 
 .component Project.MainMenuScreen
 {
@@ -8,7 +8,7 @@
 	{
 		GetByReference = "Samples\\Starter Content\\Scenes\\Character test.scene"
 	}
-	.component NeoAxis.UIControl
+	.component Dream.UIControl
 	{
 		Name = Bottom
 		Size = Units 0 62
@@ -17,7 +17,7 @@
 		BackgroundColor = 0 0 0 0.3
 		EditorScrollPosition = 0 0
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play In Cloud
 		Text = Play In Cloud
@@ -31,7 +31,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play Single
 		Text = Play Single
@@ -45,7 +45,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Scenes
 		Text = Scenes
@@ -59,7 +59,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Options
 		Text = Options
@@ -73,7 +73,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Exit
 		Text = Exit
@@ -87,7 +87,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play City Demo
 		Text = City Demo
@@ -98,13 +98,13 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component NeoAxis.UITooltip
+		.component Dream.UITooltip
 		{
 			Name = Tooltip
 			Text = Download the demo from the Stores window in the editor.
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play Nature Demo
 		Text = Nature Demo
@@ -115,13 +115,13 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component NeoAxis.UITooltip
+		.component Dream.UITooltip
 		{
 			Name = Tooltip
 			Text = Download the demo from the Stores window in the editor.
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play SciFi Demo
 		Text = Sci-Fi Demo
@@ -132,13 +132,13 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component NeoAxis.UITooltip
+		.component Dream.UITooltip
 		{
 			Name = Tooltip
 			Text = Download the demo from the Stores window in the editor.
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play Battle Demo
 		Text = Battle Demo
@@ -150,7 +150,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play Simple Game
 		Text = Simple Game
@@ -162,7 +162,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play Shooter Game
 		Text = Shooter
@@ -174,7 +174,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play Racing Game
 		Text = Racing
@@ -186,7 +186,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play Spaceship Game
 		Text = Spaceship Game
@@ -198,7 +198,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Play Platform Game
 		Text = Platform Game
@@ -210,7 +210,7 @@
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Multiplayer Create
 		Text = Create Server
@@ -222,7 +222,7 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -231,14 +231,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonMultiplayerCreate_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonMultiplayerCreate_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Multiplayer Join
 		Text = Join Server
@@ -250,7 +250,7 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -259,14 +259,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonMultiplayerJoin_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonMultiplayerJoin_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Fullscreen
 		Size = Units 40 40
@@ -281,12 +281,12 @@
 		{
 			GetByReference = "Base\\UI\\Images\\Fullscreen.png"
 		}
-		.component NeoAxis.UITooltip
+		.component Dream.UITooltip
 		{
 			Name = Tooltip
 			Text = Toggle fullscreen mode.
 		}
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -295,7 +295,7 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonFullscreen_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonFullscreen_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{

@@ -1,25 +1,25 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.Import3D
+.component Dream.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1149, 842\"><KW V=\"1\" A=\"3D9D3907361D42CF248BAC7EB0A81B26\"><CGD /><WS UN=\"5606DA01749F4766D298C0C46D71A69B\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"6EC15A0A1EF44E1B94BFED62F343F00C\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"3D9D3907361D42CF248BAC7EB0A81B26\"><KP UN=\"8FE479550E7D4EE2CC8445867603C9F8\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"3D9D3907361D42CF248BAC7EB0A81B26\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP><KP UN=\"9497D20B4FB0444F2087A19BAC45EBCE\" S=\"False\"><CPD ObjPath=\"$Materials\\$beams\\$beams shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	LODLevels = 2
-	.component NeoAxis.Component
+	.component Dream.Component
 	{
 		Name = Materials
-		.component NeoAxis.Material
+		.component Dream.Material
 		{
 			Name = beams
 			BaseColor = 0.5921569 0.01521569 0.02054902
-			.component NeoAxis.FlowGraph
+			.component Dream.FlowGraph
 			{
 				Name = beams shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 				}
-				.component NeoAxis.FlowGraphNode
+				.component Dream.FlowGraphNode
 				{
 					Name = Node beams
 					Position = 10 -7
@@ -31,11 +31,11 @@
 			}
 		}
 	}
-	.component NeoAxis.Mesh
+	.component Dream.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "8.21826228254892 -2.23673200915337 3.76571348898889; -0.179518193625785 0.0303385283678286 0.969538746121396 0.163851797741619; 1 1 1"
-		.component NeoAxis.MeshGeometry
+		.component Dream.MeshGeometry
 		{
 			Name = Stage_Curtains
 			VertexStructure
@@ -79,7 +79,7 @@
 				GetByReference = "root:$Materials\\$beams"
 			}
 		}
-		.component NeoAxis.MeshLevelOfDetail
+		.component Dream.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -87,10 +87,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component NeoAxis.Mesh
+			.component Dream.Mesh
 			{
 				Name = Mesh
-				.component NeoAxis.MeshGeometry
+				.component Dream.MeshGeometry
 				{
 					Name = Stage_Curtains
 					VertexStructure

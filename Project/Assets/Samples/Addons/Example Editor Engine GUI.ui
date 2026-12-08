@@ -1,4 +1,4 @@
-.component NeoAxis.UIControl
+.component Dream.UIControl
 {
 	Size = Parent 1 1
 	EditorScrollPosition = 0 0
@@ -6,7 +6,7 @@
 	{
 		GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button
 		Text = Button
@@ -15,7 +15,7 @@
 		Margin = Units 30 30 30 0
 		EditorScrollPosition = 0 0
 	}
-	.component NeoAxis.UIList
+	.component Dream.UIList
 	{
 		Name = List
 		Size = Units 1690 800
@@ -30,7 +30,7 @@
 			1 = Item 2
 			2 = Item 3
 		}
-		.component NeoAxis.UIScroll
+		.component Dream.UIScroll
 		{
 			Name = Scroll
 			CanBeSelected = False
@@ -42,7 +42,7 @@
 			Vertical = True
 		}
 	}
-	.component NeoAxis.UIText
+	.component Dream.UIText
 	{
 		Name = Text
 		Text = "Edit:"
@@ -51,14 +51,14 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component NeoAxis.UIEdit
+	.component Dream.UIEdit
 	{
 		Name = Edit
 		ReadOnly = True
 		Size = Units 660 40
 		Margin = Units 30 50 0 0
 		EditorScrollPosition = 0 0
-		.component NeoAxis.UIText
+		.component Dream.UIText
 		{
 			Name = Text
 			CanBeSelected = False
@@ -75,7 +75,7 @@
 			}
 		}
 	}
-	.component NeoAxis.UIText
+	.component Dream.UIText
 	{
 		Name = Text 2
 		Text = "List:"

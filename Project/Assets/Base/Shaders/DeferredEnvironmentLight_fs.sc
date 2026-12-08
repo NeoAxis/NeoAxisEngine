@@ -1,6 +1,6 @@
 $input v_texCoord0
 
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 //#define DEFERRED_ENVIRONMENT_LIGHT 1
 #include "Common.sh"
 #include "UniformsFragment.sh"

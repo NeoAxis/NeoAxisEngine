@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2026.1.
+// Made with Dream Engine 2026.1.
 
-.component NeoAxis.Scene
+.component Dream.Scene
 {
 	DisplayDevelopmentDataInSimulation = True
 	DisplayLights = True
@@ -13,13 +13,13 @@
 	{
 		GetByReference = "this:$Camera Editor"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "-7.48063961208753 -23.2302647443553 25.4964335785368; -0.403960355659184 0.0239658834477906 0.912857407127884 0.0541573793497124; 1 1 1"
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Ambient Light
 		Transform = "-27.7871391969358 -22.3112535611728 24.8527169920668; 0.177025544047126 0 0 0.98420625722194; 1 1 1"
@@ -27,7 +27,7 @@
 		Brightness = 60000
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Light1
 		Transform = "-67.3559686436172 -24.6930832758389 30.8437317105508; -0.150389792056384 -0.860501251044365 0.0460004842907831 -0.484566262590921; 1 1 1"
@@ -39,41 +39,41 @@
 		SpotlightOuterAngle = 90
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.RenderingPipeline_Basic
+	.component Dream.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
 		ShadowDirectionalLightCascades = 1
 		ShadowSpotlightTextureSize = _2048
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Background Effects
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Scene Effects
-			.component NeoAxis.RenderingEffect_ToneMapping
+			.component Dream.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 			}
-			.component NeoAxis.RenderingEffect_ToLDR
+			.component Dream.RenderingEffect_ToLDR
 			{
 				Name = To LDR
 			}
-			.component NeoAxis.RenderingEffect_Antialiasing
+			.component Dream.RenderingEffect_Antialiasing
 			{
 				Name = Antialiasing
 			}
-			.component NeoAxis.RenderingEffect_ResolutionUpscale
+			.component Dream.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component NeoAxis.RenderingEffect_Sharpen
+			.component Dream.RenderingEffect_Sharpen
 			{
 				Name = Sharpen
 			}
 		}
 	}
-	.component NeoAxis.GameMode
+	.component Dream.GameMode
 	{
 		Name = Game Mode
 		CutsceneStarted = False
@@ -83,18 +83,18 @@
 		ScreenFadingTargetColor = 0 0 0 0
 		ScreenFadingSpeed = 0
 	}
-	.component NeoAxis.Material
+	.component Dream.Material
 	{
 		Name = Material Standard
 		BaseColor
 		{
 			GetByReference = "this:$Flowchart\\$Node Shader Texture Sample 1\\$Shader Texture Sample\\RGBA"
 		}
-		.component NeoAxis.FlowGraph
+		.component Dream.FlowGraph
 		{
 			Name = Flowchart
 			EditorScrollPosition = 7.18518518518518 -0.796296296296294
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Flowchart Node
 				Position = 13 -10
@@ -103,7 +103,7 @@
 					GetByReference = "this:..\\.."
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Shader Texture Sample 1
 				Position = -12 -13
@@ -111,7 +111,7 @@
 				{
 					GetByReference = "this:$Shader Texture Sample"
 				}
-				.component NeoAxis.ShaderTextureSample
+				.component Dream.ShaderTextureSample
 				{
 					Name = Shader Texture Sample
 					Location2 = 0 0
@@ -124,7 +124,7 @@
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 31
 		CanBeSelected = False
@@ -140,10 +140,10 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 500 500
@@ -154,7 +154,7 @@
 				}
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Body
 			Visible = False
@@ -163,7 +163,7 @@
 			{
 				GetByReference = "this:..\\Transform"
 			}
-			.component NeoAxis.CollisionShape_Mesh
+			.component Dream.CollisionShape_Mesh
 			{
 				Mesh
 				{
@@ -178,7 +178,7 @@
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space
 		Transform = "-38.2972688970552 -8.07231380356469 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -197,16 +197,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 12
 		Transform = "-38.2972688970552 3.92768619643531 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -225,16 +225,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 6
 		Transform = "-51.2972688970552 -8.07231380356469 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -253,16 +253,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 19
 		Transform = "-66.2972688970552 -8.07231380356469 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -281,16 +281,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 11
 		Transform = "-51.2972688970552 3.92768619643531 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -309,16 +309,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 23
 		Transform = "-66.2972688970552 3.92768619643531 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -337,16 +337,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 10
 		Transform = "-26.2972688970552 -8.07231380356469 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -365,16 +365,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 17
 		Transform = "-15.2972688970552 -8.07231380356469 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -393,16 +393,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 13
 		Transform = "-26.2972688970552 3.92768619643531 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -421,16 +421,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 18
 		Transform = "-15.2972688970552 3.92768619643531 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -449,16 +449,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space2
 		Transform = "-38.2972688970552 -18.9293647915688 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -477,16 +477,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 5
 		Transform = "-51.2972688970552 -18.9293647915688 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -505,16 +505,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 20
 		Transform = "-66.2972688970552 -18.9293647915688 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -533,16 +533,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 9
 		Transform = "-26.2972688970552 -18.9293647915688 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -561,16 +561,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 14
 		Transform = "-15.2972688970552 -18.9293647915688 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -589,16 +589,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space3
 		Transform = "-38.2972688970552 -29.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -617,16 +617,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 4
 		Transform = "-51.2972688970552 -29.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -645,16 +645,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 21
 		Transform = "-66.2972688970552 -29.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -673,16 +673,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 8
 		Transform = "-26.2972688970552 -29.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -701,16 +701,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 15
 		Transform = "-15.2972688970552 -29.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -729,16 +729,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 2
 		Transform = "-38.2972688970552 -40.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -757,16 +757,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 3
 		Transform = "-51.2972688970552 -40.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -785,16 +785,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 22
 		Transform = "-66.2972688970552 -40.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -813,16 +813,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 7
 		Transform = "-26.2972688970552 -40.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -841,16 +841,16 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 16
 		Transform = "-15.2972688970552 -40.9355779415399 0.788818000120195; 0 0 0 1; 7.43999979525805 7.43999979525805 7.43999979525805"
@@ -869,21 +869,21 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Sphere
+			.component Dream.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component NeoAxis.ReflectionProbe
+	.component Dream.ReflectionProbe
 	{
 		Name = Reflection Probe
 		Transform = "-35.749352479094 -8.49698458959867 6.11352506576382; 0 0 0 1; 12.3095996403784 12.3095996403784 12.3095996403784"
 	}
-	.component NeoAxis.ReflectionProbe
+	.component Dream.ReflectionProbe
 	{
 		Name = Reflection Probe 2
 		Transform = "-31.9954335149967 -31.0974708813338 2.06189155977484; 0 0 0 1; 12.3095996403784 12.3095996403784 12.3095996403784"
@@ -893,7 +893,7 @@
 			GetByReference = "Content\\Environments\\Base\\Gradient.image"
 		}
 	}
-	.component NeoAxis.Sky
+	.component Dream.Sky
 	{
 		Name = Sky
 		Cubemap
@@ -901,21 +901,21 @@
 			GetByReference = "Content\\Environments\\Base\\Gradient.image"
 		}
 	}
-	.component NeoAxis.Material
+	.component Dream.Material
 	{
 		Name = Material Standard 2
 		BaseColor = 0.8117647 0.8117647 0.8117647
 		Metallic = 1
 		Roughness = 0.119
-		.component NeoAxis.FlowGraph
+		.component Dream.FlowGraph
 		{
 			Name = Flowchart
 			EditorScrollPosition = 0 0
 			Specialization
 			{
-				GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+				GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Material Standard 2
 				Position = 10 -7

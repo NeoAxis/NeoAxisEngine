@@ -1,5 +1,5 @@
-You can develop window apps with NeoAxis Engine.
-NeoAxis.Player.exe is an application intended to execute app.
+You can develop window apps with Dream Engine.
+Dream.Player.exe is an application intended to execute app.
 
 With built-in GUI editor you can create GUI for your app.
 The programming inside the editor is also supported. You can start from making event handlers for UI controls.
@@ -14,19 +14,19 @@ Now you can Run Player to see the form.
 2. Set 'Window State', 'Window Size' to configure app window settings.
 
 3. Change icon (TO DO).
-Now can change NeoAxis.Player.csproj.
+Now can change Dream.Player.csproj.
 
 
 More configuring 
 --------------------------------
 
-If you want rename NeoAxis.Player.exe you can do it by changing sources in 'Project\Sources\NeoAxis.Player'.
+If you want rename Dream.Player.exe you can do it by changing sources in 'Project\Sources\Dream.Player'.
 
 
 TO DO 
 --------------------------------
 
-- The ability to create more executable apps inside a NeoAxis project.
+- The ability to create more executable apps inside a Dream project.
 - The ability to create additional windows of the system.
 
-Read more: https://www.neoaxis.com/neoaxis/roadmap
+Read more: https://www.dreamplatform.io/Dream/roadmap

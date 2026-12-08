@@ -1,11 +1,11 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.Text;
 using System.ComponentModel;
 using System.Linq;
 using System.IO;
-using NeoAxis;
+using Dream;
 
 namespace Project
 {
@@ -200,7 +200,7 @@ namespace Project
 				ScreenMessages.Add( "No more levels." );
 		}
 
-		/*public void ButtonExit_Click(NeoAxis.UIButton sender)
+		/*public void ButtonExit_Click(Dream.UIButton sender)
         {
 			SimulationApp.ChangeUIScreen( @"Base\UI\Screens\MainMenuScreen.ui" );
         }*/

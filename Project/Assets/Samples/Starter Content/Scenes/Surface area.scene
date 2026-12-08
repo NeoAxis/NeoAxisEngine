@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2026.1.
+// Made with Dream Engine 2026.1.
 
-.component NeoAxis.Scene
+.component Dream.Scene
 {
 	DisplayDevelopmentDataInSimulation = True
 	DisplayAreas = True
@@ -16,13 +16,13 @@
 	{
 		GetByReference = "this:$Camera Editor 2D"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "5.09106772668135 -42.2373253903657 35.216105759165; -0.249146130248203 0.209821244486935 0.723175637877801 0.60903058045088; 1 1 1"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor 2D
 		Visible = False
@@ -31,7 +31,7 @@
 		Height = 16.8586419336498
 		FixedUp = 0 1 0
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Ambient Light
 		Transform = "48.3257284991827 -5.57440688913776 0.8606866051066; 0.177025544047126 0 0 0.98420625722194; 1 1 1"
@@ -39,7 +39,7 @@
 		Brightness = 30000
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Light 1
 		Transform = "23.4737008768449 -15.0814890020227 22.8055842838911; -0.48553441582008 -0.67324283509012 0.472744885192886 -0.295825437679109; 1 1 1"
@@ -51,60 +51,60 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.RenderingPipeline_Basic
+	.component Dream.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Background Effects
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Scene Effects
-			.component NeoAxis.RenderingEffect_AmbientOcclusion
+			.component Dream.RenderingEffect_AmbientOcclusion
 			{
 				Name = Ambient Occlusion
 			}
-			.component NeoAxis.RenderingEffect_Bloom
+			.component Dream.RenderingEffect_Bloom
 			{
 				Enabled = False
 				Name = Bloom
 			}
-			.component NeoAxis.RenderingEffect_LensEffects
+			.component Dream.RenderingEffect_LensEffects
 			{
 				Name = Lens Effects
 			}
-			.component NeoAxis.RenderingEffect_ToneMapping
+			.component Dream.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 			}
-			.component NeoAxis.RenderingEffect_ToLDR
+			.component Dream.RenderingEffect_ToLDR
 			{
 				Name = To LDR
 			}
-			.component NeoAxis.RenderingEffect_Antialiasing
+			.component Dream.RenderingEffect_Antialiasing
 			{
 				Name = Antialiasing
 			}
-			.component NeoAxis.RenderingEffect_ResolutionUpscale
+			.component Dream.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component NeoAxis.RenderingEffect_Sharpen
+			.component Dream.RenderingEffect_Sharpen
 			{
 				Name = Sharpen
 			}
-			.component NeoAxis.RenderingEffect_MotionBlur
+			.component Dream.RenderingEffect_MotionBlur
 			{
 				Name = Motion Blur
 			}
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Final Image Effects
 		}
 	}
-	.component NeoAxis.GameMode
+	.component Dream.GameMode
 	{
 		Name = Game Mode
 		CutsceneStarted = False
@@ -114,7 +114,7 @@
 		ScreenFadingTargetColor = 0 0 0 0
 		ScreenFadingSpeed = 0
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Enabled = False
 		Name = Light 2
@@ -126,7 +126,7 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Ground
 		CanBeSelected = False
@@ -142,24 +142,24 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 100 100
 				UVTilesPerUnit = 0.25 0.25
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Body
 			Transform
 			{
 				GetByReference = "this:..\\Transform"
 			}
-			.component NeoAxis.CollisionShape_Mesh
+			.component Dream.CollisionShape_Mesh
 			{
 				Mesh
 				{
@@ -174,19 +174,19 @@
 			}
 		}
 	}
-	.component NeoAxis.GroupOfObjects
+	.component Dream.GroupOfObjects
 	{
 		Name = Group Of Objects
 		BaseObjects
 		{
 			Count = 1
-			0 "NeoAxis.Reference<NeoAxis.Component>"
+			0 "Dream.Reference<Dream.Component>"
 			{
 				GetByReference = "root:$Ground"
 			}
 		}
 	}
-	.component NeoAxis.SurfaceArea
+	.component Dream.SurfaceArea
 	{
 		Name = Surface Area
 		Transform = "0.957284657934381 -7.12603195758405 0.00035066327060882; 0 0 0 1; 1 1 1"
@@ -194,7 +194,7 @@
 		{
 			GetByReference = "Content\\Vegetation\\Models\\Woody plant\\Quercus robur\\Quercus robur.surface"
 		}
-		.component NeoAxis.GroupOfObjects
+		.component Dream.GroupOfObjects
 		{
 			Name = Group Of Objects
 			Objects = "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"
@@ -203,16 +203,16 @@
 			BaseObjects
 			{
 				Count = 2
-				0 "NeoAxis.Reference<NeoAxis.Component>"
+				0 "Dream.Reference<Dream.Component>"
 				{
 					GetByReference = "root:$Ground"
 				}
-				1 "NeoAxis.Reference<NeoAxis.Component>"
+				1 "Dream.Reference<Dream.Component>"
 				{
 					GetByReference = "this:..\\..\\$Sphere 2"
 				}
 			}
-			.component NeoAxis.GroupOfObjectsElement_Surface
+			.component Dream.GroupOfObjectsElement_Surface
 			{
 				Name = Surface
 				AutoAlign = False
@@ -222,42 +222,42 @@
 				}
 			}
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 1
 			Transform = "43.3969617478699 40.5026530643737 0.00350647048433661; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 4
 			Transform = "38.4654621880412 -16.3697342581834 -0.00000012580453301; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 2
 			Transform = "13.0465654195567 -18.24019532123 -0.00000012580453301; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 3
 			Transform = "11.7830805717506 4.10896456629165 -0.00000012580453301; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 5
 			Transform = "-12.1167780664991 3.22914377603523 -0.00000012580453301; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 6
 			Transform = "-8.51220790636656 -19.5924250565832 -0.00000012580453301; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 7
 			Transform = "-38.1271178988373 -21.9041322983705 0.00000028394819163; 0 0 0 1; 1 1 1"
 		}
-		.component NeoAxis.AreaPoint
+		.component Dream.AreaPoint
 		{
 			Name = Point 9
 			Transform = "-49.1693876573023 37.0036600900822 -0.00000016100681943; 0 0 0 1; 1 1 1"

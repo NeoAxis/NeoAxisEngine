@@ -1,11 +1,11 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Threading;
 using System.Threading.Tasks;
-using NeoAxis;
-using NeoAxis.Cloud;
+using Dream;
+using Dream.Cloud;
 
 namespace Project
 {
@@ -212,7 +212,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonClose_Click( NeoAxis.UIButton sender )
+		public void ButtonClose_Click( Dream.UIButton sender )
 		{
 			RemoveFromParent( true );
 		}
@@ -242,7 +242,7 @@ namespace Project
 			get { return CoverOtherControlsEnum.AllPreviousInHierarchy; }
 		}
 
-		public void ButtonDelete_Click( NeoAxis.UIButton sender )
+		public void ButtonDelete_Click( Dream.UIButton sender )
 		{
 			var client = CloudServiceClient.Client;
 			if( client == null )
@@ -568,7 +568,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonStart_Click( NeoAxis.UIButton sender )
+		public void ButtonStart_Click( Dream.UIButton sender )
 		{
 			var client = CloudServiceClient.Client;
 			if( client == null )
@@ -593,7 +593,7 @@ namespace Project
 			} );
 		}
 
-		public void ButtonKick_Click( NeoAxis.UIButton sender )
+		public void ButtonKick_Click( Dream.UIButton sender )
 		{
 			var client = CloudServiceClient.Client;
 			if( client == null )
@@ -663,7 +663,7 @@ namespace Project
 			} );
 		}
 
-		public void EditChatMessage_KeyDownBefore( NeoAxis.UIControl sender, NeoAxis.KeyEvent e, ref bool handled )
+		public void EditChatMessage_KeyDownBefore( Dream.UIControl sender, Dream.KeyEvent e, ref bool handled )
 		{
 			if( e.Key == EKeys.Enter && EditChatMessage.Focused )
 			{
@@ -672,7 +672,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonChatSend_Click( NeoAxis.UIButton sender )
+		public void ButtonChatSend_Click( Dream.UIButton sender )
 		{
 			ChatSendMessage();
 		}

@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.Material
+.component Dream.Material
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1143, 842\"><KW V=\"1\" A=\"B7778FF725F84E81D0A78E5FCEF483E0\"><CGD /><WS UN=\"062D670C8A0343CC1893B25EF3972E2C\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WS UN=\"1980E203CDA3409CA2A23621E460084E\" S=\"T,0,50:T,0,50\" D=\"Vertical\"><WC UN=\"A2DAC0262BD74D44BCBD1E90288432A1\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"B7778FF725F84E81D0A78E5FCEF483E0\"><KP UN=\"14ADEA43406944C14ABC4F16A42BB698\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"B7778FF725F84E81D0A78E5FCEF483E0\" S=\"False\"><CPD ObjPath=\"$Shader graph\" /></KP></WC><WC UN=\"B0F10C774477406E7A835D107A65A193\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"33EB8921702B4E6487944F0AFA0C88B0\"><KP UN=\"33EB8921702B4E6487944F0AFA0C88B0\" S=\"False\"><CPD ObjPath=\"$Fragment code\" /></KP></WC></WS></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	BlendMode = Transparent
@@ -23,15 +23,15 @@
 	{
 		GetByReference = "this:$Shader graph\\$Node Invoke Member 1\\$Invoke Member\\__returnvalue_ReturnValue"
 	}
-	.component NeoAxis.FlowGraph
+	.component Dream.FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = -3.42613153980151 -0.932348510614722
 		Specialization
 		{
-			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = "Node "
 			Position = 9 -10
@@ -40,7 +40,7 @@
 				GetByReference = "this:..\\.."
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Shader Parameter 4
 			Position = -26 -3
@@ -49,7 +49,7 @@
 			{
 				GetByReference = "this:$Shader Parameter"
 			}
-			.component NeoAxis.ShaderParameter
+			.component Dream.ShaderParameter
 			{
 				Name = Shader Parameter
 				Source
@@ -58,7 +58,7 @@
 				}
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Invoke Member 1
 			Position = -11 -8
@@ -66,14 +66,14 @@
 			{
 				GetByReference = "this:$Invoke Member"
 			}
-			.component NeoAxis.InvokeMember
+			.component Dream.InvokeMember
 			{
 				Name = Invoke Member
 				__parameter_Z = 0
 				__parameter_W = 0
 				Member
 				{
-					GetByReference = "NeoAxis.Vector4|method:.ctor(System.Double,System.Double,System.Double,System.Double)"
+					GetByReference = "Dream.Vector4|method:.ctor(System.Double,System.Double,System.Double,System.Double)"
 				}
 				Exit
 				{
@@ -88,7 +88,7 @@
 				}
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Shader Parameter 2
 			Position = -26 -8
@@ -97,7 +97,7 @@
 			{
 				GetByReference = "this:$Shader Parameter"
 			}
-			.component NeoAxis.ShaderParameter
+			.component Dream.ShaderParameter
 			{
 				Name = Shader Parameter
 				Source
@@ -107,7 +107,7 @@
 			}
 		}
 	}
-	.component NeoAxis.VirtualProperty
+	.component Dream.VirtualProperty
 	{
 		Name = Infiltration
 		Category = Refraction
@@ -118,7 +118,7 @@
 			GetByReference = System.Double
 		}
 	}
-	.component NeoAxis.VirtualProperty
+	.component Dream.VirtualProperty
 	{
 		Name = Refraction
 		Category = Refraction
@@ -129,13 +129,13 @@
 			GetByReference = System.Double
 		}
 	}
-	.component NeoAxis.ShaderScript
+	.component Dream.ShaderScript
 	{
 		Name = Fragment functions
 		Type = Embedded
 		Code = 
 	}
-	.component NeoAxis.ShaderScript
+	.component Dream.ShaderScript
 	{
 		Name = Fragment code
 		Type = Embedded

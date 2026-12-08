@@ -1,4 +1,4 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 
 //!!!!cbuffer
 uniform vec4 u_viewportOwnerSettings[10];

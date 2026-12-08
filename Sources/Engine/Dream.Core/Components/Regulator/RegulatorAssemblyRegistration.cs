@@ -1,0 +1,43 @@
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.IO.Compression;
+using Dream.Editor;
+
+namespace Dream
+{
+	public class RegulatorAssemblyRegistration : AssemblyRegistration
+	{
+		public override void OnRegister()
+		{
+			ResourceManager.RegisterType( "Regulator Type", new string[] { "regulatortype" }, typeof( Resource ) );
+
+			if( EngineApp.IsEditor )
+			{
+				SceneEditorUtility.CreateObjectWhatTypeWillCreatedEvent += Scene_DocumentWindow_CreateObjectWhatTypeWillCreatedEvent;
+				SceneEditorUtility.CreateObjectByCreationDataEvent += Scene_DocumentWindow_CreateObjectByCreationDataEvent;
+
+				EditorAPI.PreviewImagesManager_RegisterResourceType( "Regulator Type" );
+
+				//Product_Store.CreateScreenshot += Product_Store_CreateScreenshot;
+			}
+		}
+
+		private void Scene_DocumentWindow_CreateObjectWhatTypeWillCreatedEvent( Metadata.TypeInfo objectType, string referenceToObject, ref Metadata.TypeInfo type )
+		{
+			if( MetadataManager.GetTypeOfNetType( typeof( RegulatorType ) ).IsAssignableFrom( objectType ) )
+				type = MetadataManager.GetTypeOfNetType( typeof( Regulator ) );
+		}
+
+		private void Scene_DocumentWindow_CreateObjectByCreationDataEvent( Metadata.TypeInfo objectType, string referenceToObject, object anyData, Component createTo, ref Component newObject )
+		{
+			if( newObject == null && MetadataManager.GetTypeOfNetType( typeof( RegulatorType ) ).IsAssignableFrom( objectType ) )
+			{
+				var obj = createTo.CreateComponent<Regulator>( enabled: false );
+				newObject = obj;
+				obj.RegulatorType = new Reference<RegulatorType>( null, referenceToObject );
+			}
+		}
+	}
+}

@@ -1,19 +1,19 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
-using NeoAxis;
-using NeoAxis.Cloud;
+using Dream;
+using Dream.Cloud;
 
 namespace Project
 {
 	/// <summary>
 	/// An default GUI screen of the scene.
 	/// </summary>
-	public class BasicSceneScreen : NeoAxis.UIControl
+	public class BasicSceneScreen : Dream.UIControl
 	{
 		//match info
 		public static Matches.Match MatchInfo { get; set; }
@@ -692,7 +692,7 @@ namespace Project
 			}
 		}
 
-		protected virtual void Scene_SimulationStep( NeoAxis.Component obj )
+		protected virtual void Scene_SimulationStep( Dream.Component obj )
 		{
 		}
 
@@ -1227,7 +1227,7 @@ namespace Project
 							break;
 
 						var item = n < items.Count ? items[ n ] : null;
-						var itemAsComponent = (NeoAxis.Component)item;
+						var itemAsComponent = (Dream.Component)item;
 
 						ImageComponent image = null;
 						if( item != null )
@@ -1501,7 +1501,7 @@ namespace Project
 			} );
 		}
 
-		public void ButtonMatchDelete_Click( NeoAxis.UIButton sender )
+		public void ButtonMatchDelete_Click( Dream.UIButton sender )
 		{
 			//cloud service mode
 			var client = CloudServiceClient.Client;
@@ -1512,19 +1512,19 @@ namespace Project
 			}
 		}
 
-		public void ButtonMatchReset_Click( NeoAxis.UIButton sender )
+		public void ButtonMatchReset_Click( Dream.UIButton sender )
 		{
 			MatchReset();
 		}
 
-		public void ButtonInGameMenu_Click( NeoAxis.UIButton sender )
+		public void ButtonInGameMenu_Click( Dream.UIButton sender )
 		{
 			var menu = GetInGameMenu();
 			if( menu != null )
 				InGameMenuShow( !menu.Enabled );
 		}
 
-		public void ButtonSystemMenu_Click( NeoAxis.UIButton sender )
+		public void ButtonSystemMenu_Click( Dream.UIButton sender )
 		{
 			PlayScreen.Instance?.OpenOrCloseMenu();
 		}
@@ -1723,7 +1723,7 @@ namespace Project
 			}
 		}
 
-		public void EditChatMessage_KeyDownBefore( NeoAxis.UIControl sender, NeoAxis.KeyEvent e, ref bool handled )
+		public void EditChatMessage_KeyDownBefore( Dream.UIControl sender, Dream.KeyEvent e, ref bool handled )
 		{
 			if( e.Key == EKeys.Enter && EditChatMessage != null && EditChatMessage.Focused )
 			{
@@ -1732,7 +1732,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonChatSend_Click( NeoAxis.UIButton sender )
+		public void ButtonChatSend_Click( Dream.UIButton sender )
 		{
 			ChatSendMessage();
 		}
@@ -1810,7 +1810,7 @@ namespace Project
 				ButtonFullscreen.Enabled = SystemSettings.Web;
 		}
 
-		public void ButtonFullscreen_Click( NeoAxis.UIButton sender )
+		public void ButtonFullscreen_Click( Dream.UIButton sender )
 		{
 			SimulationApp.WindowedMode = SimulationApp.WindowedMode != WindowedModeEnum.Windowed ? WindowedModeEnum.Windowed : WindowedModeEnum.Fullscreen;
 			EngineApp.SetWindowedMode( SimulationApp.WindowedMode, EngineApp.WindowedModeSize );

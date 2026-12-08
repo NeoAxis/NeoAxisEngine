@@ -1,11 +1,11 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.Text;
 using System.IO;
 using System.ComponentModel;
 using System.Diagnostics;
-using NeoAxis;
+using Dream;
 
 namespace Project
 {
@@ -44,7 +44,7 @@ namespace Project
 			{
 				try
 				{
-					var fileName = Path.Combine( VirtualFileSystem.Directories.Binaries, "NeoAxis.Player.exe" );
+					var fileName = Path.Combine( VirtualFileSystem.Directories.Binaries, "Dream.Player.exe" );
 
 					var arguments = $"-server 1 -networkMode Direct -serverPort {port}";
 

@@ -1,4 +1,4 @@
-﻿namespace SampleWidgetWinForms
+namespace SampleWidgetWinForms
 {
 	partial class AdditionalForm
 	{
@@ -28,7 +28,7 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.widgetControl1 = new NeoAxis.Widget.WidgetControlWinForms();
+			this.widgetControl1 = new Dream.Widget.WidgetControlWinForms();
 			this.buttonClose = new System.Windows.Forms.Button();
 			this.SuspendLayout();
 			// 
@@ -52,7 +52,7 @@
 			this.buttonClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.buttonClose.Location = new System.Drawing.Point(698, 14);
 			this.buttonClose.Name = "buttonClose";
-			this.buttonClose.Size = new System.Drawing.Size(117, 32);
+			this.buttonClose.Size = new System.Drawing.Size(117, 28);
 			this.buttonClose.TabIndex = 1;
 			this.buttonClose.Text = "Close";
 			this.buttonClose.UseVisualStyleBackColor = true;
@@ -73,7 +73,7 @@
 
 		#endregion
 
-		private NeoAxis.Widget.WidgetControlWinForms widgetControl1;
+		private Dream.Widget.WidgetControlWinForms widgetControl1;
 		private System.Windows.Forms.Button buttonClose;
 	}
 }

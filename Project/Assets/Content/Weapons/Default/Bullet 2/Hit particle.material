@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2024.1.
+// Made with Dream Engine 2024.1.
 
-.component NeoAxis.Material
+.component Dream.Material
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1149, 842\"><KW V=\"1\" A=\"EAEF5CD27EB14071C4862A70E12357FC\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"E72FB417C4124E49DB904240B5E5F7F7\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"EAEF5CD27EB14071C4862A70E12357FC\"><KP UN=\"BCEC4B9478AA43027DAF612AD8D855C2\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"EAEF5CD27EB14071C4862A70E12357FC\" S=\"False\"><CPD ObjPath=\"$Shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	BlendMode = Transparent
@@ -18,15 +18,15 @@
 	{
 		GetByReference = "this:$Shader graph\\$Node Texture Sample 1\\$Texture Sample\\A"
 	}
-	.component NeoAxis.FlowGraph
+	.component Dream.FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = 1.64830038459145 -2.28880158028818
 		Specialization
 		{
-			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
+			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = "Node "
 			Position = 11 -7
@@ -35,7 +35,7 @@
 				GetByReference = "this:..\\.."
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Texture Sample 1
 			Position = -17 -7
@@ -43,7 +43,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component NeoAxis.ShaderTextureSample
+			.component Dream.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0
@@ -54,7 +54,7 @@
 				}
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Invoke Member 1
 			Position = -3 -8
@@ -62,13 +62,13 @@
 			{
 				GetByReference = "this:$Invoke Member"
 			}
-			.component NeoAxis.InvokeMember
+			.component Dream.InvokeMember
 			{
 				Name = Invoke Member
 				__parameter_V2 = 0.8313726 0.702902 0.3723137
 				Member
 				{
-					GetByReference = "NeoAxis.ColorValue|method:op_Multiply(NeoAxis.ColorValue,NeoAxis.ColorValue)"
+					GetByReference = "Dream.ColorValue|method:op_Multiply(Dream.ColorValue,Dream.ColorValue)"
 				}
 				Exit
 				{
@@ -79,7 +79,7 @@
 				}
 			}
 		}
-		.component NeoAxis.FlowGraphNode
+		.component Dream.FlowGraphNode
 		{
 			Name = Node Invoke Member 2
 			Position = -3 1
@@ -87,13 +87,13 @@
 			{
 				GetByReference = "this:$Invoke Member"
 			}
-			.component NeoAxis.InvokeMember
+			.component Dream.InvokeMember
 			{
 				Name = Invoke Member
 				__parameter_V2 = 1 0.8029804 0.3437255
 				Member
 				{
-					GetByReference = "NeoAxis.ColorValue|method:op_Multiply(NeoAxis.ColorValue,NeoAxis.ColorValue)"
+					GetByReference = "Dream.ColorValue|method:op_Multiply(Dream.ColorValue,Dream.ColorValue)"
 				}
 				Exit
 				{

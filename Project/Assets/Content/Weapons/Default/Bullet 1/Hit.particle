@@ -1,9 +1,9 @@
-// Made with NeoAxis Engine 2023.1.
+// Made with Dream Engine 2023.1.
 
-.component NeoAxis.ParticleSystem
+.component Dream.ParticleSystem
 {
 	Looping = False
-	.component NeoAxis.ParticleEmitter
+	.component Dream.ParticleEmitter
 	{
 		Name = Emitter
 		CastShadows = False
@@ -170,11 +170,11 @@
 				Range = 1 1 1 1 1 1 1 1
 			}
 		}
-		.component NeoAxis.ParticleEmitterShape_Point
+		.component Dream.ParticleEmitterShape_Point
 		{
 			Name = Point Shape
 		}
-		.component NeoAxis.ParticleColorMultiplierByTime
+		.component Dream.ParticleColorMultiplierByTime
 		{
 			Name = Color Multiplier By Time
 			Channels = Alpha

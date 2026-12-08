@@ -1,11 +1,11 @@
-﻿// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
-using NeoAxis;
+using Dream;
 
 namespace SampleWidgetWinForms
 {
@@ -15,7 +15,7 @@ namespace SampleWidgetWinForms
 		{
 			InitializeComponent();
 
-			base.Font = new Font( new FontFamily( "Microsoft Sans Serif" ), 8f );
+			base.Font = new Font( "Segoe UI", 9 ); // new Font( new FontFamily( "Microsoft Sans Serif" ), 8f );
 
 			widgetControl1.ViewportCreated += WidgetControl1_ViewportCreated;
 		}
@@ -25,7 +25,7 @@ namespace SampleWidgetWinForms
 			Close();
 		}
 
-		private void WidgetControl1_ViewportCreated( NeoAxis.Editor.EngineViewportControl sender )
+		private void WidgetControl1_ViewportCreated( Dream.Editor.EngineViewportControl sender )
 		{
 			Scene.GetFirst().ViewportUpdateGetCameraSettings += Scene_ViewportUpdateGetCameraSettings;
 

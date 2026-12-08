@@ -1,4 +1,4 @@
-// Made with NeoAxis Engine 2026.1.
+// Made with Dream Engine 2026.1.
 
 .component Project.MessageBoxWindow
 {
@@ -12,7 +12,7 @@
 	{
 		GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 	}
-	.component NeoAxis.UIText
+	.component Dream.UIText
 	{
 		Name = Text
 		Text = Text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text.
@@ -23,7 +23,7 @@
 		EditorScrollPosition = 0 0
 		WordWrap = True
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button 1 Set 1
 		Text = 1 Set 1
@@ -32,7 +32,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 0 200 0 40
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -41,14 +41,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:Button_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:Button_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button 2 Set 1
 		Text = 2 Set 1
@@ -57,7 +57,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 50 200 260 40
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -66,14 +66,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:Button_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:Button_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button 3 Set 1
 		Text = 3 Set 1
@@ -82,7 +82,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units -30 200 390 40
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -91,14 +91,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:Button_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:Button_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button 3 Set 2
 		Text = 3 Set 2
@@ -107,7 +107,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 0 200 0 40
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -116,14 +116,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:Button_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:Button_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button 3 Set 3
 		Text = 3 Set 3
@@ -132,7 +132,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 390 200 -30 40
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -141,14 +141,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:Button_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:Button_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button 2 Set 2
 		Text = 2 Set 2
@@ -157,7 +157,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 260 200 50 40
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -166,7 +166,7 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:Button_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:Button_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{

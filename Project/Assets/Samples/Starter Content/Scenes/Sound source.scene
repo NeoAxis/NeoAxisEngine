@@ -1,6 +1,6 @@
-// Made with NeoAxis Engine 2026.1.
+// Made with Dream Engine 2026.1.
 
-.component NeoAxis.Scene
+.component Dream.Scene
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1192, 963\"><KW V=\"1\" A=\"C1F5BEB678A045B3BE91DBEA410F2DBB\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"32D7B3C3A5DC41F5B3B6142865E59344\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"C1F5BEB678A045B3BE91DBEA410F2DBB\"><KP UN=\"C1F5BEB678A045B3BE91DBEA410F2DBB\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"B5B5A5A454584B369CA7ABFD6839B548\" S=\"False\"><CPD ObjPath=\"$GetObjectTransform\\$Flowchart\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	DisplayDevelopmentDataInSimulation = True
@@ -13,13 +13,13 @@
 	{
 		GetByReference = "this:$Camera Editor"
 	}
-	.component NeoAxis.Camera
+	.component Dream.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "14.017396418306 -1.6959046323966 -15.3629212809712; -0.149673782963407 0.0683560714511574 0.89722813593749 0.409764418015187; 1 1 1"
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Ambient Light
 		Transform = "-27.7871391969358 37.4683781031502 14.686420383686; 0.177025544047126 0 0 0.98420625722194; 1 1 1"
@@ -27,49 +27,49 @@
 		Brightness = 20000
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.RenderingPipeline_Basic
+	.component Dream.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
 		Shadows = False
 		ShadowDirectionalLightCascades = 1
 		ShadowSpotlightTextureSize = _2048
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Background Effects
 		}
-		.component NeoAxis.Component
+		.component Dream.Component
 		{
 			Name = Scene Effects
-			.component NeoAxis.RenderingEffect_AmbientOcclusion
+			.component Dream.RenderingEffect_AmbientOcclusion
 			{
 				Enabled = False
 				Name = Ambient Occlusion
 			}
-			.component NeoAxis.RenderingEffect_Bloom
+			.component Dream.RenderingEffect_Bloom
 			{
 				Enabled = False
 				Name = Bloom
 			}
-			.component NeoAxis.RenderingEffect_ToneMapping
+			.component Dream.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 			}
-			.component NeoAxis.RenderingEffect_ColorGrading
+			.component Dream.RenderingEffect_ColorGrading
 			{
 				Enabled = False
 				Name = Color Grading
 				ShaderFile = "Base\\Shaders\\Effects\\ColorGrading_fs.sc"
 			}
-			.component NeoAxis.RenderingEffect_Antialiasing
+			.component Dream.RenderingEffect_Antialiasing
 			{
 				Enabled = False
 				Name = Antialiasing
 			}
-			.component NeoAxis.RenderingEffect_ResolutionUpscale
+			.component Dream.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component NeoAxis.RenderingEffect_ShowRenderTarget
+			.component Dream.RenderingEffect_ShowRenderTarget
 			{
 				Enabled = False
 				Name = Show Render Target
@@ -77,7 +77,7 @@
 			}
 		}
 	}
-	.component NeoAxis.GameMode
+	.component Dream.GameMode
 	{
 		Name = Game Mode
 		CutsceneStarted = False
@@ -87,7 +87,7 @@
 		ScreenFadingTargetColor = 0 0 0 0
 		ScreenFadingSpeed = 0
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Name = Light1
 		Transform = "21.096603415861 -4.02738720650646 -4.54723975048288; -0.385544653371362 -0.735088364894102 0.426206952042812 -0.359649899324952; 1 1 1"
@@ -99,18 +99,18 @@
 		SpotlightOuterAngle = 90
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.Material
+	.component Dream.Material
 	{
 		Name = Material Standard
 		BaseColor
 		{
 			GetByReference = "this:$Flowchart\\$Node Shader Texture Sample 1\\$Shader Texture Sample\\RGBA"
 		}
-		.component NeoAxis.FlowGraph
+		.component Dream.FlowGraph
 		{
 			Name = Flowchart
 			EditorScrollPosition = 7.18518518518518 -0.796296296296294
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Flowchart Node
 				Position = 13 -10
@@ -119,7 +119,7 @@
 					GetByReference = "this:..\\.."
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Shader Texture Sample 1
 				Position = -12 -13
@@ -127,7 +127,7 @@
 				{
 					GetByReference = "this:$Shader Texture Sample"
 				}
-				.component NeoAxis.ShaderTextureSample
+				.component Dream.ShaderTextureSample
 				{
 					Name = Shader Texture Sample
 					Location2 = 0 0
@@ -140,7 +140,7 @@
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 31
 		CanBeSelected = False
@@ -160,10 +160,10 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 10 10
@@ -173,14 +173,14 @@
 				}
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Body
 			Transform
 			{
 				GetByReference = "this:..\\Transform"
 			}
-			.component NeoAxis.CollisionShape_Mesh
+			.component Dream.CollisionShape_Mesh
 			{
 				Mesh
 				{
@@ -195,7 +195,7 @@
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Enabled = False
 		Name = Mesh in Space 2
@@ -212,10 +212,10 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 150 150
@@ -226,7 +226,7 @@
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 20
 		CanBeSelected = False
@@ -246,10 +246,10 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 10 6
@@ -260,14 +260,14 @@
 				}
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Body
 			Transform
 			{
 				GetByReference = "this:..\\Transform"
 			}
-			.component NeoAxis.CollisionShape_Mesh
+			.component Dream.CollisionShape_Mesh
 			{
 				Mesh
 				{
@@ -282,7 +282,7 @@
 			}
 		}
 	}
-	.component NeoAxis.MeshInSpace
+	.component Dream.MeshInSpace
 	{
 		Name = Mesh in Space 21
 		CanBeSelected = False
@@ -302,10 +302,10 @@
 				Count = 0
 			}
 		}
-		.component NeoAxis.Mesh
+		.component Dream.Mesh
 		{
 			Name = Mesh
-			.component NeoAxis.MeshGeometry_Plane
+			.component Dream.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 10 6
@@ -316,14 +316,14 @@
 				}
 			}
 		}
-		.component NeoAxis.RigidBody
+		.component Dream.RigidBody
 		{
 			Name = Collision Body
 			Transform
 			{
 				GetByReference = "this:..\\Transform"
 			}
-			.component NeoAxis.CollisionShape_Mesh
+			.component Dream.CollisionShape_Mesh
 			{
 				Mesh
 				{
@@ -338,27 +338,27 @@
 			}
 		}
 	}
-	.component NeoAxis.VirtualMethod
+	.component Dream.VirtualMethod
 	{
 		Name = GetObjectTransform
 		Body
 		{
 			GetByReference = "this:$Flowchart\\$Node Method Body\\$Method Body"
 		}
-		.component NeoAxis.VirtualMemberParameter
+		.component Dream.VirtualMemberParameter
 		{
 			Name = Return Parameter
 			ReturnValue = True
 			Type
 			{
-				GetByReference = NeoAxis.Transform
+				GetByReference = Dream.Transform
 			}
 		}
-		.component NeoAxis.FlowGraph
+		.component Dream.FlowGraph
 		{
 			Name = Flowchart
 			EditorScrollPosition = 4.6932770244641 7.89262389353576
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Method Body
 				Position = -29 -6
@@ -366,7 +366,7 @@
 				{
 					GetByReference = "this:$Method Body"
 				}
-				.component NeoAxis.VirtualMethodBody
+				.component Dream.VirtualMethodBody
 				{
 					Name = Method Body
 					PropertyAccessorType = Get
@@ -383,7 +383,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Method Body End
 				Position = 27 -5
@@ -391,7 +391,7 @@
 				{
 					GetByReference = "this:$Method Body End"
 				}
-				.component NeoAxis.VirtualMethodBodyEnd
+				.component Dream.VirtualMethodBodyEnd
 				{
 					Name = Method Body End
 					Body
@@ -404,7 +404,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 1
 				Position = 14 -7
@@ -412,12 +412,12 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					Member
 					{
-						GetByReference = "NeoAxis.Transform|method:.ctor(NeoAxis.Vector3,NeoAxis.Quaternion)"
+						GetByReference = "Dream.Transform|method:.ctor(Dream.Vector3,Dream.Quaternion)"
 					}
 					Exit
 					{
@@ -432,7 +432,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 2
 				Position = -29 11
@@ -440,19 +440,19 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					Member
 					{
-						GetByReference = "NeoAxis.EngineApp|property:EngineTime"
+						GetByReference = "Dream.EngineApp|property:EngineTime"
 					}
 					Exit
 					{
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 3
 				Position = -27 14
@@ -460,13 +460,13 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					__parameter_V2 = 0.3
 					Member
 					{
-						GetByReference = "NeoAxis.MathEx|method:Multiply(System.Double,System.Double)"
+						GetByReference = "Dream.MathEx|method:Multiply(System.Double,System.Double)"
 					}
 					Exit
 					{
@@ -477,7 +477,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 4
 				Position = -14 19
@@ -485,7 +485,7 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					Member
@@ -501,7 +501,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 5
 				Position = -14 15
@@ -509,7 +509,7 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					Member
@@ -525,7 +525,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 6
 				Position = 1 -10
@@ -533,13 +533,13 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					__parameter_V1 = 11.7925520011863 -0.283675051503369 -15.481602720586
 					Member
 					{
-						GetByReference = "NeoAxis.Vector3|method:op_Addition(NeoAxis.Vector3,NeoAxis.Vector3)"
+						GetByReference = "Dream.Vector3|method:op_Addition(Dream.Vector3,Dream.Vector3)"
 					}
 					Exit
 					{
@@ -550,7 +550,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 7
 				Position = 12 18
@@ -558,13 +558,13 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					__parameter_S = 2.5
 					Member
 					{
-						GetByReference = "NeoAxis.Vector3|method:op_Multiply(NeoAxis.Vector3,System.Double)"
+						GetByReference = "Dream.Vector3|method:op_Multiply(Dream.Vector3,System.Double)"
 					}
 					Exit
 					{
@@ -575,7 +575,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 8
 				Position = -1 17
@@ -583,13 +583,13 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					__parameter_Z = 0
 					Member
 					{
-						GetByReference = "NeoAxis.Vector3|method:.ctor(System.Double,System.Double,System.Double)"
+						GetByReference = "Dream.Vector3|method:.ctor(System.Double,System.Double,System.Double)"
 					}
 					Exit
 					{
@@ -604,7 +604,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 9
 				Position = 1 -5
@@ -612,13 +612,13 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					__parameter_Up = 0 0 1
 					Member
 					{
-						GetByReference = "NeoAxis.Quaternion|method:LookAt(NeoAxis.Vector3,NeoAxis.Vector3)"
+						GetByReference = "Dream.Quaternion|method:LookAt(Dream.Vector3,Dream.Vector3)"
 					}
 					Exit
 					{
@@ -629,7 +629,7 @@
 					}
 				}
 			}
-			.component NeoAxis.FlowGraphNode
+			.component Dream.FlowGraphNode
 			{
 				Name = Node Invoke Member 10
 				Position = -12 -5
@@ -637,13 +637,13 @@
 				{
 					GetByReference = "this:$Invoke Member"
 				}
-				.component NeoAxis.InvokeMember
+				.component Dream.InvokeMember
 				{
 					Name = Invoke Member
 					__parameter_V1 = 0 0 0
 					Member
 					{
-						GetByReference = "NeoAxis.Vector3|method:op_Subtraction(NeoAxis.Vector3,NeoAxis.Vector3)"
+						GetByReference = "Dream.Vector3|method:op_Subtraction(Dream.Vector3,Dream.Vector3)"
 					}
 					Exit
 					{
@@ -656,7 +656,7 @@
 			}
 		}
 	}
-	.component NeoAxis.Light
+	.component Dream.Light
 	{
 		Enabled = False
 		Name = Light
@@ -665,7 +665,7 @@
 		Brightness = 8043570
 		ShadowNearClipDistance = 0.1
 	}
-	.component NeoAxis.SoundSource
+	.component Dream.SoundSource
 	{
 		Name = Sound Source
 		Transform = "14.0140050123123 2.56897601813864 -16.7808099194805; 0 0 0 1; 1 1 1"
@@ -675,7 +675,7 @@
 			GetByReference = "Base\\UI\\Styles\\Sounds\\ButtonClick.ogg"
 		}
 	}
-	.component NeoAxis.SoundSource
+	.component Dream.SoundSource
 	{
 		Name = Sound Source 2
 		Transform = "10.2447533923538 -1.0083935613889 -16.7808099194805; 0 0 0 1; 1 1 1"

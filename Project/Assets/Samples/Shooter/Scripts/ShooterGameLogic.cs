@@ -1,10 +1,10 @@
-// Copyright 2006–2026 Ivan Efimov. All rights reserved.
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Linq;
-using NeoAxis;
+using Dream;
 
 namespace Project
 {
@@ -536,7 +536,7 @@ namespace Project
 			CurrentGameTime = currentGameTime;
 		}
 
-		public override NeoAxis.Component ServerOrSingle_CreateObjectControlledByPlayer( ServerUserItem serverUserItem, SingleUserItem singleUserItem, Reference<Metadata.TypeInfo> objectTypeWithReference, Transform transform )
+		public override Dream.Component ServerOrSingle_CreateObjectControlledByPlayer( ServerUserItem serverUserItem, SingleUserItem singleUserItem, Reference<Metadata.TypeInfo> objectTypeWithReference, Transform transform )
 		{
 			//cloud specific: check for spectator
 			if( serverUserItem != null && CloudPlayers != null )

@@ -1,4 +1,4 @@
-.component NeoAxis.Addon.ExampleEditorEngineGUI.ExampleEditorCanvas
+.component Dream.Addon.ExampleEditorEngineGUI.ExampleEditorCanvas
 {
 	EditorScrollPosition = 0 0
 	EditorZoomIndex = 8

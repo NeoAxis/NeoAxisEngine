@@ -1,4 +1,4 @@
-// Made with NeoAxis Engine 2026.1.
+// Made with Dream Engine 2026.1.
 
 .component Project.MatchWindow
 {
@@ -13,7 +13,7 @@
 	{
 		GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 	}
-	.component NeoAxis.UIText
+	.component Dream.UIText
 	{
 		Name = Text Settings
 		Text = "Settings:"
@@ -22,7 +22,7 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component NeoAxis.UIText
+	.component Dream.UIText
 	{
 		Name = Text Participants
 		Text = "Participants:"
@@ -31,7 +31,7 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component NeoAxis.UIText
+	.component Dream.UIText
 	{
 		Name = Text Chat
 		Text = "Chat:"
@@ -41,7 +41,7 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component NeoAxis.UIList
+	.component Dream.UIList
 	{
 		Name = List Participants
 		Size = Units 1430 150
@@ -52,7 +52,7 @@
 		{
 			Count = 0
 		}
-		.component NeoAxis.UIScroll
+		.component Dream.UIScroll
 		{
 			Name = Scroll
 			CanBeSelected = False
@@ -64,7 +64,7 @@
 			Vertical = True
 		}
 	}
-	.component NeoAxis.UIList
+	.component Dream.UIList
 	{
 		Name = List Chat
 		Size = Units 1430 190
@@ -76,7 +76,7 @@
 		{
 			Count = 0
 		}
-		.component NeoAxis.UIScroll
+		.component Dream.UIScroll
 		{
 			Name = Scroll
 			CanBeSelected = False
@@ -88,7 +88,7 @@
 			Vertical = True
 		}
 	}
-	.component NeoAxis.UIEdit
+	.component Dream.UIEdit
 	{
 		Name = Edit Chat Message
 		Size = Units 240 40
@@ -96,7 +96,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 20 730 360 20
 		EditorScrollPosition = 0 0
-		.component NeoAxis.UIText
+		.component Dream.UIText
 		{
 			Name = Text
 			CanBeSelected = False
@@ -112,7 +112,7 @@
 				GetByReference = "this:..\\DisplayText"
 			}
 		}
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler KeyDownBefore
 			Event
@@ -121,14 +121,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:EditChatMessage_KeyDownBefore(NeoAxis.UIControl,NeoAxis.KeyEvent,ref System.Boolean)"
+				GetByReference = "this:..\\..\\method:EditChatMessage_KeyDownBefore(Dream.UIControl,Dream.KeyEvent,ref System.Boolean)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Chat Send
 		Text = Send
@@ -137,7 +137,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 1130 740 200 20
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -146,14 +146,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonChatSend_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonChatSend_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Start
 		Text = Start
@@ -161,7 +161,7 @@
 		HorizontalAlignment = Right
 		Margin = Units 1130 60 20 880
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -170,19 +170,19 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonStart_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonStart_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
-		.component NeoAxis.UITooltip
+		.component Dream.UITooltip
 		{
 			Name = Tooltip
 			Text = Start the match.
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Delete
 		Text = Delete
@@ -190,7 +190,7 @@
 		HorizontalAlignment = Right
 		Margin = Units 1130 120 20 810
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -199,19 +199,19 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonDelete_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonDelete_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
-		.component NeoAxis.UITooltip
+		.component Dream.UITooltip
 		{
 			Name = Tooltip
 			Text = Delete the match.
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Kick
 		Text = Kick
@@ -219,12 +219,12 @@
 		HorizontalAlignment = Right
 		Margin = Units 1130 450 20 810
 		EditorScrollPosition = 0 0
-		.component NeoAxis.UITooltip
+		.component Dream.UITooltip
 		{
 			Name = Tooltip
 			Text = Kick the selected user from the match.
 		}
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -233,14 +233,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonKick_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonKick_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIButton
+	.component Dream.UIButton
 	{
 		Name = Button Close
 		Text = Close
@@ -249,7 +249,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 490 740 20 20
 		EditorScrollPosition = 0 0
-		.component NeoAxis.EventHandlerComponent
+		.component Dream.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -258,21 +258,21 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonClose_Click(NeoAxis.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonClose_Click(Dream.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component NeoAxis.UIControl
+	.component Dream.UIControl
 	{
 		Name = Control Settings Combo
 		Size = Units 480 40
 		Margin = Units 860 250 0 0
 		BackgroundColor = 0.00545098 0 0.827451 0.2950196
 		EditorScrollPosition = 0 0
-		.component NeoAxis.UIText
+		.component Dream.UIText
 		{
 			Name = Text
 			Text = "Name:"
@@ -283,7 +283,7 @@
 			TextHorizontalAlignment = Left
 			ClipRectangle = True
 		}
-		.component NeoAxis.UICombo
+		.component Dream.UICombo
 		{
 			Name = Combo
 			CanBeSelected = False
@@ -294,7 +294,7 @@
 			{
 				Count = 0
 			}
-			.component NeoAxis.UIEdit
+			.component Dream.UIEdit
 			{
 				Name = Text Control
 				ReadOnly = True
@@ -307,7 +307,7 @@
 				{
 					GetByReference = "this:..\\DisplayText"
 				}
-				.component NeoAxis.UIText
+				.component Dream.UIText
 				{
 					Name = Text
 					CanBeSelected = False
@@ -323,7 +323,7 @@
 						GetByReference = "this:..\\DisplayText"
 					}
 				}
-				.component NeoAxis.UIImage
+				.component Dream.UIImage
 				{
 					CanBeSelected = False
 					Size = Screen 0 0
@@ -335,7 +335,7 @@
 					}
 				}
 			}
-			.component NeoAxis.UIList
+			.component Dream.UIList
 			{
 				Name = Down List
 				Visible = False
@@ -348,7 +348,7 @@
 				{
 					Count = 0
 				}
-				.component NeoAxis.UIScroll
+				.component Dream.UIScroll
 				{
 					Name = Scroll
 					CanBeSelected = False
@@ -359,7 +359,7 @@
 					EditorScrollPosition = 0 0
 					Vertical = True
 				}
-				.component NeoAxis.UIControl
+				.component Dream.UIControl
 				{
 					Name = Cover
 					CanBeSelected = False
@@ -370,14 +370,14 @@
 			}
 		}
 	}
-	.component NeoAxis.UIControl
+	.component Dream.UIControl
 	{
 		Name = Control Settings Check
 		Size = Units 480 40
 		Margin = Units 860 300 0 0
 		BackgroundColor = 0.00545098 0 0.827451 0.2950196
 		EditorScrollPosition = 0 0
-		.component NeoAxis.UIText
+		.component Dream.UIText
 		{
 			Name = Text
 			Text = "Name:"
@@ -388,7 +388,7 @@
 			TextHorizontalAlignment = Left
 			ClipRectangle = True
 		}
-		.component NeoAxis.UICheck
+		.component Dream.UICheck
 		{
 			Name = Check
 			Size = Units 40 40
@@ -396,7 +396,7 @@
 			EditorScrollPosition = 0 0
 		}
 	}
-	.component NeoAxis.UIControlList
+	.component Dream.UIControlList
 	{
 		Name = Control List Settings
 		Size = Units 580 320
@@ -406,7 +406,7 @@
 		EditorScrollPosition = 0 0
 		ControlsHorizontalAlignment = Stretch
 		ControlsVerticalAlignment = Top
-		.component NeoAxis.UIScroll
+		.component Dream.UIScroll
 		{
 			Enabled = False
 			Name = Vertical Scroll
