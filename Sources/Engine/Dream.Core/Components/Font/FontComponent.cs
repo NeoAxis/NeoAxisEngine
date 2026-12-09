@@ -21,6 +21,11 @@ namespace Dream
 	[Preview( "Dream.Editor.FontPreview" )]
 	public class FontComponent : Component
 	{
+		public delegate void LoadTTFFileDelegate( FontComponent fontComponent, ref string fileName );
+		public static event LoadTTFFileDelegate GlobalLoadTTFFile;
+
+		///////////////////////////////////////////
+
 		//true type specific
 		bool[] trueTypeCharactersInitializedFlags;
 		IntPtr ttfFileData;
@@ -804,6 +809,8 @@ namespace Dream
 			var fileName = ComponentUtility.GetOwnedFileNameOfComponent( this );
 			if( string.IsNullOrEmpty( fileName ) )
 				return false;
+
+			GlobalLoadTTFFile?.Invoke( this, ref fileName );
 
 			if( ttfFileData == IntPtr.Zero )
 			{
