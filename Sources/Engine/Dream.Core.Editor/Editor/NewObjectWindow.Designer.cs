@@ -56,9 +56,9 @@ namespace Dream.Editor
 			// buttonCreate
 			// 
 			this.buttonCreate.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-			this.buttonCreate.Location = new System.Drawing.Point(222, 655);
+			this.buttonCreate.Location = new System.Drawing.Point(222, 657);
 			this.buttonCreate.Name = "buttonCreate";
-			this.buttonCreate.Size = new System.Drawing.Size( 147, 26 );
+			this.buttonCreate.Size = new System.Drawing.Size( 145, 28 );
 			//this.buttonCreate.Size = new System.Drawing.Size(147, 32);
 			this.buttonCreate.TabIndex = 0;
 			this.buttonCreate.Values.Text = "Create";
@@ -68,9 +68,9 @@ namespace Dream.Editor
 			// 
 			this.buttonClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
 			this.buttonClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-			this.buttonClose.Location = new System.Drawing.Point(528, 655);
+			this.buttonClose.Location = new System.Drawing.Point(528, 657);
 			this.buttonClose.Name = "buttonClose";
-			this.buttonClose.Size = new System.Drawing.Size( 147, 26 );
+			this.buttonClose.Size = new System.Drawing.Size( 145, 28 );
 			//this.buttonClose.Size = new System.Drawing.Size(147, 32);
 			this.buttonClose.TabIndex = 1;
 			this.buttonClose.Values.Text = "Close";
@@ -94,7 +94,7 @@ namespace Dream.Editor
 			this.kryptonSplitContainer1.Panel2.Controls.Add(this.labelCreationPath);
 			this.kryptonSplitContainer1.Panel2.Controls.Add(this.labelError);
 			this.kryptonSplitContainer1.Panel2.Controls.Add(this.eUserControl1);
-			this.kryptonSplitContainer1.Size = new System.Drawing.Size(1030, 690);
+			this.kryptonSplitContainer1.Size = new System.Drawing.Size(1030, 685);
 			this.kryptonSplitContainer1.SplitterDistance = 350;
 			this.kryptonSplitContainer1.SplitterPercent = 0.33980582524271846D;
 			this.kryptonSplitContainer1.TabIndex = 3;
@@ -211,9 +211,9 @@ namespace Dream.Editor
 			// 
 			this.buttonCreateAndClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
 			this.buttonCreateAndClose.DialogResult = System.Windows.Forms.DialogResult.OK;
-			this.buttonCreateAndClose.Location = new System.Drawing.Point(375, 655);
+			this.buttonCreateAndClose.Location = new System.Drawing.Point(375, 657);
 			this.buttonCreateAndClose.Name = "buttonCreateAndClose";
-			this.buttonCreateAndClose.Size = new System.Drawing.Size( 147, 26 );
+			this.buttonCreateAndClose.Size = new System.Drawing.Size( 145, 28 );
 			//this.buttonCreateAndClose.Size = new System.Drawing.Size(147, 32);
 			this.buttonCreateAndClose.TabIndex = 8;
 			this.buttonCreateAndClose.Values.Text = "Create and Close";

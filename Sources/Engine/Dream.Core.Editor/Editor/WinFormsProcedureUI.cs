@@ -213,7 +213,7 @@ namespace Dream.Editor
 		{
 			public Control owner;
 			int controlCount;
-			public int positionY = 6;
+			public int positionY = DpiHelper.Default.ScaleValue( 2 );// 6;
 
 			//
 
@@ -256,7 +256,7 @@ namespace Dream.Editor
 				control.Name = "control" + controlCount;
 				controlCount++;
 				control.Size = DpiHelper.Default.ScaleValue( new Size( size == ProcedureUI.Button.SizeEnum.Long ? 117 : 93, 28 ) );// 26 ) );
-				//control.Size = new Size( size == ProcedureUI.Button.SizeEnum.Long ? 147 : 117, 32 );
+																																   //control.Size = new Size( size == ProcedureUI.Button.SizeEnum.Long ? 147 : 117, 32 );
 				control.TabIndex = controlCount;
 				control.Values.Text = text;
 				control.Click += Button_Click;
@@ -354,6 +354,8 @@ namespace Dream.Editor
 				int positionX = DpiHelper.Default.ScaleValue( 3 );
 				int maxSize = 0;
 
+				positionY += DpiHelper.Default.ScaleValue( 5 );
+
 				foreach( var control in controls )
 				{
 					var button = control as WinFormsButton;
@@ -393,7 +395,8 @@ namespace Dream.Editor
 					}
 				}
 
-				positionY += maxSize + DpiHelper.Default.ScaleValue( 5 );// 6;
+				positionY += maxSize;
+				//positionY += maxSize + DpiHelper.Default.ScaleValue( 5 );// 6;
 			}
 
 		}

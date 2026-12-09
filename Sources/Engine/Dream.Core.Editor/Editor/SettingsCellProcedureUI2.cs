@@ -5,6 +5,7 @@ using System.Windows.Forms;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Linq;
+using Internal.ComponentFactory.Krypton.Toolkit;
 
 namespace Dream.Editor
 {
@@ -35,7 +36,7 @@ namespace Dream.Editor
 			procedureForm = new WinFormsProcedureUI.WinFormsForm( this );
 			procedureUI.PerformInit();
 
-			Height = procedureForm.positionY + 6;
+			Height = procedureForm.positionY + DpiHelper.Default.ScaleValue( 2 );// 6;
 		}
 
 		private void SettingsCellProcedureUI_Container_Load( object sender, EventArgs e )
