@@ -204,15 +204,45 @@ void RasterCallback(const int y, const int count, const FT_Span* const spans, vo
 	}
 }
 
-void RenderSpans(FT_Library& library, FT_Outline* const outline, Spans* spans) 
+bool RenderSpans(FT_Library& library, FT_GlyphSlot slot, Spans* spans)
 {
+	if (slot->outline.flags & FT_OUTLINE_OVERLAP)
+	{
+		FT_Error error = FT_Render_Glyph(slot, FT_RENDER_MODE_NORMAL);
+		if (error)
+			return false;
+
+		const FT_Bitmap& bitmap = slot->bitmap;
+		if (bitmap.pixel_mode != FT_PIXEL_MODE_GRAY)
+			return false;
+
+		int numGrays = bitmap.num_grays;
+		if (numGrays < 2)
+			return false;
+
+		for (unsigned int row = 0; row < bitmap.rows; ++row)
+		{
+			const unsigned char* pixels = bitmap.buffer + row * bitmap.pitch;
+			int y = slot->bitmap_top - (int)row - 1;
+
+			for (unsigned int column = 0; column < bitmap.width; ++column)
+			{
+				int coverage = pixels[column] * 255 / (numGrays - 1);
+				if (coverage > 0)
+					spans->push_back(Span(slot->bitmap_left + (int)column, y, 1, coverage));
+			}
+		}
+
+		return true;
+	}
+
 	FT_Raster_Params params;
 	memset(&params, 0, sizeof(params));
 	params.flags = FT_RASTER_FLAG_AA | FT_RASTER_FLAG_DIRECT;
 	params.gray_spans = RasterCallback;
 	params.user = spans;
 
-	FT_Outline_Render(library, outline, &params);
+	return FT_Outline_Render(library, &slot->outline, &params) == 0;
 }
 
 EXPORT bool FreeType_IsGlyphExists( FT_Library library, FT_Face face, int character)
@@ -258,9 +288,10 @@ EXPORT bool FreeType_GetGlyphData( FT_Library library, FT_Face face, int charact
 	if(face->glyph->format != FT_GLYPH_FORMAT_OUTLINE)
 		return false;
 
-	// Render the basic glyph to a span list.
+	// Render the glyph to a span list.
 	Spans spans;
-	RenderSpans(library, &face->glyph->outline, &spans);
+	if (!RenderSpans(library, face->glyph, &spans))
+		return false;
 
 	FT_Glyph glyph;
 	if (FT_Get_Glyph(face->glyph, &glyph) != 0)

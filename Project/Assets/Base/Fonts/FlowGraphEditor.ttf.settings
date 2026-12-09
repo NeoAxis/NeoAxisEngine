@@ -1,7 +1,8 @@
-// Made with Dream Engine 2026.2.
+// Made with Dream Engine 2027.1.
 
 .component Dream.FontComponent
 {
+	SizeMultiplier = 0.98 1
 	CharacterRanges
 	{
 		Value
