@@ -849,6 +849,9 @@ namespace Internal.ComponentFactory.Krypton.Toolkit
 			// Size of window is calculated from the client area
 			ClientSize = new Size( Math.Max( messageSizing.Width, buttonsSizing.Width ),
 								  messageSizing.Height + buttonsSizing.Height );
+
+			PerformLayout();
+			UpdateButtonPositions();
 		}
 
 		private Size UpdateMessageSizing()
@@ -947,23 +950,82 @@ namespace Internal.ComponentFactory.Krypton.Toolkit
 				break;
 			}
 
-			// Start positioning buttons 10 pixels from right edge
-			int right = _panelButtons.Right - GAP;
 
-			// If Button3 is visible
+			// Start positioning buttons
+
+			_button1.Size = maxButtonSize;
+			_button2.Size = maxButtonSize;
+			_button3.Size = maxButtonSize;
+
+			int width = maxButtonSize.Width * numButtons
+				+ GAP * 2
+				+ GAP2 * ( numButtons - 1 );
+			int height = maxButtonSize.Height + GAP * 2;
+
+			_panelButtons.Size = new Size( width, height );
+			return new Size( width, height );
+
+
+			//// Start positioning buttons 10 pixels from right edge
+			//int right = _panelButtons.Right - GAP;
+
+			//// If Button3 is visible
+			//switch( _buttons )
+			//{
+			//case MessageBoxButtons.YesNoCancel:
+			//case MessageBoxButtons.AbortRetryIgnore:
+			//	{
+			//		_button3.Location = new Point( right - maxButtonSize.Width, GAP );
+			//		_button3.Size = maxButtonSize;
+			//		right -= maxButtonSize.Width + GAP2;
+			//	}
+			//	break;
+			//}
+
+			//// If Button2 is visible
+			//switch( _buttons )
+			//{
+			//case MessageBoxButtons.OKCancel:
+			//case MessageBoxButtons.YesNo:
+			//case MessageBoxButtons.YesNoCancel:
+			//case MessageBoxButtons.RetryCancel:
+			//case MessageBoxButtons.AbortRetryIgnore:
+			//	{
+			//		_button2.Location = new Point( right - maxButtonSize.Width, GAP );
+			//		_button2.Size = maxButtonSize;
+			//		right -= maxButtonSize.Width + GAP2;
+			//	}
+			//	break;
+			//}
+
+			//// Button1 is always visible
+			//_button1.Location = new Point( right - maxButtonSize.Width, GAP );
+			//_button1.Size = maxButtonSize;
+
+			//int add = 0;
+			////if( DpiHelper.Default.DpiScaleFactor >= 1.5 )
+			//// add = (int)( 5.0f * DpiHelper.Default.DpiScaleFactor );
+
+			//// Size the panel for the buttons
+			//_panelButtons.Size = new Size( ( maxButtonSize.Width * numButtons ) + GAP * ( numButtons + 1 ), maxButtonSize.Height + GAP * 2 + add );
+
+			//// Button area is the number of buttons with gaps between them and 10 pixels around all edges
+			//return new Size( ( maxButtonSize.Width * numButtons ) + GAP * ( numButtons + 1 ), maxButtonSize.Height + GAP * 2 + add );
+		}
+
+		private void UpdateButtonPositions()
+		{
+			int right = _panelButtons.ClientSize.Width - GAP;
+
 			switch( _buttons )
 			{
 			case MessageBoxButtons.YesNoCancel:
 			case MessageBoxButtons.AbortRetryIgnore:
-				{
-					_button3.Location = new Point( right - maxButtonSize.Width, GAP );
-					_button3.Size = maxButtonSize;
-					right -= maxButtonSize.Width + GAP2;
-				}
+				_button3.Location = new Point( right - _button3.Width, GAP );
+				right -= _button3.Width + GAP2;
 				break;
 			}
 
-			// If Button2 is visible
 			switch( _buttons )
 			{
 			case MessageBoxButtons.OKCancel:
@@ -971,27 +1033,12 @@ namespace Internal.ComponentFactory.Krypton.Toolkit
 			case MessageBoxButtons.YesNoCancel:
 			case MessageBoxButtons.RetryCancel:
 			case MessageBoxButtons.AbortRetryIgnore:
-				{
-					_button2.Location = new Point( right - maxButtonSize.Width, GAP );
-					_button2.Size = maxButtonSize;
-					right -= maxButtonSize.Width + GAP2;
-				}
+				_button2.Location = new Point( right - _button2.Width, GAP );
+				right -= _button2.Width + GAP2;
 				break;
 			}
 
-			// Button1 is always visible
-			_button1.Location = new Point( right - maxButtonSize.Width, GAP );
-			_button1.Size = maxButtonSize;
-
-			int add = 0;
-			//if( DpiHelper.Default.DpiScaleFactor >= 1.5 )
-			// add = (int)( 5.0f * DpiHelper.Default.DpiScaleFactor );
-
-			// Size the panel for the buttons
-			_panelButtons.Size = new Size( ( maxButtonSize.Width * numButtons ) + GAP * ( numButtons + 1 ), maxButtonSize.Height + GAP * 2 + add );
-
-			// Button area is the number of buttons with gaps between them and 10 pixels around all edges
-			return new Size( ( maxButtonSize.Width * numButtons ) + GAP * ( numButtons + 1 ), maxButtonSize.Height + GAP * 2 + add );
+			_button1.Location = new Point( right - _button1.Width, GAP );
 		}
 
 		private void button_keyDown( object sender, KeyEventArgs e )
