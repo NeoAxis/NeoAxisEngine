@@ -342,23 +342,32 @@ namespace Dream.Editor
 			[DisplayName( "CC0" )]
 			public bool CC0 { get; set; } = true;
 
-			//!!!!
-			//[Category( "Licenses" )]
-			//[Description( "Free to use license." )]
-			//[DefaultValue( true )]
-			//[DisplayName( "Free To Use" )]
-			//public bool FreeToUse { get; set; } = true;
-
 			[Category( "Licenses" )]
-			[Description( "Free to use, can only be used in Dream products." )]
+			[Description( "Free to use license." )]
 			[DefaultValue( true )]
-			[DisplayName( "Free To Use With Dream" )]
-			public bool FreeToUseWithDream { get; set; } = true;
+			[DisplayName( "Free To Use" )]
+			public bool FreeToUse { get; set; } = true;
+
+			//[Category( "Licenses" )]
+			//[Description( "Free to use, can only be used in Dream products." )]
+			//[DefaultValue( true )]
+			//[DisplayName( "Free To Use With Dream" )]
+			//public bool FreeToUseWithDream { get; set; } = true;
 
 			[Category( "Licenses" )]
 			[Description( "Paid license for individual person or per seat in an organization." )]
 			[DefaultValue( true )]
 			public bool PaidPerSeat { get; set; } = true;
+
+			[Category( "Licenses" )]
+			[Description( "Basic Dream Engine license." )]
+			[DefaultValue( true )]
+			public bool DreamEngine { get; set; } = true;
+
+			[Category( "Licenses" )]
+			[Description( "Dream Cloud service use only." )]
+			[DefaultValue( true )]
+			public bool DreamCloud { get; set; } = true;
 
 			//[Category( "Licenses" )]
 			//[Description( "Paid product from a third-party service, not from Dream." )]

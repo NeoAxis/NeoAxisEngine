@@ -718,13 +718,13 @@ namespace Dream
 		[DisplayNameEnum( "CC0" )]
 		CC0,
 		FreeToUse,
-		[DisplayNameEnum( "Free To Use With Dream" )] //it is same as "Dream Engine"
-		FreeToUseWithDream,
+		//[DisplayNameEnum( "Free To Use With Dream" )] //it is same as "Dream Engine"
+		//FreeToUseWithDream,
 		PaidPerSeat,
 		[DisplayNameEnum( "Dream Engine" )]
 		DreamEngine,
-		[DisplayNameEnum( "Dream Cloud Service" )]
-		DreamCloudService,
+		[DisplayNameEnum( "Dream Cloud" )]
+		DreamCloud,
 	}
 
 	//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
