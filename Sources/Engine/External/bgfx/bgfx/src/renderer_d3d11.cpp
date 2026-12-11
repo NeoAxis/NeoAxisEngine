@@ -1100,10 +1100,11 @@ namespace bgfx { namespace d3d11
 
 #if BX_PLATFORM_WINDOWS
 					m_swapEffect      = DXGI_SWAP_EFFECT_FLIP_DISCARD;
-					m_swapBufferCount = 2;
 					//!!!!betauser
-					if (!global_tripleBuffering)
-						m_swapBufferCount = 1;
+					m_swapBufferCount = global_tripleBuffering ? 3 : 2;
+					//m_swapBufferCount = 2;
+					//if (!global_tripleBuffering)
+					//	m_swapBufferCount = 1;
 #else
 					m_swapEffect      = DXGI_SWAP_EFFECT_FLIP_SEQUENTIAL;
 					m_swapBufferCount = 2;
@@ -2445,12 +2446,11 @@ namespace bgfx { namespace d3d11
 					{
 						uint32_t presentFlags = 0;
 
-						//!!!!betauser
-						//if (!syncInterval
-						//&&  m_dxgi.tearingSupported() )
-						//{
-						//	presentFlags |= DXGI_PRESENT_ALLOW_TEARING;
-						//}
+						if (!syncInterval
+						&&  m_dxgi.tearingSupported() )
+						{
+							presentFlags |= DXGI_PRESENT_ALLOW_TEARING;
+						}
 
 						hr = m_swapChain->Present(syncInterval, presentFlags);
 
