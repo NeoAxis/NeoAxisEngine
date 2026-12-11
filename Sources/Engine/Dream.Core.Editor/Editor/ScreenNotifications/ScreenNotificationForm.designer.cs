@@ -43,7 +43,7 @@ namespace Dream.Editor
 			// 
 			this.labelBody.BackColor = System.Drawing.Color.Transparent;
 			this.labelBody.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.labelBody.Font = new System.Drawing.Font( "Segoe UI", 9 ); //new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+			this.labelBody.Font = new System.Drawing.Font( "Segoe UI", 11 ); //new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.labelBody.ForeColor = System.Drawing.Color.White;
 			this.labelBody.Location = new System.Drawing.Point(0, 0);
 			this.labelBody.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);

@@ -19,6 +19,8 @@ namespace Dream.Editor
 
 			// Yes, we want to be drawn double buffered by default
 			DoubleBuffered = true;
+
+			Font = new Font( "Segoe UI", 9 );
 		}
 
 		[DefaultValue( 0 )]
@@ -74,11 +76,22 @@ namespace Dream.Editor
 
 			if( !string.IsNullOrEmpty( ValueText ) )
 			{
-				var text = ValueText;
-				var textSize = e.Graphics.MeasureString( text, Font );
-				var textPosition = new PointF( ( Width - textSize.Width ) / 2, ( Height - textSize.Height ) / 2 );
-				using( var brush = new SolidBrush( EditorAPI2.DarkTheme ? Color.FromArgb( 255, 255, 255 ) : Color.FromArgb( 0, 0, 0 ) ) )
-					e.Graphics.DrawString( text, Font, brush, textPosition );
+				TextRenderer.DrawText(
+					e.Graphics,
+					ValueText,
+					Font,
+					ClientRectangle,
+					EditorAPI2.DarkTheme ? Color.White : Color.Black,
+					TextFormatFlags.HorizontalCenter |
+					TextFormatFlags.VerticalCenter |
+					TextFormatFlags.SingleLine |
+					TextFormatFlags.NoPadding );
+
+				//var text = ValueText;
+				//var textSize = e.Graphics.MeasureString( text, Font );
+				//var textPosition = new PointF( ( Width - textSize.Width ) / 2, ( Height - textSize.Height ) / 2 );
+				//using( var brush = new SolidBrush( EditorAPI2.DarkTheme ? Color.FromArgb( 255, 255, 255 ) : Color.FromArgb( 0, 0, 0 ) ) )
+				//	e.Graphics.DrawString( text, Font, brush, textPosition );
 			}
 		}
 	}
