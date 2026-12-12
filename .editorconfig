@@ -9,7 +9,7 @@ dotnet_diagnostic.IDE0017.severity = none
 # disabled conversion non unicode cs files to default unicode.
 # charset = utf-8-bom
 
-# Dream Engine main project formatting rules
+# NeoAxis Engine main project formatting rules
 # https://docs.microsoft.com/ru-ru/visualstudio/ide/editorconfig-code-style-settings-reference
 
 csharp_new_line_before_open_brace = all
