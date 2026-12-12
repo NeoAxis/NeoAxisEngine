@@ -24,14 +24,14 @@
   <ApplicationDefinition Include="App.xaml" />
 	</ItemGroup>
   <ItemGroup>
-    <Reference Include="Dream.Core">
-      <HintPath>..\..\Binaries\Dream.Core.dll</HintPath>
+    <Reference Include="NeoAxis.Core">
+      <HintPath>..\..\Binaries\NeoAxis.Core.dll</HintPath>
     </Reference>
-    <Reference Include="Dream.Core.Editor">
-      <HintPath>..\..\Binaries\Dream.Core.Editor.dll</HintPath>
+    <Reference Include="NeoAxis.Core.Editor">
+      <HintPath>..\..\Binaries\NeoAxis.Core.Editor.dll</HintPath>
     </Reference>
-    <Reference Include="Dream.Widget">
-      <HintPath>..\..\Binaries\Dream.Widget.dll</HintPath>
+    <Reference Include="NeoAxis.Widget">
+      <HintPath>..\..\Binaries\NeoAxis.Widget.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>

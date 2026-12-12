@@ -5,8 +5,8 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.IO;
 using System.IO.Compression;
-using Dream;
-using Dream.Networking;
+using NeoAxis;
+using NeoAxis.Networking;
 
 namespace CommandLineTools
 {

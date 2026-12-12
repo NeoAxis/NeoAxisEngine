@@ -5,15 +5,15 @@
 	{
 		GetByReference = "this:$Shader graph\\$Node Texture Sample 1\\$Texture Sample\\RGBA"
 	}
-	.component Dream.Component_FlowGraph
+	.component NeoAxis.Component_FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = 3.23529411764706 0.176470588235294
 		Specialization
 		{
-			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 		}
-		.component Dream.Component_FlowGraphNode
+		.component NeoAxis.Component_FlowGraphNode
 		{
 			Name = "Node "
 			Position = 10 -7
@@ -22,7 +22,7 @@
 				GetByReference = "this:..\\.."
 			}
 		}
-		.component Dream.Component_FlowGraphNode
+		.component NeoAxis.Component_FlowGraphNode
 		{
 			Name = Node Texture Sample 1
 			Position = -12 -9
@@ -30,7 +30,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.Component_ShaderTextureSample
+			.component NeoAxis.Component_ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0

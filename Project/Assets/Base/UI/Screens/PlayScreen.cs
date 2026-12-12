@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.ComponentModel;
-using Dream;
+using NeoAxis;
 
 namespace Project
 {
@@ -75,7 +75,7 @@ namespace Project
 			base.OnAddedToParent();
 		}
 
-		protected override void OnRemovedFromParent( Dream.Component oldParent )
+		protected override void OnRemovedFromParent( NeoAxis.Component oldParent )
 		{
 			DestroyLoadedObject();
 
@@ -550,7 +550,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonMenu_Click( Dream.UIButton sender )
+		public void ButtonMenu_Click( NeoAxis.UIButton sender )
 		{
 			OpenOrCloseMenu();
 		}

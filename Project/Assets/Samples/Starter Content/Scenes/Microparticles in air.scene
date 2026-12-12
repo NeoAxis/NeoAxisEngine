@@ -1,6 +1,6 @@
-// Made with Dream Engine 2026.1.
+// Made with NeoAxis Engine 2026.1.
 
-.component Dream.Scene
+.component NeoAxis.Scene
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1192, 963\"><KW V=\"1\" A=\"256C67A18D664B0E39BBE68CF4257695\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"195C129810504C44FB9460EF63604BF0\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"256C67A18D664B0E39BBE68CF4257695\"><KP UN=\"256C67A18D664B0E39BBE68CF4257695\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"807D4402F5F044BD20A33FBD57F87B60\" S=\"False\"><CPD ObjPath=\"$Button\\$C# Script\" /></KP><KP UN=\"7E31A4CB945041FD8788F1C45EF827C0\" S=\"False\"><CPD ObjPath=\"$Regulator\\$C# Script\" /></KP><KP UN=\"D9CD5B53C89443169D9923C591371B7B\" S=\"False\"><CPD ObjPath=\"$Character NPC\\$Character AI\\$Flow Graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	BackgroundColor = 0 0 0
@@ -16,13 +16,13 @@
 	{
 		GetByReference = "this:$Camera Editor 2D"
 	}
-	.component Dream.Camera
+	.component NeoAxis.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "6.76684912298628 11.3708838369722 5.50539740570363; -0.271896992265363 -0.108307217906624 0.888328482040651 -0.353856016116342; 1 1 1"
 	}
-	.component Dream.Camera
+	.component NeoAxis.Camera
 	{
 		Name = Camera Editor 2D
 		Visible = False
@@ -32,7 +32,7 @@
 		FixedUp = 0 1 0
 		FarClipPlane = 100
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Ambient Light
 		Transform = "18.5822734231225 -5.39737456891382 0.8606866051066; 0.177025544047126 0 0 0.98420625722194; 1 1 1"
@@ -40,7 +40,7 @@
 		Brightness = 30000
 		ShadowNearClipDistance = 0.1
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Enabled = False
 		Name = Directional Light
@@ -53,68 +53,68 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component Dream.RenderingPipeline_Basic
+	.component NeoAxis.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
 		ShadowDirectionalDistance = 70
 		ShadowPointSpotlightDistance = 70
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Background Effects
 		}
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Scene Effects
-			.component Dream.RenderingEffect_MicroparticlesInAir
+			.component NeoAxis.RenderingEffect_MicroparticlesInAir
 			{
 				Name = Microparticles In Air
 				Multiplier = 0.01
 				Blur = 5
 			}
-			.component Dream.RenderingEffect_AmbientOcclusion
+			.component NeoAxis.RenderingEffect_AmbientOcclusion
 			{
 				Name = Ambient Occlusion
 			}
-			.component Dream.RenderingEffect_LensEffects
+			.component NeoAxis.RenderingEffect_LensEffects
 			{
 				Name = Lens Effects
 			}
-			.component Dream.RenderingEffect_ToneMapping
+			.component NeoAxis.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 				Intensity = 0.5
 			}
-			.component Dream.RenderingEffect_ToLDR
+			.component NeoAxis.RenderingEffect_ToLDR
 			{
 				Name = To LDR
 			}
-			.component Dream.RenderingEffect_Antialiasing
+			.component NeoAxis.RenderingEffect_Antialiasing
 			{
 				Name = Antialiasing
 			}
-			.component Dream.RenderingEffect_ResolutionUpscale
+			.component NeoAxis.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component Dream.RenderingEffect_Sharpen
+			.component NeoAxis.RenderingEffect_Sharpen
 			{
 				Name = Sharpen
 			}
-			.component Dream.RenderingEffect_MotionBlur
+			.component NeoAxis.RenderingEffect_MotionBlur
 			{
 				Name = Motion Blur
 			}
-			.component Dream.RenderingEffect_Precipitation
+			.component NeoAxis.RenderingEffect_Precipitation
 			{
 				Name = Precipitation
 			}
 		}
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Final Image Effects
 		}
 	}
-	.component Dream.GameMode
+	.component NeoAxis.GameMode
 	{
 		Name = Game Mode
 		UseBuiltInCamera = ThirdPerson
@@ -131,16 +131,16 @@
 			GetByReference = "this:..\\$Character"
 		}
 	}
-	.component Dream.GameLogic
+	.component NeoAxis.GameLogic
 	{
 		Name = Game Logic
 	}
-	.component Dream.SpawnPoint
+	.component NeoAxis.SpawnPoint
 	{
 		Name = Spawn Point
 		Transform = "4.49515912893015 -1.55471130674913 1.15; 0 0 0.707106781186548 0.707106781186548; 1 1 1"
 	}
-	.component Dream.MeshInSpace
+	.component NeoAxis.MeshInSpace
 	{
 		Name = Ground
 		CanBeSelected = False
@@ -163,10 +163,10 @@
 				Count = 0
 			}
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
-			.component Dream.MeshGeometry_Plane
+			.component NeoAxis.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 2000 2000
@@ -174,12 +174,12 @@
 				UVTilesPerUnit = 0.3 0.3
 			}
 		}
-		.component Dream.RigidBody
+		.component NeoAxis.RigidBody
 		{
 			Name = Collision Body
 			Transform = "0 0 0; 0 0 0 1; 1 1 1"
 			MaterialFriction = 0.2
-			.component Dream.CollisionShape_Mesh
+			.component NeoAxis.CollisionShape_Mesh
 			{
 				Mesh
 				{
@@ -194,7 +194,7 @@
 			}
 		}
 	}
-	.component Dream.MeshInSpace
+	.component NeoAxis.MeshInSpace
 	{
 		Name = Sphere
 		Transform
@@ -212,25 +212,25 @@
 				Count = 0
 			}
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
-			.component Dream.MeshGeometry_Sphere
+			.component NeoAxis.MeshGeometry_Sphere
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component Dream.RigidBody
+		.component NeoAxis.RigidBody
 		{
 			Name = Collision Body
 			Transform = "0 0 0.5; 0 0 0 1; 1 1 1"
 			MotionType = Dynamic
-			.component Dream.CollisionShape_Sphere
+			.component NeoAxis.CollisionShape_Sphere
 			{
 			}
 		}
 	}
-	.component Dream.MeshInSpace
+	.component NeoAxis.MeshInSpace
 	{
 		Name = Box
 		Color = 1 1 0
@@ -253,25 +253,25 @@
 				Count = 0
 			}
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
-			.component Dream.MeshGeometry_Box
+			.component NeoAxis.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component Dream.RigidBody
+		.component NeoAxis.RigidBody
 		{
 			Name = Collision Body
 			Transform = "4.70197196338417 5.77635926158248 0.500000000000008; 0 0 0 1; 1 1 1"
 			MotionType = Dynamic
-			.component Dream.CollisionShape_Box
+			.component NeoAxis.CollisionShape_Box
 			{
 			}
 		}
 	}
-	.component Dream.MeshInSpace
+	.component NeoAxis.MeshInSpace
 	{
 		Name = Cylinder
 		Transform
@@ -289,37 +289,37 @@
 				Count = 0
 			}
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
-			.component Dream.MeshGeometry_Cylinder
+			.component NeoAxis.MeshGeometry_Cylinder
 			{
 				Name = Mesh Geometry
 			}
 		}
-		.component Dream.RigidBody
+		.component NeoAxis.RigidBody
 		{
 			Name = Collision Body
 			Transform = "5.83784400973029 1.75981764467444 0.499999999999976; 0 0 0 1; 1 1 1"
 			MotionType = Dynamic
-			.component Dream.CollisionShape_Cylinder
+			.component NeoAxis.CollisionShape_Cylinder
 			{
 			}
 		}
 	}
-	.component Dream.GroupOfObjects
+	.component NeoAxis.GroupOfObjects
 	{
 		Name = Group Of Objects
 		BaseObjects
 		{
 			Count = 1
-			0 "Dream.Reference<Dream.Component>"
+			0 "NeoAxis.Reference<NeoAxis.Component>"
 			{
 				GetByReference = "root:$Ground"
 			}
 		}
 	}
-	.component Dream.Character
+	.component NeoAxis.Character
 	{
 		Name = Character
 		Transform = "4.65281908694953 8.77166952304306 0; 0 0 0.936537275455798 -0.350568012918794; 1 1 1"
@@ -331,22 +331,22 @@
 				Count = 0
 			}
 		}
-		.component Dream.MeshInSpaceAnimationController
+		.component NeoAxis.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component Dream.CharacterInputProcessing
+		.component NeoAxis.CharacterInputProcessing
 		{
 			Name = Character Input Processing
 		}
-		.component Dream.CharacterAI
+		.component NeoAxis.CharacterAI
 		{
 			Name = Character AI
 			NetworkMode = False
 			LookingForFoodModeIdleTime = 10
 		}
 	}
-	.component Dream.MeshInSpace
+	.component NeoAxis.MeshInSpace
 	{
 		Name = Box 2
 		CanBeSelected = False
@@ -363,16 +363,16 @@
 				Count = 0
 			}
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
-			.component Dream.MeshGeometry_Box
+			.component NeoAxis.MeshGeometry_Box
 			{
 				Name = Mesh Geometry
 			}
 		}
 	}
-	.component Dream.Button3D
+	.component NeoAxis.Button3D
 	{
 		Name = Button
 		Transform = "-2.41517832593618 4.01409060633201 1.32489341333328; 0 0 -0.478282120422081 0.878206247577731; 1 1 1"
@@ -387,15 +387,15 @@
 				Count = 0
 			}
 		}
-		.component Dream.CSharpScript
+		.component NeoAxis.CSharpScript
 		{
 			Name = C# Script
 			NetworkMode = False
-			Code = "public void Button_Click(Dream.Button3D sender, Dream.Component initiator)\r\n{\r\n\tvar scene = sender.ParentScene;\r\n\r\n\tvar ground = scene.GetComponent(\"Ground\") as MeshInSpace;\r\n\tif (ground != null)\r\n\t{\r\n\t\tif (!ground.ReplaceMaterial.ReferenceSpecified)\r\n\t\t{\r\n\t\t\tground.ReplaceMaterial = ReferenceUtility.MakeReference(\r\n\t\t\t\t@\"Content\\Materials\\Basic Library\\Concrete\\Concrete Floor 01.material\");\r\n\t\t}\r\n\t\telse\r\n\t\t\tground.ReplaceMaterial = null;\r\n\t}\r\n}\r\n"
+			Code = "public void Button_Click(NeoAxis.Button3D sender, NeoAxis.Component initiator)\r\n{\r\n\tvar scene = sender.ParentScene;\r\n\r\n\tvar ground = scene.GetComponent(\"Ground\") as MeshInSpace;\r\n\tif (ground != null)\r\n\t{\r\n\t\tif (!ground.ReplaceMaterial.ReferenceSpecified)\r\n\t\t{\r\n\t\t\tground.ReplaceMaterial = ReferenceUtility.MakeReference(\r\n\t\t\t\t@\"Content\\Materials\\Basic Library\\Concrete\\Concrete Floor 01.material\");\r\n\t\t}\r\n\t\telse\r\n\t\t\tground.ReplaceMaterial = null;\r\n\t}\r\n}\r\n"
 			Exit
 			{
 			}
-			.component Dream.EventHandlerComponent
+			.component NeoAxis.EventHandlerComponent
 			{
 				Name = Event Handler Click
 				Event
@@ -404,7 +404,7 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\method:Button_Click(Dream.Button3D,Dream.Component)"
+					GetByReference = "this:..\\method:Button_Click(NeoAxis.Button3D,NeoAxis.Component)"
 				}
 				HandlerFlow
 				{
@@ -412,7 +412,7 @@
 			}
 		}
 	}
-	.component Dream.Regulator
+	.component NeoAxis.Regulator
 	{
 		Name = Regulator
 		Transform = "-1.62152732411249 4.52791423400963 1.31229185132108; 0 0 -0.48183375394467 0.876262651012576; 1 1 1"
@@ -427,15 +427,15 @@
 				Count = 0
 			}
 		}
-		.component Dream.CSharpScript
+		.component NeoAxis.CSharpScript
 		{
 			Name = C# Script
 			NetworkMode = False
-			Code = "public void Regulator_ValueChanged(Dream.Regulator obj)\r\n{\r\n\tvar scene = obj.ParentScene;\r\n\r\n\tvar ground = scene.GetComponent(\"Ground\") as MeshInSpace;\r\n\tif (ground != null)\r\n\t\tground.Color = ColorValue.Lerp(new ColorValue(1, 1, 1), new ColorValue(0.4, 0.9, 0.4), (float)obj.Value);\r\n}\r\n"
+			Code = "public void Regulator_ValueChanged(NeoAxis.Regulator obj)\r\n{\r\n\tvar scene = obj.ParentScene;\r\n\r\n\tvar ground = scene.GetComponent(\"Ground\") as MeshInSpace;\r\n\tif (ground != null)\r\n\t\tground.Color = ColorValue.Lerp(new ColorValue(1, 1, 1), new ColorValue(0.4, 0.9, 0.4), (float)obj.Value);\r\n}\r\n"
 			Exit
 			{
 			}
-			.component Dream.EventHandlerComponent
+			.component NeoAxis.EventHandlerComponent
 			{
 				Name = Event Handler ValueChanged
 				Event
@@ -444,7 +444,7 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\method:Regulator_ValueChanged(Dream.Regulator)"
+					GetByReference = "this:..\\method:Regulator_ValueChanged(NeoAxis.Regulator)"
 				}
 				HandlerFlow
 				{
@@ -452,7 +452,7 @@
 			}
 		}
 	}
-	.component Dream.Character
+	.component NeoAxis.Character
 	{
 		Name = Character NPC
 		Transform = "-1.16870246935174 9.72036562647116 0.00000017460560819; 0 0 -0.481296986341476 0.876557588577271; 1 1 1"
@@ -464,11 +464,11 @@
 				Count = 0
 			}
 		}
-		.component Dream.MeshInSpaceAnimationController
+		.component NeoAxis.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component Dream.CharacterAI
+		.component NeoAxis.CharacterAI
 		{
 			Name = Character AI
 			PermanentMessage = Want to talk?
@@ -479,12 +479,12 @@
 			{
 				GetByReference = "this:$Flow Graph\\$Node Flow Dialogue Message 1"
 			}
-			.component Dream.FlowGraph
+			.component NeoAxis.FlowGraph
 			{
 				Name = Flow Graph
 				NetworkMode = False
 				EditorScrollPosition = 6 -1.70588235294118
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Flow Dialogue Message 1
 					Position = -13 -9
@@ -492,7 +492,7 @@
 					{
 						GetByReference = "this:$Flow Dialogue Message"
 					}
-					.component Dream.FlowDialogueMessage
+					.component NeoAxis.FlowDialogueMessage
 					{
 						Name = Flow Dialogue Message
 						Message = Hi! I am Bryce. Are you looking for something?
@@ -512,7 +512,7 @@
 						}
 					}
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Flow Dialogue Message 2
 					Position = 11 -8
@@ -520,7 +520,7 @@
 					{
 						GetByReference = "this:$Flow Dialogue Message"
 					}
-					.component Dream.FlowDialogueMessage
+					.component NeoAxis.FlowDialogueMessage
 					{
 						Name = Flow Dialogue Message
 						Message = "You can check Flow Graph tab of the scene in the editor, check the engine\'s manual and check Samples\\Starter Content\\Scenes\\Dialogue.scene. Do you want to know something else?"
@@ -536,7 +536,7 @@
 						}
 					}
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Flow Dialogue Message 3
 					Position = 11 1
@@ -544,7 +544,7 @@
 					{
 						GetByReference = "this:$Flow Dialogue Message"
 					}
-					.component Dream.FlowDialogueMessage
+					.component NeoAxis.FlowDialogueMessage
 					{
 						Name = Flow Dialogue Message
 						Message = Press F6. You can see the list of hot keys in Options. Do you want to know something else?
@@ -563,7 +563,7 @@
 			}
 		}
 	}
-	.component Dream.Vehicle
+	.component NeoAxis.Vehicle
 	{
 		Name = Vehicle
 		Transform = "1.46574814602625 12.3936755280104 0.415897374942352; 0.00102790833521379 0.000831452836289 0.780242293616983 -0.625476019387559; 1 1 1"
@@ -581,7 +581,7 @@
 			Count = 0
 		}
 	}
-	.component Dream.Weapon
+	.component NeoAxis.Weapon
 	{
 		Name = Weapon
 		Transform = "5.80999936042496 1.6835054121503 1.03061196847227; -0.706997156143188 0.00234769145026803 0.00310577778145671 0.707205712795258; 1 1 1"
@@ -598,7 +598,7 @@
 			}
 		}
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Light
 		Transform = "0.376542767982858 7.0991890590634 3.02879709359325; 0 0 0 1; 1 1 1"
@@ -607,7 +607,7 @@
 		AttenuationFar = 14.884
 		ShadowNearClipDistance = 0.1
 	}
-	.component Dream.Fog
+	.component NeoAxis.Fog
 	{
 		Name = Fog
 		Color = 0.2705882 0.2122353 0.0372549

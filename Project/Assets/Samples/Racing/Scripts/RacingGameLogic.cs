@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Linq;
-using Dream;
+using NeoAxis;
 
 namespace Project
 {
@@ -643,7 +643,7 @@ namespace Project
 			vehicles = Array.Empty<VehicleItem>();
 		}
 
-		public override Dream.Component ServerOrSingle_CreateObjectControlledByPlayer( ServerUserItem serverUserItem, SingleUserItem singleUserItem, Reference<Metadata.TypeInfo> objectTypeWithReference, Transform transform )
+		public override NeoAxis.Component ServerOrSingle_CreateObjectControlledByPlayer( ServerUserItem serverUserItem, SingleUserItem singleUserItem, Reference<Metadata.TypeInfo> objectTypeWithReference, Transform transform )
 		{
 			var obj = base.ServerOrSingle_CreateObjectControlledByPlayer( serverUserItem, singleUserItem, objectTypeWithReference, transform );
 

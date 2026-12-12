@@ -7,7 +7,7 @@
 	{
 		GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button Exit
 		Text = Close
@@ -15,7 +15,7 @@
 		HorizontalAlignment = Right
 		Margin = Units 500 30 30 0
 		EditorScrollPosition = 0 0
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -24,14 +24,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonExit_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonExit_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIRenderTarget
+	.component NeoAxis.UIRenderTarget
 	{
 		Name = Render Target
 		Size = Units 630.508761470931 400
@@ -43,7 +43,7 @@
 			GetByReference = "Samples\\Starter Content\\Scenes\\Scripting C#.scene"
 		}
 	}
-	.component Dream.UICombo
+	.component NeoAxis.UICombo
 	{
 		Name = Combo
 		Size = Units 400 40
@@ -56,7 +56,7 @@
 			1 = Item 2
 			2 = Item 3
 		}
-		.component Dream.UIEdit
+		.component NeoAxis.UIEdit
 		{
 			Name = Text Control
 			ReadOnly = True
@@ -69,7 +69,7 @@
 			{
 				GetByReference = "this:..\\DisplayText"
 			}
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text
 				CanBeSelected = False
@@ -85,7 +85,7 @@
 					GetByReference = "this:..\\DisplayText"
 				}
 			}
-			.component Dream.UIImage
+			.component NeoAxis.UIImage
 			{
 				CanBeSelected = False
 				Size = Screen 0 0
@@ -97,7 +97,7 @@
 				}
 			}
 		}
-		.component Dream.UIList
+		.component NeoAxis.UIList
 		{
 			Name = Down List
 			Visible = False
@@ -110,7 +110,7 @@
 			{
 				Count = 0
 			}
-			.component Dream.UIScroll
+			.component NeoAxis.UIScroll
 			{
 				Name = Scroll
 				CanBeSelected = False
@@ -123,7 +123,7 @@
 			}
 		}
 	}
-	.component Dream.UIText
+	.component NeoAxis.UIText
 	{
 		Name = Text
 		Text = Text text text
@@ -132,7 +132,7 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component Dream.UICheck
+	.component NeoAxis.UICheck
 	{
 		Name = Check
 		Text = Check box
@@ -140,14 +140,14 @@
 		Margin = Units 30 30 0 0
 		EditorScrollPosition = 0 0
 	}
-	.component Dream.UISlider
+	.component NeoAxis.UISlider
 	{
 		Name = Slider
 		Size = Units 400 30
 		Margin = Units 30 150 0 0
 		EditorScrollPosition = 0 0
 	}
-	.component Dream.UIList
+	.component NeoAxis.UIList
 	{
 		Name = List
 		Size = Units 400 100
@@ -160,7 +160,7 @@
 			1 = Item 2
 			2 = Item 3
 		}
-		.component Dream.UIScroll
+		.component NeoAxis.UIScroll
 		{
 			Name = Scroll
 			CanBeSelected = False
@@ -172,14 +172,14 @@
 			Vertical = True
 		}
 	}
-	.component Dream.UIEdit
+	.component NeoAxis.UIEdit
 	{
 		Name = Edit
 		Text = Edit box
 		Size = Units 400 40
 		Margin = Units 30 350 0 0
 		EditorScrollPosition = 0 0
-		.component Dream.UIText
+		.component NeoAxis.UIText
 		{
 			Name = Text
 			CanBeSelected = False
@@ -196,33 +196,33 @@
 			}
 		}
 	}
-	.component Dream.UIScroll
+	.component NeoAxis.UIScroll
 	{
 		Name = Scroll
 		Size = Units 400 30
 		Margin = Units 30 420 0 0
 		EditorScrollPosition = 0 0
 	}
-	.component Dream.UIGrid
+	.component NeoAxis.UIGrid
 	{
 		Name = Grid
 		Size = Units 400 280
 		Margin = Units 30 480 0 0
 		EditorScrollPosition = 0 0
 		Rows = 3
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 0 0
 			Size = Parent 0.25 0.3333333333333333
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 0 1
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0.25 0 0 0
 			EditorScrollPosition = 0 0
-			.component Dream.UIImage
+			.component NeoAxis.UIImage
 			{
 				Name = Image
 				Size = Parent 0.9 0.9
@@ -234,70 +234,70 @@
 				}
 			}
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 0 2
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0.5 0 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 1 0
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0 0.3333333333333333 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 1 1
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0.25 0.3333333333333333 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 1 2
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0.5 0.3333333333333333 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 2 0
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0 0.6666666666666666 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 2 1
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0.25 0.6666666666666666 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 2 2
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0.5 0.6666666666666666 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 0 3
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0.75 0 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 1 3
 			Size = Parent 0.25 0.3333333333333333
 			Margin = Parent 0.75 0.3333333333333333 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Cell 2 3
 			Size = Parent 0.25 0.3333333333333333
@@ -305,7 +305,7 @@
 			EditorScrollPosition = 0 0
 		}
 	}
-	.component Dream.UIProgress
+	.component NeoAxis.UIProgress
 	{
 		Name = Progress
 		Size = Units 400 40
@@ -313,7 +313,7 @@
 		EditorScrollPosition = 0 0
 		Value = 30
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button Message Box
 		Text = Message Box
@@ -321,7 +321,7 @@
 		HorizontalAlignment = Right
 		Margin = Units 720 170 30 0
 		EditorScrollPosition = 0 0
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -330,7 +330,7 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonMessageBox_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonMessageBox_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{

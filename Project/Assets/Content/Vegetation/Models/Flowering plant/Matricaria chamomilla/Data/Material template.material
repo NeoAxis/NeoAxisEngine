@@ -1,4 +1,4 @@
-// Made with Dream Engine 2021.3.
+// Made with NeoAxis Engine 2021.3.
 
 .component "Base\\Material templates\\Vegetation.material"
 {
@@ -7,15 +7,15 @@
 	TwoSided = True
 	ShadingModel = Foliage
 	Thickness = 0.02
-	.component Dream.FlowGraph
+	.component NeoAxis.FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = 0 0
 		Specialization
 		{
-			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Material
 			Position = 10 -7

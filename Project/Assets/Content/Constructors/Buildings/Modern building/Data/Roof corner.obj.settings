@@ -1,26 +1,26 @@
-// Made with Dream Engine 2022.2.
+// Made with NeoAxis Engine 2022.2.
 
-.component Dream.Import3D
+.component NeoAxis.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1145, 842\"><KW V=\"1\" A=\"9331BA1CCCA147839A8DFC084911D62B\"><CGD /><WS UN=\"B74624FB92EB4E336D8CFE73E05B41E2\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"44CD77FF5E05474D5B8FF4C26F2259FD\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"9331BA1CCCA147839A8DFC084911D62B\"><KP UN=\"5A96827EA1B54295F58132E4A1A99A19\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"FDA468A25E3B432C04A1C358E3DF38CA\" S=\"False\"><CPD ObjPath=\"$Materials\\$Material.004\\$Material.004 shader graph\" /></KP><KP UN=\"9331BA1CCCA147839A8DFC084911D62B\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	LODs = False
 	LODLevels = 2
-	.component Dream.Component
+	.component NeoAxis.Component
 	{
 		Name = Materials
-		.component Dream.Material
+		.component NeoAxis.Material
 		{
 			Name = Material.004
 			BaseColor = 0.8 0.8 0.8
-			.component Dream.FlowGraph
+			.component NeoAxis.FlowGraph
 			{
 				Name = Material.004 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Material.004
 					Position = 10 -7
@@ -32,11 +32,11 @@
 			}
 		}
 	}
-	.component Dream.Mesh
+	.component NeoAxis.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "1.37704294775239 -1.05784101564672 1.26827255883721; -0.2191854566202 0.0785722056997891 0.915470996498287 0.328172208860071; 1 1 1"
-		.component Dream.MeshGeometry
+		.component NeoAxis.MeshGeometry
 		{
 			Name = Cube.008
 			VertexStructure

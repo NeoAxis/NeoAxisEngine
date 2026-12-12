@@ -2,18 +2,18 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 using System.ComponentModel;
-using Dream;
+using NeoAxis;
 
 namespace Project
 {
-	public class WindowAppMainForm : Dream.UIControl
+	public class WindowAppMainForm : NeoAxis.UIControl
 	{
-		public void ButtonExit_Click(Dream.UIButton sender)
+		public void ButtonExit_Click(NeoAxis.UIButton sender)
 		{
 			EngineApp.NeedExit = true;
 		}
 
-		public void ButtonMessageBox_Click(Dream.UIButton sender)
+		public void ButtonMessageBox_Click(NeoAxis.UIButton sender)
 		{
 			MessageBoxWindow.Show(this, "The text of the message.", "Message");
 		}

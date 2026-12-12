@@ -3,7 +3,7 @@
 //using System.ComponentModel;
 //using System.Collections.Generic;
 
-//namespace Dream
+//namespace NeoAxis
 //{
 //	public class ProjectSettingsPage_Extension : ProjectSettingsPage
 //	{

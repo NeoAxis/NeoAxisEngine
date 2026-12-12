@@ -1,9 +1,9 @@
-// Made with Dream Engine 2022.1.
+// Made with NeoAxis Engine 2022.1.
 
-.component Dream.Mesh
+.component NeoAxis.Mesh
 {
 	EditorCameraTransform = "1.37704294775239 -1.13284101713683 0.905772570758137; -0.2191854566202 0.0785722056997891 0.915470996498287 0.328172208860071; 1 1 1"
-	.component Dream.MeshGeometry_Sphere
+	.component NeoAxis.MeshGeometry_Sphere
 	{
 		Name = MeshGeometry Sphere
 		SegmentsHorizontal = 64

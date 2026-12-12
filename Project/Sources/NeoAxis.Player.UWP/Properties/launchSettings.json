@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "NeoAxis.Player": {
+      "commandName": "MsixPackage",
+      "nativeDebugging": true
+    }
+  }
+}

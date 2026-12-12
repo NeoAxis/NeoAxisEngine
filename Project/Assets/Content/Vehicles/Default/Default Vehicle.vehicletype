@@ -1,6 +1,6 @@
-// Made with Dream Engine 2024.2.
+// Made with NeoAxis Engine 2024.2.
 
-.component Dream.VehicleType
+.component NeoAxis.VehicleType
 {
 	EditorCameraTransform = "2.64746022393498 3.79857421680867 5.24035816219219; -0.390629553350059 -0.219972267054724 0.778876356130489 -0.438602753795767; 1 1 1"
 	LightPairs = True
@@ -53,20 +53,20 @@
 	GearSounds
 	{
 		Count = 3
-		0 "Dream.Reference<Dream.Sound>"
+		0 "NeoAxis.Reference<NeoAxis.Sound>"
 		{
 			GetByReference = "Content\\Vehicles\\Default\\Sounds\\MotorRun.ogg"
 		}
-		1 "Dream.Reference<Dream.Sound>"
+		1 "NeoAxis.Reference<NeoAxis.Sound>"
 		{
 			GetByReference = "Content\\Vehicles\\Default\\Sounds\\MotorIdle.ogg"
 		}
-		2 "Dream.Reference<Dream.Sound>"
+		2 "NeoAxis.Reference<NeoAxis.Sound>"
 		{
 			GetByReference = "Content\\Vehicles\\Default\\Sounds\\MotorRun.ogg"
 		}
 	}
-	.component Dream.VehicleTypeWheel
+	.component NeoAxis.VehicleTypeWheel
 	{
 		Name = Wheel Front
 		Position = 1.58 0.8 -0.08
@@ -128,7 +128,7 @@
 			}
 		}
 	}
-	.component Dream.VehicleTypeWheel
+	.component NeoAxis.VehicleTypeWheel
 	{
 		Name = Wheel Rear
 		Position = -1.32 0.8 -0.08
@@ -189,7 +189,7 @@
 			}
 		}
 	}
-	.component Dream.SeatItem
+	.component NeoAxis.SeatItem
 	{
 		Name = Seat
 		Transform = "0.4 0.38 0.05; 0 -0.17364817766693 0 0.984807753012208; 1 1 1"
@@ -197,7 +197,7 @@
 		LegsAngle = 50
 		ExitTransform = "0 2 -0.2; 0 0 0 1; 1 1 1"
 	}
-	.component Dream.SeatItem
+	.component NeoAxis.SeatItem
 	{
 		Name = Seat 3
 		Transform = "-0.5 0.38 0.05; 0 -0.17364817766693 0 0.984807753012208; 1 1 1"
@@ -205,7 +205,7 @@
 		LegsAngle = 50
 		ExitTransform = "-1 2 -0.2; 0 0 0 1; 1 1 1"
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Headlight Low Left
 		Transform = "2.42278373680815 0.77 0.2; 0 0.0871557427476582 0 0.996194698091746; 1 1 1"
@@ -226,7 +226,7 @@
 			GetByReference = "Base\\Images\\Lens flares\\sun2.png"
 		}
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Headlight High Left
 		Transform = "2.42278373680815 0.6 0.2; 0 0 0 1; 1 1 1"
@@ -247,7 +247,7 @@
 			GetByReference = "Base\\Images\\Lens flares\\sun2.png"
 		}
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Brake Rear Left
 		Transform = "-2.52482200976175 0.66 0.14; 0 0 1 0.00000000000000006; 1 1 1"
@@ -260,7 +260,7 @@
 		ShadowTextureSize = Quarter
 		ShadowNearClipDistance = 0.01
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Left Turn Side Front
 		Transform = "2.10735010271322 0.859127971667531 -0.00027840266235638; 0 0 0.707106781186548 0.707106781186548; 1 1 1"
@@ -273,7 +273,7 @@
 		ShadowTextureSize = Quarter
 		ShadowNearClipDistance = 0.01
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Left Turn Side Rear
 		Transform = "-2.21620385126739 0.847682595462042 0.0713794921731388; 0 0 0.707106781186548 0.707106781186548; 1 1 1"
@@ -286,7 +286,7 @@
 		ShadowTextureSize = Quarter
 		ShadowNearClipDistance = 0.01
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Left Turn Rear
 		Transform = "-2.5157778295761 0.659870319365266 0.241680694912894; 0 0 1 0; 1 1 1"

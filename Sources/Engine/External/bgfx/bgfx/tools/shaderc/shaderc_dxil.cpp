@@ -184,7 +184,7 @@ namespace bgfx { namespace dxil
 		const char* dxcCompilerDllName =
 #if BX_PLATFORM_WINDOWS
 			//!!!!betauser
-			"Dream.Internal\\Platforms\\Windows\\dxcompiler.dll"
+			"NeoAxis.Internal\\Platforms\\Windows\\dxcompiler.dll"
 			//"dxcompiler.dll"
 #elif BX_PLATFORM_LINUX
 			"libdxcompiler.so"

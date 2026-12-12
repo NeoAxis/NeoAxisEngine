@@ -9,5 +9,5 @@ using System.Runtime.CompilerServices;
 [assembly: InternalsVisibleTo( "RoslynPad.Roslyn.Windows" )]
 [assembly: InternalsVisibleTo( "RoslynPad.Hosting" )]
 
-[assembly: InternalsVisibleTo( "Dream.Core" )]
-[assembly: InternalsVisibleTo( "Dream.Core.Editor" )]
+[assembly: InternalsVisibleTo( "NeoAxis.Core" )]
+[assembly: InternalsVisibleTo( "NeoAxis.Core.Editor" )]

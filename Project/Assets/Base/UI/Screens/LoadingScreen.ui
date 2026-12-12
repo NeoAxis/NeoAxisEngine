@@ -1,11 +1,11 @@
-// Made with Dream Engine 2026.2.
+// Made with NeoAxis Engine 2026.2.
 
-.component Dream.UIControl
+.component NeoAxis.UIControl
 {
 	Size = Parent 1 1
 	BackgroundColor = 0 0 0
 	EditorScrollPosition = 0 0
-	.component Dream.UIText
+	.component NeoAxis.UIText
 	{
 		Name = Text
 		Text = Loading...

@@ -235,7 +235,7 @@
       <LinkLibraryDependencies>false</LinkLibraryDependencies>
     </ProjectReference>
     <PostBuildEvent>
-      <Command>copy ..\..\..\..\..\_build\Win64\OpenAL\OpenAL32.dll "..\..\..\..\..\Project\Binaries\Dream.Internal\Platforms\Windows"</Command>
+      <Command>copy ..\..\..\..\..\_build\Win64\OpenAL\OpenAL32.dll "..\..\..\..\..\Project\Binaries\NeoAxis.Internal\Platforms\Windows"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -334,7 +334,7 @@
       <LinkLibraryDependencies>false</LinkLibraryDependencies>
     </ProjectReference>
     <PostBuildEvent>
-      <Command>copy ..\..\..\..\..\_build\Win64\OpenAL\OpenAL32.dll "..\..\..\..\..\Project\Binaries\Dream.Internal\Platforms\Windows"</Command>
+      <Command>copy ..\..\..\..\..\_build\Win64\OpenAL\OpenAL32.dll "..\..\..\..\..\Project\Binaries\NeoAxis.Internal\Platforms\Windows"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|Win32'">

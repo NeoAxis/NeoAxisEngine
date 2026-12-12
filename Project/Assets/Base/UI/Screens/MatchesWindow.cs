@@ -6,9 +6,9 @@ using System.Linq;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
-using Dream;
-using Dream.Cloud;
-using Dream.Networking;
+using NeoAxis;
+using NeoAxis.Cloud;
+using NeoAxis.Networking;
 
 namespace Project
 {
@@ -121,7 +121,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonClose_Click( Dream.UIButton sender )
+		public void ButtonClose_Click( NeoAxis.UIButton sender )
 		{
 			Dispose();
 		}
@@ -137,7 +137,7 @@ namespace Project
 			return base.OnKeyDown( e );
 		}
 
-		public void ButtonNew_Click( Dream.UIButton sender )
+		public void ButtonNew_Click( NeoAxis.UIButton sender )
 		{
 			var client = CloudServiceClient.Client;
 			if( client == null )
@@ -183,7 +183,7 @@ namespace Project
 			} );
 		}
 
-		public void ButtonFind_Click( Dream.UIButton sender )
+		public void ButtonFind_Click( NeoAxis.UIButton sender )
 		{
 		}
 
@@ -296,7 +296,7 @@ namespace Project
 			} );
 		}
 
-		public void ButtonEnter_Click( Dream.UIButton sender )
+		public void ButtonEnter_Click( NeoAxis.UIButton sender )
 		{
 			EnterToSelectedMatch();
 		}
@@ -402,12 +402,12 @@ namespace Project
 			}
 		}
 
-		public void ListMatches_ItemMouseDoubleClick( Dream.UIControl sender, Dream.EMouseButtons button, ref bool handled )
+		public void ListMatches_ItemMouseDoubleClick( NeoAxis.UIControl sender, NeoAxis.EMouseButtons button, ref bool handled )
 		{
 			EnterToSelectedMatch();
 		}
 
-		public void ListMatches_KeyDown( Dream.UIControl sender, Dream.KeyEvent e, ref bool handled )
+		public void ListMatches_KeyDown( NeoAxis.UIControl sender, NeoAxis.KeyEvent e, ref bool handled )
 		{
 			if( e.Key == EKeys.Enter )
 			{

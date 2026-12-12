@@ -1,8 +1,8 @@
 // Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
-using Dream;
-using Dream.Networking;
+using NeoAxis;
+using NeoAxis.Networking;
 
 namespace Project
 {
@@ -76,7 +76,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonClose_Click( Dream.UIButton sender )
+		public void ButtonClose_Click( NeoAxis.UIButton sender )
 		{
 			Dispose();
 		}
@@ -110,7 +110,7 @@ namespace Project
 				list.AddItem( "" );// "Not selected" );
 				predefinedServers.Add( ("", "") );
 
-				//get prefined list from Dream.DefaultSettings.config
+				//get prefined list from NeoAxis.DefaultSettings.config
 				foreach( var block in VirtualFileSystem.DefaultSettingsConfig.Children )
 				{
 					if( string.Compare( block.Name, "PredefinedServer", true ) == 0 )
@@ -163,27 +163,27 @@ namespace Project
 			return GetEditPassword().Text.Value;
 		}
 
-		public void EditAddress_TextChanged( Dream.UIControl obj )
+		public void EditAddress_TextChanged( NeoAxis.UIControl obj )
 		{
 			//lastAddress = GetAddress();
 		}
 
-		public void EditPort_TextChanged( Dream.UIControl obj )
+		public void EditPort_TextChanged( NeoAxis.UIControl obj )
 		{
 			//lastPort = GetPort();
 		}
 
-		public void EditUsername_TextChanged( Dream.UIControl obj )
+		public void EditUsername_TextChanged( NeoAxis.UIControl obj )
 		{
 			//lastUsername = GetUsername();
 		}
 
-		public void EditPassword_TextChanged( Dream.UIControl obj )
+		public void EditPassword_TextChanged( NeoAxis.UIControl obj )
 		{
 			//lastPassword = GetPassword();
 		}
 
-		public void ButtonJoin_Click( Dream.UIButton sender )
+		public void ButtonJoin_Click( NeoAxis.UIButton sender )
 		{
 			lastAddress = GetAddress();
 			lastPort = GetPort();
@@ -244,7 +244,7 @@ namespace Project
 			}
 		}
 
-		public void ListServers_SelectedIndexChanged( Dream.UIList sender )
+		public void ListServers_SelectedIndexChanged( NeoAxis.UIList sender )
 		{
 			if( sender.SelectedIndex > 0 )
 			{

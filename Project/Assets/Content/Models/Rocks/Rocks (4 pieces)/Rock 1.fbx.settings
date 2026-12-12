@@ -1,26 +1,26 @@
-// Made with Dream Engine 2023.1.
+// Made with NeoAxis Engine 2023.1.
 
-.component Dream.Import3D
+.component NeoAxis.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1145, 842\"><KW V=\"1\" A=\"B4B2304ED39C4956A69AB52717B22504\"><CGD /><WS UN=\"1EABE35BD7494682ECAB6297860C33D1\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"5EBDF8261305410055866DA2C3DF67E3\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"B4B2304ED39C4956A69AB52717B22504\"><KP UN=\"88838DD097F04E93FCAFEA4223246FCB\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"70950FA740784F2016B135F69F03C2B2\" S=\"False\"><CPD ObjPath=\"$Materials\\$Material.001\\$Material.001 shader graph\" /></KP><KP UN=\"B4B2304ED39C4956A69AB52717B22504\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	Scale = 0.05
 	LODLevels = 2
 	LODVoxelGrid = _64
-	.component Dream.Component
+	.component NeoAxis.Component
 	{
 		Name = Materials
-		.component Dream.Material
+		.component NeoAxis.Material
 		{
 			Name = Material.001
-			.component Dream.FlowGraph
+			.component NeoAxis.FlowGraph
 			{
 				Name = Material.001 shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Material.001
 					Position = 10 -7
@@ -32,12 +32,12 @@
 			}
 		}
 	}
-	.component Dream.Mesh
+	.component NeoAxis.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "1.0781591034696 -1.14323357840148 0.388025681972795; -0.13551297571635 0.0578568610695194 0.909646563103921 0.388370888807215; 1 1 1"
 		EditorDisplayCollision = True
-		.component Dream.MeshGeometry
+		.component NeoAxis.MeshGeometry
 		{
 			Name = rock_01_im.001_rock_01_im.001
 			VertexStructure
@@ -93,7 +93,7 @@
 				GetByReference = "Content\\Models\\Rocks\\Rocks (4 pieces)\\Data\\Rocks.material"
 			}
 		}
-		.component Dream.MeshLevelOfDetail
+		.component NeoAxis.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -101,10 +101,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component Dream.Mesh
+			.component NeoAxis.Mesh
 			{
 				Name = Mesh
-				.component Dream.MeshGeometry
+				.component NeoAxis.MeshGeometry
 				{
 					Name = rock_01_im.001_rock_01_im.001
 					VertexStructure
@@ -152,11 +152,11 @@
 				}
 			}
 		}
-		.component Dream.RigidBody
+		.component NeoAxis.RigidBody
 		{
 			Name = Collision Definition
 			Transform = "0 0 0; 0 0 0 1; 1 1 1"
-			.component Dream.CollisionShape_Mesh
+			.component NeoAxis.CollisionShape_Mesh
 			{
 				Name = Shape 1
 				ShapeType = Convex

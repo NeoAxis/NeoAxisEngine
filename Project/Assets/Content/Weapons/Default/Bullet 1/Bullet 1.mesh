@@ -1,11 +1,11 @@
-// Made with Dream Engine 2023.1.
+// Made with NeoAxis Engine 2023.1.
 
-.component Dream.Mesh
+.component NeoAxis.Mesh
 {
 	EditorCameraTransform = "0.881307486561527 -0.725018250967574 0.579694445285208; -0.2191854566202 0.0785722056997891 0.915470996498287 0.328172208860071; 1 1 1"
 	VisibilityDistanceFactor = 6
 	Billboard = True
-	.component Dream.MeshGeometry_Sphere
+	.component NeoAxis.MeshGeometry_Sphere
 	{
 		Name = Sphere
 		Radius = 0.03

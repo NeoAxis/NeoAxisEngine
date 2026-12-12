@@ -5,7 +5,7 @@ using System.ComponentModel;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
-using Dream;
+using NeoAxis;
 
 namespace SampleWidgetWinForms
 {
@@ -25,7 +25,7 @@ namespace SampleWidgetWinForms
 			Close();
 		}
 
-		private void WidgetControl1_ViewportCreated( Dream.Editor.EngineViewportControl sender )
+		private void WidgetControl1_ViewportCreated( NeoAxis.Editor.EngineViewportControl sender )
 		{
 			Scene.GetFirst().ViewportUpdateGetCameraSettings += Scene_ViewportUpdateGetCameraSettings;
 

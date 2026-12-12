@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
 VisualStudioVersion = 18.2.11415.280
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dream.Player.UWP", "Sources\Dream.Player.UWP\Dream.Player.UWP.csproj", "{5417393A-BA14-4C40-AAC7-9FD5A5EC9278}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeoAxis.Player.UWP", "Sources\NeoAxis.Player.UWP\NeoAxis.Player.UWP.csproj", "{5417393A-BA14-4C40-AAC7-9FD5A5EC9278}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

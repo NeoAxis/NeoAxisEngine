@@ -1,8 +1,8 @@
-// Made with Dream Engine 2023.1.
+// Made with NeoAxis Engine 2023.1.
 
-.component Dream.SeatType
+.component NeoAxis.SeatType
 {
-	.component Dream.SeatItem
+	.component NeoAxis.SeatItem
 	{
 		Name = Seat Item
 		Transform = "0.13 0 0.06; 0 0 0 1; 1 1 1"

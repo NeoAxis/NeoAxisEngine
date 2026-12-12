@@ -5,7 +5,7 @@ using System.Text;
 using System.IO;
 using System.ComponentModel;
 using System.Diagnostics;
-using Dream;
+using NeoAxis;
 
 namespace Project
 {
@@ -44,7 +44,7 @@ namespace Project
 			{
 				try
 				{
-					var fileName = Path.Combine( VirtualFileSystem.Directories.Binaries, "Dream.Player.exe" );
+					var fileName = Path.Combine( VirtualFileSystem.Directories.Binaries, "NeoAxis.Player.exe" );
 
 					var arguments = $"-server 1 -networkMode Direct -serverPort {port}";
 

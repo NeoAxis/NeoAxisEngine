@@ -1,16 +1,16 @@
-// Made with Dream Engine 2023.1.
+// Made with NeoAxis Engine 2023.1.
 
-.component Dream.Import3D
+.component NeoAxis.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1145, 842\"><KW V=\"1\" A=\"99C3FD361C3842D4EFBD779D21261593\"><CGD /><WS UN=\"CE0978A8E27246DA1996CB0F0AF198D3\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"8B5E4C64987E48A91D99FF7B23129B66\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"99C3FD361C3842D4EFBD779D21261593\"><KP UN=\"EBEAED9D80C0411E48975A0C53D2ABF1\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"99C3FD361C3842D4EFBD779D21261593\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP><KP UN=\"9F61B59B36EF4B96A18DB2B90439E30D\" S=\"False\"><CPD ObjPath=\"$Materials\\$M_Wheel\\$M_Wheel shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	Rotation = -0 0 -0.707106781186548 0.707106781186548
 	Scale = 2.14
 	CenterBySize = True
 	LODScale = 2
-	.component Dream.Component
+	.component NeoAxis.Component
 	{
 		Name = Materials
-		.component Dream.Material
+		.component NeoAxis.Material
 		{
 			Name = M_Wheel
 			BaseColor
@@ -33,15 +33,15 @@
 			{
 				GetByReference = "this:$M_Wheel shader graph\\$Node Texture Sample Metallic\\$Shader Texture Sample\\R"
 			}
-			.component Dream.FlowGraph
+			.component NeoAxis.FlowGraph
 			{
 				Name = M_Wheel shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node M_Wheel
 					Position = 10 -7
@@ -50,7 +50,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Texture Sample Base Color
 					Position = -20 -13
@@ -58,7 +58,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component Dream.ShaderTextureSample
+					.component NeoAxis.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -69,7 +69,7 @@
 						}
 					}
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Texture Sample Metallic
 					Position = -20 -4
@@ -77,7 +77,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component Dream.ShaderTextureSample
+					.component NeoAxis.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -88,7 +88,7 @@
 						}
 					}
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Texture Sample Normal
 					Position = -20 5
@@ -96,7 +96,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component Dream.ShaderTextureSample
+					.component NeoAxis.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -110,13 +110,13 @@
 			}
 		}
 	}
-	.component Dream.Mesh
+	.component NeoAxis.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "0.386930146579009 1.29245811680845 0.502674082210727; 0.14503814310262 0.111008380611716 -0.780744332178329 0.597561180341162; 1 1 1"
 		LODScale = 2
 		EditorDisplayPivot = False
-		.component Dream.MeshGeometry
+		.component NeoAxis.MeshGeometry
 		{
 			Name = wheels_M_Wheel_0.002
 			VertexStructure
@@ -178,7 +178,7 @@
 				GetByReference = "root:$Materials\\$M_Wheel"
 			}
 		}
-		.component Dream.MeshLevelOfDetail
+		.component NeoAxis.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -186,10 +186,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component Dream.Mesh
+			.component NeoAxis.Mesh
 			{
 				Name = Mesh
-				.component Dream.MeshGeometry
+				.component NeoAxis.MeshGeometry
 				{
 					Name = wheels_M_Wheel_0.002
 					VertexStructure
@@ -253,7 +253,7 @@
 				}
 			}
 		}
-		.component Dream.MeshLevelOfDetail
+		.component NeoAxis.MeshLevelOfDetail
 		{
 			Name = LOD 2
 			Distance = 0
@@ -261,10 +261,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 2\\$Mesh"
 			}
-			.component Dream.Mesh
+			.component NeoAxis.Mesh
 			{
 				Name = Mesh
-				.component Dream.MeshGeometry
+				.component NeoAxis.MeshGeometry
 				{
 					Name = wheels_M_Wheel_0.002
 					VertexStructure
@@ -328,7 +328,7 @@
 				}
 			}
 		}
-		.component Dream.MeshLevelOfDetail
+		.component NeoAxis.MeshLevelOfDetail
 		{
 			Name = LOD 3
 			Distance = 0
@@ -336,10 +336,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 3\\$Mesh"
 			}
-			.component Dream.Mesh
+			.component NeoAxis.Mesh
 			{
 				Name = Mesh
-				.component Dream.MeshGeometry
+				.component NeoAxis.MeshGeometry
 				{
 					Name = wheels_M_Wheel_0.002
 					VertexStructure

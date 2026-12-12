@@ -485,10 +485,11 @@ namespace bgfx
 		{
 			BOOL allowTearing = false;
 
-			// BK - CheckFeatureSupport with DXGI_FEATURE_PRESENT_ALLOW_TEARING
-			//      will crash on pre Windows 8. Issue #1356.
-			hr = factory5->CheckFeatureSupport(DXGI_FEATURE_PRESENT_ALLOW_TEARING, &allowTearing, sizeof(allowTearing) );
-			BX_TRACE("Allow tearing is %ssupported.", allowTearing ? "" : "not ");
+			//!!!!betauser
+			//// BK - CheckFeatureSupport with DXGI_FEATURE_PRESENT_ALLOW_TEARING
+			////      will crash on pre Windows 8. Issue #1356.
+			//hr = factory5->CheckFeatureSupport(DXGI_FEATURE_PRESENT_ALLOW_TEARING, &allowTearing, sizeof(allowTearing) );
+			//BX_TRACE("Allow tearing is %ssupported.", allowTearing ? "" : "not ");
 
 			scdFlags |= allowTearing ? DXGI_SWAP_CHAIN_FLAG_ALLOW_TEARING : 0;
 			scdFlags |= false
@@ -739,10 +740,11 @@ namespace bgfx
 		{
 			BOOL allowTearing = false;
 
-			// BK - CheckFeatureSupport with DXGI_FEATURE_PRESENT_ALLOW_TEARING
-			//      will crash on pre Windows 8. Issue #1356.
-			hr = factory5->CheckFeatureSupport(DXGI_FEATURE_PRESENT_ALLOW_TEARING, &allowTearing, sizeof(allowTearing));
-			BX_TRACE("Allow tearing is %ssupported.", allowTearing ? "" : "not ");
+			//!!!!betauser
+			//// BK - CheckFeatureSupport with DXGI_FEATURE_PRESENT_ALLOW_TEARING
+			////      will crash on pre Windows 8. Issue #1356.
+			//hr = factory5->CheckFeatureSupport(DXGI_FEATURE_PRESENT_ALLOW_TEARING, &allowTearing, sizeof(allowTearing));
+			//BX_TRACE("Allow tearing is %ssupported.", allowTearing ? "" : "not ");
 
 			scdFlags |= allowTearing ? DXGI_SWAP_CHAIN_FLAG_ALLOW_TEARING : 0;
 			scdFlags |= false

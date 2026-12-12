@@ -3,12 +3,12 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 using System.ComponentModel;
-using Dream;
+using NeoAxis;
 using System.Threading.Tasks;
 
 namespace Project
 {
-	public class MessageBoxWindow : Dream.UIWindow
+	public class MessageBoxWindow : NeoAxis.UIWindow
 	{
 		ResultDelegate resultHandler;
 		object resultHandlerAnyData;
@@ -47,7 +47,7 @@ namespace Project
 			get { return CoverOtherControlsEnum.AllPreviousInHierarchy; }
 		}
 
-		public void Button_Click( Dream.UIButton sender )
+		public void Button_Click( NeoAxis.UIButton sender )
 		{
 			//close window
 			RemoveFromParent( true );

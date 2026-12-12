@@ -1,4 +1,4 @@
-.component Dream.Component_Material
+.component NeoAxis.Component_Material
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1195, 842\"><KW V=\"1\" A=\"BC13FA89F8DB433CA8BF2D276C6AE1E1\"><CGD /><WS UN=\"AF8E039079D944341F90ACD46DB01036\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"6E4AAE3197EF42FFB5A7C0AAD408FCEC\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"BC13FA89F8DB433CA8BF2D276C6AE1E1\"><KP UN=\"5A852C566D5042342F9B28114D8AFFD1\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"BC13FA89F8DB433CA8BF2D276C6AE1E1\" S=\"False\"><CPD ObjPath=\"$Shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	BaseColor
@@ -13,15 +13,15 @@
 	{
 		GetByReference = "this:$Shader graph\\$Node Texture Sample 2\\$Texture Sample\\RGBA"
 	}
-	.component Dream.Component_FlowGraph
+	.component NeoAxis.Component_FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = 0 0
 		Specialization
 		{
-			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 		}
-		.component Dream.Component_FlowGraphNode
+		.component NeoAxis.Component_FlowGraphNode
 		{
 			Name = "Node "
 			Position = 10 -7
@@ -30,7 +30,7 @@
 				GetByReference = "this:..\\.."
 			}
 		}
-		.component Dream.Component_FlowGraphNode
+		.component NeoAxis.Component_FlowGraphNode
 		{
 			Name = Node Texture Sample 1
 			Position = -20 -14
@@ -38,7 +38,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.Component_ShaderTextureSample
+			.component NeoAxis.Component_ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0
@@ -49,7 +49,7 @@
 				}
 			}
 		}
-		.component Dream.Component_FlowGraphNode
+		.component NeoAxis.Component_FlowGraphNode
 		{
 			Name = Node Texture Sample 2
 			Position = -20 4
@@ -57,7 +57,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.Component_ShaderTextureSample
+			.component NeoAxis.Component_ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0
@@ -68,7 +68,7 @@
 				}
 			}
 		}
-		.component Dream.Component_FlowGraphNode
+		.component NeoAxis.Component_FlowGraphNode
 		{
 			Name = Node Texture Sample 3
 			Position = -20 -5
@@ -76,7 +76,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.Component_ShaderTextureSample
+			.component NeoAxis.Component_ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0
@@ -87,7 +87,7 @@
 				}
 			}
 		}
-		.component Dream.Component_FlowGraphNode
+		.component NeoAxis.Component_FlowGraphNode
 		{
 			Name = Node Invoke Member 1
 			Position = -5 -11
@@ -95,13 +95,13 @@
 			{
 				GetByReference = "this:$Invoke Member"
 			}
-			.component Dream.Component_InvokeMember
+			.component NeoAxis.Component_InvokeMember
 			{
 				Name = Invoke Member
 				__parameter_V2 = 0.6352941 0.2978823 0.2159216
 				Member
 				{
-					GetByReference = "Dream.ColorValue|method:op_Multiply(Dream.ColorValue,Dream.ColorValue)"
+					GetByReference = "NeoAxis.ColorValue|method:op_Multiply(NeoAxis.ColorValue,NeoAxis.ColorValue)"
 				}
 				Exit
 				{

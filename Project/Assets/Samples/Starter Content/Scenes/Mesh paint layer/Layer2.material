@@ -1,19 +1,19 @@
-.component Dream.Component_Material
+.component NeoAxis.Component_Material
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1174, 842\"><KW V=\"1\" A=\"38010E9E041C4956B1882FA53523F8F7\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"FA974C97355346C0ED990E8B1E19049D\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"38010E9E041C4956B1882FA53523F8F7\"><KP UN=\"AADD42D09733492DA48363893ABF811C\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"38010E9E041C4956B1882FA53523F8F7\" S=\"False\"><CPD ObjPath=\"$Shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	BaseColor
 	{
 		GetByReference = "this:$Shader graph\\$Node Texture Sample 1\\$Texture Sample\\RGBA"
 	}
-	.component Dream.Component_FlowGraph
+	.component NeoAxis.Component_FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = 0 0
 		Specialization
 		{
-			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 		}
-		.component Dream.Component_FlowGraphNode
+		.component NeoAxis.Component_FlowGraphNode
 		{
 			Name = "Node "
 			Position = 10 -7
@@ -22,7 +22,7 @@
 				GetByReference = "this:..\\.."
 			}
 		}
-		.component Dream.Component_FlowGraphNode
+		.component NeoAxis.Component_FlowGraphNode
 		{
 			Name = Node Texture Sample 1
 			Position = -16 -9
@@ -30,7 +30,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.Component_ShaderTextureSample
+			.component NeoAxis.Component_ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location2 = 0 0

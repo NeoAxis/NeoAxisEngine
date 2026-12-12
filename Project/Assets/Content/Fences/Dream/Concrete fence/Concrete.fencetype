@@ -1,8 +1,0 @@
-.component Dream.Component_FenceType
-{
-	PanelLength = 3
-	FullPanel
-	{
-		GetByReference = "Content\\Fences\\Dream\\Concrete fence\\Data\\Concrete fence.fbx|$Mesh"
-	}
-}

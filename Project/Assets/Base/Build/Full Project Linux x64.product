@@ -1,6 +1,6 @@
-// Made with Dream Engine 2026.1.
+// Made with NeoAxis Engine 2026.1.
 
-.component Dream.Product_Linux
+.component NeoAxis.Product_Linux
 {
 	Name = Full Project
 	SortOrder = -2300

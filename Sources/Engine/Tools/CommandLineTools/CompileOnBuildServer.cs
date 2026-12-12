@@ -4,8 +4,8 @@
 //using System.Text;
 //using System.Xml;
 //using System.Diagnostics;
-//using Dream;
-//using Dream.Networking;
+//using NeoAxis;
+//using NeoAxis.Networking;
 
 //namespace CommandLineTools
 //{

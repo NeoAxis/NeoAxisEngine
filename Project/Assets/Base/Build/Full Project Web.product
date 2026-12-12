@@ -1,6 +1,6 @@
-// Made with Dream Engine 2021.3.
+// Made with NeoAxis Engine 2021.3.
 
-.component Dream.Product_Web
+.component NeoAxis.Product_Web
 {
 	Name = Full Project
 	SortOrder = -2800

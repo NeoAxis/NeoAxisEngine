@@ -5,7 +5,7 @@ using System.Text;
 using System.ComponentModel;
 using System.Linq;
 using System.IO;
-using Dream;
+using NeoAxis;
 
 namespace Project
 {
@@ -200,7 +200,7 @@ namespace Project
 				ScreenMessages.Add( "No more levels." );
 		}
 
-		/*public void ButtonExit_Click(Dream.UIButton sender)
+		/*public void ButtonExit_Click(NeoAxis.UIButton sender)
         {
 			SimulationApp.ChangeUIScreen( @"Base\UI\Screens\MainMenuScreen.ui" );
         }*/

@@ -1,6 +1,6 @@
-// Made with Dream Engine 2022.2.
+// Made with NeoAxis Engine 2022.2.
 
-.component Dream.Material
+.component NeoAxis.Material
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1145, 842\"><KW V=\"1\" A=\"2865953EFA95440F3EB0E0A6D81CB058\"><CGD /><WS UN=\"24934D6D27544F7D09A6B4722C371B34\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"0D0388B64EE44C51C69C780705157A8A\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"2865953EFA95440F3EB0E0A6D81CB058\"><KP UN=\"01712BDE725048C5828D6A99D8A792DD\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"2865953EFA95440F3EB0E0A6D81CB058\" S=\"False\"><CPD ObjPath=\"$Shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	DisplacementScale = 0.02
@@ -20,15 +20,15 @@
 	{
 		GetByReference = "this:$Shader graph\\$Node Texture Sample AmbientOcclusion\\$Shader Texture Sample\\R"
 	}
-	.component Dream.FlowGraph
+	.component NeoAxis.FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = 0 0
 		Specialization
 		{
-			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = "Node "
 			Position = 10 -7
@@ -37,7 +37,7 @@
 				GetByReference = "this:..\\.."
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample BaseColor
 			Position = -20 -18
@@ -45,7 +45,7 @@
 			{
 				GetByReference = "this:$Shader Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Shader Texture Sample
 				RemoveTiling = True
@@ -57,7 +57,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample Roughness
 			Position = -20 -9
@@ -65,7 +65,7 @@
 			{
 				GetByReference = "this:$Shader Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Shader Texture Sample
 				RemoveTiling = True
@@ -77,7 +77,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample Normal
 			Position = -20 0
@@ -85,7 +85,7 @@
 			{
 				GetByReference = "this:$Shader Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Shader Texture Sample
 				RemoveTiling = True
@@ -97,7 +97,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample AmbientOcclusion
 			Position = -20 9
@@ -105,7 +105,7 @@
 			{
 				GetByReference = "this:$Shader Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Shader Texture Sample
 				RemoveTiling = True

@@ -2,7 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
-using Dream;
+using NeoAxis;
 
 namespace Project
 {
@@ -159,14 +159,14 @@ namespace Project
 		{
 			GetImagesTransparency( out var engine, out var project );
 
-			var image = Components[ "DreamLogo_DarkBackground" ] as UIImage;
+			var image = Components[ "NeoAxisLogo_DarkBackground" ] as UIImage;
 			if( image != null )
 			{
 				image.Visible = drawSplashScreen == ProjectSettingsPage_General.EngineSplashScreenStyleEnum.BlackBackground && PoweredByTime != 0;
 				image.ColorMultiplier = new ColorValue( 1, 1, 1, engine );
 			}
 
-			image = Components[ "DreamLogo_LightBackground" ] as UIImage;
+			image = Components[ "NeoAxisLogo_LightBackground" ] as UIImage;
 			if( image != null )
 			{
 				image.Visible = drawSplashScreen == ProjectSettingsPage_General.EngineSplashScreenStyleEnum.WhiteBackground && PoweredByTime != 0;
@@ -177,14 +177,14 @@ namespace Project
 			if( image != null )
 				image.ColorMultiplier = new ColorValue( 1, 1, 1, project );
 
-			image = Components[ "DreamLogo_DarkBackground_Small" ] as UIImage;
+			image = Components[ "NeoAxisLogo_DarkBackground_Small" ] as UIImage;
 			if( image != null )
 			{
 				image.Visible = drawSplashScreen == ProjectSettingsPage_General.EngineSplashScreenStyleEnum.BlackBackgroundSmall;
 				image.ColorMultiplier = new ColorValue( 1, 1, 1, project );
 			}
 
-			image = Components[ "DreamLogo_LightBackground_Small" ] as UIImage;
+			image = Components[ "NeoAxisLogo_LightBackground_Small" ] as UIImage;
 			if( image != null )
 			{
 				image.Visible = drawSplashScreen == ProjectSettingsPage_General.EngineSplashScreenStyleEnum.WhiteBackgroundSmall;

@@ -2,7 +2,7 @@
 using System.Text;
 using System.Xml;
 using System.Diagnostics;
-using Dream;
+using NeoAxis;
 
 namespace CommandLineTools
 {

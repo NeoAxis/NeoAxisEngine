@@ -20,7 +20,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Dream.Core\Dream.Core.csproj" />
+    <ProjectReference Include="..\..\NeoAxis.Core\NeoAxis.Core.csproj" />
   </ItemGroup>
 
 </Project>

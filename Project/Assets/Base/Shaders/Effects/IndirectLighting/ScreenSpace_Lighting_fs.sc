@@ -295,7 +295,7 @@ float getDepth(vec2 coord)
 }
 
 //!!!!reconstructWorldPosition
-//!!!!РјРѕР¶РЅРѕ РїСЂРѕС‰Рµ РїРѕР»СѓС‡РёС‚СЊ РІСЂРѕРґРµ
+//!!!!можно проще получить вроде
 vec3 getViewPosition(vec2 coord)
 {
 	vec3 pos;
@@ -326,7 +326,7 @@ float random2( vec2 p )
 {
 	vec2 k1 = vec2(
 		23.14069263277926, // e^pi (Gelfond's constant)
-		2.665144142690225 // 2^sqrt(2) (Gelfondaв‚¬вЂњSchneider constant)
+		2.665144142690225 // 2^sqrt(2) (Gelfonda€“Schneider constant)
 	);
 	return frac( cos( dot( p, k1 ) ) * 12345.6789 );
 }
@@ -406,7 +406,7 @@ vec3 raymarch(vec3 position, vec3 direction)
 		vec2 screenCoord = getScreenCoordFromWorldPosition(currentPosition);
 		//vec2 screenCoord = getScreenCoord(currentPosition);
 		
-		//!!!!zFar РїСЂРѕРІРµСЂСЏС‚СЊ?
+		//!!!!zFar проверять?
 		if( screenCoord.x < 0.0 || screenCoord.x > 1.0 || screenCoord.y < 0.0 || screenCoord.y > 1.0)
 			return vec3_splat(0);
 		//if( screenCoord.x < 0.0 || screenCoord.x > 1.0 || screenCoord.y < 0.0 || screenCoord.y > 1.0 || currentPosition.z >  zFar.x || currentPosition.z <  zNear.x)
@@ -418,8 +418,8 @@ vec3 raymarch(vec3 position, vec3 direction)
 		vec3 position2 = getWorldPositionFromScreenCoord(screenCoord);
 		float penetration = length(currentPosition - cameraPosition.xyz) - length(position2 - cameraPosition.xyz);
 		
-		////!!!!РІ world РєРѕРѕСЂРґРёРЅР°С‚Р°С… РёРЅР°С‡Рµ
-		////!!!!РјРѕР¶РµС‚ СЃС‡РёС‚Р°С‚СЊ СЂР°СЃСЃС‚РѕСЏРЅРёРµ РґРѕ Р»СѓС‡Р°?
+		////!!!!в world координатах иначе
+		////!!!!может считать расстояние до луча?
 		//float penetration = length(currentPosition) - length(getViewPosition(screenCoord));
 		
 		if (penetration > 0.0)
@@ -450,7 +450,7 @@ vec3 raymarch(vec3 position, vec3 direction)
 	vec3 color = vec3_splat(0);
 	int count = 0;
 
-	//!!!!РЅРѕСЂРјР°Р»СЊ РїСЂРѕРІРµСЂСЏС‚СЊ
+	//!!!!нормаль проверять
 
 	vec2 noiseUV = v_texCoord0 * viewportSize.xy * noiseTextureSize.zw;
 	vec4 noise = texture2D(s_noiseTexture, noiseUV);
@@ -492,7 +492,7 @@ vec3 raymarch(vec3 position, vec3 direction)
 			if(angleCoef <= 1.0f)
 			{
 
-				//!!!!СЂР°СЃСЃС‚РѕСЏРЅРёРµ СѓС‡РёС‚С‹РІР°С‚СЊ
+				//!!!!расстояние учитывать
 		
 				vec2 screenCoord = getScreenCoordFromWorldPosition(collision);
 				//vec2 screenCoord = getScreenCoord(collision);

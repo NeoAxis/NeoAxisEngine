@@ -2,8 +2,8 @@
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using Dream;
-using Dream.Editor;
+using NeoAxis;
+using NeoAxis.Editor;
 
 namespace CommandLineTools
 {

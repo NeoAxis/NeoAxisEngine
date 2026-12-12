@@ -1,10 +1,10 @@
-// Made with Dream Engine 2026.2.
+// Made with NeoAxis Engine 2026.2.
 
 .component Project.SimpleGameScreen
 {
 	Size = Parent 1 1
 	EditorScrollPosition = 0 0
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button Next Level
 		Text = Next Level
@@ -17,7 +17,7 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -26,14 +26,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonNextLevel_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonNextLevel_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button In-Game Menu
 		Text = In-Game Menu
@@ -45,7 +45,7 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -54,19 +54,19 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonInGameMenu_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonInGameMenu_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
-		.component Dream.UITooltip
+		.component NeoAxis.UITooltip
 		{
 			Name = Tooltip
 			Text = Open the in-game menu.
 		}
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button System Menu
 		Text = System Menu
@@ -78,7 +78,7 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -87,19 +87,19 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonSystemMenu_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonSystemMenu_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
-		.component Dream.UITooltip
+		.component NeoAxis.UITooltip
 		{
 			Name = Tooltip
 			Text = Open the system menu.
 		}
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button Fullscreen
 		Size = Units 40 40
@@ -114,12 +114,12 @@
 		{
 			GetByReference = "Base\\UI\\Images\\Fullscreen.png"
 		}
-		.component Dream.UITooltip
+		.component NeoAxis.UITooltip
 		{
 			Name = Tooltip
 			Text = Toggle fullscreen mode.
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -128,7 +128,7 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonFullscreen_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonFullscreen_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{

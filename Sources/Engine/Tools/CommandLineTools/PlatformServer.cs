@@ -4,8 +4,8 @@ using System.Diagnostics;
 using System.Threading;
 using System.IO;
 using System.IO.Compression;
-using Dream;
-using Dream.Networking;
+using NeoAxis;
+using NeoAxis.Networking;
 
 namespace CommandLineTools
 {
@@ -175,8 +175,8 @@ namespace CommandLineTools
 			//create or clear project directory
 			string homePath = Environment.GetFolderPath( Environment.SpecialFolder.MyDocuments );
 			//string homePath = Environment.GetFolderPath( Environment.SpecialFolder.UserProfile );
-			var projectDirectory = Path.Combine( homePath, "DreamPlatformServer" );
-			//var projectDirectory = Path.Combine( Path.GetTempPath(), "DreamPlatformServer" );
+			var projectDirectory = Path.Combine( homePath, "NeoAxisPlatformServer" );
+			//var projectDirectory = Path.Combine( Path.GetTempPath(), "NeoAxisPlatformServer" );
 			if( Directory.Exists( projectDirectory ) )
 			{
 				try
@@ -195,7 +195,7 @@ namespace CommandLineTools
 			else
 				Directory.CreateDirectory( projectDirectory );
 
-			serverNode = new PlatformServerNode( "Dream Platform Server", EngineInfo.Version, 100000, ConnectionDefaultMaxLifetime, ConnectionKeepAliveTime, ConnectionAllowReconnect, fullPathToDatabase, databaseReadOnly, projectDirectory, out error );
+			serverNode = new PlatformServerNode( "NeoAxis Platform Server", EngineInfo.Version, 100000, ConnectionDefaultMaxLifetime, ConnectionKeepAliveTime, ConnectionAllowReconnect, fullPathToDatabase, databaseReadOnly, projectDirectory, out error );
 			if( !string.IsNullOrEmpty( error ) )
 			{
 				serverNode.Dispose();

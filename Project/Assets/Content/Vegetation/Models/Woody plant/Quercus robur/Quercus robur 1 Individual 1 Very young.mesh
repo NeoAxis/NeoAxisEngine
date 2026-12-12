@@ -1,10 +1,10 @@
-// Made with Dream Engine 2024.1.
+// Made with NeoAxis Engine 2024.1.
 
-.component Dream.Mesh
+.component NeoAxis.Mesh
 {
 	LODScaleShadows = 2
 	EditorDisplayCollision = True
-	.component Dream.MeshGeometry
+	.component NeoAxis.MeshGeometry
 	{
 		Name = Geometry 1
 		VertexStructure
@@ -66,7 +66,7 @@
 			GetByReference = "Content\\Vegetation\\Models\\Woody plant\\Quercus robur\\Data\\Bark.material"
 		}
 	}
-	.component Dream.MeshGeometry
+	.component NeoAxis.MeshGeometry
 	{
 		Name = Geometry 2
 		VertexStructure
@@ -128,7 +128,7 @@
 			GetByReference = "Content\\Vegetation\\Models\\Woody plant\\Quercus robur\\Data\\Leaves.material"
 		}
 	}
-	.component Dream.MeshLevelOfDetail
+	.component NeoAxis.MeshLevelOfDetail
 	{
 		Name = LOD 1
 		Distance = 9.38954047858715
@@ -136,11 +136,11 @@
 		{
 			GetByReference = "this:$Mesh"
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
 			LODScaleShadows = 2
-			.component Dream.MeshGeometry
+			.component NeoAxis.MeshGeometry
 			{
 				Name = Geometry 1
 				VertexStructure
@@ -202,7 +202,7 @@
 					GetByReference = "Content\\Vegetation\\Models\\Woody plant\\Quercus robur\\Data\\Bark.material"
 				}
 			}
-			.component Dream.MeshGeometry
+			.component NeoAxis.MeshGeometry
 			{
 				Name = Geometry 2
 				VertexStructure
@@ -266,7 +266,7 @@
 			}
 		}
 	}
-	.component Dream.MeshLevelOfDetail
+	.component NeoAxis.MeshLevelOfDetail
 	{
 		Name = LOD 2
 		Distance = 18.7790809571743
@@ -274,11 +274,11 @@
 		{
 			GetByReference = "this:$Mesh"
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
 			LODScaleShadows = 2
-			.component Dream.MeshGeometry
+			.component NeoAxis.MeshGeometry
 			{
 				Name = Geometry 1
 				VertexStructure
@@ -339,7 +339,7 @@
 					GetByReference = "Content\\Vegetation\\Models\\Woody plant\\Quercus robur\\Data\\Bark.material"
 				}
 			}
-			.component Dream.MeshGeometry
+			.component NeoAxis.MeshGeometry
 			{
 				Name = Geometry 2
 				VertexStructure
@@ -403,7 +403,7 @@
 			}
 		}
 	}
-	.component Dream.MeshLevelOfDetail
+	.component NeoAxis.MeshLevelOfDetail
 	{
 		Name = LOD 3
 		Distance = 28.16862143576145
@@ -411,11 +411,11 @@
 		{
 			GetByReference = "this:$Mesh"
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
 			LODScaleShadows = 2
-			.component Dream.MeshGeometry
+			.component NeoAxis.MeshGeometry
 			{
 				Name = Geometry
 				VertexStructure
@@ -460,17 +460,17 @@
 						.elementsZip = True
 					}
 				}
-				.component Dream.MultiMaterial
+				.component NeoAxis.MultiMaterial
 				{
 					Name = Material
 					Materials
 					{
 						Count = 2
-						0 "Dream.Reference<Dream.Material>"
+						0 "NeoAxis.Reference<NeoAxis.Material>"
 						{
 							GetByReference = "Content\\Vegetation\\Models\\Woody plant\\Quercus robur\\Data\\Bark.material"
 						}
-						1 "Dream.Reference<Dream.Material>"
+						1 "NeoAxis.Reference<NeoAxis.Material>"
 						{
 							GetByReference = "Content\\Vegetation\\Models\\Woody plant\\Quercus robur\\Data\\Leaves.material"
 						}
@@ -479,11 +479,11 @@
 			}
 		}
 	}
-	.component Dream.RigidBody
+	.component NeoAxis.RigidBody
 	{
 		Name = Collision Definition
 		Transform = "0 0 0; 0 0 0 1; 1 1 1"
-		.component Dream.CollisionShape_Cone
+		.component NeoAxis.CollisionShape_Cone
 		{
 			Name = Shape
 			LocalTransform = "0 0 4.17525997331005; 0 0 0 1; 1 1 1"

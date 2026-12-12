@@ -39,8 +39,8 @@
     <None Remove="User settings\**" />
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="Dream.Core">
-      <HintPath>Binaries\Dream.Core.dll</HintPath>
+    <Reference Include="NeoAxis.Core">
+      <HintPath>Binaries\NeoAxis.Core.dll</HintPath>
       <SpecificVersion>false</SpecificVersion>
       <Private>false</Private>
     </Reference>

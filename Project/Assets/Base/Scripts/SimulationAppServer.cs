@@ -7,8 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
-using Dream;
-using Dream.Networking;
+using NeoAxis;
+using NeoAxis.Networking;
 
 namespace Project
 {
@@ -186,7 +186,7 @@ namespace Project
 			var databaseReadOnly = true;
 			var projectDirectory = "";
 
-			serverNode = new SimulationAppServerNode( "Dream Project Server", EngineInfo.Version, 100000, ConnectionDefaultMaxLifetime, ConnectionKeepAliveTime, ConnectionAllowReconnect, fullPathToDatabase, databaseReadOnly, projectDirectory, out error );
+			serverNode = new SimulationAppServerNode( "NeoAxis Project Server", EngineInfo.Version, 100000, ConnectionDefaultMaxLifetime, ConnectionKeepAliveTime, ConnectionAllowReconnect, fullPathToDatabase, databaseReadOnly, projectDirectory, out error );
 			if( !string.IsNullOrEmpty( error ) )
 			{
 				serverNode.Dispose();

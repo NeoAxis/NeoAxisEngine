@@ -1,6 +1,6 @@
-// Made with Dream Engine 2027.1.
+// Made with NeoAxis Engine 2027.1.
 
-.component Dream.FontComponent
+.component NeoAxis.FontComponent
 {
 	SizeMultiplier = 0.98 1
 	CharacterRanges

@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Threading;
-using Dream;
+using NeoAxis;
 
 namespace Project
 {
@@ -350,7 +350,7 @@ namespace Project
 			set
 			{
 				networkLogging = value;
-				Dream.Networking.NetworkCommonSettings.NetworkLogging = networkLogging;
+				NeoAxis.Networking.NetworkCommonSettings.NetworkLogging = networkLogging;
 			}
 		}
 

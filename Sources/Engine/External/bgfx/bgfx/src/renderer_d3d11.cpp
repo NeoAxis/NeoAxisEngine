@@ -2446,11 +2446,12 @@ namespace bgfx { namespace d3d11
 					{
 						uint32_t presentFlags = 0;
 
-						if (!syncInterval
-						&&  m_dxgi.tearingSupported() )
-						{
-							presentFlags |= DXGI_PRESENT_ALLOW_TEARING;
-						}
+						//!!!!betauser
+						//if (!syncInterval
+						//&&  m_dxgi.tearingSupported() )
+						//{
+						//	presentFlags |= DXGI_PRESENT_ALLOW_TEARING;
+						//}
 
 						hr = m_swapChain->Present(syncInterval, presentFlags);
 

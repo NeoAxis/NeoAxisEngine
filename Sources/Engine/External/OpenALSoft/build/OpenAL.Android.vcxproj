@@ -372,7 +372,7 @@
     </Link>
     <PostBuildEvent />
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.so" "$(SolutionDir)Project\Sources\Dream.Player.Android\lib\x64\"
+      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.so" "$(SolutionDir)Project\Sources\NeoAxis.Player.Android\lib\x64\"
 rem copy ..\..\_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.a ..\Lib\Android\$(Platform)\</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -412,7 +412,7 @@ rem copy ..\..\_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryMan
     </Link>
     <PostBuildEvent />
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Android\$(Platform)\OpenAL.Android\libOpenAL.so" "$(SolutionDir)Project\Sources\Dream.Player.Android\lib\arm64-v8a\"
+      <Command>copy "$(SolutionDir)_build\Android\$(Platform)\OpenAL.Android\libOpenAL.so" "$(SolutionDir)Project\Sources\NeoAxis.Player.Android\lib\arm64-v8a\"
 rem copy "..\..\_build\Android\$(Platform)\NativeMemoryManager.Android\libNativeMemoryManager.a" "..\Lib\Android\$(Platform)"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -452,7 +452,7 @@ rem copy "..\..\_build\Android\$(Platform)\NativeMemoryManager.Android\libNative
     </Link>
     <PostBuildEvent />
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Android\$(Platform)\OpenAL.Android\libOpenAL.so" "$(SolutionDir)Project\Sources\Dream.Player.Android\lib\armeabi-v7a\"
+      <Command>copy "$(SolutionDir)_build\Android\$(Platform)\OpenAL.Android\libOpenAL.so" "$(SolutionDir)Project\Sources\NeoAxis.Player.Android\lib\armeabi-v7a\"
 rem copy "..\..\_build\Android\$(Platform)\NativeMemoryManager.Android\libNativeMemoryManager.a" "..\Lib\Android\$(Platform)"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -491,7 +491,7 @@ rem copy "..\..\_build\Android\$(Platform)\NativeMemoryManager.Android\libNative
       <VerboseOutput>false</VerboseOutput>
     </Link>
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.a" "$(SolutionDir)Project\Binaries\Dream.Internal\Platforms\Android"
+      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.a" "$(SolutionDir)Project\Binaries\NeoAxis.Internal\Platforms\Android"
 </Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -529,7 +529,7 @@ rem copy "..\..\_build\Android\$(Platform)\NativeMemoryManager.Android\libNative
       <VerboseOutput>false</VerboseOutput>
     </Link>
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.a" "$(SolutionDir)Project\Binaries\Dream.Internal\Platforms\Android"
+      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.a" "$(SolutionDir)Project\Binaries\NeoAxis.Internal\Platforms\Android"
 </Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -567,7 +567,7 @@ rem copy "..\..\_build\Android\$(Platform)\NativeMemoryManager.Android\libNative
       <VerboseOutput>false</VerboseOutput>
     </Link>
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.a" "$(SolutionDir)Project\Binaries\Dream.Internal\Platforms\Android"
+      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.a" "$(SolutionDir)Project\Binaries\NeoAxis.Internal\Platforms\Android"
 </Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -603,7 +603,7 @@ rem copy "..\..\_build\Android\$(Platform)\NativeMemoryManager.Android\libNative
       <DebuggerSymbolInformation>OmitAllSymbolInformation</DebuggerSymbolInformation>
     </Link>
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.so" "$(SolutionDir)Project\Binaries\Dream.Internal\Platforms\Android\$(Platform)"
+      <Command>copy "$(SolutionDir)_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.so" "$(SolutionDir)Project\Binaries\NeoAxis.Internal\Platforms\Android\$(Platform)"
 rem copy ..\..\_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryManager.a ..\Lib\Android\$(Platform)
 
 
@@ -644,7 +644,7 @@ rem copy ..\..\_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryMan
       <AdditionalOptions>-lm %(AdditionalOptions)</AdditionalOptions>
     </Link>
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Android\$(Platform)\OpenAL.Android\libOpenAL.so" "$(SolutionDir)Project\Sources\Dream.Player.Android\lib\arm64-v8a\"</Command>
+      <Command>copy "$(SolutionDir)_build\Android\$(Platform)\OpenAL.Android\libOpenAL.so" "$(SolutionDir)Project\Sources\NeoAxis.Player.Android\lib\arm64-v8a\"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM'">
@@ -681,7 +681,7 @@ rem copy ..\..\_build\Android\x64\NativeMemoryManager.Android\libNativeMemoryMan
       <AdditionalOptions>-lm %(AdditionalOptions)</AdditionalOptions>
     </Link>
     <PostBuildEvent>
-      <Command>copy "$(SolutionDir)_build\Android\$(Platform)\OpenAL.Android\libOpenAL.so" "$(SolutionDir)Project\Sources\Dream.Player.Android\lib\armeabi-v7a\"</Command>
+      <Command>copy "$(SolutionDir)_build\Android\$(Platform)\OpenAL.Android\libOpenAL.so" "$(SolutionDir)Project\Sources\NeoAxis.Player.Android\lib\armeabi-v7a\"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

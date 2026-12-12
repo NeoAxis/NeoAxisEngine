@@ -5,7 +5,7 @@ VisualStudioVersion = 18.2.11415.280
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Project", "Project.csproj", "{77A0E3BB-AD36-4128-9790-966770EAC238}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dream.Player", "Sources\Dream.Player\Dream.Player.csproj", "{D7680B85-EA28-620F-4854-7981F4BF54C3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeoAxis.Player", "Sources\NeoAxis.Player\NeoAxis.Player.csproj", "{D7680B85-EA28-620F-4854-7981F4BF54C3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

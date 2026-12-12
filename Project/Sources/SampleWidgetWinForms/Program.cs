@@ -2,7 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
-using Dream.Widget;
+using NeoAxis.Widget;
 
 namespace SampleWidgetWinForms
 {

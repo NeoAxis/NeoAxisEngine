@@ -1,14 +1,14 @@
-// Made with Dream Engine 2024.1.
+// Made with NeoAxis Engine 2024.1.
 
-.component Dream.Import3D
+.component NeoAxis.Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1149, 842\"><KW V=\"1\" A=\"F5A168C0D0EA4E9B008C09A6045F6E4E\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"17A6FA723C524C65FA84CC763AC6A401\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"F5A168C0D0EA4E9B008C09A6045F6E4E\"><KP UN=\"6EA1FA0F2E4B4E418080CDD5969674C9\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"F5A168C0D0EA4E9B008C09A6045F6E4E\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP><KP UN=\"429DFA405F4D4E6739AB805AFE0F4D4A\" S=\"False\"><CPD ObjPath=\"$Materials\\$M_Street_Light_Pole\\$M_Street_Light_Pole shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	EditorCameraTransform = "1.37704294775239 -1.13284101713683 0.905772570758137; -0.2191854566202 0.0785722056997891 0.915470996498287 0.328172208860071; 1 1 1"
 	Scale = 1.7
-	.component Dream.Component
+	.component NeoAxis.Component
 	{
 		Name = Materials
-		.component Dream.Material
+		.component NeoAxis.Material
 		{
 			Name = M_Street_Light_Pole
 			BaseColor
@@ -27,15 +27,15 @@
 			{
 				GetByReference = "this:$M_Street_Light_Pole shader graph\\$Node Texture Sample Normal\\$Shader Texture Sample\\RGBA"
 			}
-			.component Dream.FlowGraph
+			.component NeoAxis.FlowGraph
 			{
 				Name = M_Street_Light_Pole shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node M_Street_Light_Pole
 					Position = 10 -7
@@ -44,7 +44,7 @@
 						GetByReference = "this:..\\.."
 					}
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Texture Sample Base Color
 					Position = -20 -13
@@ -52,7 +52,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component Dream.ShaderTextureSample
+					.component NeoAxis.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -63,7 +63,7 @@
 						}
 					}
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Texture Sample Metallic
 					Position = -20 -4
@@ -71,7 +71,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component Dream.ShaderTextureSample
+					.component NeoAxis.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -82,7 +82,7 @@
 						}
 					}
 				}
-				.component Dream.FlowGraphNode
+				.component NeoAxis.FlowGraphNode
 				{
 					Name = Node Texture Sample Normal
 					Position = -20 5
@@ -90,7 +90,7 @@
 					{
 						GetByReference = "this:$Shader Texture Sample"
 					}
-					.component Dream.ShaderTextureSample
+					.component NeoAxis.ShaderTextureSample
 					{
 						Name = Shader Texture Sample
 						Location2 = 0 0
@@ -104,11 +104,11 @@
 			}
 		}
 	}
-	.component Dream.Mesh
+	.component NeoAxis.Mesh
 	{
 		Name = Mesh
 		EditorCameraTransform = "3.87323391633471 -3.2072215898621 5.22398599027027; -0.239438257664767 0.0877874998684423 0.907840069740273 0.332849941275772; 1 1 1"
-		.component Dream.MeshGeometry
+		.component NeoAxis.MeshGeometry
 		{
 			Name = SM_Street_Light_M_Street_Light_Pole_0
 			VertexStructure
@@ -164,7 +164,7 @@
 				GetByReference = "root:$Materials\\$M_Street_Light_Pole"
 			}
 		}
-		.component Dream.MeshLevelOfDetail
+		.component NeoAxis.MeshLevelOfDetail
 		{
 			Name = LOD 1
 			Distance = 0
@@ -172,10 +172,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 1\\$Mesh"
 			}
-			.component Dream.Mesh
+			.component NeoAxis.Mesh
 			{
 				Name = Mesh
-				.component Dream.MeshGeometry
+				.component NeoAxis.MeshGeometry
 				{
 					Name = SM_Street_Light_M_Street_Light_Pole_0
 					VertexStructure
@@ -233,7 +233,7 @@
 				}
 			}
 		}
-		.component Dream.MeshLevelOfDetail
+		.component NeoAxis.MeshLevelOfDetail
 		{
 			Name = LOD 2
 			Distance = 0
@@ -241,10 +241,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 2\\$Mesh"
 			}
-			.component Dream.Mesh
+			.component NeoAxis.Mesh
 			{
 				Name = Mesh
-				.component Dream.MeshGeometry
+				.component NeoAxis.MeshGeometry
 				{
 					Name = SM_Street_Light_M_Street_Light_Pole_0
 					VertexStructure
@@ -302,7 +302,7 @@
 				}
 			}
 		}
-		.component Dream.MeshLevelOfDetail
+		.component NeoAxis.MeshLevelOfDetail
 		{
 			Name = LOD 3
 			Distance = 0
@@ -310,10 +310,10 @@
 			{
 				GetByReference = "root:$Mesh\\$LOD 3\\$Mesh"
 			}
-			.component Dream.Mesh
+			.component NeoAxis.Mesh
 			{
 				Name = Mesh
-				.component Dream.MeshGeometry
+				.component NeoAxis.MeshGeometry
 				{
 					Name = SM_Street_Light_M_Street_Light_Pole_0
 					VertexStructure

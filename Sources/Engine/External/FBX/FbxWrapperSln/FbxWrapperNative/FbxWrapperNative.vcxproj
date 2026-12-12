@@ -119,9 +119,9 @@
     </Link>
     <PostBuildEvent>
       <Command>IF $(ConfigurationName) == Debug (
-xcopy "$(ProjectDir)..\build\FbxWrapperNative.dll" "$(ProjectDir)..\..\..\..\..\..\Binaries\Dream.Internal\Platforms\Windows\" /y 
-xcopy "$(ProjectDir)..\build\FbxWrapperNative.pdb" "$(ProjectDir)..\..\..\..\..\..\Binaries\Dream.Internal\Platforms\Windows\" /y
-) ELSE  xcopy "$(ProjectDir)..\build\FbxWrapperNative.dll" "$(ProjectDir)..\..\..\..\..\..\Binaries\Dream.Internal\Platforms\Windows\" /y </Command>
+xcopy "$(ProjectDir)..\build\FbxWrapperNative.dll" "$(ProjectDir)..\..\..\..\..\..\Binaries\NeoAxis.Internal\Platforms\Windows\" /y 
+xcopy "$(ProjectDir)..\build\FbxWrapperNative.pdb" "$(ProjectDir)..\..\..\..\..\..\Binaries\NeoAxis.Internal\Platforms\Windows\" /y
+) ELSE  xcopy "$(ProjectDir)..\build\FbxWrapperNative.dll" "$(ProjectDir)..\..\..\..\..\..\Binaries\NeoAxis.Internal\Platforms\Windows\" /y </Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -166,8 +166,8 @@ xcopy "$(ProjectDir)..\build\FbxWrapperNative.pdb" "$(ProjectDir)..\..\..\..\..\
       <PreserveSbr>true</PreserveSbr>
     </Bscmake>
     <PostBuildEvent>
-      <Command>xcopy "$(ProjectDir)..\build\FbxWrapperNative.dll" "$(ProjectDir)..\..\..\..\..\..\Project\Binaries\Dream.Internal\Platforms\Windows\" /y 
-rem ERASE  "$(ProjectDir)..\..\..\..\..\..\Project\Binaries\Dream.Internal\Platforms\Windows\FbxWrapperNative.pdb"</Command>
+      <Command>xcopy "$(ProjectDir)..\build\FbxWrapperNative.dll" "$(ProjectDir)..\..\..\..\..\..\Project\Binaries\NeoAxis.Internal\Platforms\Windows\" /y 
+rem ERASE  "$(ProjectDir)..\..\..\..\..\..\Project\Binaries\NeoAxis.Internal\Platforms\Windows\FbxWrapperNative.pdb"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>

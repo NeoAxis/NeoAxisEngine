@@ -29,7 +29,7 @@ namespace SampleWidgetWinForms
 		private void InitializeComponent()
 		{
 			buttonClose = new System.Windows.Forms.Button();
-			widgetControl1 = new Dream.Widget.WidgetControlWinForms();
+			widgetControl1 = new NeoAxis.Widget.WidgetControlWinForms();
 			buttonNewForm = new System.Windows.Forms.Button();
 			SuspendLayout();
 			// 
@@ -95,7 +95,7 @@ namespace SampleWidgetWinForms
 		#endregion
 
 		private System.Windows.Forms.Button buttonClose;
-		private Dream.Widget.WidgetControlWinForms widgetControl1;
+		private NeoAxis.Widget.WidgetControlWinForms widgetControl1;
 		private System.Windows.Forms.Button buttonNewForm;
 	}
 }

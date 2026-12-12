@@ -1,6 +1,6 @@
-// Made with Dream Engine 2026.1.
+// Made with NeoAxis Engine 2026.1.
 
-.component Dream.Scene
+.component NeoAxis.Scene
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1143, 963\"><KW V=\"1\" A=\"4E8F1A9109764849FBA8764337C53FA8\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WS UN=\"EE2822F88E754BF93BA3906E32330AAF\" S=\"T,0,50:T,0,50\" D=\"Vertical\"><WC UN=\"753DE069FFC04991C3B9F57735DA9561\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"4E8F1A9109764849FBA8764337C53FA8\"><KP UN=\"4E8F1A9109764849FBA8764337C53FA8\" S=\"False\"><CPD ObjPath=\"\" /></KP></WC><WC UN=\"196A37D5838C43A7F3A1C1DA245A63CC\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"58E19DAABB8E4723B19FFED934541549\"><KP UN=\"58E19DAABB8E4723B19FFED934541549\" S=\"False\"><CPD ObjPath=\"$Character\\$Mesh In Space Animation Controller\\$C# Script\" /></KP></WC></WS></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	RenderingPipeline
@@ -15,13 +15,13 @@
 	{
 		GetByReference = "this:$Camera Editor 2D"
 	}
-	.component Dream.Camera
+	.component NeoAxis.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "2.70476720933872 -0.750929338260028 2.04687903356693; -0.169928858768679 0.172247291808098 0.681431537162379 0.690728683046294; 1 1 1"
 	}
-	.component Dream.Camera
+	.component NeoAxis.Camera
 	{
 		Name = Camera Editor 2D
 		Visible = False
@@ -31,7 +31,7 @@
 		FixedUp = 0 1 0
 		FarClipPlane = 100
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Ambient Light
 		Transform = "18.5822734231225 -5.39737456891382 0.8606866051066; 0.177025544047126 0 0 0.98420625722194; 1 1 1"
@@ -39,7 +39,7 @@
 		Brightness = 30000
 		ShadowNearClipDistance = 0.1
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Light 1
 		Transform = "23.4737008768449 -15.0814890020227 22.8055842838911; -0.48553441582008 -0.67324283509012 0.472744885192886 -0.295825437679109; 1 1 1"
@@ -51,62 +51,62 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component Dream.RenderingPipeline_Basic
+	.component NeoAxis.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
 		ShadowDirectionalDistance = 15
 		ShadowPointSpotlightDistance = 15
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Background Effects
 		}
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Scene Effects
-			.component Dream.RenderingEffect_AmbientOcclusion
+			.component NeoAxis.RenderingEffect_AmbientOcclusion
 			{
 				Name = Ambient Occlusion
 			}
-			.component Dream.RenderingEffect_Bloom
+			.component NeoAxis.RenderingEffect_Bloom
 			{
 				Enabled = False
 				Name = Bloom
 			}
-			.component Dream.RenderingEffect_LensEffects
+			.component NeoAxis.RenderingEffect_LensEffects
 			{
 				Name = Lens Effects
 			}
-			.component Dream.RenderingEffect_ToneMapping
+			.component NeoAxis.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 			}
-			.component Dream.RenderingEffect_ToLDR
+			.component NeoAxis.RenderingEffect_ToLDR
 			{
 				Name = To LDR
 			}
-			.component Dream.RenderingEffect_Antialiasing
+			.component NeoAxis.RenderingEffect_Antialiasing
 			{
 				Name = Antialiasing
 			}
-			.component Dream.RenderingEffect_ResolutionUpscale
+			.component NeoAxis.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component Dream.RenderingEffect_Sharpen
+			.component NeoAxis.RenderingEffect_Sharpen
 			{
 				Name = Sharpen
 			}
-			.component Dream.RenderingEffect_MotionBlur
+			.component NeoAxis.RenderingEffect_MotionBlur
 			{
 				Name = Motion Blur
 			}
 		}
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Final Image Effects
 		}
 	}
-	.component Dream.GameMode
+	.component NeoAxis.GameMode
 	{
 		Name = Game Mode
 		CutsceneStarted = False
@@ -116,7 +116,7 @@
 		ScreenFadingTargetColor = 0 0 0 0
 		ScreenFadingSpeed = 0
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Enabled = False
 		Name = Light 2
@@ -128,7 +128,7 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component Dream.MeshInSpace
+	.component NeoAxis.MeshInSpace
 	{
 		Name = Ground
 		CanBeSelected = False
@@ -144,24 +144,24 @@
 				Count = 0
 			}
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
-			.component Dream.MeshGeometry_Plane
+			.component NeoAxis.MeshGeometry_Plane
 			{
 				Name = Mesh Geometry
 				Dimensions = 100 100
 				UVTilesPerUnit = 0.25 0.25
 			}
 		}
-		.component Dream.RigidBody
+		.component NeoAxis.RigidBody
 		{
 			Name = Collision Body
 			Transform
 			{
 				GetByReference = "this:..\\Transform"
 			}
-			.component Dream.CollisionShape_Mesh
+			.component NeoAxis.CollisionShape_Mesh
 			{
 				Mesh
 				{
@@ -176,19 +176,19 @@
 			}
 		}
 	}
-	.component Dream.GroupOfObjects
+	.component NeoAxis.GroupOfObjects
 	{
 		Name = Group Of Objects
 		BaseObjects
 		{
 			Count = 1
-			0 "Dream.Reference<Dream.Component>"
+			0 "NeoAxis.Reference<NeoAxis.Component>"
 			{
 				GetByReference = "root:$Ground"
 			}
 		}
 	}
-	.component Dream.Character
+	.component NeoAxis.Character
 	{
 		Name = Character
 		Transform = "2.57079018239202 1.39862690734176 -0.00504212174216057; 0 0 -0.428107023239136 0.903728067874908; 1 1 1"
@@ -200,25 +200,25 @@
 				Count = 0
 			}
 		}
-		.component Dream.CharacterInputProcessing
+		.component NeoAxis.CharacterInputProcessing
 		{
 			Name = Character Input Processing
 		}
-		.component Dream.MeshInSpaceAnimationController
+		.component NeoAxis.MeshInSpaceAnimationController
 		{
 			Name = Mesh In Space Animation Controller
 			DisplaySkeleton = True
-			.component Dream.CSharpScript
+			.component NeoAxis.CSharpScript
 			{
 				Name = C# Script
-				Code = "public void MeshInSpaceAnimationController_CalculateBoneTransforms(Dream.MeshInSpaceAnimationController sender, Dream.SkeletonAnimationTrack.CalculateBoneTransformsItem[] result)\r\n{\r\n\t//to enable this event handler in the editor change \"When Enable\" property to \"Simulation | Instance | Editor\".\r\n\t//component: Character/Mesh In Space/C# Script/Event Handler CalculateBoneTransforms.\r\n\t\r\n\tvar boneIndex = sender.GetBoneIndex(\"mixamorig:Spine1\");\r\n\tif(boneIndex != -1)\r\n\t{\r\n\t\tref var item = ref result[boneIndex];\r\n\r\n\t\t//calculate bone offset\r\n\t\tvar angle = new Degree(60) * Math.Sin(Time.Current); \r\n\t\tvar offset = Matrix3F.FromRotateByY((float)angle.InRadians()).ToQuaternion();\r\n\t\t\r\n\t\t//update the bone\r\n\t\titem.Rotation *= offset;\r\n\t}\t\r\n}\r\n"
+				Code = "public void MeshInSpaceAnimationController_CalculateBoneTransforms(NeoAxis.MeshInSpaceAnimationController sender, NeoAxis.SkeletonAnimationTrack.CalculateBoneTransformsItem[] result)\r\n{\r\n\t//to enable this event handler in the editor change \"When Enable\" property to \"Simulation | Instance | Editor\".\r\n\t//component: Character/Mesh In Space/C# Script/Event Handler CalculateBoneTransforms.\r\n\t\r\n\tvar boneIndex = sender.GetBoneIndex(\"mixamorig:Spine1\");\r\n\tif(boneIndex != -1)\r\n\t{\r\n\t\tref var item = ref result[boneIndex];\r\n\r\n\t\t//calculate bone offset\r\n\t\tvar angle = new Degree(60) * Math.Sin(Time.Current); \r\n\t\tvar offset = Matrix3F.FromRotateByY((float)angle.InRadians()).ToQuaternion();\r\n\t\t\r\n\t\t//update the bone\r\n\t\titem.Rotation *= offset;\r\n\t}\t\r\n}\r\n"
 				Exit
 				{
 				}
 				__parameter_Result
 				{
 				}
-				.component Dream.EventHandlerComponent
+				.component NeoAxis.EventHandlerComponent
 				{
 					Name = Event Handler CalculateBoneTransforms
 					WhenEnable = Editor, Simulation, Instance
@@ -228,7 +228,7 @@
 					}
 					HandlerMethod
 					{
-						GetByReference = "this:..\\method:MeshInSpaceAnimationController_CalculateBoneTransforms(Dream.MeshInSpaceAnimationController,Dream.SkeletonAnimationTrack.CalculateBoneTransformsItem[])"
+						GetByReference = "this:..\\method:MeshInSpaceAnimationController_CalculateBoneTransforms(NeoAxis.MeshInSpaceAnimationController,NeoAxis.SkeletonAnimationTrack.CalculateBoneTransformsItem[])"
 					}
 					HandlerFlow
 					{

@@ -578,7 +578,7 @@
     </Link>
     <PostBuildEvent>
       <Command>copy $(OutDir)$(TargetName).lib $(SolutionDir)Sources\Engine\Lib\UWP\$(Platform)
-rem copy $(OutDir)$(TargetName)$(TargetExt) "..\..\..\..\..\..\Project\Binaries\Dream.Internal\Platforms\UWP\$(Platform)"</Command>
+rem copy $(OutDir)$(TargetName)$(TargetExt) "..\..\..\..\..\..\Project\Binaries\NeoAxis.Internal\Platforms\UWP\$(Platform)"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

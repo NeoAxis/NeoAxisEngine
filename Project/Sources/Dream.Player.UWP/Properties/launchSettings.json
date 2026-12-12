@@ -1,8 +1,0 @@
-{
-  "profiles": {
-    "Dream.Player": {
-      "commandName": "MsixPackage",
-      "nativeDebugging": true
-    }
-  }
-}

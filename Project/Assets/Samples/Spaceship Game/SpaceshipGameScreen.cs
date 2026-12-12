@@ -5,7 +5,7 @@ using System.Text;
 using System.ComponentModel;
 using System.Linq;
 using System.IO;
-using Dream;
+using NeoAxis;
 
 namespace Project
 {
@@ -14,7 +14,7 @@ namespace Project
 		//alternatively can move this code to GameLogic based class
 
 		readonly double shipRangeX = 3; //readonly double shipRangeX = 7.7;
-		readonly Dream.Range shipRangeY = new Dream.Range( -4.4, 6.6 );
+		readonly NeoAxis.Range shipRangeY = new NeoAxis.Range( -4.4, 6.6 );
 		readonly double planetCreatePositionY = 9;
 		readonly double planetDeletePositionY = -7;
 
@@ -184,7 +184,7 @@ namespace Project
 
 			//create new planets
 			{
-				planetCreateTimer -= Dream.Time.SimulationDelta;
+				planetCreateTimer -= NeoAxis.Time.SimulationDelta;
 				if( planetCreateTimer <= 0 )
 				{
 					planetCreateTimer = planetCreateRandom.Next( 1 / speedMultiplier, 2 / speedMultiplier );
@@ -213,12 +213,12 @@ namespace Project
 			//increase game time
 			if( ship != null )
 			{
-				gameTime += Dream.Time.SimulationDelta;
-				speedMultiplier *= 1.0 + Dream.Time.SimulationDelta * 0.01;
+				gameTime += NeoAxis.Time.SimulationDelta;
+				speedMultiplier *= 1.0 + NeoAxis.Time.SimulationDelta * 0.01;
 			}
 			else
 			{
-				newGameRemainingTime -= Dream.Time.SimulationDelta;
+				newGameRemainingTime -= NeoAxis.Time.SimulationDelta;
 				if( newGameRemainingTime < 0 )
 				{
 					newGameRemainingTime = 10;

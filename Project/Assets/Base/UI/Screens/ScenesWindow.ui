@@ -1,4 +1,4 @@
-// Made with Dream Engine 2026.2.
+// Made with NeoAxis Engine 2026.2.
 
 .component Project.ScenesWindow
 {
@@ -12,7 +12,7 @@
 	{
 		GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 	}
-	.component Dream.UIList
+	.component NeoAxis.UIList
 	{
 		Name = List
 		Size = Units 945 730
@@ -24,7 +24,7 @@
 		{
 			Count = 0
 		}
-		.component Dream.UIScroll
+		.component NeoAxis.UIScroll
 		{
 			Name = Scroll
 			CanBeSelected = False
@@ -35,7 +35,7 @@
 			EditorScrollPosition = 0 0
 			Vertical = True
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler ItemMouseDoubleClick
 			Event
@@ -44,13 +44,13 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:List_ItemMouseDoubleClick(Dream.UIControl,Dream.EMouseButtons,ref System.Boolean)"
+				GetByReference = "this:..\\..\\method:List_ItemMouseDoubleClick(NeoAxis.UIControl,NeoAxis.EMouseButtons,ref System.Boolean)"
 			}
 			HandlerFlow
 			{
 			}
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler KeyDown
 			Event
@@ -59,14 +59,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:List_KeyDown(Dream.UIControl,Dream.KeyEvent,ref System.Boolean)"
+				GetByReference = "this:..\\..\\method:List_KeyDown(NeoAxis.UIControl,NeoAxis.KeyEvent,ref System.Boolean)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button Load
 		Text = Load
@@ -74,7 +74,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 20 50 20 20
 		EditorScrollPosition = 0 0
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -83,14 +83,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonLoad_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonLoad_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UICheck
+	.component NeoAxis.UICheck
 	{
 		Name = Check Unload Resources
 		Text = Unload previously loaded resources
@@ -99,7 +99,7 @@
 		Margin = Units 190 790 0 25
 		EditorScrollPosition = 0 0
 		Checked = Checked
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -108,14 +108,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:CheckUnloadResources_Click(Dream.UICheck)"
+				GetByReference = "this:..\\..\\method:CheckUnloadResources_Click(NeoAxis.UICheck)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button Close
 		Text = Close
@@ -124,7 +124,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 0 0 20 20
 		EditorScrollPosition = 0 0
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -133,7 +133,7 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonClose_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonClose_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{

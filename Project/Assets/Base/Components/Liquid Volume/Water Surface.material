@@ -1,6 +1,6 @@
-// Made with Dream Engine 2024.1.
+// Made with NeoAxis Engine 2024.1.
 
-.component Dream.Material
+.component NeoAxis.Material
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1149, 842\"><KW V=\"1\" A=\"9F4987AF0665476F12837F6774367A45\"><CGD /><WS UN=\"5850E79002F94BC681A8EE1EFEA06095\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"CA6D6B2140EF469ED2A43A3993DC134C\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"9F4987AF0665476F12837F6774367A45\"><KP UN=\"F42177DB0B994FE4D3A8F79976E48079\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"9F4987AF0665476F12837F6774367A45\" S=\"False\"><CPD ObjPath=\"$Shader graph\" /></KP><KP UN=\"3F51A0E5A7D44EEBAE94F29F68D067C7\" S=\"False\"><CPD ObjPath=\"$Fragment code\" /></KP><KP UN=\"87BD6F41023F4C84458A917A6A69E5F9\" S=\"False\"><CPD ObjPath=\"$Shader graph\\$Node Shader 3\\$Shader\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	ShadingModel = Subsurface
@@ -22,16 +22,16 @@
 	{
 		GetByReference = "this:$Fragment code\\Code"
 	}
-	.component Dream.FlowGraph
+	.component NeoAxis.FlowGraph
 	{
 		Name = Shader graph
 		EditorScrollPosition = -1.08963693614674 -10.7422980183518
 		EditorZoomIndex = 5
 		Specialization
 		{
-			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node
 			Position = 25 -17
@@ -40,7 +40,7 @@
 				GetByReference = "this:..\\.."
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample 2
 			Position = -11 -38
@@ -48,7 +48,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location3 = 0 0 0
@@ -62,7 +62,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample 3
 			Position = -11 -29
@@ -70,7 +70,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location3 = 0 0 0
@@ -84,7 +84,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample 4
 			Position = -11 -20
@@ -92,7 +92,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location3 = 0 0 0
@@ -106,7 +106,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample 6
 			Position = -11 -2
@@ -114,7 +114,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location3 = 0 0 0
@@ -128,7 +128,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample 5
 			Position = -11 -11
@@ -136,7 +136,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location3 = 0 0 0
@@ -150,7 +150,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Texture Sample 7
 			Position = -11 7
@@ -158,7 +158,7 @@
 			{
 				GetByReference = "this:$Texture Sample"
 			}
-			.component Dream.ShaderTextureSample
+			.component NeoAxis.ShaderTextureSample
 			{
 				Name = Texture Sample
 				Location3 = 0 0 0
@@ -172,7 +172,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Shader 2
 			Position = -27 -38
@@ -180,7 +180,7 @@
 			{
 				GetByReference = "this:$Shader"
 			}
-			.component Dream.ShaderScript
+			.component NeoAxis.ShaderScript
 			{
 				Name = Shader
 				Code = "public vec2 Method1(vec3 worldPosition)\r\n{\r\n\tvec2 windSpeed = u_windSpeed;\r\n\tfloat waveScale = 1.0;\r\n\tfloat time = u_engineTime;\r\n\t\r\n\tvec3 worldPosition2 = u_viewportOwnerCameraPositionSinglePrecision + worldPosition;\r\n\r\n\tvec2 nCoord = worldPosition2.xy * waveScale * 0.04 + windSpeed * time * 0.04;\r\n\treturn nCoord + vec2(-time * 0.015, -time * 0.005);\t\r\n}\r\n"
@@ -190,7 +190,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Shader 4
 			Position = -27 -29
@@ -198,7 +198,7 @@
 			{
 				GetByReference = "this:$Shader"
 			}
-			.component Dream.ShaderScript
+			.component NeoAxis.ShaderScript
 			{
 				Name = Shader
 				Code = "public vec2 Method2(vec3 worldPosition)\r\n{\r\n\tvec2 windSpeed = u_windSpeed;\r\n\tfloat waveScale = 1.0;\r\n\tfloat time = u_engineTime;\r\n\t\r\n\tvec3 worldPosition2 = u_viewportOwnerCameraPositionSinglePrecision + worldPosition;\r\n\r\n\tvec2 nCoord = worldPosition2.xy * waveScale * 0.1 + windSpeed * time * 0.08;\r\n\treturn nCoord + vec2(time * 0.020, time * 0.015);\r\n}\r\n"
@@ -208,7 +208,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Shader 5
 			Position = -27 -20
@@ -216,7 +216,7 @@
 			{
 				GetByReference = "this:$Shader"
 			}
-			.component Dream.ShaderScript
+			.component NeoAxis.ShaderScript
 			{
 				Name = Shader
 				Code = "public vec2 Method3(vec3 worldPosition)\r\n{\r\n\tvec2 windSpeed = u_windSpeed;\r\n\tfloat waveScale = 1.0;\r\n\tfloat time = u_engineTime;\r\n\t\r\n\tvec3 worldPosition2 = u_viewportOwnerCameraPositionSinglePrecision + worldPosition;\r\n\r\n\tvec2 nCoord = worldPosition2.xy * waveScale * 0.25 + windSpeed * time * 0.07;\r\n\treturn nCoord + vec2(-time * 0.04, -time * 0.03);\r\n}\r\n"
@@ -226,7 +226,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Shader 7
 			Position = -27 -2
@@ -234,7 +234,7 @@
 			{
 				GetByReference = "this:$Shader"
 			}
-			.component Dream.ShaderScript
+			.component NeoAxis.ShaderScript
 			{
 				Name = Shader
 				Code = "public vec2 Method5(vec3 worldPosition)\r\n{\r\n\tvec2 windSpeed = u_windSpeed;\r\n\tfloat waveScale = 1.0;\r\n\tfloat time = u_engineTime;\r\n\t\r\n\tvec3 worldPosition2 = u_viewportOwnerCameraPositionSinglePrecision + worldPosition;\r\n\r\n\tvec2 nCoord = worldPosition2.xy * waveScale * 1.0 + windSpeed * time * 0.4;\r\n\treturn nCoord + vec2(-time * 0.02, time * 0.1);\r\n}\r\n"
@@ -244,7 +244,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Shader 6
 			Position = -27 -11
@@ -252,7 +252,7 @@
 			{
 				GetByReference = "this:$Shader"
 			}
-			.component Dream.ShaderScript
+			.component NeoAxis.ShaderScript
 			{
 				Name = Shader
 				Code = "public vec2 Method4(vec3 worldPosition)\r\n{\r\n\tvec2 windSpeed = u_windSpeed;\r\n\tfloat waveScale = 1.0;\r\n\tfloat time = u_engineTime;\r\n\t\r\n\tvec3 worldPosition2 = u_viewportOwnerCameraPositionSinglePrecision + worldPosition;\r\n\r\n\tvec2 nCoord = worldPosition2.xy * waveScale * 0.5 + windSpeed * time * 0.09;\r\n\treturn nCoord + vec2(time * 0.03, time * 0.04);\r\n}\r\n"
@@ -262,7 +262,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Shader 8
 			Position = -27 7
@@ -270,7 +270,7 @@
 			{
 				GetByReference = "this:$Shader"
 			}
-			.component Dream.ShaderScript
+			.component NeoAxis.ShaderScript
 			{
 				Name = Shader
 				Code = "public vec2 Method6(vec3 worldPosition)\r\n{\r\n\tvec2 windSpeed = u_windSpeed;\r\n\tfloat waveScale = 1.0;\r\n\tfloat time = u_engineTime;\r\n\t\r\n\tvec3 worldPosition2 = u_viewportOwnerCameraPositionSinglePrecision + worldPosition;\r\n\r\n\tvec2 nCoord = worldPosition2.xy * waveScale * 2.0 + windSpeed * time * 0.7;\r\n\treturn nCoord + vec2(time * 0.1, -time * 0.06);\r\n}\r\n"
@@ -280,7 +280,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Shader 3
 			Position = 8 -38
@@ -288,7 +288,7 @@
 			{
 				GetByReference = "this:$Shader"
 			}
-			.component Dream.ShaderScript
+			.component NeoAxis.ShaderScript
 			{
 				Name = Shader
 				Code = "public vec3 GetNormal(vec4 sample1, vec4 sample2, vec4 sample3, vec4 sample4, vec4 sample5, vec4 sample6)\r\n{\r\n\tconst vec2 bigWaves = vec2(0.3, 0.3); // strength of big waves\r\n\tconst vec2 midWaves = vec2(0.3, 0.15); // strength of middle sized waves\r\n\tconst vec2 smallWaves = vec2(0.15, 0.1); // strength of small waves\r\n\r\n\tvec3 normal0 = 2.0 * sample1.xyz - 1.0;\r\n\tvec3 normal1 = 2.0 * sample2.xyz - 1.0;\r\n\tvec3 normal2 = 2.0 * sample3.xyz - 1.0;\r\n\tvec3 normal3 = 2.0 * sample4.xyz - 1.0;\r\n\tvec3 normal4 = 2.0 * sample5.xyz - 1.0;\r\n\tvec3 normal5 = 2.0 * sample6.xyz - 1.0;\r\n\t\r\n\tvec3 normal = normalize(\r\n\t\tnormal0 * bigWaves.x + normal1 * bigWaves.y + \r\n\t\tnormal2 * midWaves.x + normal3 * midWaves.y +\r\n\t\tnormal4 * smallWaves.x + normal5 * smallWaves.y);\r\n\t\t\r\n\t//!!!!?\r\n\tnormal = normal * 0.5 + 0.5; \r\n\t\t\r\n\treturn normal;\r\n}\r\n"
@@ -318,7 +318,7 @@
 				}
 			}
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node Invoke Member 3
 			Position = -43 -38
@@ -326,12 +326,12 @@
 			{
 				GetByReference = "this:$Invoke Member"
 			}
-			.component Dream.InvokeMember
+			.component NeoAxis.InvokeMember
 			{
 				Name = Invoke Member
 				Member
 				{
-					GetByReference = "Dream.ShaderConstants|property:FragmentWorldPosition"
+					GetByReference = "NeoAxis.ShaderConstants|property:FragmentWorldPosition"
 				}
 				Exit
 				{
@@ -339,13 +339,13 @@
 			}
 		}
 	}
-	.component Dream.ShaderScript
+	.component NeoAxis.ShaderScript
 	{
 		Name = Fragment functions
 		Type = Embedded
 		Code = "//source:\r\n//MIT https://github.com/muckSponge/Optically-Realistic-Water\r\n//CC-BY https://devlog-martinsh.blogspot.com/2013/09/waterunderwater-sky-shader-update-02.html\r\n//CC-BY https://www.blendswap.com/blend/9572\r\n/*\r\nfloat fresnel_dielectric(vec3 incoming, vec3 normal, float eta)\r\n{\r\n\tfloat c = abs(dot(incoming, normal));\r\n\tfloat g = eta * eta - 1.0 + c * c;\r\n\tif(g > 0.0)\r\n\t{\r\n\t\tg = sqrt(g);\r\n\t\tfloat A = (g - c) / (g + c);\r\n\t\tfloat B = (c * (g + c) - 1.0) / (c * (g - c) + 1.0);\r\n\t\treturn 0.5 * A * A * (1.0 + B * B);\r\n\t}\r\n\treturn 1.0;\r\n}\r\n*/"
 	}
-	.component Dream.ShaderScript
+	.component NeoAxis.ShaderScript
 	{
 		Name = Fragment code
 		Type = Embedded

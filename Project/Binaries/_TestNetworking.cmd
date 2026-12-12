@@ -1,7 +1,7 @@
-start Dream.Player.exe -windowed 1 -windowState Normal -windowPosition "10 10" -windowSize "954 754" -server 1 -networkMode Direct -serverPort 53000 -play "Samples\Shooter\Scenes\Shooter.scene" -rendererBackend Noop -soundSystem null
-rem start Dream.Player.exe -windowed 1 -windowState Normal -windowPosition "10 10" -windowSize "954 754" -server 1 -networkMode Direct -serverPort 52000 -play "Samples\Shooter\Scenes\Shooter.scene"
+start NeoAxis.Player.exe -windowed 1 -windowState Normal -windowPosition "10 10" -windowSize "954 754" -server 1 -networkMode Direct -serverPort 53000 -play "Samples\Shooter\Scenes\Shooter.scene" -rendererBackend Noop -soundSystem null
+rem start NeoAxis.Player.exe -windowed 1 -windowState Normal -windowPosition "10 10" -windowSize "954 754" -server 1 -networkMode Direct -serverPort 52000 -play "Samples\Shooter\Scenes\Shooter.scene"
 
 timeout 10
 
-start Dream.Player.exe -windowed 1 -windowState Maximized -client 1 -networkMode Direct -serverPort 53000 -serverAddress "localhost"
-rem start Dream.Player.exe -windowed 1 -windowState Normal -windowPosition "960 10" -windowSize "954 754" -client 1 -networkMode Direct -serverPort 52000 -serverAddress "localhost"
+start NeoAxis.Player.exe -windowed 1 -windowState Maximized -client 1 -networkMode Direct -serverPort 53000 -serverAddress "localhost"
+rem start NeoAxis.Player.exe -windowed 1 -windowState Normal -windowPosition "960 10" -windowSize "954 754" -client 1 -networkMode Direct -serverPort 52000 -serverAddress "localhost"

@@ -1,9 +1,0 @@
-// Made with Dream Engine 2023.1.
-
-.component Dream.Product_Store
-{
-	Name = Copper Pipe 10 cm
-	ShortDescription = Copper pipe 10 cm.
-	ProjectItemCategories = Pipes
-	License = DreamEngine
-}

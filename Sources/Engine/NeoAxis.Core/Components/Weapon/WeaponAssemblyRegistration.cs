@@ -1,0 +1,42 @@
+// Copyright 2006-2026 Ivan Efimov. All rights reserved.
+using System;
+using System.Collections.Generic;
+using NeoAxis.Editor;
+
+namespace NeoAxis
+{
+	/// <summary>
+	/// The class is intended to register weapon resource.
+	/// </summary>
+	public class WeaponAssemblyRegistration : AssemblyRegistration
+	{
+		public override void OnRegister()
+		{
+			ResourceManager.RegisterType( "Weapon Type", new string[] { "weapontype" }, typeof( Resource ) );
+
+			if( EngineApp.IsEditor )
+			{
+				SceneEditorUtility.CreateObjectWhatTypeWillCreatedEvent += Scene_DocumentWindow_CreateObjectWhatTypeWillCreatedEvent;
+				SceneEditorUtility.CreateObjectByCreationDataEvent += Scene_DocumentWindow_CreateObjectByCreationDataEvent;
+
+				EditorAPI.PreviewImagesManager_RegisterResourceType( "Weapon Type" );
+			}
+		}
+
+		private void Scene_DocumentWindow_CreateObjectWhatTypeWillCreatedEvent( Metadata.TypeInfo objectType, string referenceToObject, ref Metadata.TypeInfo type )
+		{
+			if( MetadataManager.GetTypeOfNetType( typeof( WeaponType ) ).IsAssignableFrom( objectType ) )
+				type = MetadataManager.GetTypeOfNetType( typeof( Weapon ) );
+		}
+
+		private void Scene_DocumentWindow_CreateObjectByCreationDataEvent( Metadata.TypeInfo objectType, string referenceToObject, object anyData, Component createTo, ref Component newObject )
+		{
+			if( newObject == null && MetadataManager.GetTypeOfNetType( typeof( WeaponType ) ).IsAssignableFrom( objectType ) )
+			{
+				var obj = createTo.CreateComponent<Weapon>( enabled: false );
+				newObject = obj;
+				obj.WeaponType = new Reference<WeaponType>( null, referenceToObject );
+			}
+		}
+	}
+}

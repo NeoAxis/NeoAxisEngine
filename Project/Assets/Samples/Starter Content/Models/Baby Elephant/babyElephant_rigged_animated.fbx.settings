@@ -1,22 +1,22 @@
-.component Dream.Component_Import3D
+.component NeoAxis.Component_Import3D
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1174, 842\"><KW V=\"1\" A=\"BC22BCA5AFF54239D68E2988217C21C9\"><CGD /><WS UN=\"74DDD873A315429890858224E39FD4AE\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"9E96B3CAC69B43E6AEB0E2993F6B6893\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"BC22BCA5AFF54239D68E2988217C21C9\"><KP UN=\"07DABF067DD74A1178A3D14AC8DC49D2\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"BC22BCA5AFF54239D68E2988217C21C9\" S=\"False\"><CPD ObjPath=\"$Mesh\" /></KP><KP UN=\"C46540787CC940768C94FBF739FF4E57\" S=\"False\"><CPD ObjPath=\"$Materials\\$babyElephantBodyMat\\$babyElephantBodyMat shader graph\" /></KP><KP UN=\"18056189ADDE45A40FB5E4D2526314DD\" S=\"False\"><CPD ObjPath=\"$Materials\\$babyElephantRightEyeMat\\$babyElephantRightEyeMat shader graph\" /></KP><KP UN=\"5EB7F96E49F64EE17DBF8D4389EF8BC8\" S=\"False\"><CPD ObjPath=\"$Materials\\$babyElephantLeftEyeMat\\$babyElephantLeftEyeMat shader graph\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
-	.component Dream.Component
+	.component NeoAxis.Component
 	{
 		Name = Materials
-		.component Dream.Component_Material
+		.component NeoAxis.Component_Material
 		{
 			Name = babyElephantBodyMat
 			BaseColor = 0.8 0.8 0.8
-			.component Dream.Component_FlowGraph
+			.component NeoAxis.Component_FlowGraph
 			{
 				Name = babyElephantBodyMat shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 				}
-				.component Dream.Component_FlowGraphNode
+				.component NeoAxis.Component_FlowGraphNode
 				{
 					Name = Node babyElephantBodyMat
 					Position = 10 -7
@@ -27,19 +27,19 @@
 				}
 			}
 		}
-		.component Dream.Component_Material
+		.component NeoAxis.Component_Material
 		{
 			Name = babyElephantRightEyeMat
 			BaseColor = 0.8 0.8 0.8
-			.component Dream.Component_FlowGraph
+			.component NeoAxis.Component_FlowGraph
 			{
 				Name = babyElephantRightEyeMat shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 				}
-				.component Dream.Component_FlowGraphNode
+				.component NeoAxis.Component_FlowGraphNode
 				{
 					Name = Node babyElephantRightEyeMat
 					Position = 10 -7
@@ -50,19 +50,19 @@
 				}
 			}
 		}
-		.component Dream.Component_Material
+		.component NeoAxis.Component_Material
 		{
 			Name = babyElephantLeftEyeMat
 			BaseColor = 0.8 0.8 0.8
-			.component Dream.Component_FlowGraph
+			.component NeoAxis.Component_FlowGraph
 			{
 				Name = babyElephantLeftEyeMat shader graph
 				EditorScrollPosition = 0 0
 				Specialization
 				{
-					GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+					GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 				}
-				.component Dream.Component_FlowGraphNode
+				.component NeoAxis.Component_FlowGraphNode
 				{
 					Name = Node babyElephantLeftEyeMat
 					Position = 10 -7
@@ -74,14 +74,14 @@
 			}
 		}
 	}
-	.component Dream.Component_Mesh
+	.component NeoAxis.Component_Mesh
 	{
 		Name = Mesh
 		Skeleton
 		{
 			GetByReference = "this:$Skeleton"
 		}
-		.component Dream.Component_MeshGeometry
+		.component NeoAxis.Component_MeshGeometry
 		{
 			Name = babyElephantRetop
 			VertexStructure
@@ -160,7 +160,7 @@
 				GetByReference = "root:$Materials\\$babyElephantBodyMat"
 			}
 		}
-		.component Dream.Component_MeshGeometry
+		.component NeoAxis.Component_MeshGeometry
 		{
 			Name = babyElephantRetop
 			VertexStructure
@@ -239,7 +239,7 @@
 				GetByReference = "root:$Materials\\$babyElephantRightEyeMat"
 			}
 		}
-		.component Dream.Component_MeshGeometry
+		.component NeoAxis.Component_MeshGeometry
 		{
 			Name = babyElephantRetop
 			VertexStructure
@@ -318,34 +318,34 @@
 				GetByReference = "root:$Materials\\$babyElephantLeftEyeMat"
 			}
 		}
-		.component Dream.Component_Skeleton
+		.component NeoAxis.Component_Skeleton
 		{
 			Name = Skeleton
-			.component Dream.Component_SkeletonBone
+			.component NeoAxis.Component_SkeletonBone
 			{
 				Name = babyElephantRigged
 				Transform = "0 0 0; -0.00000002185569503 0 0 1; 1 1 1"
-				.component Dream.Component_SkeletonBone
+				.component NeoAxis.Component_SkeletonBone
 				{
 					Name = rearHip
 					Transform = "-0.00000065428652173 2.29048757300192 4.64303500845654; -0.706993290135541 0.0126627887806186 0.706993466932936 -0.0126640908743939; 0.999999956543015 0.999999956430559 0.999949696212012"
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = midSpine
 						Transform = "-0.00000059167287404 0.763495978705845 4.69775506589567; 0.00000017304340383 0.0529673578804435 0.99859624423407 -0.00000086243445681; 0.999949815409266 0.999999804948957 0.999999865044397"
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = frontTop.L
 							Transform = "0.967744469137756 -0.908480983702262 4.52080260125515; -0.013568095323789 -0.537764776982068 0.842768659635954 -0.0191294999146634; 0.999949832303583 0.99999967991433 0.99999987834156"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = frontMid.L
 								Transform = "1.0750150474615 -1.87255869349277 2.44574915743379; -0.0090762832138919 -0.536846889179129 0.843544822161947 -0.0120487205309936; 0.999949881271436 0.999999945339735 0.999999774336668"
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = frontFoot.L
 									Transform = "1.12303457671882 -2.54856804374403 0.999682776836026; -0.0267240260744779 -0.514335727793764 0.855837886846231 -0.0478131482242937; 0.999950476372593 0.999999165123209 0.999999745865266"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = frontFoot.L_end
 										Transform = "1.16749327735763 -1.84298257733839 0.175142330063856; -0.0108712188905611 -0.454745953480517 0.8896454130849 -0.0402370302214756; 0.999950159835516 0.999999578890421 0.999999835755813"
@@ -353,35 +353,35 @@
 								}
 							}
 						}
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = neckArea
 							Transform = "-0.00000068732307826 -0.945279861950869 4.87953861138403; -0.00000028419951876 0.384822913550084 0.922990425305785 -0.00000076802615887; 0.999949696212017 0.999999918349146 0.999999971204191"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = head
 								Transform = "-0.0000008617244726 -2.0274679817659 5.97180292191496; -0.0000001209156543 0.262915807165537 0.964818780052425 -0.00000079413556423; 0.999949696212002 0.999999734171185 0.999999819744262"
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = trunk.000
 									Transform = "-0.00000111225831204 -3.90837008974943 7.0791329928462; -0.0000004868435513 0.277279224903605 0.960789379331297 -0.00000089444448039; 0.999949696211885 0.999999580152718 0.999999798601826"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = Bone.005
 										Transform = "-0.00000117521841949 -4.39918798921838 7.38816874224975; 0.00000008188287573 0.323043731579144 0.946384038055877 -0.00000068358935732; 0.999949696211732 0.999999756852173 0.999999752466927"
-										.component Dream.Component_SkeletonBone
+										.component NeoAxis.Component_SkeletonBone
 										{
 											Name = trunk.001
 											Transform = "-0.00000123420414574 -4.79911541888637 7.69720292735292; -0.00000061552951125 0.305177937138675 0.952295346351407 -0.00000092618375151; 0.999949696211746 0.999999679411167 0.999999857839573"
-											.component Dream.Component_SkeletonBone
+											.component NeoAxis.Component_SkeletonBone
 											{
 												Name = trunk.002
 												Transform = "-0.00000130528253428 -5.30811164929516 8.06077220522636; -0.00000026203819929 0.331006956595815 0.943628313842095 -0.00000079535262609; 0.999949696212021 0.999999708265289 0.999999824555601"
-												.component Dream.Component_SkeletonBone
+												.component NeoAxis.Component_SkeletonBone
 												{
 													Name = trunk.003
 													Transform = "-0.00000134649713142 -5.58078783368322 8.27891303567366; 0.00000005657820187 0.353667551324198 0.935371190030947 -0.00000065774580072; 0.999949696211715 0.999999679109246 0.999999747919117"
-													.component Dream.Component_SkeletonBone
+													.component NeoAxis.Component_SkeletonBone
 													{
 														Name = trunk.003_end
 														Transform = "0.483870976767436 -6.25265895112131 3.60578390264875; 0.0123715710843632 -0.172939568363573 0.981760775814839 -0.0780041525018096; 0.999950639108097 0.999998637628821 0.999999701762988"
@@ -391,141 +391,141 @@
 										}
 									}
 								}
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = mouth
 									Transform = "0.00000000586243403 -3.5978232812344 5.65345979464756; 0.958730333082642 0.00000089751220847 0.00000031136450398 0.28431698582101; 0.999949696212013 0.999999620308763 0.99999982555841"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = mouth_end
 										Transform = "0.202331763467372 -4.03322528415569 4.51219647376982; 0.97706568696695 0.0425158074904571 -0.00242236780551382 0.208636501727592; 0.999949877519049 0.999999401018869 0.999999759517861"
 									}
 								}
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = elephantEar.R
 									Transform = "-0.82669601850633 -2.07784208307053 5.46765098190809; 0.596328281780689 -0.51350537673467 0.440523116695383 0.432023358138727; 0.999999499474275 0.999950402657818 0.999999104066784"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = elephantEar.R_end
 										Transform = "-1.90837502123099 -1.20568249148673 5.48561611707192; -0.438081622151345 0.823299755590966 -0.0232345230465994 -0.360162778190797; 0.999993405921084 0.999972408634339 0.99998322421553"
 									}
 								}
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = elephantEar.L
 									Transform = "0.826696162355332 -2.07784178305769 5.46764936252922; 0.596328549588939 0.51350527524465 -0.440522769201246 0.432023481660279; 0.999999479202363 0.999950051129477 0.999999667358161"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = elephantEar.L_end
 										Transform = "2.11012025368955 -1.0918896571117 5.05657692759966; 0.426135948398795 0.845269806784028 -0.134037563210462 0.293187101262586; 0.999988890132743 0.999967569387058 0.999992459975979"
 									}
 								}
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = eyeNew.R
 									Transform = "0.54054338651508 -2.92952418168201 6.51408036369673; 0.618382809645819 0.342936696584575 -0.342932264334753 0.61838061825251; 0.99998580530845 0.999963658645112 0.999999523139887"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = eyeNew.R_end
 										Transform = "1.00817018554335 -3.71087001289533 5.45663269712783; -0.0582851068438326 0.15739376305286 0.924503789372003 -0.342232236061468; 0.999989302787107 0.999960093661779 0.999999463290005"
 									}
 								}
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = eyeNew.L
 									Transform = "-0.554333168786507 -2.95966459379544 6.49014520492888; 0.625868647159828 -0.329075596635056 0.329071597449032 0.625867052866439; 0.999983808780877 0.999965882526124 0.999999761564469"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = eyeNew.L_end
 										Transform = "-0.560875200763617 -3.86439349595765 5.35474476468016; 0.0166488825735273 0.0801415820454025 0.975754078604807 0.202988030597186; 0.999980528032704 0.999969246718238 0.999999382040783"
 									}
 								}
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = eyeNewTrack.L
 									Transform = "-1.65073716169452 -2.92952353743382 7.15842734456824; 0.264673095648064 0.264668755708154 0.655704343113778 0.655706036981311; 0.999999761568287 0.999963346894552 0.999986289662514"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = eyeNewTrack.L_end
 										Transform = "-2.01679707457931 -5.09059495626593 6.07954208130062; 0.4191235602778 -0.0257580452629647 0.723822492813497 0.547496971687975; 0.999999593559919 0.999966402768257 0.99998292307038"
 									}
 								}
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = eyeNewTrack.R
 									Transform = "1.65073779826409 -2.92952373147972 7.15842681993153; 0.108601776548259 -0.108597471482217 -0.698717212953605 0.698717752454638; 0.999999880768853 0.999963392562294 0.99998643036697"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = eyeNewTrack.R_end
 										Transform = "2.9189631841834 -4.82287016801581 6.35009464776068; 0.399222477715731 0.0723650906283676 -0.685687056773341 0.604335823371596; 0.999999772343987 0.999960285936366 0.999989158998166"
 									}
 								}
 							}
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = neckArea.001
 								Transform = "-0.00000080984615797 -2.02746840491658 5.97180293769675; 0.00324882751399226 0.00349119936957596 0.732020263137985 0.681266167519893; 0.999999201432802 0.999949992185607 0.99999980732384"
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = neckArea.001_end
 									Transform = "-0.353095367379448 -2.41962469511141 5.46248428424302; 0.151248097714528 -0.131133836538493 0.733080859544422 0.650015874769059; 0.999999131619331 0.999950185197144 0.999999780865131"
 								}
 							}
 						}
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = frontKneeTrack.R
 							Transform = "-1.07501516562422 -3.03569807357559 2.96058011282623; -0.177202354947311 0.196654882200323 0.964326802901741 0.00000112008527787; 0.999956003428465 0.999999773928861 0.999993895522925"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = frontKneeTrack.R_end
 								Transform = "-1.30008089883322 -5.63680099860384 4.5337945668996; -0.177218290405225 0.196655208185553 0.964323871612666 0.00000611007040522; 0.999955910808957 0.999999587596075 0.999994016725034"
 							}
 						}
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = frontKneeTrack.L
 							Transform = "1.07501498174699 -3.03569818968543 2.9605798713894; 0.177202043419506 0.196655091381363 0.96432681748648 -0.00000286182647516; 0.999955623913427 0.999999555333403 0.999994175581072"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = frontKneeTrack.L_end
 								Transform = "1.26984176278981 -5.61488514135772 4.02088209312927; 0.177169901491196 0.196654750185063 0.964332856416302 0.00000628258028003; 0.999955910759868 0.999999706807497 0.99999407637623"
 							}
 						}
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = backKneeTrack.R
 							Transform = "-0.936672449913156 -0.261969020902039 2.17509208573743; 0.00000147799646483 0.0639609896791788 0.997952399564438 -0.00000080977589481; 0.999949696207494 0.999999856783654 0.999999859174086"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = backKneeTrack.R_end
 								Transform = "-0.936539643496906 -0.526879965351071 1.87312518885715; -0.00002368460659907 0.0639615737367832 0.997952361846637 0.00000297868880845; 0.999949812883103 0.999999821243886 0.999999940337536"
 							}
 						}
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = backKneeTrack.L
 							Transform = "0.936672462970535 -0.261968821030711 2.17509189244525; -0.00000152801150656 0.0639609896764506 0.997952399564363 -0.00000100243775139; 0.999949696207494 0.999999856782282 0.99999985917446"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = backKneeTrack.L_end
 								Transform = "0.881182888171053 -0.373529733578141 2.19524633565789; -0.00002669046320012 0.0639615737454396 0.997952361770773 0.00000278602529591; 0.999949812883103 0.999999821243886 0.999999940337536"
 							}
 						}
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = frontTop.R
 							Transform = "-0.967744692764561 -0.908480607808443 4.52080278600264; 0.0435172449797452 -0.538104958321904 0.8417537070041 0.00000072313575787; 0.999950188201501 0.999999962822754 0.999999546733958"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = frontMid.R
 								Transform = "-1.0750151514882 -1.87255900034612 2.44574804514288; 0.00907879893308072 -0.536847038178317 0.843544734752045 0.0120463064782309; 0.999949872325003 1.00000005459507 1.00000003988143"
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = frontFoot.R
 									Transform = "-1.12303471440789 -2.54856790029064 0.999681624279917; 0.0267250066138215 -0.514335932958764 0.855837813390666 0.0478117054395494; 0.999950411908801 0.999999449780571 0.999999836949374"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = frontFoot.R_end
 										Transform = "-1.18935565915851 -1.80416649250503 0.151799167385026; 0.0225684632577156 -0.486398083900648 0.871735485050656 0.0546344250480012; 0.999950449786301 0.999999180018358 0.999999825487956"
@@ -534,19 +534,19 @@
 							}
 						}
 					}
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = backTop.R
 						Transform = "-0.947650227667835 2.12895859965898 3.8869006353441; -0.00158081172167467 -0.61207107249281 0.790798134143619 -0.00219414825909974; 0.999949737642365 0.999999833344927 1.00000000521752"
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = backMid.R
 							Transform = "-0.936672614043689 1.61967030663363 1.92057902149647; -0.191122248667629 -0.624765777675167 0.732960834600894 0.189495157383982; 0.999962360319693 0.999999810375923 0.999987155198891"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = backFoot.R
 								Transform = "-0.98603232168869 1.43281947184485 0.668817941016423; -0.119944890081809 -0.658617738335499 0.72744154722707 0.150547947407028; 0.999956206555851 0.999999674001731 0.999993438963688"
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = backFoot.R_end
 									Transform = "-0.968486487919288 2.47016267435683 0.0814077460017778; 0.135679257426142 0.718109924687094 -0.670688570110674 -0.126842138362332; 0.999956623629104 1.0000010401251 0.999993043493782"
@@ -554,19 +554,19 @@
 							}
 						}
 					}
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = backTop.L
 						Transform = "0.947650246018698 2.12895866240899 3.88690131214971; 0.00158052891148146 -0.612071090042453 0.790798122175953 0.0021937696032585; 0.999949617405562 0.999999664676061 0.999999840265384"
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = backMid.L
 							Transform = "0.936672299136979 1.6196705608818 1.92057898537864; 0.191123069729158 -0.624765529554712 0.732960577104608 -0.189496169709302; 0.999964025127029 0.999999756451671 0.999985648513424"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = backFoot.L
 								Transform = "0.986032023596064 1.43281946824337 0.66881814624392; 0.1199455558647 -0.65861759030779 0.727441410546117 -0.150548740584386; 0.999957421707895 0.999999623994964 0.999992083300275"
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = backFoot.L_end
 									Transform = "0.983910325034941 2.48274779231253 0.0823062245638404; -0.134158648621537 0.722145046323199 -0.661971104584588 0.149349856242328; 0.9999573579302 1.00000065474594 0.999992158176768"
@@ -574,31 +574,31 @@
 							}
 						}
 					}
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = tailConnect
 						Transform = "-0.00000065188162816 2.29048761682332 4.64303543213856; -0.0855847978307554 0.00000015824714204 0.00000094796536283 0.996330890005597; 0.999948385043747 0.999999941241416 1.00000000092916"
-						.component Dream.Component_SkeletonBone
+						.component NeoAxis.Component_SkeletonBone
 						{
 							Name = tail.000
 							Transform = "-0.00000061249013714 3.07822086226674 4.50669634076406; -0.00000014851514882 0.00000004755126638 0.00000096719299046 0.99999999999952; 0.999948146649915 0.99999988079078 0.999999880790704"
-							.component Dream.Component_SkeletonBone
+							.component NeoAxis.Component_SkeletonBone
 							{
 								Name = tail.001
 								Transform = "-0.00000057938192982 3.83565743864456 4.5066947957907; -0.00000000675489995 0.00000004754134529 0.0000009671929972 0.999999999999531; 0.999948146649915 0.99999988079081 0.999999880790724"
-								.component Dream.Component_SkeletonBone
+								.component NeoAxis.Component_SkeletonBone
 								{
 									Name = tail.002
 									Transform = "-0.00000055289518657 4.44160665830402 4.506695700025; -0.0000000739099064 0.00000004754128802 0.00000096719303551 0.999999999999528; 0.999948265846856 0.999999880790805 0.999999999999998"
-									.component Dream.Component_SkeletonBone
+									.component NeoAxis.Component_SkeletonBone
 									{
 										Name = tail.003
 										Transform = "-0.00000052508447697 5.07785296102381 4.50669644277717; -0.00000004033240184 0.00000004754132304 0.00000096719315079 0.99999999999953; 0.999948265846856 0.99999988079081 1"
-										.component Dream.Component_SkeletonBone
+										.component NeoAxis.Component_SkeletonBone
 										{
 											Name = tail.004
 											Transform = "-0.00000049925987 5.66865412960855 4.50669641272756; -0.00000004033240184 0.00000004754132304 0.00000096719315079 0.99999999999953; 0.999948265846856 0.99999988079081 1"
-											.component Dream.Component_SkeletonBone
+											.component NeoAxis.Component_SkeletonBone
 											{
 												Name = tail.004_end
 												Transform = "0.00013639202708916 3.88978300542835 1.92773982914408; -0.798042673882406 -0.00001370123827797 -0.00002029894138353 0.602600937655133; 0.999948322841946 0.999999818726075 0.999999823646067"
@@ -610,61 +610,61 @@
 						}
 					}
 				}
-				.component Dream.Component_SkeletonBone
+				.component NeoAxis.Component_SkeletonBone
 				{
 					Name = headCTL
 					Transform = "-0.00000111812159647 -3.90837157905589 7.07913413040915; 0.43728476644032 0.00000010720768777 0.00000005212841126 0.899323097134295; 0.999999999999972 1.00000013034641 1.00000006037043"
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = headCTL_end
 						Transform = "0.25586760044097 -3.24031735558793 6.74577558984535; 0.437284783212491 0.00000010720769229 0.00000005212842334 0.899323088979034; 1 1.00000011920929 1"
 					}
 				}
-				.component Dream.Component_SkeletonBone
+				.component NeoAxis.Component_SkeletonBone
 				{
 					Name = backCTL.L
 					Transform = "0.986032151586966 1.43281985053303 0.668817503250008; 0.00000006873632402 0.157383011312296 0.987537638649924 0.00000003064347981; 0.999999999999988 1.0000002871011 1.00000164810791"
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = backCTL.L_end
 						Transform = "0.986032028051768 1.01996783184307 0.656955104487838; 0.00000007415328206 0.157382915759984 0.987537653878006 0.00000006463292039; 1 1.00000023841858 1.00000166893005"
 					}
 				}
-				.component Dream.Component_SkeletonBone
+				.component NeoAxis.Component_SkeletonBone
 				{
 					Name = frontCTL.L
 					Transform = "1.12303466772725 -2.54856904335115 0.999681862481648; -0.00000034690893784 0.236698763437732 0.971583087226701 -0.00000140048412302; 0.999999999995836 1.00000038085035 1.00000118257285"
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = frontCTL.L_end
 						Transform = "1.12303780911992 -2.6222510280469 1.09030198646755; -0.00000033365685756 0.23669868147512 0.971583107194653 -0.00000134607522189; 1 1.00000035762787 1.0000011920929"
 					}
 				}
-				.component Dream.Component_SkeletonBone
+				.component NeoAxis.Component_SkeletonBone
 				{
 					Name = frontCTL.R
 					Transform = "-1.12303469206188 -2.54856875506855 0.999681885187767; -0.00000033718922021 0.237081915970893 0.971489662897987 -0.00000134622700391; 0.999999999996148 1.00000033681322 1.00000122090791"
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = frontCTL.R_end
 						Transform = "-1.12302971244594 -3.31416865966541 1.45051717222526; -0.00000033695853377 0.237081873731889 0.971489673205976 -0.00000134526733579; 1 1.00000023841858 1.0000011920929"
 					}
 				}
-				.component Dream.Component_SkeletonBone
+				.component NeoAxis.Component_SkeletonBone
 				{
 					Name = backCTL.R
 					Transform = "-0.986032071012402 1.43281967181579 0.668817674007469; 0.00000030330707642 0.155714863051193 0.987802045667477 0.00000006744360399; 0.999999999999807 1.00000058771962 1.00000385222842"
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = backCTL.R_end
 						Transform = "-0.986032135375611 1.01447024695155 0.653290560831331; 0.00000029733526852 0.15571465076004 0.98780207913255 0.00000002955901319; 1 1.00000047683716 1.00000381469727"
 					}
 				}
-				.component Dream.Component_SkeletonBone
+				.component NeoAxis.Component_SkeletonBone
 				{
 					Name = tailCTL
 					Transform = "-0.00000046777691517 6.13826443730565 4.50669610937138; 0.0115583642157252 0 0 0.9999331998772; 0.999999880790725 0.999999836233649 0.999999955365214"
-					.component Dream.Component_SkeletonBone
+					.component NeoAxis.Component_SkeletonBone
 					{
 						Name = tailCTL_end
 						Transform = "-0.00000065990150233 5.36104102533825 1.96167922399416; 0.0115583652441956 0 0 0.999933199865312; 1 0.999999880790711 0.999999940395356"
@@ -672,10 +672,10 @@
 				}
 			}
 		}
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Animations
-			.component Dream.Component_SkeletonAnimationTrack
+			.component NeoAxis.Component_SkeletonAnimationTrack
 			{
 				Name = Track babyElephantRigged|babyElephant.death
 				KeyFrames
@@ -687,7 +687,7 @@
 					}
 				}
 			}
-			.component Dream.Component_SkeletonAnimation
+			.component NeoAxis.Component_SkeletonAnimation
 			{
 				Name = babyElephantRigged|babyElephant.death
 				Length = 1.5
@@ -697,7 +697,7 @@
 					GetByReference = "this:..\\$Track babyElephantRigged|babyElephant.death"
 				}
 			}
-			.component Dream.Component_SkeletonAnimationTrack
+			.component NeoAxis.Component_SkeletonAnimationTrack
 			{
 				Name = Track babyElephantRigged|babyElephant.idle1
 				KeyFrames
@@ -709,7 +709,7 @@
 					}
 				}
 			}
-			.component Dream.Component_SkeletonAnimation
+			.component NeoAxis.Component_SkeletonAnimation
 			{
 				Name = babyElephantRigged|babyElephant.idle1
 				Length = 6.20833349227905
@@ -719,7 +719,7 @@
 					GetByReference = "this:..\\$Track babyElephantRigged|babyElephant.idle1"
 				}
 			}
-			.component Dream.Component_SkeletonAnimationTrack
+			.component NeoAxis.Component_SkeletonAnimationTrack
 			{
 				Name = Track babyElephantRigged|babyElephant.walk1
 				KeyFrames
@@ -731,7 +731,7 @@
 					}
 				}
 			}
-			.component Dream.Component_SkeletonAnimation
+			.component NeoAxis.Component_SkeletonAnimation
 			{
 				Name = babyElephantRigged|babyElephant.walk1
 				Length = 3.29166674613953
@@ -741,7 +741,7 @@
 					GetByReference = "this:..\\$Track babyElephantRigged|babyElephant.walk1"
 				}
 			}
-			.component Dream.Component_SkeletonAnimationTrack
+			.component NeoAxis.Component_SkeletonAnimationTrack
 			{
 				Name = Track babyElephantRigged|babyElephant.walk1.001
 				KeyFrames
@@ -753,7 +753,7 @@
 					}
 				}
 			}
-			.component Dream.Component_SkeletonAnimation
+			.component NeoAxis.Component_SkeletonAnimation
 			{
 				Name = babyElephantRigged|babyElephant.walk1.001
 				Length = 0.0416666679084301
@@ -763,7 +763,7 @@
 					GetByReference = "this:..\\$Track babyElephantRigged|babyElephant.walk1.001"
 				}
 			}
-			.component Dream.Component_SkeletonAnimationTrack
+			.component NeoAxis.Component_SkeletonAnimationTrack
 			{
 				Name = Track babyElephantRigged|babyElephant.walk1.002
 				KeyFrames
@@ -775,7 +775,7 @@
 					}
 				}
 			}
-			.component Dream.Component_SkeletonAnimation
+			.component NeoAxis.Component_SkeletonAnimation
 			{
 				Name = babyElephantRigged|babyElephant.walk1.002
 				Length = 0.0416666679084301
@@ -785,7 +785,7 @@
 					GetByReference = "this:..\\$Track babyElephantRigged|babyElephant.walk1.002"
 				}
 			}
-			.component Dream.Component_SkeletonAnimationTrack
+			.component NeoAxis.Component_SkeletonAnimationTrack
 			{
 				Name = Track babyElephantRigged|babyElephant.walk1.003
 				KeyFrames
@@ -797,7 +797,7 @@
 					}
 				}
 			}
-			.component Dream.Component_SkeletonAnimation
+			.component NeoAxis.Component_SkeletonAnimation
 			{
 				Name = babyElephantRigged|babyElephant.walk1.003
 				Length = 0.0416666679084301

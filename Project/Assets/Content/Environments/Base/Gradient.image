@@ -1,4 +1,4 @@
-.component Dream.Component_Image
+.component NeoAxis.Component_Image
 {
 	LoadCubePositiveX
 	{

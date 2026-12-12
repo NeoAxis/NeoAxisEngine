@@ -1,6 +1,6 @@
-// Made with Dream Engine 2024.1.
+// Made with NeoAxis Engine 2024.1.
 
-.component Dream.RoadType
+.component NeoAxis.RoadType
 {
 	AgeImperfection
 	{

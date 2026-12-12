@@ -8,5 +8,5 @@ using System.Windows;
 
 [assembly: InternalsVisibleTo( "RoslynPad" )]
 
-[assembly: InternalsVisibleTo( "Dream.Core" )]
-[assembly: InternalsVisibleTo( "Dream.Core.Editor" )]
+[assembly: InternalsVisibleTo( "NeoAxis.Core" )]
+[assembly: InternalsVisibleTo( "NeoAxis.Core.Editor" )]

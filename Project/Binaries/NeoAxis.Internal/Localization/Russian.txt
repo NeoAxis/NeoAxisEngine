@@ -1,0 +1,1045 @@
+AppButton|Project|������
+
+Ribbon.Group|New|�������
+Ribbon.Group|Save|����������
+Ribbon.Group|Additions|����������
+Ribbon.Group|Attachment|������������
+Ribbon.Group|Boolean|������� ��������
+Ribbon.Group|C# Editing|C# ��������
+Ribbon.Group|Caches|����
+Ribbon.Group|Physics|������
+Ribbon.Group|Components|����������
+Ribbon.Group|Create Objects|�������� ��������
+Ribbon.Group|Display|����������
+Ribbon.Group|Docs|������������
+Ribbon.Group|Edge|�����
+Ribbon.Group|Editing|��������������
+Ribbon.Group|Face Tools|�����
+Ribbon.Group|Find|�����
+Ribbon.Group|Geometry|���������
+Ribbon.Group|Material Tools|��������
+Ribbon.Group|Modify|���������
+Ribbon.Group|Object Tools|�������
+Ribbon.Group|Packing|��������
+Ribbon.Group|Paint|��������
+Ribbon.Group|Play|���������
+Ribbon.Group|Project|������
+Ribbon.Group|Resource|������
+Ribbon.Group|Selection Mode|����� ���������
+Ribbon.Group|Selection Tools|����������� ���������
+Ribbon.Group|Settings|���������
+Ribbon.Group|Shape|�����
+Ribbon.Group|Snap|������������
+Ribbon.Group|Solution|�������
+Ribbon.Group|Structure|���������
+Ribbon.Group|Tool Settings|��������� �����������
+Ribbon.Group|Transform|���������
+Ribbon.Group|Vertex Tools|�������
+Ribbon.Group|Windows|����
+Ribbon.Group|C# Project|C# ������
+Ribbon.Group|External IDE|������� IDE
+Ribbon.Group|Debug|�������
+Ribbon.Group|Document|��������
+Ribbon.Group|External|�������
+
+Ribbon.Tab|Builder 3D|��������� 3D
+Ribbon.Tab|Home|�������
+Ribbon.Tab|Mesh Editor|�������� �����
+Ribbon.Tab|Scene Editor|�������� ����
+Ribbon.Tab|Scripting|������������
+Ribbon.Tab|Terrain Editor|�������� ����������
+Ribbon.Tab|Tools|�����������
+Ribbon.Tab|UI Editor|UI ��������
+Ribbon.Tab|Windows|����
+Ribbon.Tab|Modeling|�������������
+
+Backstage|About|� ���������
+Backstage|Build|���������
+Backstage|Exit|�����
+Backstage|Info|����������
+Backstage|New|�������
+Backstage|Open|�������
+Backstage|Settings|���������
+Backstage|Location|��������������
+Backstage|Name|���
+Backstage|Project info|���������� � �������
+Backstage|Build product|���������� ��������
+Backstage|Product settings file|���� �������� ��������
+Backstage|Destination folder|����� ����������
+Backstage|New project|�������� �������
+Backstage|Template|������
+Backstage|Browse...|�������...
+Backstage|Build and Run|���������
+Backstage|Cancel|������
+Backstage|Create|�������
+Backstage|Copy of this project|����� ����� �������
+Backstage|Login|�����
+Backstage|Initial project (Use NeoAxis Launcher or initial source package to create default project)|��������� ������ (����������� NeoAxis Launcher ��� ����� �������� ����� ��� �������� ������� �������)
+Backstage|Destination folder '{0}' is not empty. Clear folder and continue?|����� ���������� '{0}' �� �����. �������� ����� � ����������?
+Backstage|The project was created successfully.|������ ������� ������.
+Backstage|The product was built successfully.|������� ������� ��������.
+Backstage|Email|�����
+Backstage|Error|������
+Backstage|Not registered.|�� ���������������.
+Backstage|Password|������
+Backstage|Register|�����������
+Backstage|Registered|���������������
+Backstage|Install 'Platform Tools' from the Packages to unlock all platforms.|���������� 'Platform Tools' � ���� ������� ��� ��������������� ���� ��������.
+Backstage|Balance|������
+Backstage|Buy Tokens|������ ������
+Backstage|Make Donation|������������
+Backstage|NeoAxis Tokens|NeoAxis ������
+Backstage|Support the development of NeoAxis Engine!|���������� ���������� NeoAxis Engine!
+Backstage|What is it?|��� ���?
+Backstage|Withdraw|�������
+Backstage|Email or username|����� ��� �������
+Backstage|Get more features|�������� ������ ������������
+Backstage|Install 'Platform Tools' from the Stores to unlock all platforms.|���������� 'Platform Tools' �� ���������, ����� �������������� ��� ���������.
+Backstage|Subscribe Pro|����������� �� Pro
+
+Ribbon.Action|Add\nCollision|��������\n������
+Ribbon.Action|Add\nLayer|��������\n����
+Ribbon.Action|Add\nStructure|��������\n���������
+Ribbon.Action|Add|��������
+Ribbon.Action|Addons|������
+Ribbon.Action|Animation|��������
+Ribbon.Action|Attach|����������
+Ribbon.Action|Binormals|���������
+Ribbon.Action|Bounds|��������
+Ribbon.Action|Bridge|����
+Ribbon.Action|Brush|�����
+Ribbon.Action|Build\nSolution|���������\n�������
+Ribbon.Action|By\nMaterial|��\n���������
+Ribbon.Action|C# File|C# ����
+Ribbon.Action|C#\nScript|C# ������
+Ribbon.Action|Circle|����
+Ribbon.Action|Clear|�������
+Ribbon.Action|Click|�� �����
+Ribbon.Action|Copy|�����
+Ribbon.Action|Collision|������
+Ribbon.Action|Comment|��������\n�����������
+Ribbon.Action|Conform\nNormals|�����������\n�������
+Ribbon.Action|Debug\nInfo|����������\n����������
+Ribbon.Action|Delete\nCollision|�������\n������
+Ribbon.Action|Delete\nStructure|�������\n���������
+Ribbon.Action|Delete|�������
+Ribbon.Action|Detach|���������
+Ribbon.Action|Drop|�������
+Ribbon.Action|Edge|�����
+Ribbon.Action|Face|�����
+Ribbon.Action|Flat\nNormals|�������\n�������
+Ribbon.Action|Flatten|���������
+Ribbon.Action|Flip\nNormals|��������\n�������
+Ribbon.Action|Flow\nGraph|���������\n����
+Ribbon.Action|Focus\nCamera|�����\n������
+Ribbon.Action|Format|�������������
+Ribbon.Action|Grow|���������
+Ribbon.Action|Import|������
+Ribbon.Action|Intersect|��������
+Ribbon.Action|Invert|��������
+Ribbon.Action|Local|��������
+Ribbon.Action|LOD|������\n�����������
+Ribbon.Action|Lower|��������
+Ribbon.Action|Manual|�����������
+Ribbon.Action|Merge|�������
+Ribbon.Action|Message\nLog|���\n���������
+Ribbon.Action|Move|�������
+Ribbon.Action|NeoAxis\nBaking|NeoAxis\n��������
+Ribbon.Action|New|�����
+Ribbon.Action|Normals|�������
+Ribbon.Action|Object|������
+Ribbon.Action|Objects|�������
+Ribbon.Action|Output|�����
+Ribbon.Action|Paint|�������
+Ribbon.Action|Pivot|�����
+Ribbon.Action|Play|������
+Ribbon.Action|Preview|������������
+Ribbon.Action|Purge\nImages|��������\n�����������
+Ribbon.Action|Raise|��������
+Ribbon.Action|Redo|������
+Ribbon.Action|Remove|�������
+Ribbon.Action|Rename|�������������
+Ribbon.Action|Reset\nSettings|��������\n���������
+Ribbon.Action|Resources|�������
+Ribbon.Action|Rotate|�������
+Ribbon.Action|Run\nPlayer|������\n������
+Ribbon.Action|Save\nAll|���������\n���
+Ribbon.Action|Save\nAs|���������\n���
+Ribbon.Action|Save|���������
+Ribbon.Action|Scale|�������
+Ribbon.Action|Select\nAll|�������\n���
+Ribbon.Action|Select|��������
+Ribbon.Action|Set\nColor|���������\n����
+Ribbon.Action|Set\nMaterial|���������\n��������
+Ribbon.Action|Settings|���������
+Ribbon.Action|Skeleton|������
+Ribbon.Action|Smooth\nNormals|��������\n�������
+Ribbon.Action|Smooth|��������
+Ribbon.Action|Snap X|���������\nX
+Ribbon.Action|Snap Y|���������\nY
+Ribbon.Action|Snap Z|���������\nZ
+Ribbon.Action|Snap\nAll|���������\n���
+Ribbon.Action|Split|���������
+Ribbon.Action|Square|�������
+Ribbon.Action|Store|�������
+Ribbon.Action|Subtract|�������
+Ribbon.Action|Tangents|�����������
+Ribbon.Action|Tips|������
+Ribbon.Action|Triangles|������������
+Ribbon.Action|Triangulate|������������
+Ribbon.Action|Uncomment|������\n�����������
+Ribbon.Action|Undo|������
+Ribbon.Action|Union|����������
+Ribbon.Action|UV|����������\n����������
+Ribbon.Action|Vertex\nColor|����\n������
+Ribbon.Action|Vertex|�������
+Ribbon.Action|Vertices|�������
+Ribbon.Group|Collision|������
+Ribbon.Action|Add\nModifier|��������\n�����������
+Ribbon.Action|Development\nData|������\n����������
+Ribbon.Action|Mirror|��������
+Ribbon.Action|Shape|��������
+Ribbon.Action|Destination|����������
+Ribbon.Action|Hardness|���������
+Ribbon.Action|Layers|����
+Ribbon.Action|Radius|������
+Ribbon.Action|Strength|����
+Ribbon.Action|Project\nSolution|�������\nProject
+Ribbon.Action|Sources\nSolution|�������\nSources
+Ribbon.Action|Add\nProperty|��������\n��������
+Ribbon.Action|Find\nResource|�����\n������
+Ribbon.Action|Start\nPage|���������\n��������
+Ribbon.Action|Build|���������
+Ribbon.Action|Move\nRotate|�������\n�������
+Ribbon.Action|Stores|��������
+Ribbon.Action|Debug\nMode|�����\n�������
+
+Windows|Preview|������������
+Windows|Resources|�������
+Windows|Stores|��������
+Windows|Objects|�������
+Windows|Settings|���������
+Windows|Debug Info|�������
+Windows|Message Log|����
+Windows|Output|�����
+
+General|Root|������
+General|No name|��� �����
+General|Customize Quick Access Toolbar|��������� ������ �������� �������
+General|&Show Above the Ribbon|���������� &��� ������
+General|&Show Below the Ribbon|���������� &��� ������
+General|Mi&nimize the Ribbon|&�������������� �����
+General|Name|���
+General|Rename|�������������
+General|OK|OK
+General|Cancel|������
+General|The object was duplicated.|������ ��� ����������.
+General|Objects were duplicated.|������� ���� �����������.
+General|Items have been added to the Project.csproj.|�������� ���� ��������� � Project.csproj.
+General|The item has been added to the Project.csproj.|������� ��� �������� � Project.csproj.
+General|Items have been removed from the Project.csproj.|�������� ���� ������� �� Project.csproj.
+General|The item has been removed from the Project.csproj.|������� ��� ������ �� Project.csproj.
+General|To apply changes need restart the editor. Restart?|��� ���������� ��������� ���������� ������������� ��������. �������������?
+General|Project.sln was built successfully. To apply changes need restart the editor. Restart?|Project.sln ��� ������� ��������. ��� ���������� ��������� ���������� ������������� ��������. �������������?
+General|Project.sln compilation skipped because output file is up-to-date.|���������� Project.sln ���������, ��������� �������� ���� � ���������� ���������.
+General|Find in Resources window|����� � ���� ��������
+General|The document was saved successfully.|�������� ������� ��������.
+General|Save changes to the following files?|��������� ��������� ��� ��������� ������?
+General|Reset windows settings and restart the editor?|�������� ��������� ���� � ������������� ��������?
+General|Delete '{0}'?|������� '{0}'?
+General|Delete structure?|������� ���������?
+General|{0} unnecessary images found. Delete them?|������� {0} �������� �����������. ������� ��?
+General|Done.|������.
+General|Unnecessary compressed images not found.|�������� ������ ����������� �� �������.
+General|Unable to compile Project.csproj. The project contains files which are not exists. Remove these files from the project?|���������� �������������� Project.csproj. ������ �������� �����, ������� �� ����������. ������� ��� ����� �� �������?
+General|Update|��������
+General|Auto update|��������������
+General|Delete selected objects?|������� ���������� �������?
+General|Delete|�������
+General|Extended|�����������
+
+ContentBrowser|Duplicate|�����������
+ContentBrowser|Copy|����������
+ContentBrowser|Cut|��������
+ContentBrowser|Delete|�������
+ContentBrowser|Editor|��������
+ContentBrowser|Move Down|����������� ����
+ContentBrowser|Move Up|����������� �����
+ContentBrowser|New Folder|����� �����
+ContentBrowser|New Object|����� ������
+ContentBrowser|New Resource|����� ������
+ContentBrowser|Open|�������
+ContentBrowser|Options|���������
+ContentBrowser|Paste|��������
+ContentBrowser|Rename|�������������
+ContentBrowser|Search|�����
+ContentBrowser|Settings|���������
+ContentBrowser|Show Members|���������� �����
+ContentBrowser|Filtering Mode|����� ����������
+ContentBrowser.FilteringMode|All|��
+ContentBrowser.FilteringMode|Shaders|�������
+ContentBrowser.FilteringMode|C#|C#
+ContentBrowser|Content Browser Options|��������� ������������ ��������
+ContentBrowser|Close|�������
+ContentBrowser|Add to Favorites|�������� � ���������
+ContentBrowser|Are you sure you want to delete '{0}'?|�� �������, ��� ������ ������� '{0}'?
+ContentBrowser|Are you sure you want to delete selected objects?|�� �������, ��� ������ ������� ���������� �������?
+ContentBrowser|Ascending|�� �����������
+ContentBrowser|Date|����
+ContentBrowser|External app|������� ����������
+ContentBrowser|Import|������
+ContentBrowser|Name|���
+ContentBrowser|Learn More|������ ������
+ContentBrowser|Open Folder in Explorer|������� ����� � ����������
+ContentBrowser|Open with|������� �
+ContentBrowser|Properties|��������
+ContentBrowser|Size|������
+ContentBrowser|Sort by|����������� ��
+ContentBrowser|Text editor|��������� ��������
+ContentBrowser|Type|���
+ContentBrowser|Select...|�������...
+ContentBrowser|Remove from Favorites|������� �� ����������
+ContentBrowser|Make copy of the object?|������� ����� �������?
+ContentBrowser|Move this object to the new place?|����������� ���� ������ � ����� �����?
+ContentBrowser|Copy files?|����������� �����?
+ContentBrowser|Move files?|��������� �����?
+ContentBrowser|The name is not specified.|��� �� �������.
+ContentBrowser|Invalid file path.|������������ �������� ����.
+ContentBrowser|A file or folder with same name already exists.|���� ��� ����� � ����� ������ ��� ����������.
+ContentBrowser|Same name.|�� �� ���.
+ContentBrowser|Export to File|������� � ����
+ContentBrowser|Separate Settings|��������� ��������
+
+ContentBrowser.SearchForm|Close|�������
+ContentBrowser.SearchForm|Filter by name|������ �� �����
+ContentBrowser.SearchForm|Search|�����
+
+ContentBrowser.Options|Breadcrumb|������� ������
+ContentBrowser.Options|Buttons For Editing|������ ��� ��������������
+ContentBrowser.Options|Editor Button|������ ���������
+ContentBrowser.Options|Filtering Mode Button|������ ������ ����������
+ContentBrowser.Options|List Column Width|������ ������� ������
+ContentBrowser.Options|List Image Size|������ ����������� ������
+ContentBrowser.Options|List Mode|����� ������
+ContentBrowser.Options|Members Button|������ ���������� �����
+ContentBrowser.Options|Open Button|������ ��������
+ContentBrowser.Options|Panel Mode|����� ������
+ContentBrowser.Options|Search Button|������ ������
+ContentBrowser.Options|Settings Button|������ ��������
+ContentBrowser.Options|Sort Files By Ascending|����������� �� �����������
+ContentBrowser.Options|Sort Files By|����������� ����� ��
+ContentBrowser.Options|Splitter Position|��������� �����������
+ContentBrowser.Options|Tile Image Size|������ ����������� ������
+ContentBrowser.Options|Auto|����
+ContentBrowser.Options|Date|����
+ContentBrowser.Options|List|������
+ContentBrowser.Options|Name|���
+ContentBrowser.Options|Size|������
+ContentBrowser.Options|Tiles|������
+ContentBrowser.Options|Tree|������
+ContentBrowser.Options|Two Panels Split Horizontally|��� ������ �� �����������
+ContentBrowser.Options|Two Panels Split Vertically|��� ������ �� ���������
+ContentBrowser.Options|Type|���
+
+SettingsWindow|Properties|��������
+SettingsWindow|Events|�������
+SettingsWindow|Type Settings|��������� ����
+SettingsWindow|Reset Type Settings to default.|������������ �������� �� ��������� ���������� ����.
+SettingsWindow|Reset to default?|������������ �������� �� ���������?
+SettingsWindow|{0} objects|{0} ��������
+SettingsWindow|Add event handler.|�������� ���������� �������
+SettingsWindow|Edit event handlers.|������������� ����������� �������
+SettingsWindow|Reset to default.|������������ �������� �� ���������.
+SettingsWindow|Select a class type.|������� ��� ������.
+SettingsWindow|The reference is not specified.|������ �� �������.
+SettingsWindow|Reset To Default|������������ �������� �� ���������
+SettingsWindow|Reset Reference|�������� ������
+SettingsWindow|Open By Reference|������� �� ������
+SettingsWindow|Add Handler to C# File|�������� ���������� � C# ����
+SettingsWindow|Add Handler to C# Script|�������� ���������� � C# ������
+SettingsWindow|Add Handler to Flow Graph|�������� ���������� � ��������� ����
+SettingsWindow|Add C# Script in This Component|�������� C# ������ � ��� ����������
+SettingsWindow|Add Flow Graph in This Component|�������� ��������� ���� � ��� ����������
+SettingsWindow|Add C# Script in the Root Component|�������� C# ������ � �������� ����������
+SettingsWindow|Add Flow Graph in the Root Component|�������� ��������� ���� � �������� ����������
+
+TypeSettingsForm|Cancel|������
+TypeSettingsForm|Make visible|������� ��������
+TypeSettingsForm|OK|OK
+TypeSettingsForm|Reset|����� ��������
+TypeSettingsForm|Type Settings|��������� ����
+TypeSettingsForm|Components|����������
+TypeSettingsForm|Properties|��������
+
+ColorValuePoweredSelectForm|Select Color|����� �����
+
+ContextMenu|Duplicate|�����������
+ContextMenu|Copy|����������
+ContextMenu|Cut|��������
+ContextMenu|Delete|�������
+ContextMenu|Editor|��������
+ContextMenu|Move|�������
+ContextMenu|New Object|����� ������
+ContextMenu|Paste|��������
+ContextMenu|Rename|�������������
+ContextMenu|Rotate|�������
+ContextMenu|Scale|��������������
+ContextMenu|Select...|�������...
+ContextMenu|Select|��������
+ContextMenu|Settings|���������
+ContextMenu|Separate Settings|��������� ��������
+ContextMenu|Add C# files to Project.csproj|�������� C# ����� � Project.csproj
+ContextMenu|New Resource|����� ������
+ContextMenu|Remove C# files from Project.csproj|������� C# ����� �� Project.csproj
+ContextMenu|Add Collision|�������� ���������� ����
+ContextMenu|Delete Collision|������� ���������� ����
+ContextMenu|Attach Second to First|���������� ������ � �������
+ContextMenu|Detach from Another Object|��������� �� ������� �������
+ContextMenu|Image Compression|������ �����������
+ContextMenu|Process Environment Cubemap|��������� �������� ���������
+ContextMenu|Move && Rotate|������� � �������
+ContextMenu|Export to File|������� � ����
+
+NewObjectWindow|New Object|����� ������
+NewObjectWindow|Close|�������
+NewObjectWindow|Create and Close|������� � �������
+NewObjectWindow|Create|�������
+NewObjectWindow|Name|���
+NewObjectWindow|A file with the name '{0}' already exists.|���� � ������ '{0}' ��� ����������.
+NewObjectWindow|Invalid file name.|�������� ��� �����.
+NewObjectWindow|The file name is not specified.|��� ����� �� �������.
+
+DocumentWindow|Are you sure you want to delete '{0}'?|�� �������, ��� ������ ������� '{0}'?
+DocumentWindow|Are you sure you want to delete selected objects?|�� �������, ��� ������ ������� ��������� �������?
+
+SceneDocumentWindow|Creating objects by brush.|�������� �������� ������.
+SceneDocumentWindow|Creating objects by mouse clicking.|�������� �������� �� ����� �����.
+SceneDocumentWindow|Draw calls|������� ���������
+SceneDocumentWindow|Dynamic textures|������������ �������
+SceneDocumentWindow|FPS|������ � �������
+SceneDocumentWindow|Lights|���������� �����
+SceneDocumentWindow|Lines|�����
+SceneDocumentWindow|Reflection probes|������ ���������
+SceneDocumentWindow|Render targets|��������� �����
+SceneDocumentWindow|Triangles|�������������
+
+MeshDocumentWindow|Bounding box size|������ ���������
+MeshDocumentWindow|Bounding sphere radius|������ �������������� �����
+MeshDocumentWindow|Level of detail|������� �����������
+MeshDocumentWindow|Render operations|��������� ��������
+MeshDocumentWindow|Triangles|�������������
+MeshDocumentWindow|Vertices|������
+
+ImagePreviewControl|Processed|����� ���������
+ImagePreviewControl|Source|��������
+ImagePreviewControl|Type|���
+ImagePreviewControl|No data|��� ������
+
+ParticleSystemDocumentWindow|Particles|������
+
+MaterialDocumentWindow|Decal rendering is not supported because {0}.|��������� ������� �� ��������������, ������ ��� {0}.
+MaterialDocumentWindow|Decal rendering is supported.|��������� ������� ��������������.
+MaterialDocumentWindow|Deferred shading is not supported because {0}.|���������� ��������� �� ��������������, ������ ��� {0}.
+MaterialDocumentWindow|Deferred shading is supported.|���������� ��������� ��������������.
+MaterialDocumentWindow|Receiving decals is not supported because {0}.|��������� ������� �� ��������������, ������ ��� {0}.
+MaterialDocumentWindow|Receiving decals is supported.|��������� ������� ��������������.
+
+MessageLogOptionsForm|Message Log Options|��������� �����
+MessageLogOptionsForm|Horizontal|��������������
+MessageLogOptionsForm|Splitter Orientation|���������� �����������
+MessageLogOptionsForm|Vertical|������������
+
+DebugInfoWindow|Memory|������
+DebugInfoWindow|Render: Resources|���������: �������
+DebugInfoWindow|Render: Statistics|���������: ����������
+DebugInfoWindow|Sound|����
+DebugInfoWindow|.NET memory|.NET ������
+DebugInfoWindow|2D|2D
+DebugInfoWindow|3D|3D
+DebugInfoWindow|Active channels|�������� ������
+DebugInfoWindow|GPU linked programs|GPU ����������� ���������
+DebugInfoWindow|GPU programs|GPU ���������
+DebugInfoWindow|Index buffers|��������� ������
+DebugInfoWindow|Native allocator actual memory used|���������� ������ �������� �����������
+DebugInfoWindow|Native allocator memory used by app|������������ ������ ���������� ��� ������ ��������� ����������
+DebugInfoWindow|Real|��������
+DebugInfoWindow|Render targets|��������� �����
+DebugInfoWindow|Textures|��������
+DebugInfoWindow|Time|�����
+DebugInfoWindow|Vertex buffers|������ ������
+DebugInfoWindow|Virtual|�����������
+DebugInfoWindow|Volume|���������
+DebugInfoWindow|Managed memory|����������� ������
+DebugInfoWindow|Native memory (engine memory allocator)|�������� ������ (��������� ������ ������)
+DebugInfoWindow|Index buffers GPU memory|GPU ������ ��������� �������
+DebugInfoWindow|Index buffers managed memory|����������� ������ ��������� �������
+DebugInfoWindow|Meshes enabled|���� ��������
+DebugInfoWindow|Meshes GPU buffers memory|GPU ������ ������� �����
+DebugInfoWindow|Meshes managed memory|����������� ������ �����
+DebugInfoWindow|Meshes|����
+DebugInfoWindow|Render targets GPU memory|GPU ������ ����� ����������
+DebugInfoWindow|Textures GPU memory|GPU ������ �������
+DebugInfoWindow|Textures managed memory|����������� ������ �������
+DebugInfoWindow|Vertex buffers GPU memory|GPU ������ ��������� �������
+DebugInfoWindow|Vertex buffers managed memory|����������� ������ ��������� �������
+
+TipsWindow|Close|�������
+TipsWindow|Next|���������
+TipsWindow|Previous|����������
+TipsWindow|Tips|������
+TipsWindow|Show tips at startup|���������� ������ ��� �������
+
+PackagesWindow|Close|�������
+PackagesWindow|Delete|�������
+PackagesWindow|Install|����������
+PackagesWindow|Package Manager|�������� �������
+PackagesWindow|Restart app to apply changes.|����� ��������� ���������, ����� ������������� ��������.
+PackagesWindow|Uninstall|���������...
+PackagesWindow|Install {0}?\n\n{1} files will created.|���������� {0}?\n\n{1} ������ ����� ���������.
+PackagesWindow|Uninstall {0}?\n\n{1} files will deleted.|������� {0}?\n\n{1} ������ ����� �������.
+PackagesWindow|Buy|������
+PackagesWindow|Download|�������
+PackagesWindow|Restart the editor to apply changes.|������������� ��������, ����� ��������� ���������.
+PackagesWindow|Available packages|��������� ������
+PackagesWindow|Packages|������
+
+StoreDocumentWindow|Asset Store|�������
+
+ImportWindow|Close|�������
+ImportWindow|Destination folder|����� ����������
+ImportWindow|Import|������
+ImportWindow|No selected items.|��� ��������� ���������.
+ImportWindow|Destination folder must be inside Assets folder.|����� ���������� ������ ���������� ������ ����� Assets.
+
+ObjectSettingsWindow|Apply|���������
+ObjectSettingsWindow|Close|�������
+
+ContentBrowser.Group|2D|2D
+ContentBrowser.Group|3D|3D
+ContentBrowser.Group|Additional|�������������
+ContentBrowser.Group|Addon creation|�������� ����������
+ContentBrowser.Group|Addons|����������
+ContentBrowser.Group|Advanced|�����������
+ContentBrowser.Group|Areas|�������
+ContentBrowser.Group|Base|�������
+ContentBrowser.Group|Common|�����
+ContentBrowser.Group|Environment|���������� ����������
+ContentBrowser.Group|Flow scripting|������������ ������
+ContentBrowser.Group|Game framework|������� ���������
+ContentBrowser.Group|Mesh modifiers|������������ �����
+ContentBrowser.Group|Metadata|����������
+ContentBrowser.Group|Modules|������
+ContentBrowser.Group|Particles|�������
+ContentBrowser.Group|Physics|������
+ContentBrowser.Group|Primitives|���������
+ContentBrowser.Group|Scene common|����� �����
+ContentBrowser.Group|Scene objects|������� �����
+ContentBrowser.Group|Screen effects|�������� �������
+ContentBrowser.Group|Scripting|������������
+ContentBrowser.Group|Sensors|�������
+ContentBrowser.Group|Shapes|�����
+ContentBrowser.Group|UI|���������������� ���������
+ContentBrowser.Group|Favorites|���������
+ContentBrowser.Group|All types|��� ����
+ContentBrowser.Group|Assets|������
+ContentBrowser.Group|Volumes|������
+ContentBrowser.Group|Added by default|����������� �� ���������
+ContentBrowser.Group|Containers|����������
+ContentBrowser.Group|More|������
+ContentBrowser.Group|Product|�������
+ContentBrowser.Group|Shader scripting|������������ ��������
+ContentBrowser.Group|Special|�����������
+ContentBrowser.Group|Vegetation|��������������
+ContentBrowser.Group|Vehicles|������������ ��������
+ContentBrowser.Group|Building|������
+ContentBrowser.Group|Bullet|����
+ContentBrowser.Group|Button|������
+ContentBrowser.Group|Examples|�������
+ContentBrowser.Group|Fence|�����
+ContentBrowser.Group|Item 2D|������� 2D
+ContentBrowser.Group|Item|�������
+ContentBrowser.Group|Pathfinding|����� ����
+ContentBrowser.Group|Pipe|�����
+ContentBrowser.Group|Plant|��������
+ContentBrowser.Group|Regulator|���������
+ContentBrowser.Group|Road|������
+ContentBrowser.Group|Seat|�������
+ContentBrowser.Group|Traffic System|������� ��������
+ContentBrowser.Group|Vehicle|������������ ��������
+ContentBrowser.Group|Weapon 2D|������ 2D
+ContentBrowser.Group|Weapon|������
+
+EditorAction.Description|Adds a collision body to selected objects.|��������� ���������� ���� � ���������� ��������.
+EditorAction.Description|Add Paint Layer\nAdds a masked paint layer.|�������� ���� ������\n��������� �������� ����.
+EditorAction.Description|Adds a masked paint layer.|��������� ���� ��� ��������.
+EditorAction.Description|Adds C# files to the Project.csproj.|��������� C# ����� � Project.csproj.
+EditorAction.Description|Aligns the position of the selected objects by all axes.|����������� ��������� ��������� �������� �� ���� ����.
+EditorAction.Description|Aligns the position of the selected objects by X axis.|����������� ��������� ���������� �������� �� ��� X.
+EditorAction.Description|Aligns the position of the selected objects by Y axis.|����������� ��������� ���������� �������� �� ��� Y.
+EditorAction.Description|Aligns the position of the selected objects by Z axis.|����������� ��������� ���������� �������� �� ��� Z.
+EditorAction.Description|Attaches the second, third and next selected objects to the first selected object.|����������� ������, ������ � ��������� ��������� ������� � ������� ���������� �������.
+EditorAction.Description|Bridge Edges\nConnects two selected edges with a new face.|���������� �����\n��������� ��� ��������� ����� ����� ������.
+EditorAction.Description|Builds the project's solution.|������ ������� �������.
+EditorAction.Description|Duplicates selected objects.|��������� ��������� �������.
+EditorAction.Description|Comments the selected text.|������������ ���������� �����.
+EditorAction.Description|Configure downloadable packages.|����������� ����������� ������.
+EditorAction.Description|Conform Normals\nFix invalid normals of the mesh.|��������� �������\n���������� ������������ �������.
+EditorAction.Description|Creates a NeoAxis Baking file from selected folders and files.|������� ���� NeoAxis Baking �� ��������� ����� � ������.
+EditorAction.Description|Creates a new C# file in the project.|������� ����� C# ���� � �������.
+EditorAction.Description|Creates a new C# script file.|������� ����� C# ������ ����.
+EditorAction.Description|Creates a new flow graph file.|������� ����� ���� ���������� �����.
+EditorAction.Description|Creates a new resource in the project.|������� ����� ������ � �������.
+EditorAction.Description|Deletes the collision body of selected objects.|������� ���������� ���� � ��������� ��������.
+EditorAction.Description|Deletes selected objects.|������� ��������� �������.
+EditorAction.Description|Deletes the collision body of the mesh.|������� ���� ������������ ����.
+EditorAction.Description|Deletes the structure of the mesh.|������� ��������� ����.
+EditorAction.Description|Deletes unnecessary auto generated compressed images from the cache.|������� �������� ������������� ��������� ������ ����������� �� ����.
+EditorAction.Description|Detaches selected objects from another object.|�������� ��������� ������� �� ������� �������.
+EditorAction.Description|Does auto formatting of selected text.|������������ �������������� �������������� ����������� ������.
+EditorAction.Description|Vertex Mode\nIn this mode you can select the vertices, move them, perform actions to edit them.|����� ������\n� ���� ������ �� ������ �������� �������, ���������� ��, ��������� �������� �� �� ��������������.
+EditorAction.Description|Edge Mode\nIn this mode you can select the edges, move them, perform actions to edit them.|����� �����\n� ���� ������ �� ������ �������� �����, ���������� ��, ��������� �������� �� �� ��������������.
+EditorAction.Description|Face Mode\nIn this mode you can select the faces, move them, perform actions to edit them.|����� ������\n� ���� ������ �� ������ �������� �����, ���������� ��, ��������� �������� �� �� ��������������.
+EditorAction.Description|Enables the use of local transform coordinates.|�������� ����� ������������� ��������� ��������� ��� ��������������.
+EditorAction.Description|Flat Normals\nRecalculates the normals of selected faces so that they do not have smoothing.|������� �������\n������� ����������� � ��������.
+EditorAction.Description|Flip Normals\nInverts the normals of selected faces.|�������� �������\n�������������� ������� ��������� ������.
+EditorAction.Description|Focuses the camera on the selected object.|���������� ������ �� ��������� �������.
+EditorAction.Description|Generates the structure of the mesh.|������� ��������� ����.
+EditorAction.Description|Grow Selection\nAdds adjacent elements to the currently selected elements.|��������� ���������\n��������� �������� �������� � ���������.
+EditorAction.Description|Imports resources to the project.|����������� ������� � ������.
+EditorAction.Description|Intersect\nExecutes constructive solid geometry intersect operation for two selected objects.|��������\n��������� �������� �������������� ��������� �� ����������� ���� ��������� ��������.
+EditorAction.Description|Subtract\nExecutes constructive solid geometry difference operation for two selected objects.|�������\n��������� �������� �������������� ��������� �� ��������� ���� ��������� ��������.
+EditorAction.Description|Union\nExecutes constructive solid geometry union operation for two selected objects.|����������\n��������� �������� �������������� ��������� �� ����������� ���� ��������� ��������.
+EditorAction.Description|Invert Selection\nSelects all the elements that are not currently selected and removes selection from the currently selected elements.|������������� ���������\n�������� ��� ��������, ������� � ������ ������ �� ��������, � ������� ��������� �� ��������� � ������ ������ ���������.
+EditorAction.Description|Merge Faces\nCombines selected faces into a single one.|���������� �����\n����������� ��������� ����� � ����.
+EditorAction.Description|Merge Objects\nCombines the selected objects into a single one.|���������� �������\n����������� ��������� ������� � ����.
+EditorAction.Description|Movement mode of the transform tool.|����� ����������� ����������� ��������������.
+EditorAction.Description|Object Mode\nThis is the usual scene editor mode, enabled by default.|����� �������\n��� ������� ����� ��������� ����, ���������� �� ���������.
+EditorAction.Description|Opens the Asset Store.|��������� ������� �������.
+EditorAction.Description|Opens the online documentation.|��������� ������ ������������.
+EditorAction.Description|Opens the settings of the project.|��������� ��������� �������.
+EditorAction.Description|Opens the Tip of the Day.|��������� ����� ���.
+EditorAction.Description|Precalculates the collision of the mesh.|������������ ���������� ���� ����.
+EditorAction.Description|Redos the last action.|��������� ��������� ��������.
+EditorAction.Description|Removes C# files from the Project.csproj.|������� C# ����� �� Project.csproj.
+EditorAction.Description|Renames the selected object.|��������������� ��������� ������.
+EditorAction.Description|Resets windows settings.|���������� ��������� ����.
+EditorAction.Description|Rotation mode of the transform tool.|����� �������� ����������� ��������������.
+EditorAction.Description|Runs the player application.|��������� �����.
+EditorAction.Description|Saves all modified documents.|��������� ��� ���������� ���������.
+EditorAction.Description|Saves and runs the document in the player application.|��������� � ��������� �������� � ������.
+EditorAction.Description|Saves the current document in a different location, or with a different file name.|��������� ������� �������� � ������ ����� ��� ��� ������ ������.
+EditorAction.Description|Saves the current document.|��������� ������� ��������.
+EditorAction.Description|Scaling mode of the transform tool.|����� ��������������� ����������� ��������������.
+EditorAction.Description|Select All\nSelects all elements.|������� ���\n������� ��� ��������.
+EditorAction.Description|Select By Material\nSelects all the faces that have the same material as currently selected faces.|������� �� ���������\n�������� ��� �����, ������� ����� ��� �� ��������, ��� � ��������� � ������ ������ �����.
+EditorAction.Description|Selection mode of the transform tool.|����� ��������� ����������� ��������������.
+EditorAction.Description|Set Color\nSets a color for the selected objects.|���������� ����\n������������� ���� ��� ��������� ��������.
+EditorAction.Description|Set Material\nSets a material for the selected faces. The material to use has to be selected in the Resources Window.|������ ��������\n������������� �������� ��� ��������� ������.
+EditorAction.Description|Shows or hides the Debug Info Window.|���������� ��� �������� ���� ���������� ����������.
+EditorAction.Description|Shows or hides the Message Log Window.|���������� ��� �������� ���� ������� ���������.
+EditorAction.Description|Shows or hides the Objects Window.|���������� ��� �������� ���� ��������.
+EditorAction.Description|Shows or hides the Output Window.|���������� ��� �������� ���� ������.
+EditorAction.Description|Shows or hides the Preview Window.|���������� ��� �������� ���� ���������������� ���������.
+EditorAction.Description|Shows or hides the Resources Window.|���������� ��� �������� ���� ��������.
+EditorAction.Description|Shows or hides the Settings Window.|���������� ��� �������� ���� ��������.
+EditorAction.Description|Smooth Normals\nSmooths the normals of selected faces.|����������� ��������\n���������� ������� ��������� ������.
+EditorAction.Description|Specifies a level of detail to display.|���������� ������� ����������� ��� �����������.
+EditorAction.Description|Specifies a texture coordinates channel to display.|���������� ����� ���������� ��������� ��� �����������.
+EditorAction.Description|Specifies the animation to play.|���������� �������� ��� ���������������.
+EditorAction.Description|Split Vertices\nMakes the vertices that are shared by many triangles independent.|��������� �������\n������ �������, ����� ��� ������ �������������, ������������.
+EditorAction.Description|The circle shape mode of the editing tool.|����� ����� ����������� �������������� � ���� �����.
+EditorAction.Description|The hardness of the editing tool. Determines the strength of impact depending on the distance to the center of the tool.|��������� ����������� ��������������. ���������� ���� ��������� � ����������� �� ���������� �� ������ �����������.
+EditorAction.Description|The list of layers to paint.|������ ����� ��� ���������.
+EditorAction.Description|The mode of creation objects by brush.|����� �������� �������� ������.
+EditorAction.Description|The mode of creation objects by Drag & Drop.|����� �������� �������� ������� �������� (Drag & Drop).
+EditorAction.Description|The mode of creation objects by mouse click.|����� �������� �������� ������� ����.
+EditorAction.Description|The mode of decreasing the height of the terrain. Holding down the Shift key will increase the height.|����� ���������� ������ ���������. ��������� ������� Shift, ������ ����� �������������.
+EditorAction.Description|The mode of erasing a layer. Holding down the Shift key will paint a layer.|����� �������� ����. ��������� ������� Shift, ���� ����� ����������.
+EditorAction.Description|The mode of flattening a layer.|����� ������������ ����.
+EditorAction.Description|The mode of flattening the height of the terrain.|����� ������������ ������ ���������.
+EditorAction.Description|The mode of increasing the height of the terrain. Holding down the Shift key will decrease the height.|����� ���������� ������ ���������. ��������� ������� Shift, ������ ����� �����������.
+EditorAction.Description|The mode of paint a layer. Holding down the Shift key will erasing a layer.|����� ��������� ����. ��������� ������� Shift, ���� ����� ���������.
+EditorAction.Description|The mode of smoothing a layer.|����� ����������� ����.
+EditorAction.Description|The mode of smoothing the height of the terrain.|����� ����������� ������ ���������.
+EditorAction.Description|The square shape mode of the editing tool.|����� ����� ����������� �������������� � ���� ��������.
+EditorAction.Description|The strength of impact of the editing tool.|���� ����������� ����������� ��������������.
+EditorAction.Description|Tool size.|������ �����������.
+EditorAction.Description|Triangulate Faces\nSplits selected faces to the separate triangles.|������������ ������\n���������� ���������� ������ �� ��������� ������������.
+EditorAction.Description|Uncomments the selected text.|��������������� ���������� �����.
+EditorAction.Description|Undoes the last action.|�������� ��������� ��������.
+EditorAction.Description|Whether to display the binormal vectors.|���������� �� ������������ �������.
+EditorAction.Description|Whether to display the bounding box.|���������� �� �������������� ��������������.
+EditorAction.Description|Whether to display the collision.|���������� �� ������.
+EditorAction.Description|Whether to display the normals.|���������� �� �������.
+EditorAction.Description|Whether to display the pivot.|���������� �� �����.
+EditorAction.Description|Whether to display the skeleton.|���������� �� ������.
+EditorAction.Description|Whether to display the tangent vectors.|���������� �� ����������� �������.
+EditorAction.Description|Whether to display the triangles.|���������� �� ������������.
+EditorAction.Description|Whether to display the vertex color.|���������� �� ����� ������.
+EditorAction.Description|Whether to display the vertices.|���������� �� �������.
+EditorAction.Description|Add Mesh Modifier\nAdds a mesh modifier to the object.|�������� ����������� �����\n��������� ����������� ���� � �������.
+EditorAction.Description|Adds a new mesh modifier.|��������� ����� ����������� ����.
+EditorAction.Description|Detach Faces\nRemoves selected faces from a geometry and places them in a new geometry.|�������� �����\n������� ��������� ����� �� ��������� � ��������� �� � ����� ���������.
+EditorAction.Description|Merge Vertices\nMerges selected vertices into the single vertex.|���������� �������\n���������� ��������� ������� � ���� �������.
+EditorAction.Description|Mirror Objects\nCreates a mirror transformation of the selected object.|���������� �������\n������� ���������� ��������� ���������� �������.
+EditorAction.Description|Specifies the display settings of the development data.|���������� ��������� ����������� ������ ��� ����������.
+EditorAction.Description|Creates a new primitive.|������ ����� ��������.
+EditorAction.Description|Restarts the editor.|������������� ��������.
+EditorAction.Description|Adds property code for a component class.|��������� ��� �������� ��� ������ ����������.
+EditorAction.Description|Finds a selected resource in the Resources Window.|������� ��������� ������ � ���� ��������.
+EditorAction.Description|Opens Project solution in an external IDE.|��������� Project ������� �� ������� IDE.
+EditorAction.Description|Opens Sources solution in an external IDE.|��������� ������� � ��������� ������ �� ������� IDE.
+EditorAction.Description|Opens the package manager.|��������� �������� �������.
+EditorAction.Description|Opens the start page.|��������� ��������� ��������.
+EditorAction.Description|Opens the Tips window.|��������� ���� �������.
+EditorAction.Description|Movement & rotation mode of the transform tool.|����� ����������� � �������� ����������� ��������������.
+
+EditorAction.Name|Duplicate|�����������
+EditorAction.Name|Delete|�������
+EditorAction.Name|Import Resource|������ �������
+EditorAction.Name|Move|����������
+EditorAction.Name|New Resource|����� ������
+EditorAction.Name|Play|���������
+EditorAction.Name|Project Settings|��������� �������
+EditorAction.Name|Redo|���������
+EditorAction.Name|Restart|�������������
+EditorAction.Name|Rotate|�������
+EditorAction.Name|Run Player|��������� �����
+EditorAction.Name|Save All|��������� ���
+EditorAction.Name|Save As|��������� ���
+EditorAction.Name|Save|���������
+EditorAction.Name|Scale|��������������
+EditorAction.Name|Select|��������
+EditorAction.Name|Transform Using Local Coordinates|�������������� � �������������� ��������� ���������
+EditorAction.Name|Undo|��������
+EditorAction.Name|Move & Rotate|���������� � �������
+
+EditorAction.Name|Arch|����
+EditorAction.Name|Box|�������
+EditorAction.Name|Capsule|�������
+EditorAction.Name|Cone|�����
+EditorAction.Name|Cylinder|�������
+EditorAction.Name|Door|�����
+EditorAction.Name|Pipe|�����
+EditorAction.Name|Plane|���������
+EditorAction.Name|Polygon Based Polyhedron|������������ �� ���� ��������������
+EditorAction.Name|Prism|������
+EditorAction.Name|Sphere|�����
+EditorAction.Name|Stairs|��������
+EditorAction.Name|Torus|�����
+EditorAction.Name|Areas|�������
+EditorAction.Name|Box UV|������� UV
+EditorAction.Name|Cameras|������
+EditorAction.Name|Decals|������
+EditorAction.Name|Detach Faces to Mesh Geometry (Split Vertices)|�������� ����� � ��������� ���� (��������� �������)
+EditorAction.Name|Detach Faces to Mesh Geometry|�������� ����� � ��������� ����
+EditorAction.Name|Detach Faces to Mesh In Space|�������� ����� � ��������� ������
+EditorAction.Name|Display In Editor|���������� � ���������
+EditorAction.Name|Display In Simulation|���������� � ���������
+EditorAction.Name|Frustum Culling Test|���� ��������� ���������
+EditorAction.Name|Labels|�����
+EditorAction.Name|Lights|��������� �����
+EditorAction.Name|Mesh Modifier|����������� ����
+EditorAction.Name|Move to the First Vertex|����������� � ������ �������
+EditorAction.Name|Move to the Middle|����������� � ��������
+EditorAction.Name|Object In Space Bounds|������� �������� � ������������
+EditorAction.Name|Physical Objects|���������� �������
+EditorAction.Name|Randomize Position|��������� ���������
+EditorAction.Name|Reflection Probes|����� ���������
+EditorAction.Name|Scene Octree|��������� �����
+EditorAction.Name|Sensors|�������
+EditorAction.Name|Sound Sources|��������� �����
+EditorAction.Name|Text Info|��������� ����������
+EditorAction.Name|X|X
+EditorAction.Name|Y|Y
+EditorAction.Name|Z|Z
+EditorAction.Name|Volumes|������
+
+SetReferenceWindow|Can make relative file path|��������� ���������� ������������� ���� � �����
+SetReferenceWindow|Close|�������
+SetReferenceWindow|Set and Close|������ � �������
+SetReferenceWindow|Set Reference|��������� ������
+SetReferenceWindow|Set|������
+
+SelectTypeWindow|Cancel|������
+SelectTypeWindow|Select|�������
+SelectTypeWindow|Select Type|����� ����
+
+MessageLogWindow|Options|���������
+MessageLogWindow|Clear|��������
+
+OutputWindow|Options|���������
+OutputWindow|Clear|��������
+
+ObjectInSpace|Detach from another object?|��������� �� ������� �������?
+ObjectInSpace|The object was attached to another object.|������ ��� ��������� � ������� �������.
+ObjectInSpace|The object was detached from another object.|������ ��� �������� �� ������� �������.
+
+GroupOfObjects|Clear Objects|�������� �������
+GroupOfObjects|Clear|��������
+GroupOfObjects|Delete all objects and child components?|������� ��� ������� � �������� ����������?
+GroupOfObjects|Delete all objects?|������� ��� �������?
+GroupOfObjects|Statistics|����������
+GroupOfObjects|Total data size: {0} MB.|����� ����� ������: {0} ��.
+GroupOfObjects|Total objects: {0}|����� ��������: {0}
+GroupOfObjects|Update Alignment|���������
+
+GroupOfObjectsElement|Clear Objects|�������� �������
+GroupOfObjectsElement|Delete all objects of the element?|������� ��� ������� ��������?
+GroupOfObjectsElement|Random Groups|��������� ������
+GroupOfObjectsElement|Refresh surface groups randomly?|�������� ������ ������������ ��������� �������?
+GroupOfObjectsElement|Reset color of the objects to '1 1 1'?|�������� ���� �������� � '1 1 1'?
+GroupOfObjectsElement|Reset Colors|�������� �����
+GroupOfObjectsElement|Update Alignment|���������
+GroupOfObjectsElement|Update variations of the objects?|�������� �������� ��������?
+GroupOfObjectsElement|Update Variations|��������
+
+MeshModifier|Bake into Mesh|������ � ���
+MeshModifier|Bake selected geometry into the mesh?|������ ��������� ��������� � ���?
+MeshModifier|Bake selected geometries into the mesh?|������ ��������� ��������� � ���?
+
+MeshInSpace|Delete '{0}'?|������� '{0}'?
+MeshInSpace|The collision was deleted.|���������� ���� ���� �������.
+MeshInSpace|The collision was added successfully.|���������� ���� ���� ������� ���������.
+
+Texture|Compressing '{0}'...|������ '{0}' ...
+
+ImageCompression|Auto|�������������
+ImageCompression|DXT1|DXT1
+ImageCompression|DXT5|DXT5
+ImageCompression|No Compression|��� ������
+ImageCompression|Normal Map|����� ��������
+ImageCompression|Update|��������
+
+ProcessEnvironmentCubemap|Auto Size|���� ������
+ProcessEnvironmentCubemap|Delete|�������
+ProcessEnvironmentCubemap|Are you sure you want to delete these files?|�� �������, ��� ������ ������� ��� �����?
+
+Baking|File name|��� �����
+Baking|NeoAxis Baking|NeoAxis ���������
+Baking|Please specify destination file name.|
+Baking|A file or folder with the same name already exists.|
+Baking|Compress archive?|
+Baking|The file was built successfully.|
+
+Baking|Please specify destination file name.|����������, ������� ��� ����� ����������.
+Baking|A file or folder with the same name already exists.|���� ��� ����� � ����� ������ ��� ����������.
+Baking|Compress archive?|����� �����?
+Baking|The file was built successfully.|���� ������� ������.
+
+CSharpScript|Members: {0}|������: {0}
+CSharpScript|Update|��������
+CSharpScript|Info|����������
+CSharpScript|No compiled data.|��� ���������������� ������.
+
+Terrain|Unable to paint to selected layer because Mask size of the layer and MaskSize of the terrain are not equal.|���������� ������� ��������� �����, ������ ��� ������ ����� ���� � MaskSize ��������� �� ����������.
+Terrain|Update|��������
+Terrain|Resize Masks|������ �����
+Terrain|Resize masks of selected layers to {0}x{0}?|�������� ������ ����� ��������� ����� �� {0}x{0}?
+
+ScriptEditor|Name|���
+ScriptEditor|Rename Symbol|������������� ������
+ScriptEditor|The name is not specified.|��� �� �������.
+ScriptEditor|Invalid symbol name.|������������ ��� �������.
+
+ParticleSystemInSpace|Play|�����������
+ParticleSystemInSpace|Stop|����������
+
+Import3D|Re-import|����������
+Import3D|Unable to load or import resource '{0}'.|�� ������� ��������� ��� ������������� ������ '{0}'.
+
+Docking|Move &Previous|����������� &�����
+Docking|Move &Next|����������� &������
+Docking|&Close|&�������
+Docking|Close &All But This|������� ��� &����� �����
+Docking|Split &Horizontal|��������� &�������������
+Docking|Split &Vertical|��������� &�����������
+Docking|&Rebalance|&��������������
+Docking|&Maximize|&���������������
+Docking|Res&tore|����&��������
+
+Docking|Auto Hide|����-�������
+Docking|Close All But This|������� ���, ����� �����
+Docking|Close|�������
+Docking|Dock|�������������
+Docking|Float|���������
+Docking|Hide|������
+Docking|Tabbed Document|���� � ��������
+Docking|Window Position|��������� ����
+
+ProjectSettings.Group|C# Editor|�# ��������
+ProjectSettings.Group|Colors|�����
+ProjectSettings.Group|Editor|��������
+ProjectSettings.Group|General|�����
+ProjectSettings.Group|Simulation|���������
+ProjectSettings.Group|Preview|��������������� ��������
+ProjectSettings.Group|Project Application|���������� �������
+ProjectSettings.Group|Rendering|���������
+ProjectSettings.Group|Scene Editor: Camera|�������� ����: ������
+ProjectSettings.Group|Scene Editor: Select|�������� ����: ���������
+ProjectSettings.Group|Scene Editor: Snapping|�������� ����: ������������
+ProjectSettings.Group|Scene Editor: Transform Tool|�������� ����: ���������� �������������
+ProjectSettings.Group|Shader Editor|�������� ��������
+ProjectSettings.Group|Text Editor|��������� ��������
+ProjectSettings.Group|UI Editor: General|�������� �����������: �����
+ProjectSettings.Group|UI Editor: Snapping|�������� �����������: ������������
+ProjectSettings.Group|Screen Labels|�������� �����
+
+ProjectSettings.Page|All|���
+ProjectSettings.Page|C# Editor|�# ��������
+ProjectSettings.Page|General|�����
+ProjectSettings.Page|Scene Editor|�������� ����
+ProjectSettings.Page|Shader Editor|�������� ��������
+ProjectSettings.Page|Text Editor|��������� ��������
+ProjectSettings.Page|UI Editor|�������� �����������
+
+ProjectSettings.Property|Animate Windows Auto Hiding|����������� ����-������� ����
+ProjectSettings.Property|Automatically Format Block On }|������������� ������������� ���� }
+ProjectSettings.Property|Automatically Format Statement On ;|������������� ������������� �� ��������� ;
+ProjectSettings.Property|Brace Completion|�������������� ������
+ProjectSettings.Property|Can Select Color|���� ��� ��������� �� ������
+ProjectSettings.Property|Display Error Markers|���������� ������� ������
+ProjectSettings.Property|Display Grid|���������� �����
+ProjectSettings.Property|Display Hierarchy Of Objects In Settings Window|���������� �������� �������� � ���� ��������
+ProjectSettings.Property|Display Info Markers|���������� �������������� �������
+ProjectSettings.Property|Display Line Numbers|���������� ������ �����
+ProjectSettings.Property|Display Warning Markers|���������� ��������������� �������
+ProjectSettings.Property|Editor Aspect Ratio|����������� ������ ���������
+ProjectSettings.Property|Hidden By Other Objects Color Multiplier|��������� ����� ��� ������� ��������
+ProjectSettings.Property|Initial UI Screen|��������� ����� ����������
+ProjectSettings.Property|Keyboard Movement Speed Fast|�������� �������� ���������� �������
+ProjectSettings.Property|Keyboard Movement Speed Normal|�������� �������� ���������� �������
+ProjectSettings.Property|Keyboard Rotation Speed Fast|�������� �������� ���������� �������
+ProjectSettings.Property|Keyboard Rotation Speed Normal|�������� �������� ���������� �������
+ProjectSettings.Property|Line Thickness|������� �����
+ProjectSettings.Property|Material Preview Environment|��������� ���������������� ��������� ���������
+ProjectSettings.Property|Material Preview Mesh|��� ���������������� ��������� ���������
+ProjectSettings.Property|Max Frames Per Second Document|���������� ������ � ������� � ���������
+ProjectSettings.Property|Max Frames Per Second Preview|���������� ������ � ������� � �������������
+ProjectSettings.Property|Mouse Movement Sensitivity Fast|���������������� ���� �������
+ProjectSettings.Property|Mouse Movement Sensitivity Normal|���������������� ���� �������
+ProjectSettings.Property|Mouse Rotation Sensitivity Horizontal|���������������� �������� ���� �� �����������
+ProjectSettings.Property|Mouse Rotation Sensitivity Vertical|���������������� �������� ���� �� ���������
+ProjectSettings.Property|Mouse Track Movement Sensitivity Fast|���������������� ���� �������
+ProjectSettings.Property|Mouse Track Movement Sensitivity Normal|���������������� ���� �������
+ProjectSettings.Property|Mouse Wheel Movement Sensitivity Fast|���������������� �������� ���� �������
+ProjectSettings.Property|Mouse Wheel Movement Sensitivity Normal|���������������� �������� ���� �������
+ProjectSettings.Property|Parent Measure: Step Movement|Parent ����: ��� �����������
+ProjectSettings.Property|Pixels Measure: Step Movement|Pixels ����: ��� �����������
+ProjectSettings.Property|Preview Ambient Light Brightness|������� �������� ��������� � �������������
+ProjectSettings.Property|Preview Directional Light Brightness|������� ������������� ��������� � �������������
+ProjectSettings.Property|Project Name|��� �������
+ProjectSettings.Property|Properties Max Count Collection Items To Display|������������ ���������� ��������� ���������
+ProjectSettings.Property|Rotation Sensitivity|���������������� ��������
+ProjectSettings.Property|Run Simulation In Fullscreen|��������� ��������� � ������������� ������
+ProjectSettings.Property|Scene Show Area Color|���� ��������
+ProjectSettings.Property|Scene Show Volume Color|���� �������
+ProjectSettings.Property|Scene Show Decal Color|���� �������
+ProjectSettings.Property|Scene Show Light Color|���� ���������� �����
+ProjectSettings.Property|Scene Show Object In Space Bounds Color|���� ��������� ��������
+ProjectSettings.Property|Scene Show Physics Dynamic Active Color|���� ���������� �������� ��������
+ProjectSettings.Property|Scene Show Physics Dynamic Inactive Color|���� ���������� ���������� ��������
+ProjectSettings.Property|Scene Show Physics Static Color|���� ���������� ��������� ��������
+ProjectSettings.Property|Scene Show Reflection Probe Color|���� ������ ���������
+ProjectSettings.Property|Scene Show Sound Source Color|���� ���������� �����
+ProjectSettings.Property|Screen Label Color|���� �������� �����
+ProjectSettings.Property|Screen Measure: Step Movement|Screen ����: ��� ��������
+ProjectSettings.Property|Select By Double Click Radius|������ ��������� ��� ������� ������
+ProjectSettings.Property|Selected Color|���� ����������� �������
+ProjectSettings.Property|Shadow Intensity|������������� �����
+ProjectSettings.Property|Simulation Steps Per Second|����� ��������� � �������
+ProjectSettings.Property|Size|������
+ProjectSettings.Property|Sound Volume|��������� �����
+ProjectSettings.Property|Step Movement|��� �����������
+ProjectSettings.Property|Step Rotation|��� ��������
+ProjectSettings.Property|Step Scaling|��� ���������������
+ProjectSettings.Property|Theme|����
+ProjectSettings.Property|Units Measure: Step Movement|Units ����: ��� �����������
+ProjectSettings.Property|Word Wrap|���������� �����
+ProjectSettings.Property|Language|����
+ProjectSettings.Property|Autorun Scene|��������������� �����
+ProjectSettings.Property|Custom Windows Style|����������� ����� ����
+ProjectSettings.Property|Extended Mode (Restart to apply changes)|����������� ����� (����� ������������� ����������)
+ProjectSettings.Property|Language (Restart to apply changes)|���� (����� ������������� ����������)
+ProjectSettings.Property|Theme (Restart to apply changes)|���� (����� ������������� ����������)
+ProjectSettings.Property|Screen Label Display Icons|���������� ������
+ProjectSettings.Property|Screen Label Max Distance|������������ ������� ���������
+ProjectSettings.Property|Screen Label Max Size|������������ ������
+ProjectSettings.Property|Screen Label Min Size Factor|��������� ������������ �������
+ProjectSettings.Property|Window Size|������ ����
+ProjectSettings.Property|Window State|��������� ����
+ProjectSettings.Property|Show Centering Borders|�������� ������������ �������
+ProjectSettings.Property|Custom Windows Style (Restart to apply changes)|����������� ����� ���� (����� ������������� ����������)
+ProjectSettings.Property|Splash Screen At Startup|�������� ��� �������
+
+ProjectSettings.Description|The language of the editor. Restart the editor to apply changes.|���� ���������. ������������� ��������, ����� ��������� ���������.
+
+Object.Group|Background Sound|������� ����
+Object.Group|Camera|������
+Object.Group|Component|���������
+Object.Group|Debug|�������
+Object.Group|Development Data|������ ����������
+Object.Group|Effect|������
+Object.Group|Exposure|����������
+Object.Group|General|�����
+Object.Group|Instancing|����������
+Object.Group|Level Of Detail|������� �����������
+Object.Group|Light|�������� �����
+Object.Group|Mesh In Space|��� � ������������
+Object.Group|Mesh|���
+Object.Group|Object In Space|������ � ������������
+Object.Group|Octree|�����
+Object.Group|Physics 2D|������ 2D
+Object.Group|Physics|������
+Object.Group|Rendering|���������
+Object.Group|Scene|�����
+Object.Group|Shadows|����
+Object.Group|Collision Filtering|���������� ��������
+Object.Group|Collision Shape 2D|���������� ����� 2D
+Object.Group|Collision Shape|���������� �����
+Object.Group|Contacts|��������
+Object.Group|Group Of Objects Element|������� ������ ��������
+Object.Group|Group Of Objects|������ ��������
+Object.Group|Input|����
+Object.Group|Mesh Geometry|��������� ����
+Object.Group|Rigid Body 2D|������� ���� 2D
+Object.Group|Rigid Body|������� ����
+Object.Group|Advanced|�����������
+Object.Group|Animation|��������
+Object.Group|Basic|��������
+Object.Group|CSharp Script|C# ������
+Object.Group|Fly Control|���������� � ������
+Object.Group|Invoke Method|����� ������
+Object.Group|Jump|�������
+Object.Group|Method's Parameters|��������� ������
+Object.Group|Run|������
+Object.Group|Sensor 2D|������ 2D
+Object.Group|Sprite|������
+Object.Group|Text 2D|����� 2D
+Object.Group|Walk|������
+Object.Group|Weapon 2D|������ 2D
+Object.Group|Options|�����
+
+StartPageWindow|Create Scene|������� �����
+StartPageWindow|New scene|����� �����
+StartPageWindow|Open scene|������� �����
+StartPageWindow|Open Scene|������� �����
+StartPageWindow|Open Store|�������
+StartPageWindow|Select theme|������� ����
+StartPageWindow|Start Page|��������� ��������
+StartPageWindow|Create|�������
+StartPageWindow|Editor configuration|������������ ���������
+StartPageWindow|Minimize the Ribbon|�������������� �����
+StartPageWindow|New resource|����� ������
+StartPageWindow|Show Quick Access Toolbar below the Ribbon|���������� ������ �������� ������� ��� ������
+StartPageWindow|Get Content|�������
+StartPageWindow|Featured store items|������������� ������ ��������
+StartPageWindow|Learn More|������ ������
+
+StoresWindow|Filter|������
+StoresWindow|Options|���������
+StoresWindow|Refresh|��������
+StoresWindow|Stores|��������
+
+Object.Property|Enabled|��������
+

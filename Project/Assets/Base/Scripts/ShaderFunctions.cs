@@ -3,7 +3,7 @@ using System;
 using System.Text;
 using System.Collections.Generic;
 
-namespace Dream
+namespace NeoAxis
 {
 	public static class ShaderFunctions
 	{

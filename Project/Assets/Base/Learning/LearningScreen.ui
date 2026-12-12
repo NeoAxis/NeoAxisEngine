@@ -1,12 +1,12 @@
-// Made with Dream Engine 2021.3.
+// Made with NeoAxis Engine 2021.3.
 
-.component Dream.UIControl
+.component NeoAxis.UIControl
 {
 	EditorDocumentConfiguration = "\xfeff<?xml version=\"1.0\" encoding=\"utf-16\"?><KD V=\"1\"><DGD /><DM N=\"DockingManager\" C=\"2\"><DW N=\"DockingWorkspace\" O=\"0\" S=\"1162, 842\"><KW V=\"1\" A=\"A0753326CE4E4E153CBAF1D63996AC57\"><CGD /><WS UN=\"4A87E34386084E14BC81ED10FBED4D99\" S=\"T,0,50:T,0,50\" D=\"Horizontal\"><WC UN=\"6FC974473675409AC8BD405A147811B9\" S=\"T,0,50:T,0,50\" NM=\"BarTabGroup\" AR=\"True\" SP=\"A0753326CE4E4E153CBAF1D63996AC57\"><KP UN=\"A0753326CE4E4E153CBAF1D63996AC57\" S=\"False\"><CPD ObjPath=\"\" /></KP><KP UN=\"606B6A5E068D4E7E349404F440C6EBE8\" S=\"False\"><CPD ObjPath=\"$Control\\$C# Script\" /></KP></WC></WS></KW></DW><DF N=\"DockingFloating\" C=\"0\"></DF></DM></KD>"
 	Size = Parent 1 1
 	BackgroundColor = 0.3098039 0.3098039 0.3098039
 	EditorScrollPosition = -0.064356510246212 -0.536857811887745
-	.component Dream.UIImage
+	.component NeoAxis.UIImage
 	{
 		Name = Image
 		CanBeSelected = False
@@ -20,7 +20,7 @@
 			GetByReference = "Base\\Learning\\Background.jpg"
 		}
 	}
-	.component Dream.UIControl
+	.component NeoAxis.UIControl
 	{
 		Name = Control
 		CanBeSelected = False
@@ -29,14 +29,14 @@
 		Margin = Units 0 10 0 0
 		BackgroundColor = 0.7372549 0.7372549 0.7372549
 		EditorScrollPosition = 0 0
-		.component Dream.UITabControl
+		.component NeoAxis.UITabControl
 		{
 			Name = Tab Control
 			CanBeSelected = False
 			Size = Units 960 945
 			Margin = Units 20 15 0 0
 			EditorScrollPosition = 0 0
-			.component Dream.UIControl
+			.component NeoAxis.UIControl
 			{
 				Name = Page Basic
 				Text = Basic
@@ -48,7 +48,7 @@
 				{
 					GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 				}
-				.component Dream.UIControl
+				.component NeoAxis.UIControl
 				{
 					Name = Control 2
 					Size = Units 20 600
@@ -56,7 +56,7 @@
 					BackgroundColor = 0.5058824 0.5058824 0.5058824
 					EditorScrollPosition = 0 0
 				}
-				.component Dream.UIControl
+				.component NeoAxis.UIControl
 				{
 					Name = Control 3
 					Size = Units 20 600
@@ -72,18 +72,18 @@
 					EditorZoomIndex = 8
 					Title = Getting Started
 					Description = An initial overview of the editor. Getting an idea of the purpose of the editor windows.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Getting_Started.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Getting_Started.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -95,7 +95,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -111,18 +111,18 @@
 					EditorZoomIndex = 8
 					Title = Online Content
 					Description = How to get content from online stores.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Stores_Window.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Stores_Window.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -134,7 +134,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -149,17 +149,17 @@
 					EditorScrollPosition = 0 0
 					EditorZoomIndex = 8
 					Description = How to create a new scene, how to create objects in the scene, how to edit objects using the transform tool.
-					.component Dream.CSharpScript
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -171,7 +171,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -187,18 +187,18 @@
 					EditorZoomIndex = 8
 					Title = Modeling Tools
 					Description = How to quickly prototype levels, how to create 3D models in the editor, how to work with constructive solid geometry.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Modeling_Tools.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Modeling_Tools.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -210,7 +210,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -226,18 +226,18 @@
 					EditorZoomIndex = 8
 					Title = Screen Effects
 					Description = How to add screen effects to a scene such as depth of field, vignetting, blur, and more.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Depth_Of_Field.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Depth_Of_Field.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -249,7 +249,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -265,18 +265,18 @@
 					EditorZoomIndex = 8
 					Title = Import 3D Model
 					Description = How to import a 3D model, how to place it in the scene.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Import_3D_Model.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Import_3D_Model.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -288,7 +288,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -304,18 +304,18 @@
 					EditorZoomIndex = 8
 					Title = Material Creation
 					Description = How to create materials, how to assign them to a 3D model.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Material_Editor.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Material_Editor.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -327,7 +327,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -343,18 +343,18 @@
 					EditorZoomIndex = 8
 					Title = Build Product
 					Description = How to create a final product from a project. Need switch to the extended mode in the project settings.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Platforms.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Platforms.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -366,7 +366,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -375,7 +375,7 @@
 					}
 				}
 			}
-			.component Dream.UIControl
+			.component NeoAxis.UIControl
 			{
 				Name = Page Components
 				Text = Components
@@ -388,7 +388,7 @@
 				{
 					GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 				}
-				.component Dream.UIControl
+				.component NeoAxis.UIControl
 				{
 					Name = Control 2
 					Size = Units 20 600
@@ -396,7 +396,7 @@
 					BackgroundColor = 0.5058824 0.5058824 0.5058824
 					EditorScrollPosition = 0 0
 				}
-				.component Dream.UIControl
+				.component NeoAxis.UIControl
 				{
 					Name = Control 3
 					Size = Units 20 600
@@ -412,18 +412,18 @@
 					EditorZoomIndex = 8
 					Title = Physics
 					Description = How to configure the physics of objects. Rigid bodies, soft bodies, constraints.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Physical_Objects_Creation.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Physical_Objects_Creation.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -435,7 +435,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -451,18 +451,18 @@
 					EditorZoomIndex = 8
 					Title = Terrain
 					Description = An overview of the creation of landscapes.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Terrain.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Terrain.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -474,7 +474,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -490,18 +490,18 @@
 					EditorZoomIndex = 8
 					Title = Particles
 					Description = Particle system overview. Emitters, modifiers.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Particle_System_Editor.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Particle_System_Editor.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -513,7 +513,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -529,18 +529,18 @@
 					EditorZoomIndex = 8
 					Title = UI Editor
 					Description = Overview of the GUI system of the engine.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/UI_Editor.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/UI_Editor.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -552,7 +552,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -568,18 +568,18 @@
 					EditorZoomIndex = 8
 					Title = 2D Game Engine
 					Description = Overview of 2D engine features. Sprites, 2D physics.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/2D_Game_Engine.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/2D_Game_Engine.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -591,7 +591,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -607,18 +607,18 @@
 					EditorZoomIndex = 8
 					Title = Game Framework
 					Description = Overview of the game framework. Customizing control from a player. Characters, pathfinding.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Game_Framework.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Game_Framework.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -630,7 +630,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -646,18 +646,18 @@
 					EditorZoomIndex = 8
 					Title = Pathfinding
 					Description = Navigation mesh pathfinding.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Pathfinding.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Pathfinding.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -669,7 +669,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -685,18 +685,18 @@
 					EditorZoomIndex = 8
 					Title = More Objects
 					Description = Overview of other objects in the scene.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Scene_objects.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Scene_objects.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -708,7 +708,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -717,7 +717,7 @@
 					}
 				}
 			}
-			.component Dream.UIControl
+			.component NeoAxis.UIControl
 			{
 				Name = Page Scripting
 				Text = Scripting
@@ -730,7 +730,7 @@
 				{
 					GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 				}
-				.component Dream.UIControl
+				.component NeoAxis.UIControl
 				{
 					Name = Control 2
 					Size = Units 20 600
@@ -738,7 +738,7 @@
 					BackgroundColor = 0.5058824 0.5058824 0.5058824
 					EditorScrollPosition = 0 0
 				}
-				.component Dream.UIControl
+				.component NeoAxis.UIControl
 				{
 					Name = Control 3
 					Size = Units 20 600
@@ -754,18 +754,18 @@
 					EditorZoomIndex = 8
 					Title = Scripting Overview
 					Description = An overview of the engine scripting capabilities.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Scripting_Overview.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Scripting_Overview.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -777,7 +777,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -793,18 +793,18 @@
 					EditorZoomIndex = 8
 					Title = Event Handlers
 					Description = How to create event handlers.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Event_Handlers.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Event_Handlers.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -816,7 +816,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -832,18 +832,18 @@
 					EditorZoomIndex = 8
 					Title = Scripting Basic Knowledge
 					Description = Some basic advices on scripting.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Scripting_Basic_Knowledge.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Scripting_Basic_Knowledge.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -855,7 +855,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -871,18 +871,18 @@
 					EditorZoomIndex = 8
 					Title = Visual Scripting
 					Description = The overview of visual scripting capabilities.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Flow_Graph_Editor.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Flow_Graph_Editor.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -894,7 +894,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -910,18 +910,18 @@
 					EditorZoomIndex = 8
 					Title = References
 					Description = "An overview of the engine\'s references, the fundamental feature of the engine."
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/References_Overview.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/References_Overview.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -933,7 +933,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -949,18 +949,18 @@
 					EditorZoomIndex = 8
 					Title = Built-in C# Programming
 					Description = The article reviews C# editor, that designed both for working with usual C# files, and with C# scripts.
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Built-in_CSharp_Programming.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Built-in_CSharp_Programming.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -972,7 +972,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -988,18 +988,18 @@
 					EditorZoomIndex = 8
 					Title = Metadata Programming
 					Description = "An overview of the editor\'s metaprogramming capabilities."
-					"Learn Link" = "https://www.dreamplatform.io/docs/html/Type_and_Metadata_Programming.htm"
-					.component Dream.CSharpScript
+					"Learn Link" = "https://www.neoaxis.com/docs/html/Type_and_Metadata_Programming.htm"
+					.component NeoAxis.CSharpScript
 					{
 						CreatedByBaseType = True
 						CreatedByBaseTypeHierarchyIndex = 3
 						Name = C# Script
-						Code = "public void _UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
+						Code = "public void _UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar control = (UIControl)sender;\r\n\tcontrol.ColorMultiplier = control.ReadOnly ? new ColorValue(0.5, 0.5, 0.5) : new ColorValue(1, 1, 1);\r\n}\r\n"
 						__parameter_Delta = 0
 						Exit
 						{
 						}
-						.component Dream.EventHandlerComponent
+						.component NeoAxis.EventHandlerComponent
 						{
 							CreatedByBaseType = True
 							CreatedByBaseTypeHierarchyIndex = 3
@@ -1011,7 +1011,7 @@
 							}
 							HandlerMethod
 							{
-								GetByReference = "this:..\\method:_UpdateEvent(Dream.Component,System.Single)"
+								GetByReference = "this:..\\method:_UpdateEvent(NeoAxis.Component,System.Single)"
 							}
 							HandlerFlow
 							{
@@ -1021,14 +1021,14 @@
 				}
 			}
 		}
-		.component Dream.CSharpScript
+		.component NeoAxis.CSharpScript
 		{
 			Name = C# Script
-			Code = "public void Control_UpdateEvent(Dream.Component sender, float delta)\r\n{\r\n\tvar tabControl = sender.Components[\"Tab Control\"] as UITabControl;\r\n\tif(tabControl == null)\r\n\t\treturn;\r\n\r\n\tbool IsDone(UIControl block)\r\n\t{\r\n\t\tvar check = block.GetComponent<UICheck>(\"Check Done\");\r\n\t\treturn check != null && check.Checked.Value == UICheck.CheckValue.Checked; \r\n\t}\r\n\r\n\tvar pageBasic = tabControl.GetComponent(\"Page Basic\") as UIControl;\r\n\tif(pageBasic != null)\r\n\t{\r\n\t\tvar block1 = pageBasic.GetComponent(\"LearningBlock 1\") as UIControl;\r\n\t\tvar block2 = pageBasic.GetComponent(\"LearningBlock 2\") as UIControl;\r\n\t\tvar block3 = pageBasic.GetComponent(\"LearningBlock 3\") as UIControl;\r\n\t\tvar block4 = pageBasic.GetComponent(\"LearningBlock 4\") as UIControl;\r\n\t\tvar block5 = pageBasic.GetComponent(\"LearningBlock 5\") as UIControl;\r\n\t\tvar block6 = pageBasic.GetComponent(\"LearningBlock 6\") as UIControl;\r\n\t\tvar block7 = pageBasic.GetComponent(\"LearningBlock 7\") as UIControl;\r\n\t\tvar block8 = pageBasic.GetComponent(\"LearningBlock 8\") as UIControl;\r\n\r\n\t\tblock2.ReadOnly = !IsDone(block1);\r\n\t\tblock8.ReadOnly = !IsDone(block2) && !IsDone(block5);\r\n\t\tblock5.ReadOnly = !IsDone(block1);\r\n\t\tblock3.ReadOnly = !IsDone(block2);\r\n\t\tblock4.ReadOnly = !IsDone(block2);\r\n\t\tblock6.ReadOnly = !IsDone(block3) && !IsDone(block5) && !IsDone(block8);\r\n\t\tblock7.ReadOnly = !IsDone(block1) || !IsDone(block2) || !IsDone(block3) || !IsDone(block4) || !IsDone(block5) || !IsDone(block6) || !IsDone(block8);\r\n\t\t\r\n\t\tvar tabButtons = tabControl.GetAllButtons();\r\n\t\ttabButtons[1].ReadOnly = !IsDone(block7);\r\n\t\ttabButtons[2].ReadOnly = !IsDone(block7);\r\n\t}\r\n\r\n\tvar pageScripting = tabControl.GetComponent(\"Page Scripting\") as UIControl;\r\n\tif(pageScripting != null)\r\n\t{\r\n\t\tvar block1 = pageScripting.GetComponent(\"LearningBlock 1\") as UIControl;\r\n\t\tvar block2 = pageScripting.GetComponent(\"LearningBlock 2\") as UIControl;\r\n\t\tvar block3 = pageScripting.GetComponent(\"LearningBlock 3\") as UIControl;\r\n\t\tvar block4 = pageScripting.GetComponent(\"LearningBlock 4\") as UIControl;\r\n\t\tvar block5 = pageScripting.GetComponent(\"LearningBlock 5\") as UIControl;\r\n\t\tvar block6 = pageScripting.GetComponent(\"LearningBlock 6\") as UIControl;\r\n\t\tvar block7 = pageScripting.GetComponent(\"LearningBlock 7\") as UIControl;\r\n\r\n\t\tblock2.ReadOnly = !IsDone(block1);\r\n\t\tblock3.ReadOnly = !IsDone(block2);\r\n\t\tblock4.ReadOnly = !IsDone(block1);\r\n\t\tblock5.ReadOnly = !IsDone(block1);\r\n\t\tblock6.ReadOnly = !IsDone(block1);\r\n\t\tblock7.ReadOnly = !IsDone(block1);\t\t\r\n\t}\r\n\r\n}\r\n"
+			Code = "public void Control_UpdateEvent(NeoAxis.Component sender, float delta)\r\n{\r\n\tvar tabControl = sender.Components[\"Tab Control\"] as UITabControl;\r\n\tif(tabControl == null)\r\n\t\treturn;\r\n\r\n\tbool IsDone(UIControl block)\r\n\t{\r\n\t\tvar check = block.GetComponent<UICheck>(\"Check Done\");\r\n\t\treturn check != null && check.Checked.Value == UICheck.CheckValue.Checked; \r\n\t}\r\n\r\n\tvar pageBasic = tabControl.GetComponent(\"Page Basic\") as UIControl;\r\n\tif(pageBasic != null)\r\n\t{\r\n\t\tvar block1 = pageBasic.GetComponent(\"LearningBlock 1\") as UIControl;\r\n\t\tvar block2 = pageBasic.GetComponent(\"LearningBlock 2\") as UIControl;\r\n\t\tvar block3 = pageBasic.GetComponent(\"LearningBlock 3\") as UIControl;\r\n\t\tvar block4 = pageBasic.GetComponent(\"LearningBlock 4\") as UIControl;\r\n\t\tvar block5 = pageBasic.GetComponent(\"LearningBlock 5\") as UIControl;\r\n\t\tvar block6 = pageBasic.GetComponent(\"LearningBlock 6\") as UIControl;\r\n\t\tvar block7 = pageBasic.GetComponent(\"LearningBlock 7\") as UIControl;\r\n\t\tvar block8 = pageBasic.GetComponent(\"LearningBlock 8\") as UIControl;\r\n\r\n\t\tblock2.ReadOnly = !IsDone(block1);\r\n\t\tblock8.ReadOnly = !IsDone(block2) && !IsDone(block5);\r\n\t\tblock5.ReadOnly = !IsDone(block1);\r\n\t\tblock3.ReadOnly = !IsDone(block2);\r\n\t\tblock4.ReadOnly = !IsDone(block2);\r\n\t\tblock6.ReadOnly = !IsDone(block3) && !IsDone(block5) && !IsDone(block8);\r\n\t\tblock7.ReadOnly = !IsDone(block1) || !IsDone(block2) || !IsDone(block3) || !IsDone(block4) || !IsDone(block5) || !IsDone(block6) || !IsDone(block8);\r\n\t\t\r\n\t\tvar tabButtons = tabControl.GetAllButtons();\r\n\t\ttabButtons[1].ReadOnly = !IsDone(block7);\r\n\t\ttabButtons[2].ReadOnly = !IsDone(block7);\r\n\t}\r\n\r\n\tvar pageScripting = tabControl.GetComponent(\"Page Scripting\") as UIControl;\r\n\tif(pageScripting != null)\r\n\t{\r\n\t\tvar block1 = pageScripting.GetComponent(\"LearningBlock 1\") as UIControl;\r\n\t\tvar block2 = pageScripting.GetComponent(\"LearningBlock 2\") as UIControl;\r\n\t\tvar block3 = pageScripting.GetComponent(\"LearningBlock 3\") as UIControl;\r\n\t\tvar block4 = pageScripting.GetComponent(\"LearningBlock 4\") as UIControl;\r\n\t\tvar block5 = pageScripting.GetComponent(\"LearningBlock 5\") as UIControl;\r\n\t\tvar block6 = pageScripting.GetComponent(\"LearningBlock 6\") as UIControl;\r\n\t\tvar block7 = pageScripting.GetComponent(\"LearningBlock 7\") as UIControl;\r\n\r\n\t\tblock2.ReadOnly = !IsDone(block1);\r\n\t\tblock3.ReadOnly = !IsDone(block2);\r\n\t\tblock4.ReadOnly = !IsDone(block1);\r\n\t\tblock5.ReadOnly = !IsDone(block1);\r\n\t\tblock6.ReadOnly = !IsDone(block1);\r\n\t\tblock7.ReadOnly = !IsDone(block1);\t\t\r\n\t}\r\n\r\n}\r\n"
 			Exit
 			{
 			}
-			.component Dream.EventHandlerComponent
+			.component NeoAxis.EventHandlerComponent
 			{
 				Name = Event Handler UpdateEvent
 				WhenEnable = Editor, Simulation, Instance
@@ -1038,7 +1038,7 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\method:Control_UpdateEvent(Dream.Component,System.Single)"
+					GetByReference = "this:..\\method:Control_UpdateEvent(NeoAxis.Component,System.Single)"
 				}
 				HandlerFlow
 				{

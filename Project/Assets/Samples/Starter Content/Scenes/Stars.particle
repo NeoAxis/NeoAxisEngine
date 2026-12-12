@@ -1,8 +1,8 @@
-// Made with Dream Engine 2022.1.
+// Made with NeoAxis Engine 2022.1.
 
-.component Dream.ParticleSystem
+.component NeoAxis.ParticleSystem
 {
-	.component Dream.ParticleEmitter
+	.component NeoAxis.ParticleEmitter
 	{
 		Name = Emitter
 		StartTime
@@ -166,18 +166,18 @@
 				Range = 1 1 1 1 1 1 1 1
 			}
 		}
-		.component Dream.ParticleEmitterShape_Point
+		.component NeoAxis.ParticleEmitterShape_Point
 		{
 			Name = Point Shape
 			Transform = "0 0 0; 0 -0.707106781186547 0 0.707106781186548; 1 1 1"
 		}
-		.component Dream.ParticleEmitterShape_Cylinder
+		.component NeoAxis.ParticleEmitterShape_Cylinder
 		{
 			Name = Cylinder Shape
 			Transform = "0 0 0; 0 -0.707106781186547 0 0.707106781186548; 1 1 1"
 			Radius = 5
 		}
-		.component Dream.ParticleColorMultiplierByTime
+		.component NeoAxis.ParticleColorMultiplierByTime
 		{
 			Name = Color Multiplier By Time
 			Channels = Alpha

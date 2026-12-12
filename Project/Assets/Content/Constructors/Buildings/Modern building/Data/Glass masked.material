@@ -1,6 +1,6 @@
-// Made with Dream Engine 2023.1.
+// Made with NeoAxis Engine 2023.1.
 
-.component Dream.Material
+.component NeoAxis.Material
 {
 	BlendMode = Masked
 	BaseColor = 0.2 0.2 0.2
@@ -8,15 +8,15 @@
 	Reflectance = 1
 	Opacity = 0.7
 	OpacityDithering = True
-	.component Dream.FlowGraph
+	.component NeoAxis.FlowGraph
 	{
 		Name = window shader graph
 		EditorScrollPosition = 0 0
 		Specialization
 		{
-			GetByReference = Dream.FlowGraphSpecialization_Shader|Instance
+			GetByReference = NeoAxis.FlowGraphSpecialization_Shader|Instance
 		}
-		.component Dream.FlowGraphNode
+		.component NeoAxis.FlowGraphNode
 		{
 			Name = Node window
 			Position = 10 -7

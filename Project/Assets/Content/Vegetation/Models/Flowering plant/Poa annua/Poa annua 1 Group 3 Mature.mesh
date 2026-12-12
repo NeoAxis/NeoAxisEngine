@@ -1,8 +1,8 @@
-// Made with Dream Engine 2024.1.
+// Made with NeoAxis Engine 2024.1.
 
-.component Dream.Mesh
+.component NeoAxis.Mesh
 {
-	.component Dream.MeshGeometry
+	.component NeoAxis.MeshGeometry
 	{
 		Name = Geometry 1 + 24 merged
 		VertexStructure
@@ -64,7 +64,7 @@
 			GetByReference = "Content\\Vegetation\\Models\\Flowering plant\\Poa annua\\Data\\Material.material"
 		}
 	}
-	.component Dream.MeshLevelOfDetail
+	.component NeoAxis.MeshLevelOfDetail
 	{
 		Name = LOD 1
 		Distance = 30
@@ -72,10 +72,10 @@
 		{
 			GetByReference = "this:$Mesh"
 		}
-		.component Dream.Mesh
+		.component NeoAxis.Mesh
 		{
 			Name = Mesh
-			.component Dream.MeshGeometry
+			.component NeoAxis.MeshGeometry
 			{
 				Name = Geometry 1 + 24 merged
 				VertexStructure

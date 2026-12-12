@@ -6,8 +6,8 @@ using System.ComponentModel;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Linq;
-using Dream;
-using Dream.Cloud;
+using NeoAxis;
+using NeoAxis.Cloud;
 
 namespace Project
 {
@@ -705,7 +705,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonAddBot_Click( Dream.UIButton sender )
+		public void ButtonAddBot_Click( NeoAxis.UIButton sender )
 		{
 			var gameLogic = GameLogic;
 			if( gameLogic != null )
@@ -723,7 +723,7 @@ namespace Project
 			}
 		}
 
-		public void ButtonDeleteBot_Click( Dream.UIButton sender )
+		public void ButtonDeleteBot_Click( NeoAxis.UIButton sender )
 		{
 			var gameLogic = GameLogic;
 			if( gameLogic != null )

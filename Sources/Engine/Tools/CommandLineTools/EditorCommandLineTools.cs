@@ -7,7 +7,7 @@ using System.Text;
 using System.IO.Compression;
 using System.Linq;
 using System.Xml;
-using Dream;
+using NeoAxis;
 
 namespace CommandLineTools
 {
@@ -102,7 +102,7 @@ namespace CommandLineTools
 				//File.SetLastAccessTime( destFileName, setTimeToFilesInZip );
 			}
 
-			public static void CopyFolder( string sourceFolder, string destFolder, Dream.Range progressRange, IEnumerable<string> excludePaths = null )
+			public static void CopyFolder( string sourceFolder, string destFolder, NeoAxis.Range progressRange, IEnumerable<string> excludePaths = null )
 			{
 				if( !Directory.Exists( sourceFolder ) )
 					return;
@@ -149,7 +149,7 @@ namespace CommandLineTools
 				}
 			}
 
-			static void CopyIncludeExcludePaths( IEnumerable<string> paths, Dream.Range progressRange )
+			static void CopyIncludeExcludePaths( IEnumerable<string> paths, NeoAxis.Range progressRange )
 			{
 				var includePaths = new List<string>();
 				var excludePathsRooted = new List<string>();
@@ -172,7 +172,7 @@ namespace CommandLineTools
 						var destPath = Path.Combine( DestinationFolder, includePath );
 
 						//!!!!проценты от размера папки
-						var percentRange = new Dream.Range( currentPercent, currentPercent + percentStep );
+						var percentRange = new NeoAxis.Range( currentPercent, currentPercent + percentStep );
 
 						if( File.Exists( sourcePath ) )
 						{
@@ -236,7 +236,7 @@ namespace CommandLineTools
 						paths[ n ] = paths[ n ].Replace( ProjectFolder + Path.DirectorySeparatorChar, "" );
 
 					//execute
-					CopyIncludeExcludePaths( paths, new Dream.Range( 0, 0.4 ) );
+					CopyIncludeExcludePaths( paths, new NeoAxis.Range( 0, 0.4 ) );
 				}
 
 				////copy Assets
@@ -304,15 +304,15 @@ namespace CommandLineTools
 				//}
 
 
-				//copy Binaries\Dream.DefaultSettings.config
+				//copy Binaries\NeoAxis.DefaultSettings.config
 				{
-					string sourceFolder = Path.Combine( ProjectFolder, "Binaries", "Dream.Internal" );
-					string destFolder = Path.Combine( DestinationFolder, "Binaries", "Dream.Internal" );
+					string sourceFolder = Path.Combine( ProjectFolder, "Binaries", "NeoAxis.Internal" );
+					string destFolder = Path.Combine( DestinationFolder, "Binaries", "NeoAxis.Internal" );
 
 					if( !Directory.Exists( destFolder ) )
 						CreateDirectory( destFolder );
 
-					FileCopy( Path.Combine( sourceFolder, "Dream.DefaultSettings.config" ), Path.Combine( destFolder, "Dream.DefaultSettings.config" ), true );
+					FileCopy( Path.Combine( sourceFolder, "NeoAxis.DefaultSettings.config" ), Path.Combine( destFolder, "NeoAxis.DefaultSettings.config" ), true );
 				}
 
 				////copy Binaries
@@ -335,13 +335,13 @@ namespace CommandLineTools
 				//	string destFolder = Path.Combine( DestinationFolder, "Sources" );
 				//	//copy Sources\Sources.Android.sln
 				//	CopyFiles( sourceFolder, destFolder, buildInstance, new Range( 0.5, 0.6 ), "Sources.Android.sln" );
-				//	//copy Sources\Dream.Player.Android
-				//	CopyFolder( Path.Combine( sourceFolder, "Dream.Player.Android" ), Path.Combine( destFolder, "Dream.Player.Android" ), buildInstance, new Range( 0.6, 0.7 ) );
+				//	//copy Sources\NeoAxis.Player.Android
+				//	CopyFolder( Path.Combine( sourceFolder, "NeoAxis.Player.Android" ), Path.Combine( destFolder, "NeoAxis.Player.Android" ), buildInstance, new Range( 0.6, 0.7 ) );
 				//}
 
 				//create Project.zip
 				{
-					var destinationFileName = Path.Combine( DestinationFolder, "Project.zip" );// @"Sources\Dream.Player.Android\Assets\Project.zip" );
+					var destinationFileName = Path.Combine( DestinationFolder, "Project.zip" );// @"Sources\NeoAxis.Player.Android\Assets\Project.zip" );
 					var compressionLevel = CompressData/* CompressData.Value*/ ? CompressionLevel.Optimal : CompressionLevel.NoCompression;
 
 					if( File.Exists( destinationFileName ) )
@@ -349,7 +349,7 @@ namespace CommandLineTools
 
 					var paths = new List<string>();
 					paths.Add( Path.Combine( DestinationFolder, "Assets" ) );
-					paths.Add( Path.Combine( DestinationFolder, @"Binaries\Dream.Internal\Dream.DefaultSettings.config" ) );
+					paths.Add( Path.Combine( DestinationFolder, @"Binaries\NeoAxis.Internal\NeoAxis.DefaultSettings.config" ) );
 					paths.Add( Path.Combine( DestinationFolder, "Caches" ) );
 
 					using( var archive = ZipFile.Open( destinationFileName, ZipArchiveMode.Create ) )
@@ -410,7 +410,7 @@ namespace CommandLineTools
 				}
 
 				//delete Assets, Caches, Binaries
-				////delete Assets, Caches, Binaries\Dream.Internal\Tips, Binaries\Dream.Internal\Tools
+				////delete Assets, Caches, Binaries\NeoAxis.Internal\Tips, Binaries\NeoAxis.Internal\Tools
 				{
 					var destFolder = Path.Combine( DestinationFolder, "Assets" );
 					if( Directory.Exists( destFolder ) )
@@ -424,11 +424,11 @@ namespace CommandLineTools
 					if( Directory.Exists( destFolder ) )
 						Directory.Delete( destFolder, true );
 
-					//destFolder = Path.Combine( buildInstance.DestinationFolder, @"Binaries\Dream.Internal\Tips" );
+					//destFolder = Path.Combine( buildInstance.DestinationFolder, @"Binaries\NeoAxis.Internal\Tips" );
 					//if( Directory.Exists( destFolder ) )
 					//	Directory.Delete( destFolder, true );
 
-					//destFolder = Path.Combine( buildInstance.DestinationFolder, @"Binaries\Dream.Internal\Tools" );
+					//destFolder = Path.Combine( buildInstance.DestinationFolder, @"Binaries\NeoAxis.Internal\Tools" );
 					//if( Directory.Exists( destFolder ) )
 					//	Directory.Delete( destFolder, true );
 				}
@@ -450,7 +450,7 @@ namespace CommandLineTools
 
 				var projectFullPath = "";
 				{
-					var index = exeFullPath.IndexOf( "\\Binaries\\Dream.Internal" );
+					var index = exeFullPath.IndexOf( "\\Binaries\\NeoAxis.Internal" );
 					if( index != -1 )
 						projectFullPath = exeFullPath.Substring( 0, index );
 				}

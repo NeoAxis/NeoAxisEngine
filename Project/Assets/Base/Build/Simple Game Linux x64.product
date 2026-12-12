@@ -1,6 +1,6 @@
-// Made with Dream Engine 2026.2.
+// Made with NeoAxis Engine 2026.2.
 
-.component Dream.Product_Linux
+.component NeoAxis.Product_Linux
 {
 	Name = Simple Game
 	SortOrder = -900

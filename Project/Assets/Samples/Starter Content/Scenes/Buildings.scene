@@ -1,6 +1,6 @@
-// Made with Dream Engine 2026.2.
+// Made with NeoAxis Engine 2026.2.
 
-.component Dream.Scene
+.component NeoAxis.Scene
 {
 	BackgroundColor = 1 0.03290196 0
 	BackgroundColorAffectLighting = 0.091
@@ -17,18 +17,18 @@
 	{
 		GetByReference = "this:$Camera Editor 2D"
 	}
-	.component Dream.WorldGenerator
+	.component NeoAxis.WorldGenerator
 	{
 		Name = World Generator
 	}
-	.component Dream.Camera
+	.component NeoAxis.Camera
 	{
 		Name = Camera Editor
 		Visible = False
 		Transform = "43.3627815146229 11.1727079132893 24.2067425152787; -0.160073483040039 -0.0118086334658242 0.984359645062776 -0.072616288634062; 1 1 1"
 		FarClipPlane = 600
 	}
-	.component Dream.Camera
+	.component NeoAxis.Camera
 	{
 		Name = Camera Editor 2D
 		Visible = False
@@ -38,7 +38,7 @@
 		FixedUp = 0 1 0
 		FarClipPlane = 100
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Ambient Light
 		Transform = "23.3602189104904 -41.8453573265003 0.8606866051066; 0.177025544047126 0 0 0.98420625722194; 1 1 1"
@@ -46,7 +46,7 @@
 		Brightness = 30000
 		ShadowNearClipDistance = 0.1
 	}
-	.component Dream.Light
+	.component NeoAxis.Light
 	{
 		Name = Directional Light
 		Transform = "20.5949420174085 -41.2888770065799 1.26539250150046; -0.48553441582008 -0.67324283509012 0.472744885192886 -0.295825437679109; 1 1 1"
@@ -58,79 +58,79 @@
 		SpotlightOuterAngle = 91.429
 		ShadowNearClipDistance = 0.1
 	}
-	.component Dream.RenderingPipeline_Basic
+	.component NeoAxis.RenderingPipeline_Basic
 	{
 		Name = Rendering Pipeline
 		LODScale = 2
 		ShadowIntensity = 0.7
 		ShadowDirectionalDistance = 250
 		ShadowPointSpotlightDistance = 250
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Background Effects
 		}
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Scene Effects
-			.component Dream.RenderingEffect_AmbientOcclusion
+			.component NeoAxis.RenderingEffect_AmbientOcclusion
 			{
 				Name = Ambient Occlusion
 			}
-			.component Dream.RenderingEffect_Bloom
+			.component NeoAxis.RenderingEffect_Bloom
 			{
 				Enabled = False
 				Name = Bloom
 			}
-			.component Dream.RenderingEffect_LensEffects
+			.component NeoAxis.RenderingEffect_LensEffects
 			{
 				Name = Lens Effects
 			}
-			.component Dream.RenderingEffect_ToneMapping
+			.component NeoAxis.RenderingEffect_ToneMapping
 			{
 				Name = Tone Mapping
 			}
-			.component Dream.RenderingEffect_ToLDR
+			.component NeoAxis.RenderingEffect_ToLDR
 			{
 				Name = To LDR
 			}
-			.component Dream.RenderingEffect_Antialiasing
+			.component NeoAxis.RenderingEffect_Antialiasing
 			{
 				Name = Antialiasing
 			}
-			.component Dream.RenderingEffect_ResolutionUpscale
+			.component NeoAxis.RenderingEffect_ResolutionUpscale
 			{
 				Name = Resolution Upscale
 			}
-			.component Dream.RenderingEffect_Sharpen
+			.component NeoAxis.RenderingEffect_Sharpen
 			{
 				Name = Sharpen
 			}
-			.component Dream.RenderingEffect_MotionBlur
+			.component NeoAxis.RenderingEffect_MotionBlur
 			{
 				Name = Motion Blur
 			}
-			.component Dream.RenderingEffect_DepthOfField
+			.component NeoAxis.RenderingEffect_DepthOfField
 			{
 				Name = Depth Of Field
 				Intensity = 0.5
-				.component Dream.RenderingEffect_GaussianBlur
+				.component NeoAxis.RenderingEffect_GaussianBlur
 				{
 					Name = Gaussian Blur
 				}
 			}
-			.component Dream.RenderingEffect_ColorGrading
+			.component NeoAxis.RenderingEffect_ColorGrading
 			{
 				Name = Color Grading
 				ShaderFile = "Base\\Shaders\\Effects\\ColorGrading_fs.sc"
 				Multiply = 1 1 0.9
 			}
 		}
-		.component Dream.Component
+		.component NeoAxis.Component
 		{
 			Name = Final Image Effects
 		}
 	}
-	.component Dream.GameMode
+	.component NeoAxis.GameMode
 	{
 		Name = Game Mode
 		UseBuiltInCamera = ThirdPerson
@@ -146,23 +146,23 @@
 			GetByReference = "this:..\\$Character"
 		}
 	}
-	.component Dream.GroupOfObjects
+	.component NeoAxis.GroupOfObjects
 	{
 		Name = Group Of Objects
 		BaseObjects
 		{
 			Count = 2
-			0 "Dream.Reference<Dream.Component>"
+			0 "NeoAxis.Reference<NeoAxis.Component>"
 			{
 				GetByReference = "root:$Ground"
 			}
-			1 "Dream.Reference<Dream.Component>"
+			1 "NeoAxis.Reference<NeoAxis.Component>"
 			{
 				GetByReference = "root:$Terrain"
 			}
 		}
 	}
-	.component Dream.Terrain
+	.component NeoAxis.Terrain
 	{
 		Name = Terrain
 		HorizontalSize = 1000
@@ -178,7 +178,7 @@
 		{
 			GetByReference = "Content\\Materials\\Basic Library\\Ground\\Forest Ground 01.material"
 		}
-		.component Dream.PaintLayer
+		.component NeoAxis.PaintLayer
 		{
 			Name = Paint Layer Forest Ground 03
 			Mask
@@ -201,14 +201,14 @@
 		Name = Sky Kloofendal
 		CubemapStretch = 1.1
 	}
-	.component Dream.Fog
+	.component NeoAxis.Fog
 	{
 		Name = Fog
 		Color = 1 0.9058039 0.6890981
 		Density = 0.002
 		AffectBackground = 0
 	}
-	.component Dream.Weapon
+	.component NeoAxis.Weapon
 	{
 		Name = Weapon
 		Transform = "17.6908928104117 -12.0157265902418 0.184429251007323; 0 0 0 1; 1 1 1"
@@ -224,12 +224,12 @@
 				Count = 0
 			}
 		}
-		.component Dream.MeshInSpaceAnimationController
+		.component NeoAxis.MeshInSpaceAnimationController
 		{
 			Name = Mesh In Space Animation Controller
 			InterpolationTime = 0.05
 		}
-		.component Dream.MeshInSpace
+		.component NeoAxis.MeshInSpace
 		{
 			Name = Stock
 			CanBeSelected = False
@@ -248,7 +248,7 @@
 					Count = 0
 				}
 			}
-			.component Dream.TransformOffset
+			.component NeoAxis.TransformOffset
 			{
 				Name = Attach Transform Offset
 				PositionOffset = -0.22 0 -0.1
@@ -259,7 +259,7 @@
 			}
 		}
 	}
-	.component Dream.Character
+	.component NeoAxis.Character
 	{
 		Name = Character
 		Transform = "20.2022300441904 -7.28526821312021 0.0096915012130232; 0 0 1 0.00000000000000006; 1 1 1"
@@ -271,16 +271,16 @@
 				Count = 0
 			}
 		}
-		.component Dream.MeshInSpaceAnimationController
+		.component NeoAxis.MeshInSpaceAnimationController
 		{
 			Name = Animation Controller
 		}
-		.component Dream.CharacterInputProcessing
+		.component NeoAxis.CharacterInputProcessing
 		{
 			Name = Character Input Processing
 		}
 	}
-	.component Dream.Building
+	.component NeoAxis.Building
 	{
 		Name = Building
 		Transform = "-10.3142472630475 -26.9183996590784 0; 0 0 -0.523074209834826 0.852287141171139; 1 1 1"
@@ -290,11 +290,11 @@
 			GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Modern building.buildingtype"
 		}
 	}
-	.component Dream.Building
+	.component NeoAxis.Building
 	{
 		Name = Building 2
 		Transform = "-17.183489357423 19.4499471712765 0.0038500664771064; 0 0 0.707106781186548 0.707106781186548; 1 1 1"
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Side 1 Floor Window
 			Levels = 0 0
@@ -304,7 +304,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Window level 1.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Side 1 Floor Wall
 			Sides = MinusX, PlusX
@@ -313,7 +313,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Wall.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Side 2+ Floor Window
 			Levels = 1 10000
@@ -323,7 +323,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Window level 2+.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Roof
 			ElementType = Roof
@@ -332,7 +332,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Roof.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Roof Edge
 			ElementType = RoofEdge
@@ -341,7 +341,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Roof side.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Roof Corner
 			ElementType = RoofCorner
@@ -350,7 +350,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Roof corner.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Cell Level 1 1
 			ElementType = Cell
@@ -361,7 +361,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 2.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Cell Level 1 2
 			ElementType = Cell
@@ -372,7 +372,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 3.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Cell Level 1 3
 			ElementType = Cell
@@ -384,7 +384,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 2.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Cell Level 2+ 1
 			ElementType = Cell
@@ -395,7 +395,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 4.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Cell Level 2+ 2
 			ElementType = Cell
@@ -407,7 +407,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 2.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Cell Level 2+ 3
 			ElementType = Cell
@@ -419,7 +419,7 @@
 				GetByReference = "Content\\Constructors\\Buildings\\Modern building\\Data\\Room 3.obj|$Mesh"
 			}
 		}
-		.component Dream.BuildingElement
+		.component NeoAxis.BuildingElement
 		{
 			Name = Element Cell Level 2+ 4
 			ElementType = Cell

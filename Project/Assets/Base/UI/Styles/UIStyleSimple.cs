@@ -2,7 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
-using Dream;
+using NeoAxis;
 
 namespace Project
 {
@@ -27,12 +27,12 @@ namespace Project
 
 		//
 
-		protected override void OnBeforeRenderUIWithChildren( Dream.Component component, CanvasRenderer renderer )
+		protected override void OnBeforeRenderUIWithChildren( NeoAxis.Component component, CanvasRenderer renderer )
 		{
 			base.OnBeforeRenderUIWithChildren( component, renderer );
 		}
 
-		protected override void OnAfterRenderUIWithChildren( Dream.Component component, CanvasRenderer renderer )
+		protected override void OnAfterRenderUIWithChildren( NeoAxis.Component component, CanvasRenderer renderer )
 		{
 			base.OnAfterRenderUIWithChildren( component, renderer );
 		}
@@ -422,7 +422,7 @@ namespace Project
 
 				scrollBar.Visible = control.AlwaysShowScroll || totalItemsHeight - 0.001 > screenSizeY;
 				if( scrollBar.Visible )
-					scrollBar.ValueRange = new Dream.Range( 0, scrollScreenSizeY );
+					scrollBar.ValueRange = new NeoAxis.Range( 0, scrollScreenSizeY );
 
 				//ensure visible
 				if( control.NeedEnsureVisibleInStyle != -1 )

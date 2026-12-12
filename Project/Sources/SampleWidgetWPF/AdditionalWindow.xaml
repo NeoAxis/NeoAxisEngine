@@ -4,7 +4,7 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:SampleWidgetWPF"
-        xmlns:Widget="clr-namespace:Dream.Widget;assembly=Dream.Widget" x:Class="SampleWidgetWPF.AdditionalWindow"
+        xmlns:Widget="clr-namespace:NeoAxis.Widget;assembly=NeoAxis.Widget" x:Class="SampleWidgetWPF.AdditionalWindow"
         mc:Ignorable="d"
         Title="Additional Window" Height="506.25" Width="705.214">
     <Grid>

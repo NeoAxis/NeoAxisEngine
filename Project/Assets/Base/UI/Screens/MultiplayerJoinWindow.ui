@@ -1,4 +1,4 @@
-// Made with Dream Engine 2024.1.
+// Made with NeoAxis Engine 2024.1.
 
 .component Project.MultiplayerJoinWindow
 {
@@ -14,7 +14,7 @@
 	{
 		GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 	}
-	.component Dream.UIText
+	.component NeoAxis.UIText
 	{
 		Name = Text 3
 		Text = "Server address:"
@@ -23,7 +23,7 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component Dream.UIText
+	.component NeoAxis.UIText
 	{
 		Name = Text 2
 		Text = "Port:"
@@ -32,14 +32,14 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component Dream.UIEdit
+	.component NeoAxis.UIEdit
 	{
 		Name = Edit Address
 		Text = localhost
 		Size = Units 360 40
 		Margin = Units 20 80 0 0
 		EditorScrollPosition = 0 0
-		.component Dream.UIText
+		.component NeoAxis.UIText
 		{
 			Name = Text
 			CanBeSelected = False
@@ -55,7 +55,7 @@
 				GetByReference = "this:..\\DisplayText"
 			}
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler TextChanged
 			Event
@@ -64,21 +64,21 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:EditAddress_TextChanged(Dream.UIControl)"
+				GetByReference = "this:..\\..\\method:EditAddress_TextChanged(NeoAxis.UIControl)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIEdit
+	.component NeoAxis.UIEdit
 	{
 		Name = Edit Port
 		Text = 53000
 		Size = Units 360 40
 		Margin = Units 20 160 0 0
 		EditorScrollPosition = 0 0
-		.component Dream.UIText
+		.component NeoAxis.UIText
 		{
 			Name = Text
 			CanBeSelected = False
@@ -94,7 +94,7 @@
 				GetByReference = "this:..\\DisplayText"
 			}
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler TextChanged
 			Event
@@ -103,14 +103,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:EditPort_TextChanged(Dream.UIControl)"
+				GetByReference = "this:..\\..\\method:EditPort_TextChanged(NeoAxis.UIControl)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIText
+	.component NeoAxis.UIText
 	{
 		Name = Text
 		Text = "Predefined servers:"
@@ -119,10 +119,10 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component Dream.UIText
+	.component NeoAxis.UIText
 	{
 		Name = Text 6
-		Text = "You can configure predefined servers in Binaries\\Dream.Internal\\Dream.DefaultSettings.config."
+		Text = "You can configure predefined servers in Binaries\\NeoAxis.Internal\\NeoAxis.DefaultSettings.config."
 		Size = Units 360 50
 		Margin = Units 20 540 0 0
 		EditorScrollPosition = 0 0
@@ -132,7 +132,7 @@
 		Color = 0.5 0.5 0.5
 		WordWrap = True
 	}
-	.component Dream.UIList
+	.component NeoAxis.UIList
 	{
 		Name = List Servers
 		Size = Units 360 230
@@ -143,7 +143,7 @@
 		{
 			Count = 0
 		}
-		.component Dream.UIScroll
+		.component NeoAxis.UIScroll
 		{
 			Name = Scroll
 			CanBeSelected = False
@@ -154,7 +154,7 @@
 			EditorScrollPosition = 0 0
 			Vertical = True
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler SelectedIndexChanged
 			Event
@@ -163,14 +163,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ListServers_SelectedIndexChanged(Dream.UIList)"
+				GetByReference = "this:..\\..\\method:ListServers_SelectedIndexChanged(NeoAxis.UIList)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIText
+	.component NeoAxis.UIText
 	{
 		Name = Text 4
 		Text = "Username:"
@@ -179,7 +179,7 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component Dream.UIText
+	.component NeoAxis.UIText
 	{
 		Name = Text 5
 		Text = "Password:"
@@ -188,13 +188,13 @@
 		EditorScrollPosition = 0 0
 		TextHorizontalAlignment = Left
 	}
-	.component Dream.UIEdit
+	.component NeoAxis.UIEdit
 	{
 		Name = Edit Username
 		Size = Units 360 40
 		Margin = Units 20 620 0 0
 		EditorScrollPosition = 0 0
-		.component Dream.UIText
+		.component NeoAxis.UIText
 		{
 			Name = Text
 			CanBeSelected = False
@@ -210,7 +210,7 @@
 				GetByReference = "this:..\\DisplayText"
 			}
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler TextChanged
 			Event
@@ -219,20 +219,20 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:EditUsername_TextChanged(Dream.UIControl)"
+				GetByReference = "this:..\\..\\method:EditUsername_TextChanged(NeoAxis.UIControl)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIEdit
+	.component NeoAxis.UIEdit
 	{
 		Name = Edit Password
 		Size = Units 360 40
 		Margin = Units 20 700 0 0
 		EditorScrollPosition = 0 0
-		.component Dream.UIText
+		.component NeoAxis.UIText
 		{
 			Name = Text
 			CanBeSelected = False
@@ -248,7 +248,7 @@
 				GetByReference = "this:..\\DisplayText"
 			}
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler TextChanged
 			Event
@@ -257,14 +257,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:EditPassword_TextChanged(Dream.UIControl)"
+				GetByReference = "this:..\\..\\method:EditPassword_TextChanged(NeoAxis.UIControl)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button Join
 		Text = Join
@@ -273,7 +273,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 490 880 210 20
 		EditorScrollPosition = 0 0
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -282,14 +282,14 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonJoin_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonJoin_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button Close
 		Text = Close
@@ -298,7 +298,7 @@
 		VerticalAlignment = Bottom
 		Margin = Units 490 740 40 20
 		EditorScrollPosition = 0 0
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -307,7 +307,7 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonClose_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonClose_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{

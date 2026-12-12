@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<linker>
-	<assembly fullname="Dream.Core" preserve="all" />
-	<assembly fullname="Dream.Player.Web" preserve="all" />
-</linker>

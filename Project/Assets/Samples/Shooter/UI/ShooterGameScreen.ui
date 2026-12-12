@@ -1,4 +1,4 @@
-// Made with Dream Engine 2026.2.
+// Made with NeoAxis Engine 2026.2.
 
 .component Project.ShooterGameScreen
 {
@@ -8,7 +8,7 @@
 	{
 		GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 	}
-	.component Dream.UIControl
+	.component NeoAxis.UIControl
 	{
 		Enabled = False
 		Name = Continuous Interaction Widget
@@ -24,7 +24,7 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component Dream.UIText
+		.component NeoAxis.UIText
 		{
 			Name = Text Message
 			Text = "Message Message Message Message Message Message Message  Message  Message  Message  Message  Message  Message  Message  Message  Message  Message  Message  Message  Message  Message  Message  Message  Message "
@@ -38,7 +38,7 @@
 			WordWrap = True
 			Shadow = True
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Answer 1
 			Text = Answer 1
@@ -47,7 +47,7 @@
 			Margin = Units 0 170 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Answer 2
 			Text = Answer 2
@@ -56,7 +56,7 @@
 			Margin = Units 0 240 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Answer 3
 			Text = Answer 3
@@ -65,7 +65,7 @@
 			Margin = Units 0 310 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Answer 4
 			Text = Answer 4
@@ -74,7 +74,7 @@
 			Margin = Units 0 380 0 0
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Answer 5
 			Text = Answer 5
@@ -84,7 +84,7 @@
 			EditorScrollPosition = 0 0
 		}
 	}
-	.component Dream.UIControl
+	.component NeoAxis.UIControl
 	{
 		Name = Inventory Widget
 		Size = Units 570 80
@@ -95,7 +95,7 @@
 		BackgroundRounding = Units 12
 		ColorMultiplier = 1 1 1 0.7
 		EditorScrollPosition = 0 0
-		.component Dream.UIImage
+		.component NeoAxis.UIImage
 		{
 			Name = Item 1
 			Size = Units 60 60
@@ -103,7 +103,7 @@
 			BackgroundColor = 0 0 0
 			BackgroundRounding = Units 8
 			EditorScrollPosition = 0 0
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Number
 				Text = 1
@@ -114,7 +114,7 @@
 				TextVerticalAlignment = Top
 				Offset = Units 2 1
 			}
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Count
 				Text = 999
@@ -126,7 +126,7 @@
 				Offset = Units -2 -1
 			}
 		}
-		.component Dream.UIImage
+		.component NeoAxis.UIImage
 		{
 			Name = Item 2
 			Size = Units 60 60
@@ -134,7 +134,7 @@
 			BackgroundColor = 0 0 0
 			BackgroundRounding = Units 8
 			EditorScrollPosition = 0 0
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Number
 				Text = 2
@@ -145,7 +145,7 @@
 				TextVerticalAlignment = Top
 				Offset = Units 2 1
 			}
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Count
 				Text = 999
@@ -157,7 +157,7 @@
 				Offset = Units -2 -1
 			}
 		}
-		.component Dream.UIImage
+		.component NeoAxis.UIImage
 		{
 			Name = Item 3
 			Size = Units 60 60
@@ -165,7 +165,7 @@
 			BackgroundColor = 0 0 0
 			BackgroundRounding = Units 8
 			EditorScrollPosition = 0 0
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Number
 				Text = 3
@@ -176,7 +176,7 @@
 				TextVerticalAlignment = Top
 				Offset = Units 2 1
 			}
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Count
 				Text = 999
@@ -188,7 +188,7 @@
 				Offset = Units -2 -1
 			}
 		}
-		.component Dream.UIImage
+		.component NeoAxis.UIImage
 		{
 			Name = Item 4
 			Size = Units 60 60
@@ -196,7 +196,7 @@
 			BackgroundColor = 0 0 0
 			BackgroundRounding = Units 8
 			EditorScrollPosition = 0 0
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Number
 				Text = 4
@@ -207,7 +207,7 @@
 				TextVerticalAlignment = Top
 				Offset = Units 2 1
 			}
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Count
 				Text = 999
@@ -219,7 +219,7 @@
 				Offset = Units -2 -1
 			}
 		}
-		.component Dream.UIImage
+		.component NeoAxis.UIImage
 		{
 			Name = Item 5
 			Size = Units 60 60
@@ -227,7 +227,7 @@
 			BackgroundColor = 0 0 0
 			BackgroundRounding = Units 8
 			EditorScrollPosition = 0 0
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Number
 				Text = 5
@@ -238,7 +238,7 @@
 				TextVerticalAlignment = Top
 				Offset = Units 2 1
 			}
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Count
 				Text = 999
@@ -250,7 +250,7 @@
 				Offset = Units -2 -1
 			}
 		}
-		.component Dream.UIImage
+		.component NeoAxis.UIImage
 		{
 			Name = Item 6
 			Size = Units 60 60
@@ -258,7 +258,7 @@
 			BackgroundColor = 0 0 0
 			BackgroundRounding = Units 8
 			EditorScrollPosition = 0 0
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Number
 				Text = 6
@@ -269,7 +269,7 @@
 				TextVerticalAlignment = Top
 				Offset = Units 2 1
 			}
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Count
 				Text = 999
@@ -281,7 +281,7 @@
 				Offset = Units -2 -1
 			}
 		}
-		.component Dream.UIImage
+		.component NeoAxis.UIImage
 		{
 			Name = Item 7
 			Size = Units 60 60
@@ -289,7 +289,7 @@
 			BackgroundColor = 0 0 0
 			BackgroundRounding = Units 8
 			EditorScrollPosition = 0 0
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Number
 				Text = 7
@@ -300,7 +300,7 @@
 				TextVerticalAlignment = Top
 				Offset = Units 2 1
 			}
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Count
 				Text = 999
@@ -312,7 +312,7 @@
 				Offset = Units -2 -1
 			}
 		}
-		.component Dream.UIImage
+		.component NeoAxis.UIImage
 		{
 			Name = Item 8
 			Size = Units 60 60
@@ -320,7 +320,7 @@
 			BackgroundColor = 0 0 0
 			BackgroundRounding = Units 8
 			EditorScrollPosition = 0 0
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Number
 				Text = 8
@@ -331,7 +331,7 @@
 				TextVerticalAlignment = Top
 				Offset = Units 2 1
 			}
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text Count
 				Text = 999
@@ -344,7 +344,7 @@
 			}
 		}
 	}
-	.component Dream.UIControl
+	.component NeoAxis.UIControl
 	{
 		Name = In-Game Menu
 		CanBeSelected = False
@@ -355,7 +355,7 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component Dream.UIList
+		.component NeoAxis.UIList
 		{
 			Name = List Chat
 			Visible = False
@@ -367,7 +367,7 @@
 			{
 				Count = 0
 			}
-			.component Dream.UIScroll
+			.component NeoAxis.UIScroll
 			{
 				Name = Scroll
 				CanBeSelected = False
@@ -379,14 +379,14 @@
 				Vertical = True
 			}
 		}
-		.component Dream.UIEdit
+		.component NeoAxis.UIEdit
 		{
 			Name = Edit Chat Message
 			Size = Units 360 40
 			VerticalAlignment = Bottom
 			Margin = Units 10 730 360 10
 			EditorScrollPosition = 0 0
-			.component Dream.UIText
+			.component NeoAxis.UIText
 			{
 				Name = Text
 				CanBeSelected = False
@@ -402,7 +402,7 @@
 					GetByReference = "this:..\\DisplayText"
 				}
 			}
-			.component Dream.EventHandlerComponent
+			.component NeoAxis.EventHandlerComponent
 			{
 				Name = Event Handler KeyDownBefore
 				Event
@@ -411,14 +411,14 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\..\\..\\method:EditChatMessage_KeyDownBefore(Dream.UIControl,Dream.KeyEvent,ref System.Boolean)"
+					GetByReference = "this:..\\..\\..\\method:EditChatMessage_KeyDownBefore(NeoAxis.UIControl,NeoAxis.KeyEvent,ref System.Boolean)"
 				}
 				HandlerFlow
 				{
 				}
 			}
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Chat Send
 			Text = Send
@@ -426,12 +426,12 @@
 			VerticalAlignment = Bottom
 			Margin = Units 380 740 200 10
 			EditorScrollPosition = 0 0
-			.component Dream.UITooltip
+			.component NeoAxis.UITooltip
 			{
 				Name = Tooltip
 				Text = Send a message in the chat.
 			}
-			.component Dream.EventHandlerComponent
+			.component NeoAxis.EventHandlerComponent
 			{
 				Name = Event Handler Click
 				Event
@@ -440,14 +440,14 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\..\\..\\method:ButtonChatSend_Click(Dream.UIButton)"
+					GetByReference = "this:..\\..\\..\\method:ButtonChatSend_Click(NeoAxis.UIButton)"
 				}
 				HandlerFlow
 				{
 				}
 			}
 		}
-		.component Dream.UIControl
+		.component NeoAxis.UIControl
 		{
 			Name = Control Background
 			Size = Units 220 280
@@ -456,7 +456,7 @@
 			BackgroundColor = 0 0 0 0.7
 			EditorScrollPosition = 0 0
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Match Reset
 			Text = Reset Match
@@ -464,7 +464,7 @@
 			HorizontalAlignment = Center
 			Margin = Units 0 400 0 0
 			EditorScrollPosition = 0 0
-			.component Dream.EventHandlerComponent
+			.component NeoAxis.EventHandlerComponent
 			{
 				Name = Event Handler Click
 				Event
@@ -473,19 +473,19 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\..\\..\\method:ButtonMatchReset_Click(Dream.UIButton)"
+					GetByReference = "this:..\\..\\..\\method:ButtonMatchReset_Click(NeoAxis.UIButton)"
 				}
 				HandlerFlow
 				{
 				}
 			}
-			.component Dream.UITooltip
+			.component NeoAxis.UITooltip
 			{
 				Name = Tooltip
 				Text = Reset the match.
 			}
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Match Delete
 			Text = Delete Match
@@ -493,7 +493,7 @@
 			HorizontalAlignment = Center
 			Margin = Units 0 450 0 0
 			EditorScrollPosition = 0 0
-			.component Dream.EventHandlerComponent
+			.component NeoAxis.EventHandlerComponent
 			{
 				Name = Event Handler Click
 				Event
@@ -502,19 +502,19 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\..\\..\\method:ButtonMatchDelete_Click(Dream.UIButton)"
+					GetByReference = "this:..\\..\\..\\method:ButtonMatchDelete_Click(NeoAxis.UIButton)"
 				}
 				HandlerFlow
 				{
 				}
 			}
-			.component Dream.UITooltip
+			.component NeoAxis.UITooltip
 			{
 				Name = Tooltip
 				Text = Delete the match.
 			}
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Add Bot
 			Text = Add Bot
@@ -522,7 +522,7 @@
 			HorizontalAlignment = Center
 			Margin = Units 0 510 0 0
 			EditorScrollPosition = 0 0
-			.component Dream.EventHandlerComponent
+			.component NeoAxis.EventHandlerComponent
 			{
 				Name = Event Handler Click
 				Event
@@ -531,14 +531,14 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\..\\..\\method:ButtonAddBot_Click(Dream.UIButton)"
+					GetByReference = "this:..\\..\\..\\method:ButtonAddBot_Click(NeoAxis.UIButton)"
 				}
 				HandlerFlow
 				{
 				}
 			}
 		}
-		.component Dream.UIButton
+		.component NeoAxis.UIButton
 		{
 			Name = Button Delete Bot
 			Text = Delete Bot
@@ -546,7 +546,7 @@
 			HorizontalAlignment = Center
 			Margin = Units 0 560 0 0
 			EditorScrollPosition = 0 0
-			.component Dream.EventHandlerComponent
+			.component NeoAxis.EventHandlerComponent
 			{
 				Name = Event Handler Click
 				Event
@@ -555,7 +555,7 @@
 				}
 				HandlerMethod
 				{
-					GetByReference = "this:..\\..\\..\\method:ButtonDeleteBot_Click(Dream.UIButton)"
+					GetByReference = "this:..\\..\\..\\method:ButtonDeleteBot_Click(NeoAxis.UIButton)"
 				}
 				HandlerFlow
 				{
@@ -563,7 +563,7 @@
 			}
 		}
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button In-Game Menu
 		Text = In-Game Menu
@@ -575,7 +575,7 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -584,19 +584,19 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonInGameMenu_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonInGameMenu_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
-		.component Dream.UITooltip
+		.component NeoAxis.UITooltip
 		{
 			Name = Tooltip
 			Text = Open the in-game menu.
 		}
 	}
-	.component Dream.UIButton
+	.component NeoAxis.UIButton
 	{
 		Name = Button System Menu
 		Text = System Menu
@@ -608,7 +608,7 @@
 		{
 			GetByReference = "Base\\UI\\Styles\\Simple.uistyle"
 		}
-		.component Dream.EventHandlerComponent
+		.component NeoAxis.EventHandlerComponent
 		{
 			Name = Event Handler Click
 			Event
@@ -617,13 +617,13 @@
 			}
 			HandlerMethod
 			{
-				GetByReference = "this:..\\..\\method:ButtonSystemMenu_Click(Dream.UIButton)"
+				GetByReference = "this:..\\..\\method:ButtonSystemMenu_Click(NeoAxis.UIButton)"
 			}
 			HandlerFlow
 			{
 			}
 		}
-		.component Dream.UITooltip
+		.component NeoAxis.UITooltip
 		{
 			Name = Tooltip
 			Text = Open the system menu.

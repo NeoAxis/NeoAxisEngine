@@ -1,9 +1,9 @@
-// Made with Dream Engine 2024.1.
+// Made with NeoAxis Engine 2024.1.
 
-.component Dream.ParticleSystem
+.component NeoAxis.ParticleSystem
 {
 	Looping = False
-	.component Dream.ParticleEmitter
+	.component NeoAxis.ParticleEmitter
 	{
 		Name = Emitter
 		Direction = FromCenterOfEmitter
@@ -171,11 +171,11 @@
 				Range = 1 1 1 1 1 1 1 1
 			}
 		}
-		.component Dream.ParticleEmitterShape_Point
+		.component NeoAxis.ParticleEmitterShape_Point
 		{
 			Name = Point Shape
 		}
-		.component Dream.ParticleColorMultiplierByTime
+		.component NeoAxis.ParticleColorMultiplierByTime
 		{
 			Name = Color Multiplier By Time
 			Channels = Alpha

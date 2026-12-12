@@ -2,7 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.Windows;
-using Dream.Widget;
+using NeoAxis.Widget;
 
 namespace SampleWidgetWPF
 {
