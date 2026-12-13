@@ -132,8 +132,8 @@ namespace NeoAxis
 				return;
 			}
 
-			//!!!!����� ������������ ��� ������ �� octree
-			//!!!!!!��� ������� "ObjectInSpace_GroupOfObjects"
+			//!!!!маски использовать для выбора из octree
+			//!!!!!!или сделать "ObjectInSpace_GroupOfObjects"
 			var objectInSpaceType = MetadataManager.GetTypeOfNetType( typeof( ObjectInSpace ) );
 
 			//!!!!Parallel
@@ -166,8 +166,8 @@ namespace NeoAxis
 							var sector = resultItem.Object.AnyData as Sector;
 							if( sector != null && sector.owner == this )
 							{
-								//!!!!����� �������� ������ �� int[] � ��� ����
-								//!!!!!!��� GetObjctsInSpace ������� ��� _ObjectInSpace ����?
+								//!!!!может поделить только на int[] и для луча
+								//!!!!!!для GetObjctsInSpace которые для _ObjectInSpace тоже?
 
 								foreach( var index in sector.Objects )
 								{
@@ -209,10 +209,9 @@ namespace NeoAxis
 						//	var sector = resultItem.Object.AnyData as Sector;
 						//	if( sector != null && sector.owner == this )
 						//	{
-						//		//!!!!����� �������� ������ �� int[] � ��� ����
-						//		//!!!!!!��� GetObjctsInSpace ������� ��� _ObjectInSpace ����?
+						//		//!!!!может поделить только на int[] и для луча
+						//		//!!!!!!для GetObjctsInSpace которые для _ObjectInSpace тоже?
 
-						//		zzzzz;//����� �������� ���������
 						//		foreach( var index in sector.Objects )
 						//		{
 						//			var item2 = new GetObjectsItem.ResultItem();
@@ -413,7 +412,7 @@ namespace NeoAxis
 		//	{
 		//		var item = items[ itemIndex ];
 
-		//		//!!!!��� � bounding sphere?
+		//		//!!!!что с bounding sphere?
 
 		//		//!!!!
 		//		var groupMask = 0xFFFFFFFF;
@@ -576,11 +575,11 @@ namespace NeoAxis
 		//			if( item.SelectedTypeOnly != null && !item.SelectedTypeOnly.IsAssignableFrom( obj.BaseType ) )
 		//				continue;
 
-		//			//!!!!��� � bounding sphere?
+		//			//!!!!что с bounding sphere?
 
 		//			var bounds = obj.SpaceBounds.CalculatedBoundingBox;
 
-		//			//!!!!���� ��� ������ �����, �� ����� ��� �� ���� (�� �������� � ���������)
+		//			//!!!!если уже внутри бокса, то вроде как не надо (не выделять в редакторе)
 
 		//			if( item.Bounds != null && item.Planes != null )
 		//			{

@@ -600,16 +600,16 @@ namespace NeoAxis
 				//!!!!pass/material
 				public Material Material;
 
-				//!!!!РЅРµ С…СЂР°РЅРёС‚СЊ РєРѕРїРёСЋ byte[] РјР°СЃСЃРёРІР°? СЋР·Р°С‚СЊ ArraySegment? РіРґРµ РµС‰Рµ С‚Р°Рє
+				//!!!!не хранить копию byte[] массива? юзать ArraySegment? где еще так
 				public ImageComponent VoxelDataImage;
 				public Vector4F[] VoxelDataInfo;
 				//!!!!new for GI
 				public byte[] SourceVoxelData;
 				//public MeshGeometry.VoxelDataModeEnum VoxelDataMode;
 
-				////!!!!РЅРµ С…СЂР°РЅРёС‚СЊ РєРѕРїРёСЋ byte[] РјР°СЃСЃРёРІР°? СЋР·Р°С‚СЊ ArraySegment? РіРґРµ РµС‰Рµ С‚Р°Рє
+				////!!!!не хранить копию byte[] массива? юзать ArraySegment? где еще так
 				//public ImageComponent VirtualizedDataImage;
-				////!!!!РјРѕР¶РµС‚ Р±РµР· РґР°РЅРЅС‹С… С…СЂР°РЅРёС‚СЊ. С‚РѕРіРґР° РЅРµ С…СЂР°РЅРёС‚СЊ РёСЃС…РѕРґРЅРѕ-Р·Р°РіСЂСѓР¶РµРЅРЅСѓСЋ. РјРѕР¶РµС‚ РІ ImageComponent С‚РѕР¶Рµ
+				////!!!!может без данных хранить. тогда не хранить исходно-загруженную. может в ImageComponent тоже
 				//public byte[] VirtualizedData;
 				//public Vector4F[] VirtualizedDataInfo;
 
@@ -845,7 +845,7 @@ namespace NeoAxis
 
 			//	public bool ContainsDisposedBuffers()
 			//	{
-			//		//!!!!slowly РіРґРµ РІС‹Р·С‹РІР°РµС‚СЃСЏ?
+			//		//!!!!slowly где вызывается?
 
 			//		//	for( int n = 0; n < RenderOperations.Count; n++ )
 			//		//{

@@ -190,7 +190,7 @@ namespace NeoAxis.Editor
 				if( floatingWindow )
 					select = true;
 
-				// РµСЃР»Рё РѕРєРЅРѕ РЅРµ DocumentWindow, СЃ РІРѕСЂРєСЃРїРµСЃРѕРј РЅРµ СЂР°Р±РѕС‚Р°РµРј. РїСЂРѕСЃС‚Рѕ РґРѕР±Р°РІР»СЏРµРј РµРіРѕ.
+				// если окно не DocumentWindow, с воркспесом не работаем. просто добавляем его.
 				if( !( window is DocumentWindow ) )
 				{
 					base.AddDockWindow( window, floatingWindow, select );
@@ -202,13 +202,13 @@ namespace NeoAxis.Editor
 
 				if( windowsForDocument.Count() == 0 )
 				{
-					// РїРµСЂРІРѕРµ РѕРєРЅРѕ СЃ С‚Р°РєРёРј РґРѕРєСѓРјРµРЅС‚РѕРј. РїСЂРѕСЃС‚Рѕ РґРѕР±Р°РІР»СЏРµРј РµРіРѕ Р±РµР· РІРѕСЂРєСЃРїРµР№СЃР°.
+					// первое окно с таким документом. просто добавляем его без воркспейса.
 					base.AddDockWindow( window, floatingWindow, select );
 					return;
 				}
 				else
 				{
-					// РµСЃР»Рё РµСЃС‚СЊ РІРѕСЂРєСЃРїРµР№СЃ СЃ РґРѕРєСѓРјРµРЅС‚РѕРј, РґРѕР±Р°РІР»СЏРµРј РІ РІРѕСЂРєСЃРїРµР№СЃ
+					// если есть воркспейс с документом, добавляем в воркспейс
 
 					var workspaceWindow = FindWorkspaceWindow( window );
 					if( workspaceWindow != null )
@@ -217,7 +217,7 @@ namespace NeoAxis.Editor
 					}
 					else
 					{
-						// РёРЅР°С‡Рµ СЃРѕР·РґР°С‘Рј РІРѕСЂРєСЃРїРµР№СЃ Рё РїРѕРјРµС‰Р°РµРј РІ РЅРµРіРѕ РґРІР° РѕРєРЅР°.
+						// иначе создаём воркспейс и помещаем в него два окна.
 
 						Debug.Assert( windowsForDocument.Count() == 1 );
 						var relocationWindow = windowsForDocument.First();
@@ -229,13 +229,13 @@ namespace NeoAxis.Editor
 						workspaceWindow = new WorkspaceWindow( editorForm );
 						workspaceWindow.Init( document );
 
-						// СѓРґР°Р»СЏРµРј РїРµСЂРµРјРµС‰Р°РµРјРѕРµ РѕРєРЅРѕ Рё РЅР° РµРіРѕ РјРµСЃС‚Рѕ СЃС‚Р°РІРёРј РІРѕСЂРєСЃРїРµР№СЃ.
+						// удаляем перемещаемое окно и на его место ставим воркспейс.
 						ReplaceDockWindow( relocationWindow, workspaceWindow, false, select );
 
-						// РїРµСЂРµРјРµС‰Р°РµРј РїРµСЂРµРјРµС‰Р°РµРјРѕРµ РѕРєРЅРѕ РІ РЅРѕРІС‹Р№ РІРѕСЂРєСЃРїРµР№СЃ.
+						// перемещаем перемещаемое окно в новый воркспейс.
 						workspaceWindow.WorkspaceController.AddDockWindow( relocationWindow, false, false );
 
-						// РґРѕР±Р°РІР»СЏРµРј РЅРѕРІРѕРµ РѕРєРЅРѕ. РІС‹РґРµР»СЏРµРј РµРіРѕ РІ РїРѕСЃР»РµРґРЅСЋСЋ РѕС‡РµСЂРµРґСЊ.
+						// добавляем новое окно. выделяем его в последнюю очередь.
 						workspaceWindow.WorkspaceController.AddDockWindow( window, floatingWindow, select );
 					}
 				}

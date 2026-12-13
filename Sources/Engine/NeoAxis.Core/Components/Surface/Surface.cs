@@ -685,10 +685,10 @@ end:;
 			element.Name = "Mesh 1";
 		}
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!вызывать
 		public void TouchPropertiesToUpdateResult()
 		{
-			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!тойчить по идее все свойства
 
 			var groups = GetComponents<SurfaceGroupOfElements>();
 			foreach( var group in groups )

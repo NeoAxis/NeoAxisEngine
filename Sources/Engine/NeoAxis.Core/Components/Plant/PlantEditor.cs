@@ -197,7 +197,7 @@ namespace NeoAxis.Editor
 				}
 			}
 
-			//!!!!СЌС‚Рѕ РЅР°РґРѕ РїР»РµР№РЅ РІ 3D СЂРёСЃРѕРІР°С‚СЊ
+			//!!!!это надо плейн в 3D рисовать
 
 			renderer.AddQuad( new RectangleF( Convert( Vector2F.Zero ), Convert( Vector2F.One ) ), new RectangleF( 0, 0, 1, 1 ), texture, new ColorValue( 1, 1, 1, 0.5 ) );
 			//renderer.AddRectangle( new RectangleF( Convert( Vector2F.Zero ), Convert( Vector2F.One ) ), new ColorValue( 1, 1, 1, 0.3 ) );

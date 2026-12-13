@@ -464,20 +464,20 @@ namespace NeoAxis.Editor
 
 			protected void AddLine( Vector3 start, Vector3 end, double thickness, double drawShadowsFactor )
 			{
-				//!!!!пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-				//!!!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ: пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-				//!!!!!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ DebugGeometry. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+				//!!!!как-то странно тени рисуются, вроде как неправильно
+				//!!!!!!второй вариант рисование теней: с помощью постэффекта. сначала всё в текстуру, потом её обработать
+				//!!!!!!!!тени потом тоже через DebugGeometry. везде так
 
 				if( thickness != 0 )
 				{
-					//!!!!пїЅпїЅпїЅпїЅ пїЅ debug geometry. пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!тоже в debug geometry. только рисовать нужно группой
 
 					Vector3 start2 = start;
 					Vector3 end2 = end;
 					double thickness2 = thickness;
 					if( drawShadowsFactor != 0 )
 					{
-						//!!!!пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+						//!!!!в конфиге настраивать?
 
 						double length = ( end - start ).Length();
 						length -= thickness2;
@@ -659,8 +659,6 @@ namespace NeoAxis.Editor
 			get { return objects; }
 		}
 
-		//!!!!пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ?
-		//!!!!!!пїЅпїЅпїЅпїЅ Escape, пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
 		public void PerformKeyDown( KeyEvent e, ref bool handled )
 		{
 			if( !Active )
@@ -669,7 +667,6 @@ namespace NeoAxis.Editor
 				handled = true;
 		}
 
-		//!!!!пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ?
 		public void PerformKeyUp( KeyEvent e, ref bool handled )
 		{
 			if( !Active )
@@ -757,11 +754,9 @@ namespace NeoAxis.Editor
 			return pos;
 		}
 
-		//пїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
 		//public delegate void PickObjectByCursorDelegate( ref TransformToolObject gizmoObject );
 		//public event PickObjectByCursorDelegate PickObjectByCursor;
 
-		//пїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
 		//TransformToolObject OnPickObjectByCursor()
 		//{
 		//	TransformToolObject gizmoObject = null;

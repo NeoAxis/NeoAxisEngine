@@ -11,9 +11,9 @@ using NeoAxis.Editor;
 
 namespace NeoAxis
 {
-	//!!!!����� ��� .settings ��� ����, ����� �������� �����. ����� ��� ������ ��� ��� ���-��
+	//!!!!можно еще .settings для того, чтобы добавить опции. также как импорт или еще что-то
 
-	//!!!!�������� (�� ��������). ��� ��������
+	//!!!!создание (не загрузка). как текстуры
 
 	/// <summary>
 	/// The component containing sound data.
@@ -87,7 +87,7 @@ namespace NeoAxis
 					try
 					{
 						LoadFileChanged?.Invoke( this );
-						//!!!!���������? ����� ���
+						//!!!!обновлять? везде так
 					}
 					finally { _loadFile.EndSet(); }
 				}
@@ -145,7 +145,7 @@ namespace NeoAxis
 
 			public virtual void Dispose()
 			{
-				//!!!!threading: ��� �����, ���� �� ������� ������ ��� �����, �� ��� ���������
+				//!!!!threading: как будет, если из другого потока еще юзаем, но меш обновился
 
 				foreach( var sound in soundByMode.Values )
 					if( sound != null )
@@ -222,7 +222,7 @@ namespace NeoAxis
 
 					//threading
 
-					//������ ��� ��������� ����� ���� ��� �����. ��� ��� ���?
+					//каждый раз проверять будет если нет файла. где еще так?
 
 					//var v = LoadFile.Value;
 					//var resourceName = v != null ? v.ResourceName : "";

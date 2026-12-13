@@ -37,7 +37,7 @@ namespace NeoAxis
 		int mergeSimulationStepsCounter;
 		double simulationTimeLastUpdate;
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+		//!!!!удалять. когда опции меняются тоже
 		//public Batch batch;
 
 		/////////////////////////////////////////
@@ -427,7 +427,7 @@ namespace NeoAxis
 
 						//!!!!
 						billboardItem.ShadowOffset = (float)1.0;
-						//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!можно каждому отдельно
 						billboardItem.VisibilityDistance = (float)visibilityDistance;
 
 						billboardItem.CutVolumes = CutVolumes;
@@ -442,7 +442,7 @@ namespace NeoAxis
 						meshItem.Creator = this;
 						//meshItem.BoundingBoxCenter = billboardItem.BoundingBoxCenter;
 						meshItem.BoundingSphere = billboardItem.BoundingSphere;
-						//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!можно каждому отдельно
 						meshItem.VisibilityDistance = (float)visibilityDistance;
 						meshItem.CutVolumes = CutVolumes;
 
@@ -817,7 +817,7 @@ namespace NeoAxis
 		protected override void OnSpaceBoundsUpdate( ref SpaceBounds newBounds )
 		{
 			//!!!!slowly?
-			//пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//с отступом считать, реже удалять
 
 			if( currentParticleSystem != null )
 			{
@@ -901,7 +901,7 @@ namespace NeoAxis
 		{
 			base.OnSimulationStep();
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!когда не обновлять? за экраном, очень далеко
 
 			if( currentParticleSystem != null )
 			{
@@ -927,7 +927,7 @@ namespace NeoAxis
 		{
 			base.OnSimulationStepClient();
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!когда не обновлять? за экраном, очень далеко
 
 			if( currentParticleSystem != null )
 			{
@@ -964,7 +964,7 @@ namespace NeoAxis
 							newParticleSystem.SimulationSpace == currentParticleSystem.SimulationSpace &&
 							newParticleSystem.Emitters.Length == Emitters.Length )
 						{
-							//пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅ.пїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+							//неправильно проверять, т.к. потеряется поддержка динамического обновления
 
 							//bool same = true;
 
@@ -1395,7 +1395,7 @@ namespace NeoAxis
 					if( playingTime >= emitter.StartTime && ( playingTime < emitter.StartTime + emitter.Duration || firstSimulation ) )
 						emitter.AvailableTimeToSpawn += delta;
 
-					//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!чтобы не зависло
 
 					while( emitter.AvailableTimeToSpawn > 0 )
 					{
@@ -1779,7 +1779,7 @@ namespace NeoAxis
 			wasUpdated = wasUpdated2;
 		}
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!вызывать
 		void BatchDestroy()
 		{
 			//if( batch != null )

@@ -154,7 +154,7 @@ namespace NeoAxis
 		//		}
 		//		else
 		//		{
-		//			//!!!!!EngineApp.InitializationParameters.MultiMonitorMode.Value? �� False?
+		//			//!!!!!EngineApp.InitializationParameters.MultiMonitorMode.Value? not False?
 		//			if( !EngineApp.FullscreenEnabled || EngineApp.InitSettings.MultiMonitorMode.Value )
 		//				position = EngineApp.InitSettings.CreateWindowPosition.Value;
 		//			else
@@ -628,7 +628,7 @@ namespace NeoAxis
 				( rectangle.Right - rectangle.Left ) / scaleFactor,
 				( rectangle.Bottom - rectangle.Top ) / scaleFactor ) );
 
-			//!!!!!���?
+			//!!!!!good?
 			EngineApp.CreatedWindowProcessResize();
 		}
 

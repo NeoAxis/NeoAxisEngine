@@ -15,7 +15,7 @@ namespace NeoAxis
 			//!!!!
 			return "";
 
-			//// Android apps don�t have an �executable directory� in the desktop sense.
+			//// Android apps don't have an "executable directory" in the desktop sense.
 			//// If you need a base path, typically use internal files dir:
 			//return Application.Context.FilesDir?.AbsolutePath ?? string.Empty;
 		}

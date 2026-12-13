@@ -336,8 +336,6 @@ namespace NeoAxis
 								pVertex->TexCoord2 = texCoords[ n ];
 								pVertex->TexCoord3 = texCoords[ n ];
 
-								//!!!!может тут указывать родительский bone index
-
 								pVertex->BlendIndices = new Vector4I( boneIndex, -1, -1, -1 );
 								pVertex->BlendWeights = new Vector4F( 1, 0, 0, 0 );
 

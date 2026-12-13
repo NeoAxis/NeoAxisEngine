@@ -350,7 +350,7 @@ namespace NeoAxis.Editor
 			var settings = new AddPropertyCodeSettings();
 
 			//load settings
-			//!!!!РїРѕРґСЃС‚Р°РІР»СЏС‚СЊ РёР· С‚РµРєСѓС‰РµРіРѕ РєР»Р°СЃСЃР°
+			//!!!!подставлять из текущего класса
 			settings.ClassName = addPropertyCode_ClassName;
 			settings.PropertyName = addPropertyCode_PropertyName;
 			settings.PropertyType = addPropertyCode_PropertyType;
@@ -512,7 +512,7 @@ public {TypeName} {PropertyName}
 			text = text.Replace( "\r\n			\r\n", "\r\n" );
 			text = text.Replace( "\r\n				\r\n", "\r\n" );
 
-			//!!!!С‚Р°Р±С‹ РґРѕР±Р°РІРёС‚СЊ РёР»Рё РїСЂРѕР±РµР»С‹ РµСЃР»Рё РїСЂРѕР±РµР»С‹
+			//!!!!табы добавить или пробелы если пробелы
 
 			//var secondLinePrefix = "";
 			//!!!!

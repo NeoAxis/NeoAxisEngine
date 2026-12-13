@@ -254,7 +254,7 @@ namespace NeoAxis
 				// Generate 4 bytes. 
 				// Increased performance is achieved by generating 4 random bytes per loop.
 				// Also note that no mask needs to be applied to zero out the higher order bytes before
-				// casting because the cast ignores thos bytes. Thanks to Stefan Trosch�tz for pointing this out.
+				// casting because the cast ignores thos bytes.
 				t = ( x ^ ( x << 11 ) );
 				x = y; y = z; z = w;
 				w = ( w ^ ( w >> 19 ) ) ^ ( t ^ ( t >> 8 ) );

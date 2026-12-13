@@ -277,7 +277,7 @@ namespace NeoAxis.Editor
 					var text = editor.Document.Text;
 					int to = caret.Offset - 1;
 
-					//!!!!СѓС‡РёС‚С‹РІР°С‚СЊ РґСЂСѓРіРёРµ СЃР»СѓС‡Р°Рё, С‚РёРїР° РєРѕРјРјРµРЅС‚Р°СЂРёРµРІ
+					//!!!!учитывать другие случаи, типа комментариев
 
 					int from = -1;
 					for( int current = caret.Offset - 2; current >= 0; current-- )
@@ -310,7 +310,7 @@ namespace NeoAxis.Editor
 					var text = editor.Document.Text;
 					int to = caret.Offset - 1;
 
-					//!!!!СѓС‡РёС‚С‹РІР°С‚СЊ РґСЂСѓРіРёРµ СЃР»СѓС‡Р°Рё, С‚РёРїР° СЃРєРѕР±РєР° РІРЅСѓС‚СЂРё РєРѕРјРјРµРЅС‚Р°СЂРёСЏ
+					//!!!!учитывать другие случаи, типа скобка внутри комментария
 
 					int from = -1;
 					int toSkipBrackets = 0;
@@ -1324,7 +1324,7 @@ namespace NeoAxis.Editor
 				{
 					var type = engineType.GetNetType();
 
-					//!!!!РїРѕ РёРґРµРµ РґР»СЏ РїРѕРёСЃРєР° СЃС‚СЂРѕРєРё Р»СѓС‡С€Рµ РјРµС‚РєРё СЃС‚Р°РІРёС‚СЊ С‚РёРїР° РєР°Рє CodeAnalysis. С‚.Рµ. РѕРЅРѕ СЃР°РјРѕ РїРѕС‚РѕРј РЅР°Р№РґРµС‚
+					//!!!!по идее для поиска строки лучше метки ставить типа как CodeAnalysis. т.е. оно само потом найдет
 
 					var metadataText = ScriptEditorUtility.GetMetadataText( type, symbol, out var selectLine );
 

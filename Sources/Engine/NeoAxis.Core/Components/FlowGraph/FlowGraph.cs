@@ -26,10 +26,10 @@ namespace NeoAxis
 		//}
 		//GraphTypes graphType = GraphTypes.EventGraph;
 
-		//!!!!!пїЅпїЅпїЅпїЅ
+		//!!!!!было
 		//string description = "";
 
-		//пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ
+		//чилдами же
 		//List<FlowchartNode> nodes = new List<FlowchartNode>();
 
 		//!!!!internal
@@ -91,7 +91,7 @@ namespace NeoAxis
 		/// <summary>Occurs when the <see cref="Specialization"/> property value changes.</summary>
 		public event Action<FlowGraph> SpecializationChanged;
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ default value пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ: "FlowchartStyle_Default.Instance"
+		//!!!!можно было бы default value указывать вот так: "FlowchartStyle_Default.Instance"
 		//Style
 		ReferenceField<FlowGraphStyle> _style;
 		/// <summary>
@@ -118,7 +118,7 @@ namespace NeoAxis
 		/// <summary>Occurs when the <see cref="Style"/> property value changes.</summary>
 		public event Action<FlowGraph> StyleChanged;
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ default value пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ: "FlowchartNodeStyle_Rectangle.Instance"
+		//!!!!можно было бы default value указывать вот так: "FlowchartNodeStyle_Rectangle.Instance"
 		//NodesStyle
 		ReferenceField<FlowGraphNodeStyle> _nodesStyle;
 		/// <summary>
@@ -164,7 +164,7 @@ namespace NeoAxis
 		//	set { graphType = value; }
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//!!!!было. хотя такое можно и для компоненты?
 		//[DefaultValue( "" )]
 		//[Category( "General" )]
 		//[Serialize]
@@ -240,7 +240,7 @@ namespace NeoAxis
 		//	}
 		//}
 
-		//!!!!!пїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+		//!!!!!было, не надо уже
 		//public FlowchartNode GetNodeByName( string name )
 		//{
 		//	//!!!!slowly
@@ -252,7 +252,7 @@ namespace NeoAxis
 		//	return null;
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 		//public FlowchartNode CreateNode( BlueprintManager.NodeTypeItem type )
 		//{
 		//	Blueprint.Graph.Node node = BlueprintManager.CreateNodeClassInstance( type, this );
@@ -271,7 +271,7 @@ namespace NeoAxis
 		//	return node;
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 		//public void DeleteNode( FlowchartNode node )
 		//{
 		//	nodes.Remove( node );

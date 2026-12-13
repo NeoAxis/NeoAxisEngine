@@ -182,8 +182,8 @@ namespace NeoAxis
 			//default loader
 			if( rootBlock == null )
 			{
-				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-				//!!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ Engine.language. пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ.
+				//!!!!локализация дополнений
+				//!!!!!еще можно изменить Engine.language. сделать уровни видать.
 
 				//!!!!!!				
 				string fileName = Path.Combine( Path.Combine( LanguagesDirectory, language ), "Engine.language" );

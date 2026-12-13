@@ -28,7 +28,7 @@ namespace Internal//NeoAxis
 
 				lines.Add( Translate( "Managed memory" ) + ": " + GC.GetTotalMemory( false ).ToString( "N0", nfi ) );
 
-				//!!!!���� �� �����
+				//!!!!пока не нужно
 				//{
 				//	NativeMemoryManager.GetStatistics( NativeUtility.MemoryAllocationType.Count, out var size, out var allocations );
 				//	lines.Add( Translate( "Native allocator memory used by app" ) + ": " + size.ToString( "N0", nfi ) );

@@ -212,7 +212,7 @@ namespace NeoAxis
 			_2048,
 			_4096,
 			//_8192,
-			//_16384,//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+			//_16384,//!!!!как проверять хватит ли памяти
 		}
 
 		/// <summary>
@@ -1150,8 +1150,8 @@ namespace NeoAxis
 
 					//generalContainer.Set( "flipCubemap", new Vector4F( flipCubemap ? -1 : 1, 0, 0, 0 ) );
 
-					////!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ GetResultEnvironmentCubemap()?
-					////!!!!!!пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					////!!!!сделать GetResultEnvironmentCubemap()?
+					////!!!!!!где еще его использовать
 					//if( processedEnvironmentCubemap != null )
 					//	tex = processedEnvironmentCubemap;
 					////else if( AnyCubemapSideIsSpecified() )

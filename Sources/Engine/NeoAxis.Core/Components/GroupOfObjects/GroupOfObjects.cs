@@ -21,8 +21,8 @@ namespace NeoAxis
 
 		Dictionary<Vector3I, Sector> sectors = new Dictionary<Vector3I, Sector>();
 
-		//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!про когда обновлять
+		//!!!!удалять
 		//Dictionary<Vector4I, Sector> sectorLevels = new Dictionary<Vector4I, Sector>();
 
 		//Count = capacity of Object or can be null.
@@ -90,7 +90,7 @@ namespace NeoAxis
 		public event BaseObjectsChangedDelegate BaseObjectsChanged;
 		ReferenceList<Component> _baseObjects;
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ octree
+		//!!!!может он сам будет определять размеры секторов типа как octree
 		//!!!!default value
 		/// <summary>
 		/// The size of the sector in the scene. The sector size allows to optimize the culling and rendering of objects.
@@ -380,7 +380,7 @@ namespace NeoAxis
 				public int/*byte*/ VariationGroup;
 				public int/*byte*/ VariationElement;
 
-				//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ?
+				//!!!!не многовато данных?
 				public struct ObjectItem
 				{
 					public int ObjectIndex;
@@ -434,7 +434,7 @@ namespace NeoAxis
 			[MethodImpl( (MethodImplOptions)512 )]
 			public void AddToObjectsBounds( ref Object obj )
 			{
-				//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+				//!!!!не только меши
 				owner.GetMesh( obj.Element, obj.VariationGroup, obj.VariationElement, out _, out var mesh, out _, out _, out _, out _, out _, out _, out _ );
 
 				//!!!!enabled
@@ -475,7 +475,7 @@ namespace NeoAxis
 				//var transform = new Transform( obj.Position, obj.Rotation, obj.Scale );
 				//var meshSpaceBounds = mesh.Result.SpaceBounds;
 
-				////!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+				////!!!!можно считать оптимальнее?
 				//var b = SpaceBounds.Multiply( transform, meshSpaceBounds );
 
 				//ObjectsBounds = SpaceBounds.Merge( ObjectsBounds, b );
@@ -519,7 +519,7 @@ namespace NeoAxis
 						sectors.Enabled = true;
 					}
 
-					//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ?
+					//!!!!раскладывать во вложенную группу, чтобы меньше было в одном списке?
 
 					ObjectInSpace = sectors.CreateComponent<ObjectInSpace>( enabled: false );
 					ObjectInSpace.AnyData = this;
@@ -580,7 +580,7 @@ namespace NeoAxis
 									}
 								}
 							}
-							//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ?
+							//!!!!где еще такое?
 							//else
 							//{
 							////maybe is better demand to have prepared collision definition. better for optimization
@@ -824,7 +824,7 @@ namespace NeoAxis
 				var newStaticShadowsAffectedBounds = Bounds.Cleared;
 				var newStaticShadowsAffectedBoundsHash = 0;
 
-				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+				//!!!!создавать вариацию только когда нужна
 
 				for( var nSubdivisionStep = 0; nSubdivisionStep < 2; nSubdivisionStep++ )
 				{
@@ -907,7 +907,7 @@ namespace NeoAxis
 
 
 						var transform = new Transform( obj.Position, obj.Rotation, obj.Scale );
-						//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+						//!!!!можно считать оптимальнее?
 						var b = SpaceBounds.Multiply( transform, mesh.Result.SpaceBounds );
 						objectItem.BoundingBox = b.boundingBox;
 						objectItem.BoundingSphere = b.boundingSphere;
@@ -927,7 +927,7 @@ namespace NeoAxis
 					}
 
 					////split groups by max objects count
-					////!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					////!!!!не нарезать которые не батчатся
 					//if( owner.MaxObjectsInGroup > 1 ) 1?
 					//{
 					//	bool needProcess = true;
@@ -1124,7 +1124,7 @@ namespace NeoAxis
 
 		class ElementTypesCache
 		{
-			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+			//!!!!структурами?
 
 			public Element[] elements;
 
@@ -1155,7 +1155,7 @@ namespace NeoAxis
 					public float motionBlurFactor;
 					public bool staticShadows;
 
-					//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!другие типы объектов
 				}
 
 				public class VariationGroup
@@ -1462,7 +1462,7 @@ namespace NeoAxis
 
 			UpdateSectors( sectorsToUpdate );
 
-			//!!!!пїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅпїЅпїЅ?
+			//!!!!тут? где еще?
 			if( NetworkMode.Value != NetworkModeEnum.False )
 				NetworkSendObjects( null );
 		}
@@ -1544,7 +1544,7 @@ namespace NeoAxis
 		[MethodImpl( (MethodImplOptions)512 )]
 		unsafe void RenderObjectsDynamicBatched( ViewportRenderingContext context, GetRenderSceneDataMode mode, Scene.GetObjectsInSpaceItem modeGetObjectsItem, Sector.RenderGroup group )
 		{
-			//!!!!пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ 1
+			//!!!!те что по одному не инстансить. а может и больше чем 1
 
 			var cameraSettings = context.Owner.CameraSettings;
 			var objectCount = group.Objects.Count;
@@ -1650,7 +1650,7 @@ namespace NeoAxis
 
 						var lodObjectItem = new LodItem.ObjectItem();
 						lodObjectItem.ObjectIndex = nObject;
-						//!!!!threading. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!threading. может потом посчитать
 						lodObjectItem.LODValue = SceneLODUtility.GetLodValue( context, lodRange, localItem.cameraDistanceMin );
 						lodObjectItem.VisibilityDistance = localItem.visibilityDistance;
 						lodItem.List.Add( ref lodObjectItem );
@@ -1810,7 +1810,7 @@ namespace NeoAxis
 
 						ref var item = ref outputMeshes.Data[ lodItem.MeshesListIndex ];
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+						//!!!!нужно собрать из тех что есть в списке? или ничего не делать, это же только сфера
 						item.BoundingSphere = group.BoundingSphere;
 						//item.BoundingBoxCenter = item.BoundingSphere.Center;
 						//item.BoundingSphere = objectItem.BoundingSphere;
@@ -1936,8 +1936,8 @@ namespace NeoAxis
 						item.InstancingDataBuffer = instanceBuffer;
 						item.InstancingStart = lodItem.InstancingStart;
 						item.InstancingCount = instanceCount;
-						//!!!!пїЅпїЅпїЅпїЅ sphere center пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
-						//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+						//!!!!если sphere center не по нулям? везде так
+						//!!!!когда не нужно, не считать? везде так
 						item.InstancingMaxLocalBounds = (float)( objectsMaxScale * item.MeshData.SpaceBounds.boundingSphere.Radius );
 					}
 				} );
@@ -2004,7 +2004,7 @@ namespace NeoAxis
 					}
 				} );
 
-				//!!!!пїЅпїЅпїЅ-пїЅпїЅ пїЅ Parallel. GetMesh пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!что-то в Parallel. GetMesh предрасчитать
 
 				for( int nObject = 0; nObject < objectCount; nObject++ )
 				{
@@ -2205,10 +2205,10 @@ namespace NeoAxis
 		[MethodImpl( (MethodImplOptions)512 )]
 		unsafe void SectorGetRenderSceneData( ViewportRenderingContext context, GetRenderSceneDataMode mode, Scene.GetObjectsInSpaceItem modeGetObjectsItem, Sector sector )
 		{
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-			//!!!!пїЅпїЅпїЅпїЅпїЅ GetMesh пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ-пїЅпїЅ. пїЅпїЅпїЅпїЅ GetMesh
-			//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+			//!!!!может сам метод вызывать мультипоточно, только нужно потом как-то их собрать
+			//!!!!может GetMesh можно закешировать. и внутри его
+			//!!!!может для всей группы объектов подготовить что-то. типа GetMesh
+			//!!!!тени еще
 
 			//hide label
 			var context2 = context.ObjectInSpaceRenderingContext;
@@ -2483,13 +2483,13 @@ namespace NeoAxis
 							//set BatchingInstanceBuffer
 							if( item.MeshData.BillboardMode != 0 )
 							{
-								//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ
+								//!!!!сразу создавать, чтобы потом не тормозило? или в потоке. опцию для создания при загрузке. где еще
 								if( group.BatchingInstanceBufferBillboard == null )
 									sector.CreateBatchingInstanceBufferBillboard( group, item.LODValue, /*item.VisibilityDistance, */item.ReceiveDecals, item.MotionBlurFactor, item.MeshData );
 
 								item.InstancingEnabled = true;
 								item.InstancingVertexBuffer = group.BatchingInstanceBufferBillboard;
-								//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ
+								//!!!!может один буфер на всех собирать. где еще
 								item.InstancingStart = 0;
 								item.InstancingCount = -1;
 								item.InstancingMaxLocalBounds = (float)( group.ObjectsMaxScale * item.MeshData.SpaceBounds.boundingSphere.Radius );
@@ -2559,7 +2559,7 @@ namespace NeoAxis
 			//		if( renderer != null )
 			//		{
 			//			//!!!!use DynamicMeshManager
-			//			//!!!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//			//!!!!!!или может проще сам меш особо рисовать
 
 			//			color.Alpha *= .5f;
 			//			renderer.SetColor( color, color * ProjectSettings.Get.HiddenByOtherObjectsColorMultiplier );
@@ -2571,7 +2571,7 @@ namespace NeoAxis
 			//				{
 			//					var viewport = context.Owner;
 
-			//					//!!!!пїЅпїЅ пїЅпїЅпїЅ
+			//					//!!!!не так
 
 			//					Vector2 size2 = Vector2.Zero;
 			//					foreach( var p in positions )
@@ -2642,7 +2642,7 @@ namespace NeoAxis
 			removedObjects = null;
 			freeObjects.Clear();
 
-			//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+			//!!!!по идее не всегда нужно
 			//fill unique identifiers
 			for( int n = 0; n < Objects.Length; n++ )
 				Objects[ n ].UniqueIdentifier = GetUniqueIdentifier();
@@ -2666,7 +2666,7 @@ namespace NeoAxis
 				removedObjects = null;
 				freeObjects.Clear();
 
-				//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+				//!!!!по идее не всегда нужно
 				//fill unique identifiers
 				for( int n = 0; n < Objects.Length; n++ )
 					Objects[ n ].UniqueIdentifier = GetUniqueIdentifier();
@@ -3047,7 +3047,7 @@ namespace NeoAxis
 				}
 			}
 
-			//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅ.пїЅ. bounds
+			//!!!!по идее секторы тоже обновить, т.к. bounds
 		}
 
 		//class GetMeshData
@@ -3241,7 +3241,7 @@ namespace NeoAxis
 		[MethodImpl( MethodImplOptions.AggressiveInlining | (MethodImplOptions)512 )]
 		public GroupOfObjectsElement GetElement( int elementIndex )
 		{
-			//!!!!slowly? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+			//!!!!slowly? кешировать?
 
 			foreach( var element in GetComponents<GroupOfObjectsElement>() )
 			{
@@ -3343,7 +3343,7 @@ namespace NeoAxis
 			if( NetworkIsServer && ObjectsNetworkMode.Value && Objects != null )
 			{
 
-				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!частичное обновление
 
 				var m = client != null ? BeginNetworkMessage( client, "Objects" ) : BeginNetworkMessageToEveryone( "Objects" );
 				if( m != null )

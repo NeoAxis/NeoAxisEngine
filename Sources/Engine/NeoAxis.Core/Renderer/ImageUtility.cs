@@ -68,7 +68,7 @@ namespace NeoAxis
 				{
 					if( data.Length != sizeInBytes )
 					{
-						//!!!!���-�� Fatal, ���-�� throw
+						//!!!!где-то Fatal, где-то throw
 						Log.Fatal( "ImageUtility: Image2D: Constructor: data.Length != TotalPixels * PixelFormatUtility.GetNumElemBytes( format )." );
 					}
 				}
@@ -800,8 +800,8 @@ namespace NeoAxis
 			if( useCompression != null )
 				return useCompression;
 
-			//!!!!�����-�� ���?
-			//!!!!ShortRGB �� ���� ����� ���� ���������������, �� ����� ����� ���������� �� ����� �� ������ ��������.
+			//!!!!какие-то еще?
+			//!!!!ShortRGB по сути можно было компрессировать, но тогда нужно определять не будет ли потери точности.
 			if( format == PixelFormat.L8 || format == PixelFormat.L16 || format == PixelFormat.A8 || format == PixelFormat.ByteLA ||
 				format == PixelFormat.ShortGR || format == PixelFormat.ShortRGB || format == PixelFormat.ShortRGBA ||
 				PixelFormatUtility.IsFloatingPoint( format ) )

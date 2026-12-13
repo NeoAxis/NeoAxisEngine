@@ -133,8 +133,6 @@ namespace NeoAxis
 		{
 			// we can't change video mode in UWP
 
-			// ��� ����� �������� �������� ������ ��� ?
-
 			if( CreatedWindow_IsWindowActive() )
 			{
 				var isFullscreen = EngineApp.WindowedMode == WindowedModeEnum.Fullscreen; //EngineApp.FullscreenEnabled

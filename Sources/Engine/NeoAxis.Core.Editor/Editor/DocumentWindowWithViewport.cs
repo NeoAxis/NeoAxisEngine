@@ -305,7 +305,6 @@ namespace NeoAxis.Editor
 		//		ViewportUpdateGetCameraSettings?.Invoke( this, ref camera );
 		//	}
 
-		//	//!!!!надо ли ref bool handled
 		//	protected virtual void OnEditorActionGetState( EditorActionGetStateContext context ) { }
 		//	public delegate void EditorActionGetStateDelegate( DocumentWindowWithViewportWorkareaModeClass sender, EditorActionGetStateContext context );
 		//	public event EditorActionGetStateDelegate EditorActionGetState;
@@ -315,7 +314,6 @@ namespace NeoAxis.Editor
 		//		EditorActionGetState?.Invoke( this, context );
 		//	}
 
-		//	//!!!!надо ли ref bool handled
 		//	protected virtual void OnEditorActionClick( EditorActionClickContext context ) { }
 		//	public delegate void EditorActionClickDelegate( DocumentWindowWithViewportWorkareaModeClass sender, EditorActionClickContext context );
 		//	public event EditorActionClickDelegate EditorActionClick;
@@ -325,7 +323,6 @@ namespace NeoAxis.Editor
 		//		EditorActionClick?.Invoke( this, context );
 		//	}
 
-		//	//!!!!надо ли ref bool handled
 		//	protected virtual void OnEditorActionClick2( EditorActionClickContext context ) { }
 		//	public event EditorActionClickDelegate EditorActionClick2;
 		//	internal void PerformEditorActionClick2( EditorActionClickContext context )
@@ -456,7 +453,6 @@ namespace NeoAxis.Editor
 
 			//!!!!!
 
-			//!!!!было, но надо ли было
 			////Alt key released
 			//if( lastTickAltKeyPressed && ( System.Windows.Forms.Control.ModifierKeys & Keys.Alt ) == 0 )
 			//{
@@ -504,16 +500,11 @@ namespace NeoAxis.Editor
 
 			if( scene != null && AllowCameraControl )
 			{
-				//!!!!было
 				if( button == EMouseButtons.Right || button == EMouseButtons.Middle )
 				//if( ( button == EMouseButtons.Left && lastTickAltKeyPressed ) || button == EMouseButtons.Middle || button == EMouseButtons.Right )
 				{
 					prepareToCameraRotating = true;
 					prepareToCameraRotatingMouseStart = viewport.MousePosition;
-
-					//!!!!было, но пока еще ведь не наступило
-					//handled = true;
-					//return;
 				}
 			}
 
@@ -623,7 +614,6 @@ namespace NeoAxis.Editor
 
 			//!!!!!
 
-			//!!!!какие-то нюансы были с FPS и скоростью вращения
 
 			//base.OnMouseMove( mouse );
 
@@ -633,7 +623,6 @@ namespace NeoAxis.Editor
 			//prepare for camera rotation
 			if( scene != null && prepareToCameraRotating && AllowCameraControl )
 			{
-				//!!!!по сути не надо проверять. оно само должно
 				if( viewport.IsMouseButtonPressed( EMouseButtons.Right ) || viewport.IsMouseButtonPressed( EMouseButtons.Middle ) )
 				//if( ( viewport.IsMouseButtonPressed( EMouseButtons.Left ) && lastTickAltKeyPressed ) ||
 				//	 viewport.IsMouseButtonPressed( EMouseButtons.Middle ) ||
@@ -646,9 +635,6 @@ namespace NeoAxis.Editor
 
 						cameraRotating = true;
 						viewport.MouseRelativeMode = true;
-
-						//!!!!было
-						//return;
 					}
 				}
 			}
@@ -884,7 +870,6 @@ namespace NeoAxis.Editor
 
 			//!!!!!
 
-			//!!!!где еще такое нужно?
 			//process delayed operations
 			{
 				var component = ObjectOfWindow as Component;
@@ -1096,8 +1081,6 @@ namespace NeoAxis.Editor
 
 		void DrawGetTextInfoLeftTopCorner()
 		{
-			//!!!!отключать?
-
 			var lines = new List<string>();
 			GetTextInfoLeftTopCorner( lines );
 
@@ -1213,8 +1196,6 @@ namespace NeoAxis.Editor
 			//if( scene != null )
 			//	Log.Info( scene.EditorCameraPosition.Value.ToString() + "    " + scene.EditorCameraDirection.Value.ToString() );
 
-			//!!!!в этом методе?
-
 
 			//!!!!!!
 			//if( component != null )
@@ -1294,7 +1275,6 @@ namespace NeoAxis.Editor
 			}
 		}
 
-		//!!!!объединить, два метода никчему? методы виртуальные, может таки надо. потом видно будет
 		protected virtual void Viewport_UpdateBeforeOutput2( Viewport viewport )
 		{
 			workareaMode?.PerformUpdateBeforeOutput2( viewport );
@@ -1662,7 +1642,6 @@ namespace NeoAxis.Editor
 				//light.Transform = new Transform( new Vec3( 0, 0, 2 ), Quat.Identity, Vec3.One );
 			}
 
-			//!!!!как когда внешне сцена цепляется
 			scene.ViewportUpdateGetCameraSettings += Scene_ViewportUpdateGetCameraSettings;
 
 			//connect scene to viewport

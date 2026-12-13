@@ -423,7 +423,7 @@ namespace NeoAxis
 		//	get { return barControl; }
 		//	set
 		//	{
-		//		//!!!!!РІРёРґР°С‚СЊ РїРѕ РґСЂСѓРіРѕРјСѓ СЌС‚Рѕ РІСЃС‘
+		//		//!!!!!видать по другому это всё
 		//		Log.Fatal( "impl" );
 		//		//if( barControl != null )
 		//		//	Controls.Remove( barControl );

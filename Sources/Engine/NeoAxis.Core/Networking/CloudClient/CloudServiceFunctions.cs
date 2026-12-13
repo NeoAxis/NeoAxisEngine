@@ -160,9 +160,9 @@ namespace NeoAxis.Cloud
 			//AdminChangeBalance: change balance by admin.
 			//TopUp: top up balance. NodeId, ServiceComission, NodeComission are used.
 			//Withdraw: withdraw balance. NodeId, ServiceComission, NodeComission are used.
-			//PaymentServer: пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ (пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ). NodeID is used. ProjectId is used (first project of the server). PaymentName: "Basic", "Additional traffic".
-			//PaymentStorage: пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ (пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ).
-			//ProjectEntryFee: пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ (пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ). ProjectID is used.
+			//PaymentServer: оплата сервера (за аренду, за трафик, за хранение). NodeID is used. ProjectId is used (first project of the server). PaymentName: "Basic", "Additional traffic".
+			//PaymentStorage: оплата хранилища (за трафик, за хранение).
+			//ProjectEntryFee: за вход в проект (купить игру). ProjectID is used.
 			//ProjectInAppPayment: in-app payments. purchase when amount > 0, withdraw when amount < 0. ProjectID, PaymentName are used.
 			public string Type;
 

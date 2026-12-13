@@ -661,7 +661,7 @@ namespace NeoAxis
 						////}
 
 
-						////!!!!РЅРµ Clean update
+						////!!!!не Clean update
 
 						////for( int nMesh = 0; nMesh < scene.MeshCount; nMesh++ )
 						////{
@@ -747,7 +747,7 @@ namespace NeoAxis
 					////		//	var mesh = obj as Mesh;
 					////		//	if( mesh != null )
 					////		//	{
-					////		//		//!!!!РїРѕ РёРјРµРЅРё РїСЂРѕРІРµСЂСЏС‚СЊ? РІРµР·РґРµ С‚Р°Рє
+					////		//		//!!!!по имени проверять? везде так
 					////		//		var objectInSpace = groupObjectsInSpace.GetComponentByName( mesh.Name );
 					////		//		if( objectInSpace == null )
 					////		//		{
@@ -801,7 +801,7 @@ namespace NeoAxis
 					////			default: objectInSpace.Type = Light.TypeEnum.Point; break;
 					////			}
 
-					////			//!!!!РІСЃС‘ РЅРёР¶Рµ РЅРµ СЂР°Р±РѕС‚Р°РµС‚
+					////			//!!!!всё ниже не работает
 
 					////			//power
 					////			ColorValue color = new ColorValue( light.ColorDiffuse.R, light.ColorDiffuse.G, light.ColorDiffuse.B );
@@ -893,7 +893,7 @@ namespace NeoAxis
 					////		var type = original.GetProvidedType();
 					////		if( type != null )
 					////		{
-					////			//!!!!С‚РёРї РїСЂРѕРІРµСЂСЏС‚СЊ РµС‰Рµ
+					////			//!!!!тип проверять еще
 					////			var obj = groupMeshes.GetComponentByName( original.Name );
 					////			if( obj == null )
 					////			{
@@ -914,7 +914,7 @@ namespace NeoAxis
 					////							var material = groupMaterials.GetComponentByNamePath( materialNamePath ) as Material;
 					////							if( material != null )
 					////							{
-					////								//РЅРµ С‡РµСЂРµР· "this:", РІРїСЂРѕС‡РµРј РЅРµРІР°Р¶РЅРѕ, С‚.Рє. РїРѕР»РЅС‹Р№ РїСѓС‚СЊ РµСЃС‚СЊ РїСЂРё СѓРєР°Р·Р°РЅРёРё С‚РёРїР° РІ "Sources".
+					////								//не через "this:", впрочем неважно, т.к. полный путь есть при указании типа в "Sources".
 
 					////								var referenceValue = settings.virtualFileName + "|" + material.GetNamePathToAccessFromRoot();
 					////								mesh.Material = ReferenceUtils.CreateReference<Material>( null, referenceValue );

@@ -11,7 +11,7 @@ namespace NeoAxis
 {
 	class Simple3DRendererImpl : Simple3DRenderer
 	{
-		//!!!!���� ������� �����, �� ����� �������� ����������. ��� ��������� ���� ����� < 1
+		//!!!!если стенсил юзать, то можно рисовать правильнее. без наложений если альфа < 1
 
 		//!!!!
 		int constBufferVertexCount = 1024;
@@ -85,7 +85,7 @@ namespace NeoAxis
 		{
 			public GpuVertexBuffer vertexBuffer;
 			public int vertexCount;
-			//!!!!������ �� HD7850
+			//!!!!глючит на HD7850
 			//public GpuIndexBuffer indexBuffer;
 			//public int indexCount;
 		}
@@ -298,8 +298,8 @@ namespace NeoAxis
 
 		public override void AddBounds( Bounds bounds, bool solid, double lineThickness )
 		{
-			//!!!!������� ��������. ����������, ����� ���� ��������� ������
-			//!!!!!!���� ������� ����� �������
+			//!!!!группой рисовать. получается, могут быть вложенные группы
+			//!!!!!!всем методам такое сделать
 
 			if( solid )
 			{
@@ -346,7 +346,7 @@ namespace NeoAxis
 			}
 			else
 			{
-				//!!!!��� ������� ������ ����� ��� ���������� �������� �����, ����� ���� ���������� ����. ��� ��� ���?
+				//!!!!при толстых линиях вроде как правильнее рисовать иначе, чтобы углы корректные были. где еще так?
 
 				ref Vector3 bmin = ref bounds.Minimum;
 				ref Vector3 bmax = ref bounds.Maximum;
@@ -980,7 +980,6 @@ namespace NeoAxis
 
 				////if( drawShadows )
 				////{
-				////	//!!!!� ������� �����������?
 				////	length += thickness2;
 				////	thickness2 *= 2.7f;
 				////	//thickness2 *= 2.5f;// 3;
@@ -1112,7 +1111,7 @@ namespace NeoAxis
 				}
 			}
 
-			//!!!!������ �� HD7850
+			//!!!!глючит на HD7850
 			////try push indexes data
 			//if( indices != null )
 			//{
@@ -1274,7 +1273,7 @@ namespace NeoAxis
 				}
 			}
 
-			//!!!!������ �� HD7850
+			//!!!!глючит на HD7850
 			////try push indexes data
 			//if( indices != null )
 			//{
@@ -1468,7 +1467,7 @@ namespace NeoAxis
 							NativeUtility.Free( dest );
 						}
 
-						////!!!!allocate on stack for small arrays? ����� �����
+						////!!!!allocate on stack for small arrays? везде такое
 						//int[] dest = new int[ indicesArray.Length * 2 ];
 						//int destCount;
 						//unsafe
@@ -1648,7 +1647,7 @@ namespace NeoAxis
 				renderableItem.vertexBuffer?.Dispose();
 				renderableItem.vertexBuffer = null;
 
-				//!!!!������ �� HD7850
+				//!!!!глючит на HD7850
 				//renderableItem.indexBuffer?.Dispose();
 				//renderableItem.indexBuffer = null;
 
@@ -1673,13 +1672,13 @@ namespace NeoAxis
 
 					renderableItem.currentItem = item;
 					renderableItem.vertexCount = itemDynamicallyCreated.vertexCount;
-					//!!!!������ �� HD7850
+					//!!!!глючит на HD7850
 					//renderableItem.indexCount = itemDynamicallyCreated.indexCount;
 
-					//!!!!����� ��� ����� ����� ���� �����
+					//!!!!можно для всего юзать один буфер
 					renderableItem.vertexBuffer.SetData( itemDynamicallyCreated.vertices, renderableItem.vertexCount );
 
-					//!!!!������ �� HD7850
+					//!!!!глючит на HD7850
 					//renderableItem.indexBuffer.SetData( itemDynamicallyCreated.indices, renderableItem.indexCount );
 
 
@@ -1793,7 +1792,7 @@ namespace NeoAxis
 					if( renderableItem.vertexBuffer == null )
 						return null;
 
-					//!!!!������ �� HD7850
+					//!!!!глючит на HD7850
 					//renderableItem.indexBuffer = GpuBufferManager.CreateIndexBuffer( constBufferIndexCount, GpuBufferFlags.Dynamic );
 					////int[] indices = new int[ constBufferIndexCount ];
 					////renderableItem.indexBuffer = GpuBufferManager.CreateIndexBuffer( indices, GpuBufferFlags.Dynamic );
@@ -1994,7 +1993,7 @@ namespace NeoAxis
 
 							var operationType = item_DynamicallyCreated.type == Item_DynamicallyCreated.ItemType.Lines ? RenderOperationType.LineList : RenderOperationType.TriangleList;
 							context.SetVertexBuffer( 0, renderableItem_DynamicallyCreated.vertexBuffer, 0, renderableItem_DynamicallyCreated.vertexCount );
-							//!!!!������ �� HD7850
+							//!!!!глючит на HD7850
 							//if( item_DynamicallyCreated.actualIndexData )
 							//	context.SetIndexBuffer( renderableItem_DynamicallyCreated.indexBuffer, 0, renderableItem_DynamicallyCreated.indexCount );
 							context.SetPassAndSubmit( pass, operationType, containers, item_DynamicallyCreated.occlusionQuery, false, true );
@@ -2038,8 +2037,6 @@ namespace NeoAxis
 		{
 			if( sizeInPixels != 0 )
 			{
-				//!!!!���?
-
 				//!!!!slowly
 
 				Vector2 viewportSize = viewport.SizeInPixels.ToVector2();
@@ -2078,14 +2075,14 @@ namespace NeoAxis
 		{
 			//if( thickness != 0 )
 			//{
-			//	//!!!!����� ���� �� ���������� ��������
-			//	//!!!!!!��� ����� �� ����� ������������
+			//	//!!!!можно было бы цилиндрами рисовать
+			//	//!!!!!!или сразу не экран проецировать
 
 			//	double length = ( end - start ).Length();
 			//	double thickness2 = thickness;
 			//	//if( drawShadows )
 			//	//{
-			//	//	//!!!!� ������� �����������?
+			//	//	//!!!!в конфиге настраивать?
 			//	//	length += thickness2;
 			//	//	thickness2 *= 2.7f;
 			//	//	//thickness2 *= 2.5f;// 3;

@@ -282,7 +282,6 @@ namespace NeoAxis.Editor
 							{
 								if( vertices != null && indices != null )
 								{
-									//!!!!����������?
 
 									var positions = ExtractChannel<Vector3F>( vertices, vertexSize, vertexCount, element.Offset );
 

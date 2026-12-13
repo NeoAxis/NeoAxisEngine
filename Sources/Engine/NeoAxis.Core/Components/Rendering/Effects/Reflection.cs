@@ -885,7 +885,7 @@ namespace NeoAxis
 			//}
 			//else
 			//{
-			//	//!!!!Р±РµР· РєРѕРїРёСЂРѕРІР°РЅРёСЏ
+			//	//!!!!без копирования
 
 			//	context.SetViewport( ssrArray.Result.GetRenderTarget( slice: 0 ).Viewports[ 0 ] );
 			//	pipeline.CopyToCurrentViewport( context, reflectionTexture );
@@ -968,7 +968,7 @@ namespace NeoAxis
 			////	blurRoughnessMin = pipeline.GaussianBlur( context, settings );
 			////}
 
-			////!!!!РјРѕР¶РЅРѕ РѕРґРЅСѓ РёР· РґСЂСѓРіРѕР№ РїРѕР»СѓС‡Р°С‚СЊ
+			////!!!!можно одну из другой получать
 
 
 			//ImageComponent blurRoughnessMax;
@@ -1143,7 +1143,7 @@ namespace NeoAxis
 //		shader.Parameters.Set( new ViewportRenderingContext.BindTextureData( 0, actualTexture,
 //			TextureAddressingMode.Clamp, FilterOption.Point, FilterOption.Point, FilterOption.None ) );
 
-//		//!!!!РїРѕС‡РµРјСѓ Point. С‡С‚Рѕ РµС‰Рµ Linear СЃРґРµР»Р°С‚СЊ
+//		//!!!!почему Point. что еще Linear сделать
 
 //		shader.Parameters.Set( new ViewportRenderingContext.BindTextureData( 1, blurRoughnessMin,
 //			TextureAddressingMode.Clamp, FilterOption.Point, FilterOption.Point, FilterOption.None ) );
@@ -1183,7 +1183,7 @@ namespace NeoAxis
 
 //		//!!!!prefixes
 
-//		//!!!!РїРѕС‡РµРјСѓ СЋР·Р°РµС‚СЃСЏ ambient light
+//		//!!!!почему юзается ambient light
 
 //		shader.Parameters.Set( "ambientLightPower", ambientLightPower );
 //		shader.Parameters.Set( "ambientLightTextureRotation", environmentTexture.Rotation.ToVector4() );
@@ -1281,7 +1281,7 @@ namespace NeoAxis
 //			shader.Parameters.Set( new ViewportRenderingContext.BindTextureData( 7, gBuffer0Texture,
 //				TextureAddressingMode.Clamp, FilterOption.Point, FilterOption.Point, FilterOption.Point ) );
 
-//			//!!!С‡Р°СЃС‚СЊ РїР°СЂР°РјРµС‚СЂРѕРІ Р±СЂР°С‚СЊ РёР· UniformsGeneral.sh?
+//			//!!!часть параметров брать из UniformsGeneral.sh?
 
 //			//!!!!prefixes
 
@@ -1306,9 +1306,9 @@ namespace NeoAxis
 
 //		//!!!!disable downscale by default?
 
-//		//!!!!РЅРµРІРµСЂРЅРѕ Р±Р»СЋСЂРёС‚. С‡РµСЂРЅРѕС‚Р° СЂР°Р·РјР°Р·С‹РІР°РµС‚СЃСЏ. СѓС‡РёС‚С‹РІР°С‚СЊ Р°Р»СЊС„Сѓ
+//		//!!!!неверно блюрит. чернота размазывается. учитывать альфу
 
-//		//!!!!СЃРІРѕР№СЃС‚РІРѕРј?
+//		//!!!!свойством?
 //		var depthCheck = true;// EngineApp._DebugCapsLock;
 
 //		var min = BlurRoughnessMin.Value;
@@ -1376,7 +1376,7 @@ namespace NeoAxis
 //				shader.Parameters.Set( new ViewportRenderingContext.BindTextureData( 0, actualTexture,
 //					TextureAddressingMode.Clamp, FilterOption.Point, FilterOption.Point, FilterOption.None ) );
 
-//				//!!!!РїРѕС‡РµРјСѓ Point. С‡С‚Рѕ РµС‰Рµ Linear СЃРґРµР»Р°С‚СЊ
+//				//!!!!почему Point. что еще Linear сделать
 
 //				shader.Parameters.Set( new ViewportRenderingContext.BindTextureData( 1, blurRoughnessMin,
 //					TextureAddressingMode.Clamp, FilterOption.Point, FilterOption.Point, FilterOption.None ) );
@@ -1416,7 +1416,7 @@ namespace NeoAxis
 
 //				//!!!!prefixes
 
-//				//!!!!РїРѕС‡РµРјСѓ СЋР·Р°РµС‚СЃСЏ ambient light
+//				//!!!!почему юзается ambient light
 
 //				shader.Parameters.Set( "ambientLightPower", ambientLightPower );
 //				shader.Parameters.Set( "ambientLightTextureRotation", environmentTexture.Rotation.ToVector4() );

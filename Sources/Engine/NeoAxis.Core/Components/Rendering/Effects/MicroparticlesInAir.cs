@@ -260,7 +260,7 @@ namespace NeoAxis
 				return;
 
 			{
-				//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ RenderTarget пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ ComputeWrite
+				//!!!!без копирования сложнее потому что RenderTarget не создается с флагом ComputeWrite
 
 				var downscaleFactor = 1.0;
 				switch( Quality.Value )
@@ -412,7 +412,7 @@ namespace NeoAxis
 				if( Blur > 0 && !debugEdges )
 				{
 
-					//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ actualTexture
+					//!!!!блюр можно сразу врендерить в actualTexture
 
 					var blur = Blur.Value * downscaleFactor;
 

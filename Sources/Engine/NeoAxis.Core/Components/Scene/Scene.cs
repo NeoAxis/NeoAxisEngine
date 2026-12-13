@@ -225,7 +225,7 @@ namespace NeoAxis
 		public event Action<Scene> GravityChanged;
 		ReferenceField<Vector3> _gravity = new Vector3( 0, 0, -9.81 );
 
-		//!!!!РІ Environment
+		//!!!!в Environment
 
 		/// <summary>
 		/// The direction of the wind.
@@ -258,7 +258,7 @@ namespace NeoAxis
 		ReferenceField<double> _windSpeed = 0.0;
 
 		//!!!!default
-		//!!!!РѕР±СЂР°Р±Р°С‚С‹РІР°С‚СЊ РєРѕРіРґР° РїРµСЂРµРїРѕР»РЅРµРЅРёРµ
+		//!!!!обрабатывать когда переполнение
 		//!!!!update when changed
 		/// <summary>
 		/// The max amount of bodies at the same time in the scene. Reopen the scene to apply changes.
@@ -872,7 +872,7 @@ namespace NeoAxis
 
 		///////////////////////////////////////////////
 
-		//!!!!СЃР»РёС€РєРѕРј РѕР±С‰РёРµ РїР°СЂР°РјРµС‚СЂС‹? РІ Р·РґР°РЅРёРё РјРѕР¶РµС‚ Р±С‹С‚СЊ РёРЅР°С‡Рµ РёР»Рё РІ СЂР°Р·РЅС‹С… РјРµСЃС‚Р°С… СЃС†РµРЅС‹
+		//!!!!слишком общие параметры? в здании может быть иначе или в разных местах сцены
 
 		///// <summary>
 		///// Season of a year. 0 - summer, 1 - fall, 2 - winter, 3 - spring.
@@ -892,7 +892,6 @@ namespace NeoAxis
 		[Category( "Environment" )]
 		[DefaultValue( 20 )]
 		[Range( -40, 60 )]
-		[DisplayName( "Temperature В°C" )]
 		public Reference<double> Temperature
 		{
 			get { if( _temperature.BeginGet() ) Temperature = _temperature.Get( this ); return _temperature.value; }
@@ -938,7 +937,7 @@ namespace NeoAxis
 		public event Action<Scene> PrecipitationFallenChanged;
 		ReferenceField<double> _precipitationFallen = 0.0;
 
-		////!!!!РІ terrain?
+		////!!!!в terrain?
 		////[Category( "Environment" )]
 		////[DefaultValue( 0.75 )]
 		////[Range( 0, 1 )]
@@ -1411,8 +1410,8 @@ namespace NeoAxis
 		ReferenceField<bool> _frustumCullingTest = false;
 
 		//!!!!Draw scene graphs
-		//!!!!РµС‰Рµ РІСЃСЏРєРѕРµ: frustum test, Draw Shadow Debugging, portal system. 
-		//!!!!РµС‰Рµ РІС‹РєР»СЋС‡Р°С‚СЊ СЂРёСЃРѕРІР°РЅРёРµ С‡РµРіРѕ-РЅРёР±СѓРґСЊ
+		//!!!!еще всякое: frustum test, Draw Shadow Debugging, portal system. 
+		//!!!!еще выключать рисование чего-нибудь
 
 		/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
@@ -1775,31 +1774,31 @@ namespace NeoAxis
 
 		/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-		//!!!!weather settings. СЃРєРѕСЂРѕСЃС‚СЊ РІРµС‚СЂР°. РґР»СЏ С‚СЂР°РІС‹ Рё С„Р»Р°РіРѕРІ РёР· РІР°СЂРєСЂР°С„С‚Р°
+		//!!!!weather settings. скорость ветра. для травы и флагов из варкрафта
 
 
-		//!!!!parameter: OptimizationSettings (РёР»Рё РїСЂРѕСЃС‚ Optimization)
+		//!!!!parameter: OptimizationSettings (или прост Optimization)
 
 
 
 
 		//!!!!!
-		//РІС…РѕРґС‹ РІ РјРёСЂ РєРѕРјРїРѕРЅРµРЅС‚:
-		//ViewportUpdate. РµРјСѓ РЅСѓР¶РЅР° РєР°РјРµСЂР° Рё СЃРїРёСЃРѕРє РѕР±СЉРµРєС‚РѕРІ. РїРѕ СЃСѓС‚Рё РµРјСѓ РёС… РЅСѓР¶РЅРѕ РїСЂРµРґРѕСЃС‚Р°РІРёС‚СЊ РєР°Рє СЂРµР·СѓР»СЊС‚Р°С‚.
-		//SimulationTick. СЌС‚РѕРјСѓ РЅРёС‡РµРіРѕ РЅРµ РЅСѓР¶РЅРѕ. РїСЂРѕСЃС‚Рѕ РєРѕРјСѓ РЅСѓР¶РµРЅ
+		//входы в мир компонент:
+		//ViewportUpdate. ему нужна камера и список объектов. по сути ему их нужно предоставить как результат.
+		//SimulationTick. этому ничего не нужно. просто кому нужен
 
 
 
 
 
-		//!!!!С‡С‚Рѕ СЃ РїРѕР»РЅРѕСЃС‚СЊСЋ РЅРµР·Р°РІРёСЃРёРјРѕР№ Р·Р°РіСЂСѓР·РєРѕР№ РєР°СЂС‚? С‚РёРїС‹ С‚Р°Рј Рё С‚.Рґ.
+		//!!!!что с полностью независимой загрузкой карт? типы там и т.д.
 
-		//!!!!!СЃРґРµР»Р°С‚СЊ РєР»Р°СЃСЃ MapManagement РґР»СЏ СѓРїСЂР°РІР»РµРЅРёСЏ РµР№? РёР»Рё РїСЂРѕСЃС‚Рѕ РјРµС‚РѕРґС‹ СЃ РїСЂРµС„РёРєСЃРѕРј MapManagement_PerformXXXX. Р»СѓС‡С€Рµ СЃРєСЂС‹С‚СЊ РёС… РїРѕ СЃСѓС‚Рё Р·Р° РєР»Р°СЃСЃРѕРј.
+		//!!!!!сделать класс MapManagement для управления ей? или просто методы с префиксом MapManagement_PerformXXXX. лучше скрыть их по сути за классом.
 
-		//!!!!!!ideas: РјРѕР¶РЅРѕ С‡С‚РѕР±С‹ РІ РїР°РїРєР° РєР°СЂС‚С‹ РІСЃРµ СЂРµСЃСѓСЂСЃС‹ СЃРѕС…СЂР°РЅСЏР»РёСЃСЊ СЃ РїСЂРµС„РёРєСЃРѕРј РёРјРµРЅРё РєР°СЂС‚С‹. С‚РѕРіРґР° РЅРµ Р±СѓРґРµС‚ РїРµСЂРµСЃРµС‡РµРЅРёР№.
+		//!!!!!!ideas: можно чтобы в папка карты все ресурсы сохранялись с префиксом имени карты. тогда не будет пересечений.
 
 		//internal SimulationTypes simulationType;
-		//!!!!!Р·Р°СЋР·Р°С‚СЊ
+		//!!!!!заюзать
 		//internal List<Assembly> additionalClassAssemblies = new List<Assembly>();
 
 		//!!!!
@@ -1812,7 +1811,7 @@ namespace NeoAxis
 		//file name
 		//!!!!!
 		//internal string fileName = "";
-		//!!!!!РёР»Рё РІСЃРµРіРґР° РЅР°СЃС‚СЂРѕРµРЅРЅРѕР№ С…СЂР°РЅРёС‚СЊ
+		//!!!!!или всегда настроенной хранить
 		//!!!!![Serialize( "sourceMapFileName", SerializeAttribute.SerializationModes.AlreadySimulated )]
 		//string sourceMapFileName = "";
 
@@ -1821,11 +1820,11 @@ namespace NeoAxis
 
 		//!!!!!
 		////Ticks
-		////!!!!!РїРѕС‡РµРјСѓ С‚СѓС‚. РєР°СЂС‚Рµ Рё РєРѕРјРїРѕРЅРµРЅС‚Р°Рј С‚РѕР¶Рµ РїРѕР»РµР·РЅРѕ
+		////!!!!!почему тут. карте и компонентам тоже полезно
 		//internal static double simulationTickDelta = 1.0 / MapSystemWorld.SimulationTicksPerSecond;
 		//double simulationTickTime;
 
-		//!!!!!!РЅСѓР¶РЅРѕ РґР»СЏ РѕРїС‚РёРјРёР·Р°С†РёРё
+		//!!!!!!нужно для оптимизации
 		//ESet<MapObject> simulationTickSubscribedObjects = new ESet<MapObject>();
 
 		//!!!!
@@ -1839,8 +1838,8 @@ namespace NeoAxis
 		//double lastRenderTimeStep;
 
 		//!!!!!
-		////!!!!!С‚Р°Рє? РЅРµ РЅР°С‚РёРІРЅС‹Рµ РѕР±СЉРµРєС‚С‹ Р±СѓРґСѓС‚?
-		////!!!!!!РѕР±РЅРѕРІР»СЏС‚СЊ С‚РѕР»СЊРєРѕ РЅСѓР¶РЅРѕРµ
+		////!!!!!так? не нативные объекты будут?
+		////!!!!!!обновлять только нужное
 		////Zones, portals, occluders
 		//internal List<Zone> zones = new List<Zone>();
 		//internal List<Portal> portals = new List<Portal>();
@@ -1858,7 +1857,7 @@ namespace NeoAxis
 		//!!!!!xx xx;
 		//bool unhideLayersInSimulation;
 
-		//!!!!!!Р±С‹Р»Рѕ
+		//!!!!!!было
 		//internal NetworkingInterface networkingInterface;
 		//List<RemoteEntityWorld> remoteEntityWorlds = new List<RemoteEntityWorld>();
 		//ReadOnlyCollection<RemoteEntityWorld> remoteEntityWorldsReadOnly;
@@ -1872,7 +1871,7 @@ namespace NeoAxis
 
 		///////////////////////////////////////////
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//enum NetworkMessages
 		//{
 		//   VirtualFileNameToClient,
@@ -1938,14 +1937,14 @@ namespace NeoAxis
 			//simulationTickTime = EngineApp.Instance.Time;
 
 			////physics scene
-			////!!!!!!СѓРєР°Р·С‹РІР°С‚СЊ РєРѕР»РёС‡РµСЃС‚РІРѕ С‚СЂРµРґРѕРІ
+			////!!!!!!указывать количество тредов
 			//physicsScene = PhysicsWorld.Instance.CreateScene( string.Format( "Scene for map \"{0}\"", Name ) );
 
 			////mapObjectTypes = new MapObjectTypesClass();
 			////mapObjectTypes.map = this;
 			////mapObjectTypes.Init();
 
-			////!!!!С‚СѓС‚?
+			////!!!!тут?
 			//SceneObjects_Init();
 			//MapObjects_Init();
 
@@ -1971,7 +1970,7 @@ namespace NeoAxis
 		//StaticBatching_UpdateRenderingBatches( false );
 		//StaticBatching_UpdateCollisionBatches( false );
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//AutoDeleteSceneObjects_BeforeViewportUpdate();
 
 		//OnBeginRenderFrame();
@@ -1982,11 +1981,11 @@ namespace NeoAxis
 		//{
 		//	base.OnViewportUpdate( viewport );
 
-		//	//!!!!Р±С‹Р»Рѕ
+		//	//!!!!было
 		//	//if( needUpdatePortalZones )
 		//	//   UpdatePortalZones();
 
-		//	//!!!!!РЅР°РґРѕ. С‚СѓС‚?
+		//	//!!!!!надо. тут?
 		//	////debug draw physics for StaticMesh'es with static batching
 		//	//if( EngineDebugSettings.DrawStaticPhysics && camera.Purpose == RenderCamera.Purposes.MainCamera )
 		//	//   staticBatchingCollisionManager.DebugDrawStaticPhysics( camera );
@@ -2006,7 +2005,7 @@ namespace NeoAxis
 		//{
 		//   if( !LongOperationCallbackManager.IsSubscribed && !MapSystemWorld.MapLoading )
 		//   {
-		//      //!!!!!С„Р»Р°СЂС‹ РЅР°РґРѕ СЂРёСЃРѕРІР°С‚СЊ РґРѕ РіСѓСЏ, РЅРѕ РїСЂРё СЌС‚РѕРј СЃ РїСЂРёРјРµРЅРµРЅРёРµРј РїРѕСЃС‚СЌС„С„РµРєС‚РѕРІ (РєР°РєРёС…-С‚Рѕ С‚РѕР»СЊРєРѕ).
+		//      //!!!!!флары надо рисовать до гуя, но при этом с применением постэффектов (каких-то только).
 		//      if( EngineDebugSettings.DrawFullScreenEffects )
 		//      {
 		//         if( LensFlareManager.Instance != null && LensFlareManager.Instance.Enabled )
@@ -2015,7 +2014,7 @@ namespace NeoAxis
 		//   }
 		//}
 
-		//!!!!!РЅСѓР¶РЅРѕРµ РІРЅСѓС‚СЂРё РјРµС‚РѕРґР°
+		//!!!!!нужное внутри метода
 		///// <summary>
 		///// Called when has occured Tick in the world. 
 		///// </summary>
@@ -2032,7 +2031,7 @@ namespace NeoAxis
 		//	base.OnTick();
 
 		//	StaticBatching_UpdateCollisionBatches( false );
-		//	//!!!!!Р±С‹Р»Рѕ
+		//	//!!!!!было
 		//	//AutoDeleteSceneObjects_Tick( TickDelta );
 		//}
 
@@ -2042,7 +2041,7 @@ namespace NeoAxis
 		//	base.Client_OnTick();
 
 		//	StaticBatching_UpdateCollisionBatches( false );
-		//	//!!!!!Р±С‹Р»Рѕ
+		//	//!!!!!было
 		//	//AutoDeleteSceneObjects_Tick( TickDelta );
 		//}
 
@@ -2087,7 +2086,7 @@ namespace NeoAxis
 
 		//	//savedRealFileDirectory = GetRealFileDirectory();
 
-		//	//!!!!!С‚СѓС‚?
+		//	//!!!!!тут?
 		//	UpdateSceneGraphsSettings( true );
 		//	UpdateSoundSettings();
 
@@ -2100,9 +2099,9 @@ namespace NeoAxis
 		//	if( !base.OnSave( block, ref canSave, out errorString ) )
 		//		return false;
 
-		//	//!!!!РѕР±СЉРµРєС‚С‹
+		//	//!!!!объекты
 
-		//	//!!!!Р±С‹Р»Рѕ
+		//	//!!!!было
 		//	//if( EntitySystemWorld.Instance.SerializationMode == SerializationModes.MapSceneFile )
 		//	//{
 		//	//   Log.Warning( "Scene export: Map is not supported." );
@@ -2126,9 +2125,9 @@ namespace NeoAxis
 
 		//void UpdatePortalZones()
 		//{
-		//	//!!!!!Р±С‹Р»Рѕ
+		//	//!!!!!было
 
-		//	////!!!!!slowly РІСЃРµРј СЃСЂР°Р·Сѓ РІСЃРµРіРґР° РѕР±РЅРѕРІР»СЏС‚СЊ. Р¶РµСЃС‚СЊ Р¶РµР¶? РёР»Рё РµСЃР»Рё Enabled РјРµРЅСЏС‚СЊ, С‚Рѕ РЅРѕСЂРј. РЅРѕ РЅРµ РґРІРёРіР°С‚СЊ
+		//	////!!!!!slowly всем сразу всегда обновлять. жесть жеж? или если Enabled менять, то норм. но не двигать
 
 		//	//foreach( Zone zone in zones )
 		//	//   zone.Portals.Clear();
@@ -2164,8 +2163,8 @@ namespace NeoAxis
 		//	return "";
 		//}
 
-		//!!!!!directory? С‚РѕРіРґР° РєСѓС‡Рё РјРµС‚РѕРґРѕРІ С‚СѓС‚ РЅРµ Р±СѓРґРµС‚.
-		//!!!!!!!Save [As] РёР·РјРµРЅРёС‚СЃСЏ Рё СЃРѕР·РґР°РЅРёРµ РєР°СЂС‚С‹
+		//!!!!!directory? тогда кучи методов тут не будет.
+		//!!!!!!!Save [As] изменится и создание карты
 		///// <summary>
 		///// Gets the virtual file path of a source map before world serialization.
 		///// </summary>
@@ -2239,7 +2238,7 @@ namespace NeoAxis
 		//	get { return initialCollisionBounds; }
 		//}
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//void Server_SendVirtualFileNameToClient( RemoteEntityWorld remoteEntityWorld )
 		//{
 		//   SendDataWriter writer = BeginNetworkMessage( remoteEntityWorld, typeof( Map ),
@@ -2248,7 +2247,7 @@ namespace NeoAxis
 		//   EndNetworkMessage();
 		//}
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//[NetworkReceive( NetworkDirections.ToClient, (ushort)NetworkMessages.VirtualFileNameToClient )]
 		//void Client_ReceiveVirtualFileName( RemoteEntityWorld sender, ReceiveDataReader reader )
 		//{
@@ -2265,7 +2264,7 @@ namespace NeoAxis
 		//      Client_MapLoadingEnd();
 		//}
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//protected internal override void Server_OnClientConnectedBeforePostCreate( RemoteEntityWorld remoteEntityWorld )
 		//{
 		//   base.Server_OnClientConnectedBeforePostCreate( remoteEntityWorld );
@@ -2359,7 +2358,7 @@ namespace NeoAxis
 
 		//	SimulationEnabledChanged?.Invoke( this );
 
-		//	//!!!!Р±С‹Р»Рѕ
+		//	//!!!!было
 		//	//if( SimulationType_IsServer() && networkingInterface != null )
 		//	//{
 		//	//   networkingInterface.Server_SendChangeSimulationFlagMessage( Instance.RemoteEntityWorlds );
@@ -2368,7 +2367,7 @@ namespace NeoAxis
 		//	//update enable time progress
 		//	if( SimulationType != SimulationTypes.Editor )
 		//	{
-		//		//!!!!!!!СЂРµРЅРґРµСЂ РІСЃРµРіРґР° РґРѕР»Р¶РµРЅ РёРґС‚Рё. Р° РІРѕС‚ РєР°Рє СѓРїСЂР°РІР»СЏС‚СЊ РѕР±СЉРµРєС‚Р°РјРё - СѓР¶Рµ РґСЂСѓРіРѕР№ РІРѕРїСЂРѕСЃ
+		//		//!!!!!!!рендер всегда должен идти. а вот как управлять объектами - уже другой вопрос
 		//		if( RendererWorld.Instance != null )
 		//			RendererWorld.EnableTimeProgress = simulationEnabled && !systemPauseOfSimulationEnabled;
 		//	}
@@ -2402,7 +2401,7 @@ namespace NeoAxis
 		//	//send WorldTick message
 		//	if( SimulationType_IsServer() )
 		//	{
-		//		//!!!!Р±С‹Р»Рѕ
+		//		//!!!!было
 		//		//networkTickCounter++;
 		//		//networkingInterface.SendWorldTickMessage();
 		//	}
@@ -2429,7 +2428,7 @@ namespace NeoAxis
 		//		//{
 		//		//	if( !obj.IsMustDestroy && obj.CreateTime != simulationTickTime )
 		//		//	{
-		//		//		//!!!!slowly. РјРѕР¶РЅРѕ РёРјРµС‚СЊ ESet СѓРґР°Р»РµРЅРЅС‹С…
+		//		//		//!!!!slowly. можно иметь ESet удаленных
 		//		//		if( objectsSubscribedToTicks.ContainsKey( obj ) )
 		//		//		{
 		//		//			if( !clientTick )
@@ -2443,14 +2442,14 @@ namespace NeoAxis
 
 		//	//entitySystemPerformanceCounter.End();
 
-		//	//!!!!!С‚Р°Рє?
-		//	//!!!!РіРґРµ РµС‰Рµ РІС‹С‹РІР°С‚СЊ?
+		//	//!!!!!так?
+		//	//!!!!где еще выывать?
 		//	_ProcessRootObjectsDeletionQueue();
 		//}
 
 		//void DoClientTick( int tickCounter )
 		//{
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 
 		//networkTickCounter = tickCounter;
 
@@ -2484,14 +2483,14 @@ namespace NeoAxis
 		///// </summary>
 		//public void ProcessSimulationTicks()
 		//{
-		//	//!!!!!РІС‹Р·С‹РІР°С‚СЊ
+		//	//!!!!!вызывать
 
-		//	//!!!!!С‚СѓС‚?
+		//	//!!!!!тут?
 
-		//	//!!!!РјРѕР¶РЅРѕ Р±С‹Р»Рѕ Р±С‹: С‡С‚РѕР±С‹ РјРѕР¶РЅРѕ Р±С‹Р»Рѕ РІРЅРµ Р·Р°РІРёСЃРёРјРѕСЃС‚Рё РѕС‚ РІСЂРµРјРµРЅРё РїСЂРѕРєСЂСѓС‚РёС‚СЊ. С‚РѕРіРґР° СЌС‚Рѕ Р·РЅР°С‡РёС‚ С‡С‚Рѕ РІ РєРѕРґРµ Рё РєР»Р°СЃСЃР°С… РѕР±СЉРµРєС‚РѕРІ РЅРµ РґРѕР»Р¶РЅРѕ Р±С‹С‚СЊ EngineApp.Instance.Time.
+		//	//!!!!можно было бы: чтобы можно было вне зависимости от времени прокрутить. тогда это значит что в коде и классах объектов не должно быть EngineApp.Instance.Time.
 
-		//	//!!!!!РєРѕРіРґР° РІС‹Р·С‹РІР°С‚СЊ?
-		//	//!!!!!РІС‹Р·С‹РІР°С‚СЊ
+		//	//!!!!!когда вызывать?
+		//	//!!!!!вызывать
 
 		//	simulationStatus = SimulationStatuses.AlreadySimulated;
 
@@ -2529,13 +2528,13 @@ namespace NeoAxis
 		//	lastRenderTimeStep = 0;
 		//}
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//public IList<RemoteEntityWorld> RemoteEntityWorlds
 		//{
 		//   get { return remoteEntityWorldsReadOnly; }
 		//}
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//public NetworkingInterface _GetNetworkingInterface()
 		//{
 		//   return networkingInterface;
@@ -2549,19 +2548,19 @@ namespace NeoAxis
 		//   get { return defaultWorldType; }
 		//}
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//public int NetworkTickCounter
 		//{
 		//   get { return networkTickCounter; }
 		//}
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//public float Client_TickTime
 		//{
 		//   get { return client_tickTime; }
 		//}
 
-		//!!!!!Р±С‹Р»Рѕ
+		//!!!!!было
 		//public float Client_TimeWhenTickTimeWasUpdated
 		//{
 		//   get { return client_timeWhenTickTimeWasUpdated; }
@@ -2636,31 +2635,31 @@ namespace NeoAxis
 			//!!!!if( EnabledInHierarchy )
 			{
 
-				//!!!!С‡С‚Рѕ РЅРµ С‚СѓС‚?
+				//!!!!что не тут?
 
-				//!!!!!Р±С‹Р»Рѕ
+				//!!!!!было
 				////preload resources
 				//if( EngineApp.Instance.ApplicationType != EngineApp.ApplicationTypes.ShaderCacheCompiler )
 				//	CallPreloadResources();
 
-				//!!!!РєРѕРіРґР° РІС‹Р·С‹РІР°С‚СЊ?
+				//!!!!когда вызывать?
 				//StaticBatching_UpdateRenderingBatches( false );
 				//StaticBatching_UpdateCollisionBatches( false );
 
 
 
-				////!!!!РєРѕРіРґР° РІС‹Р·С‹РІР°С‚СЊ?
+				////!!!!когда вызывать?
 				//UpdateSoundSettings();
 
-				////!!!!РєРѕРіРґР° РІС‹Р·С‹РІР°С‚СЊ?
+				////!!!!когда вызывать?
 				//UpdatePortalZones();
 				////StaticMesh_OnPostCreate( loaded );
 				////configure and rebuild scene graph
-				////!!!!РєРѕРіРґР° РІС‹Р·С‹РІР°С‚СЊ?
+				////!!!!когда вызывать?
 				//UpdateSceneGraphsSettings( true );
 
 				//!!!!!
-				////!!!!РєРѕРіРґР° РІС‹Р·С‹РІР°С‚СЊ?
+				////!!!!когда вызывать?
 				////initialCollisionBounds
 				//{
 				//	initialCollisionBounds = Bounds.Cleared;
@@ -2768,7 +2767,6 @@ namespace NeoAxis
 
 		protected virtual void OnViewportUpdateBegin( Viewport viewport, Viewport.CameraSettingsClass overrideCameraSettings )
 		{
-			//!!!!С‚СѓС‚? С‚Р°Рє?
 			//update camera settings
 			if( overrideCameraSettings != null )
 				viewport.CameraSettings = overrideCameraSettings;
@@ -2828,7 +2826,7 @@ namespace NeoAxis
 		//{
 		//	//!!!!!!time
 
-		//	//!!!!!РјР°РєСЃРёРјР°Р»СЊРЅС‹Р№ time step
+		//	//!!!!!максимальный time step
 
 		//	//!!!!
 		//	////update render time
@@ -2863,11 +2861,11 @@ namespace NeoAxis
 		//}
 
 		//!!!!
-		////!!!!РєР°Рє РѕС‚РїРёСЃС‹РІР°С‚СЊСЃСЏ РїСЂРё СЂР°Р·СЂСѓС€РµРЅРёРё РѕР±СЉРµРєС‚Р°?
+		////!!!!как отписываться при разрушении объекта?
 		//public delegate void SimulationTickDelegate( Map map );//!!!!, float simulationTickDelta );
 		//public event SimulationTickDelegate SimulationTick;
 
-		//!!!!С‡С‚Рѕ РµС‰Рµ РЅСѓР¶РЅРѕ СЃС†РµРЅРµ РґР»СЏ РѕР±РЅРѕРІР»РµРЅРёСЏ?
+		//!!!!что еще нужно сцене для обновления?
 		//public void Simulate( double time = 0 )
 		//{
 		//	//!!!!!
@@ -2924,7 +2922,7 @@ namespace NeoAxis
 
 			foreach( var obj in GetComponents<ObjectInSpace>( false, true, onlyEnabledInHierarchy ) )
 			{
-				if( obj.EnabledInHierarchy && obj.VisibleInHierarchy )//!!!!РїР°СЂР°РјРµС‚СЂР°РјРё РјРѕР¶РµС‚
+				if( obj.EnabledInHierarchy && obj.VisibleInHierarchy )//!!!!параметрами может
 				{
 					var b = obj.SpaceBounds.BoundingBox;
 					bounds.Add( b );

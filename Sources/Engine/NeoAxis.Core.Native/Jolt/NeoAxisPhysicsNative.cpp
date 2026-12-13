@@ -1017,7 +1017,7 @@ EXPORT PhysicsSystemItem* JCreateSystem(int maxBodies, int maxBodyPairs, int max
 	//auto maxContactConstraints = 1024 * 10;
 	//auto maxContactConstraints = 1024;
 
-	//!!!!maxActiveBodies пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+	//!!!!maxActiveBodies может быть. общее количество тел и сколько активных
 
 	system->system.Init(maxBodies, 0, maxBodyPairs, maxContactConstraints, system->broadPhaseLayerInterface, system->objectVsBroadPhaseLayerFilterImpl, system->objectLayerPairFilter);
 
@@ -1381,7 +1381,7 @@ EXPORT void JPhysicsSystem_Update(PhysicsSystemItem* system, float deltaTime, in
 		auto character = body->character.GetPtr();
 		if (character != nullptr)
 		{
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+			//!!!!когда не обновлять?
 			//!!!!slowly?
 
 			Vec3 groundVelocity = character->GetGroundVelocity();
@@ -1445,7 +1445,7 @@ EXPORT void JPhysicsSystem_Update(PhysicsSystemItem* system, float deltaTime, in
 				newVelocity += gravity * deltaTime;
 
 				//!!!!
-				//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ OnGround?
+				//!!!!может когда OnGround?
 				bool playerControlsHorizontalVelocity = /*sControlMovementDuringJump ||*/ character->IsSupported();
 
 				auto relativeVelocity2 = Vector2(currentVelocity.GetX() - groundVelocity.GetX(), currentVelocity.GetY() - groundVelocity.GetY());
@@ -1847,7 +1847,7 @@ EXPORT BodyItem* JCreateBody(PhysicsSystemItem* system, ShapeItem* shape, int mo
 	//!!!!
 	//CollisionGroup mCollisionGroup; ///< The collision group this body belongs to (determines if two objects can collide)
 
-	//!!!!пїЅпїЅпїЅпїЅпїЅ thresholds
+	//!!!!также thresholds
 	//bool mAllowSleeping = true; ///< If this body can go to sleep or not
 
 	//float mMaxLinearVelocity = 500.0f; ///< Maximum linear velocity that this body can reach (m/s)
@@ -2225,7 +2225,7 @@ EXPORT void JShape_AddSphere(ShapeItem* shape, const Vector3& position, const Ve
 	if (radius < 0.001f)
 		radius = 0.001f;
 
-	//!!!!material. пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+	//!!!!material. всем такое
 
 	shape->compoundShapeSettings->AddShape(ConvertToVec3(position), ConvertToQuat(rotation), new SphereShape(radius));
 }
@@ -2367,11 +2367,11 @@ EXPORT void JPhysicsSystem_RayTest(PhysicsSystemItem* system, const RayD& ray, i
 	auto flags = (RayTestFlagsEnum)flags2;
 
 
-	//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ Dynamic
+	//!!!!можно искать например только Dynamic
 
 	//!!!!EarlyOutFraction
 
-	//!!!!пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+	//!!!!что-то фильтровать здесь
 
 
 	RayCastSettings settings;
@@ -2417,7 +2417,7 @@ EXPORT void JPhysicsSystem_RayTest(PhysicsSystemItem* system, const RayD& ray, i
 
 			//!!!!all params
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!нормаль можно в конце посчитать только для нужных
 			if ((flags & RayTestFlagsEnum_CalculateNormal) != 0)
 			{
 				//!!!!impl
@@ -2562,7 +2562,7 @@ EXPORT void JPhysicsSystem_RayTest(PhysicsSystemItem* system, const RayD& ray, i
 		results = nullptr;
 
 
-	//!!!!object layer. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+	//!!!!object layer. например можно быстрее только динамические выбрать. где еще так
 
 	//query.CastRay(const RRayCast & inRay, const RayCastSettings & inRayCastSettings, CastRayCollector & ioCollector, const BroadPhaseLayerFilter & inBroadPhaseLayerFilter = { }, const ObjectLayerFilter & inObjectLayerFilter = { }, const BodyFilter & inBodyFilter = { }, const ShapeFilter & inShapeFilter = { }) const;
 }
@@ -2811,11 +2811,11 @@ EXPORT void JPhysicsSystem_VolumeTestCylinder(PhysicsSystemItem* system, int mod
 //	auto flags = (FlagsEnum)flags2;
 //
 //
-//	//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ Dynamic
+//	//!!!!можно искать например только Dynamic
 //
 //	//!!!!EarlyOutFraction
 //
-//	//!!!!пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+//	//!!!!что-то фильтровать здесь
 //
 //
 //	RayCastSettings settings;

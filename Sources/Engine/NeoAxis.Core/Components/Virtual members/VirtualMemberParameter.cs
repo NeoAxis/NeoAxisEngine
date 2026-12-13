@@ -72,7 +72,7 @@ namespace NeoAxis
 		public event Action<VirtualMemberParameter> ByReferenceChanged;
 
 		//!!!!
-		//!!!!name: Input. ������ ����
+		//!!!!name: Input. другие тоже
 		////IsIn
 		//Reference<bool> isIn;
 		//[Serialize]
@@ -189,8 +189,8 @@ namespace NeoAxis
 		/// <summary>Occurs when the <see cref="Optional"/> property value changes.</summary>
 		public event Action<VirtualMemberParameter> OptionalChanged;
 
-		//!!!!������ ������ ������
-		//!!!!!object? ��� ��� ���
+		//!!!!старый формат ссылок
+		//!!!!!object? где еще так
 		//DefaultValue
 		Reference<string> defaultValue;
 		/// <summary>
@@ -224,13 +224,13 @@ namespace NeoAxis
 
 		//!!!!description?
 
-		//!!!!����
+		//!!!!было
 		//Metadata.MemberCache cache;
 
 
 		/////////////////////////////////////////
 
-		//!!!!���? ����� ���
+		//!!!!так? везде так
 		public override string Name
 		{
 			get { return base.Name; }
@@ -248,13 +248,13 @@ namespace NeoAxis
 		//!!!!
 		public virtual void NeedUpdateParent()
 		{
-			//!!!!�� ��������?
+			//!!!!не зависнет?
 
 			var parent = Parent as VirtualMember;
 			if( parent != null )
 				parent.NeedUpdateCreatedMembers();
 
-			//!!!!����
+			//!!!!было
 			//cache?.Reset();
 		}
 

@@ -18,7 +18,7 @@ namespace NeoAxis
 		//!!!!need delete?
 		//TriangleIndexVertexArray indexVertexArrays;
 
-		//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!все настройки
 		//PerTriangleMaterial[] perTriangleMaterials;
 		//short[] perTriangleMaterialIndices;
 
@@ -61,7 +61,7 @@ namespace NeoAxis
 		/// The reference to the vertex array of the mesh.
 		/// </summary>
 		[Serialize]
-		[Cloneable( CloneType.Shallow )]//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ Shallow? пїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ - пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		[Cloneable( CloneType.Shallow )]//!!!!или только для типов Shallow? а как обычно - полностью?
 		public Reference<Vector3F[]> Vertices
 		{
 			get { if( _vertices.BeginGet() ) Vertices = _vertices.Get( this ); return _vertices.value; }
@@ -90,7 +90,7 @@ namespace NeoAxis
 		/// The reference to the index array of the mesh.
 		/// </summary>
 		[Serialize]
-		[Cloneable( CloneType.Shallow )]//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ Shallow? пїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ - пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		[Cloneable( CloneType.Shallow )]//!!!!или только для типов Shallow? а как обычно - полностью?
 		public Reference<int[]> Indices
 		{
 			get { if( _indices.BeginGet() ) Indices = _indices.Get( this ); return _indices.value; }
@@ -123,7 +123,7 @@ namespace NeoAxis
 			Auto,
 			TriangleMesh,
 			Convex,
-			//пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//раньше была декомпозиция на лету. теперь в редакторе
 			//ConvexDecomposition,
 		}
 
@@ -429,9 +429,9 @@ namespace NeoAxis
 		//	//		return null;
 		//	//	}
 
-		//	//	//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ processed пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ processedTrianglesToSourceIndex - пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ?
-		//	//	//пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ processedTrianglesToSourceIndex = new int[ 0 ]; - пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ.
-		//	//	//пїЅпїЅпїЅпїЅ processedTrianglesToSourceIndex == null, пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ 1:1.
+		//	//	//!!!!тут иначе? возможно лучше получить результирующие processed данные из буллета. как получить processedTrianglesToSourceIndex - это вопрос. возможно ли?
+		//	//	//если нельзя то processedTrianglesToSourceIndex = new int[ 0 ]; - что означает нельзя сконвертировать.
+		//	//	//если processedTrianglesToSourceIndex == null, то конвертация 1:1.
 
 		//	//	try
 		//	//	{
@@ -452,7 +452,7 @@ namespace NeoAxis
 		//	//		//processedVertices = processedVertices2.ToVec3FArray();
 		//	//		//BulletUtils.GetHullVertices( processedVertices, processedIndices, out processedVertices, out processedIndices );
 
-		//	//		//пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ processedTrianglesToSourceIndex = new int[ 0 ]; - пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ.
+		//	//		//если нельзя то processedTrianglesToSourceIndex = new int[ 0 ]; - что означает нельзя сконвертировать.
 		//	//		processedTrianglesToSourceIndex = Array.Empty<int>();
 		//	//	}
 		//	//	catch( Exception e )
@@ -468,7 +468,7 @@ namespace NeoAxis
 		//	//}
 		//	//else
 		//	//{
-		//	//	//!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+		//	//	//!!!проверки на ошибки данных
 
 		//	//	//!!!!need call dispose?
 		//	//	//!!!!can create without making of Vector3[] array. IntPtr constructor? internally the memory will copied?
@@ -481,24 +481,24 @@ namespace NeoAxis
 		//	//	//indexVertexArrays.AddIndexedMesh( indexedMesh );
 
 
-		//	//	//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//	//	//!!!!расшаривать данные которые тут. одинаковые в разных объектах
 
-		//	//	//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+		//	//	//!!!!определять когда не считать кеш
 
 		//	//	//It is better to use "useQuantizedAabbCompression=true", because it makes the tree data structure 4 times smaller: sizeof( btOptimizedBvhNode ) = 64 and sizeof( btQuantizedBvhNode ) = 16 bytes.Note that the number of AABB tree nodes is twice the number of triangles.
 
 		//	//	//Instead of creating the tree on the XBox 360 console, it is better to deserialize it directly from disk to memory. See btOptimizedBvh::deSerializeInPlace in Demos/ConcaveDemo/ConcavePhysicsDemo.cpp 
 
-		//	//	//пїЅпїЅпїЅ useQuantizedAabbCompression пїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//	//	//без useQuantizedAabbCompression в три раза быстрее создается
 
-		//	//	//!!!!пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ (MergeEqualVerticesRemoveInvalidTriangles)
+		//	//	//!!!!в ключ итема в кеше давать геометрию до обработки (MergeEqualVerticesRemoveInvalidTriangles)
 
 		//	//	//!!!!enable when cache support
 		//	//	bool useQuantizedAabbCompression = false;
 		//	//	//bool useQuantizedAabbCompression = true;
 		//	//	bool buildBvh = true;
 
-		//	//	//!!!!пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ-пїЅпїЅ bound min max
+		//	//	//!!!!в другом конструкторе можно еще указать какие-то bound min max
 		//	//	//public BvhTriangleMeshShape( StridingMeshInterface meshInterface, bool useQuantizedAabbCompression, Vector3 bvhAabbMin, Vector3 bvhAabbMax, bool buildBvh = true );
 
 		//	//	return new BvhTriangleMeshShape( indexVertexArrays, useQuantizedAabbCompression, buildBvh );
@@ -632,6 +632,6 @@ namespace NeoAxis
 			return base.GetCenterOfMassPositionNotScaledByParent();
 		}
 
-		//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ MeshShape
+		//!!!!все методы из MeshShape
 	}
 }

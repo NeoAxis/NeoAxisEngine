@@ -256,7 +256,6 @@ namespace NeoAxis.Editor
 			if( !IsHandleCreated || WinFormsUtility.IsDesignerHosted( this ) || EditorAPI.ClosingApplication )
 				return;
 
-			//!!!!так? еще в DocumentWindowWithViewport есть
 			{
 				var component = ObjectOfWindow as Component;
 				if( component != null && component.HierarchyController != null )
@@ -587,15 +586,8 @@ namespace NeoAxis.Editor
 			data.initParentObjects = new List<object>();
 			data.initParentObjects.AddRange( parentsForNewObjects );
 
-			//!!!!
-			//уникальное имя
-
 			data.initLockType = lockType;
 			data.initSupportAutoCreateAndClose = lockType != null;
-
-			//!!!!бывает что создавать другой объект? например для меша создавать mesh in space. где еще так
-
-			//!!!!выделить после создания
 
 			EditorAPI2.OpenNewObjectWindow( data );
 		}
@@ -822,7 +814,6 @@ namespace NeoAxis.Editor
 			//select objects
 			{
 				var selectObjects = new List<object>();
-				//!!!!все выделить?
 				selectObjects.AddRange( newObjects );
 
 				SelectObjects( selectObjects );
@@ -881,7 +872,6 @@ namespace NeoAxis.Editor
 			if( EditorMessageBox.ShowQuestion( text, EMessageBoxButtons.YesNo ) == EDialogResult.No )
 				return false;
 
-			//!!!!может сцену выбрать? везде так
 			//clear selected objects
 			SelectObjects( null );
 

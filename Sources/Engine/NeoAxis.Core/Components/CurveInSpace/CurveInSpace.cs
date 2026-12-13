@@ -1155,7 +1155,7 @@ namespace NeoAxis
 							skip = true;
 						else
 						{
-							//!!!!РЅСѓР¶РЅРѕ РїСЂРѕРІРµСЂСЏС‚СЊ scale vector, С‚.Рµ. РёСЃРєСЂРёРІР»РµРЅРёРµ РїРѕРІРµСЂС…РЅРѕСЃС‚Рё. РЅРµ СЃР°Рј scale
+							//!!!!нужно проверять scale vector, т.е. искривление поверхности. не сам scale
 
 							//threshold 0.25, 0.01
 							if( MathAlgorithms.GetVectorsAngle( vector, previousUsedVector ).InDegrees() < 0.25 && scale.Equals( previousUsedScale, 0.01 ) )

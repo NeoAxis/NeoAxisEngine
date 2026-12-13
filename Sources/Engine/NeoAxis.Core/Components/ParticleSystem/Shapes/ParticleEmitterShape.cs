@@ -21,7 +21,6 @@ namespace NeoAxis
 			get { if( _transform.BeginGet() ) Transform = _transform.Get( this ); return _transform.value; }
 			set
 			{
-				//!!!!new. ���?
 				//fix invalid value
 				if( value.Value == null )
 					value = new Reference<Transform>( NeoAxis.Transform.Identity, value.GetByReference );

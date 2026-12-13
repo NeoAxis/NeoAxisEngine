@@ -22,7 +22,7 @@ namespace NeoAxis.Editor
 		public enum RunMethod
 		{
 			DocumentWindowEditorProcess,
-			//!!!!�.�. ����� � ����� �������� � ����������, � ����� ��������. � ����� ������, ���� ������ �������
+			//!!!!т.е. можно в одном процессе с редактором, а можно отдельно. в одном удобно, если быстро тестить
 			//DocumentWindowSeparateProcess,
 
 			Player,//Standalone NeoAxis.Standalone.exe

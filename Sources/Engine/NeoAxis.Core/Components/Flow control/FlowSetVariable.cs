@@ -83,7 +83,7 @@ namespace NeoAxis
 		/// <summary>Occurs when the <see cref="Variable"/> property value changes.</summary>
 		public event Action<FlowSetVariable> VariableChanged;
 
-		//!!!!��������� VariableName ��� ������ ������?
+		//!!!!указывать VariableName как второй способ?
 
 		/////////////////////////////////////
 

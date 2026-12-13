@@ -266,7 +266,7 @@ namespace NeoAxis
 				else
 					type = VertexElementType.Float3;
 
-				//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ Color2
+				//!!!!если занят Color2
 
 				destStructure2.Add( new VertexElement( 0, sourceVertexDeclaration.Stride, type, VertexElementSemantic.Color2 ) );
 

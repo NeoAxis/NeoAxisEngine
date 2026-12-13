@@ -19,7 +19,7 @@ namespace NeoAxis
 	/// </summary>
 	public class Frustum
 	{
-		//!!!!���� �� ����� ��������?
+		//!!!!need?
 		bool readOnlyFrustumProperties;
 
 		ProjectionType projection;

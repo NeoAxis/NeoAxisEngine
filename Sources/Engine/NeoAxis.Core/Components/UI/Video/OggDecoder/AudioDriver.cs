@@ -216,7 +216,7 @@ namespace OggDecoder
 					sourceLength *= 2;
 
 				//suspended
-				//!!!!!ï¿½ï¿½ï¿½ï¿½ EngineTime ï¿½ï¿½ï¿½ï¿½ï¿½?
+				//!!!!!íîğì EngineTime şçàòü?
 				double time = EngineApp.EngineTime;
 				if( time - oggFile.LastUpdateTime > .6f )
 					return 0;

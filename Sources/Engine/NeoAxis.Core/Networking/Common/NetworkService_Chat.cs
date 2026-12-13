@@ -1109,7 +1109,7 @@ namespace NeoAxis
 //	//		var m = BeginMessage( messageType );
 //	//		m.Writer.Write( text );
 //	//		m.Writer.Write( toUser.UserID );
-//	//		//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ Variable. пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+//	//		//!!!!везде где можно юзать Variable. но не везде можно
 //	//		//writer.WriteVariableUInt64( (ulong)toUser.UserID );
 //	//		m.End();
 //	//	}

@@ -4,7 +4,7 @@ using System.Collections.Generic;
 
 namespace NeoAxis.Editor
 {
-	// ��. ����������� � TransformToolObject_Face
+	// см. комментарии в TransformToolObject_Face
 	//
 	class BuilderTransformToolObject_Edge : TransformToolObject
 	{
@@ -49,7 +49,7 @@ namespace NeoAxis.Editor
 
 		public override bool IsAllowScale()
 		{
-			//�� ������� ����� �������� ��������� ��������
+			//не двигает когда выделено несколько объектов
 			return true;
 		}
 

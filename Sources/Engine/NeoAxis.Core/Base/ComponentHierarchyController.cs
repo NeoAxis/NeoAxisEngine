@@ -37,7 +37,7 @@ namespace NeoAxis
 		internal ServerNode networkServerNode;
 		internal ClientNode networkClientNode;
 
-		//!!!!���� ������������ �������� ����� �� ��������
+		//!!!!prevent big dictionary when dynamic property
 		Dictionary<Metadata.Property, PropertyChangedHandler> networkComponentPropertyChangedEventHandlers = new Dictionary<Metadata.Property, PropertyChangedHandler>();
 
 		internal bool loading;
@@ -431,11 +431,6 @@ namespace NeoAxis
 								networkComponentPropertyChangedEventHandlers[ property ] = handler;
 							}
 
-							//!!!!��������� �� ������� ��
-							//Log.Info( networkComponentPropertyChangedEventHandlers.Count.ToString() );
-
-
-							//������������� ������ �������� ����� ������ ��������
 							try
 							{
 								netEvent.NetMember.AddEventHandler( component, handler._delegate );

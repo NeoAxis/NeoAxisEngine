@@ -25,9 +25,9 @@ namespace NeoAxis
 					foreach( var path in Directory.GetFiles( VirtualFileSystem.Directories.Assets, "*.neoaxisbaking", SearchOption.AllDirectories ) )
 						LoadBakingFile( path );
 
-					//old version compatibility
-					foreach( var path in Directory.GetFiles( VirtualFileSystem.Directories.Assets, "*.neoaxisbaking", SearchOption.AllDirectories ) )
-						LoadBakingFile( path );
+					////old version compatibility
+					//foreach( var path in Directory.GetFiles( VirtualFileSystem.Directories.Assets, "*.neoaxisbaking", SearchOption.AllDirectories ) )
+					//	LoadBakingFile( path );
 				}
 			}
 			catch( Exception e )

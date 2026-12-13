@@ -235,7 +235,7 @@ namespace NeoAxis
 		//			string[] strings = fileBase.Split( new char[] { '_' },
 		//				StringSplitOptions.RemoveEmptyEntries );
 
-		//			//!!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ
+		//			//!!!!!странно это всё
 		//			if( strings.Length >= 1 )
 		//				name = strings[ 0 ];
 		//			if( strings.Length >= 2 )

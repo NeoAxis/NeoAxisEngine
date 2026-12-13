@@ -195,8 +195,6 @@ namespace NeoAxis.Editor
 			{
 				var property = member as Metadata.Property;
 
-				//!!!!что еще? от базового класс Type Settings
-
 				if( property != null && EditorUtility.IsMemberVisible( component, property ) )
 				{
 					bool value = !ComponentUtility.TypeSettingsPrivateObjectsContains( component.TypeSettingsPrivateObjects, property );

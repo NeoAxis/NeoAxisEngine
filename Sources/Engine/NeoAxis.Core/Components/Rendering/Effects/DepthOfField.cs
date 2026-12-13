@@ -199,7 +199,7 @@ namespace NeoAxis
 		//public event Action<RenderingEffect_DepthOfField> BlurDownscalingValueChanged;
 		//ReferenceField<int> _blurDownscalingValue = 0;
 
-		////!!!!РІ Blur СЌС„С„РµРєС‚ С‚РѕР¶Рµ С‚Рµ Р¶Рµ РїР°СЂР°РјРµС‚СЂС‹
+		////!!!!в Blur эффект тоже те же параметры
 
 		///// <summary>
 		///// The intensity of the gaussian filter. When value is zero is equal to box filter.

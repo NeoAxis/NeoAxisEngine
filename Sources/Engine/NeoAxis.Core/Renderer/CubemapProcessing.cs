@@ -357,7 +357,7 @@ namespace NeoAxis
 					if( !ImageUtility.LoadFromRealFile( sourceRealFileName, out _, out var sourceSize, out _, out _, out _, out _, out error ) )
 						return false;
 
-					//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!если кубемапа
 
 					if( Math.Abs( (double)sourceSize.X / (double)sourceSize.Y - 1.333333 ) <= 0.001 )
 					{
@@ -446,7 +446,7 @@ namespace NeoAxis
 			{
 				var data = VirtualFile.ReadAllBytes( sourceFileName );
 				//!!!!optimization: faster method maybe
-				//!!!!optimization: пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ?
+				//!!!!optimization: может один раз создавать для всего?
 				using( var sha = new SHA256Managed() )
 				{
 					byte[] checksum = sha.ComputeHash( data );

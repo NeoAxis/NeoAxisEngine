@@ -15,9 +15,6 @@ namespace NeoAxis
 	/// </summary>
 	public class Product_iOS : Product
 	{
-		//!!!!�� ���
-
-
 		static readonly DateTime setTimeToFilesInZip = new DateTime( 2001, 1, 1, 1, 1, 1 );
 
 		///// <summary>

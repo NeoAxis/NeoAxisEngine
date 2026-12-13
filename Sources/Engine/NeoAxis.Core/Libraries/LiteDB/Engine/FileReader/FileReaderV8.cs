@@ -278,7 +278,7 @@ namespace NeoAxis.LiteDB.Engine
         private void LoadDataPages()
         {
             var header = this.ReadPage(0, out var pageInfo).GetValue();
-            var lastPageID = header.Buffer.ReadUInt32(HeaderPage.P_LAST_PAGE_ID); //TOFO: tentar não usar esse valor como referencia (varrer tudo)
+            var lastPageID = header.Buffer.ReadUInt32(HeaderPage.P_LAST_PAGE_ID); //TOFO: tentar nao usar esse valor como referencia (varrer tudo)
 
             ENSURE(lastPageID <= _maxPageID, "LastPageID {0} should be less or equals to maxPageID {1}", lastPageID, _maxPageID);
 
@@ -594,7 +594,7 @@ namespace NeoAxis.LiteDB.Engine
 
             if (ex is IOException)
             {
-                // Código de erros HResult do IOException
+                // Codigo de erros HResult do IOException
                 // https://learn.microsoft.com/pt-br/windows/win32/debug/system-error-codes--0-499-
 
                 throw ex;

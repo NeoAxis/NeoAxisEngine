@@ -311,7 +311,7 @@ namespace NeoAxis
 		//const string addCodeOfProjectsDefault = "Sources\\NeoAxis.CoreExtension\\NeoAxis.CoreExtension.csproj\r\nProject.csproj";
 
 		//!!!!
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!расширение можно указывать, можно не указывать
 		/// <summary>
 		/// The list of referenced assembly DLL names to compile sources. Separated by return.
 		/// </summary>
@@ -361,7 +361,7 @@ namespace NeoAxis
 		//	}
 		//	ProductTypeEnum productType = ProductTypeEnum.ProjectItem;
 
-		//	//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//	//!!!!больше свойств добавить?
 
 		//	//
 
@@ -704,7 +704,7 @@ namespace NeoAxis
 				//camera.FixedUp = Vector3.ZAxis;
 				//viewport.CameraSettings = new Viewport.CameraSettingsClass( viewport, camera );
 
-				////!!!!пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				////!!!!в методе больше параметров
 				//double aspect = (double)viewport.SizeInPixels.X / (double)viewport.SizeInPixels.Y;
 				//var settings = new Viewport.CameraSettingsClass( viewport, aspect, fov, .1f, 1000, from, ( to - from ).GetNormalize(), Vec3.ZAxis );
 				//viewport.CameraSettings = settings;
@@ -1780,9 +1780,9 @@ namespace NeoAxis
 				//			var hash = authorHash;
 
 
-				//			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//			//!!!!невалидный идентификатор
 
-				//			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+				//			//!!!!невалидная версия
 
 				//			//!!!!product
 				//			//!!!!version
@@ -2081,7 +2081,7 @@ namespace NeoAxis
 						var texture = child.GetAttribute( "GetByReference" );
 						if( !string.IsNullOrEmpty( texture ) )
 						{
-							//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+							//!!!!локальные ссылки
 
 							if( VirtualFile.Exists( texture ) )
 								result.AddWithCheckAlreadyContained( texture );
@@ -2467,7 +2467,7 @@ namespace NeoAxis
 											//using( var entryStream = entry.Open() )
 											//	generator.Generate( mesh, entryStream, ImageGenerator.ImageFormat.Png );
 
-											//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+											//!!!!если не делаем скриншоты, тогда не будет
 											if( mesh.Result != null )
 											{
 												triangles = mesh.Result.ExtractedIndices.Length / 3;
@@ -2764,7 +2764,7 @@ namespace NeoAxis
 			if( CreateProducts.Value.HasFlag( CreateProductsEnum.SeparateProductForEachEnvironment ) )
 			{
 				var virtualSourceDirectory = Path.GetDirectoryName( ComponentUtility.GetOwnedFileNameOfComponent( this ) );
-				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+				//!!!!другие расширения тоже
 				foreach( var file in VirtualDirectory.GetFiles( virtualSourceDirectory, "*.sky", SearchOption.AllDirectories ) )
 				{
 					if( !ProjectItemBuildArchive( buildInstance, file, authorEmail, filesToUpload ) )

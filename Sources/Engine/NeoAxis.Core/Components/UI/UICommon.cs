@@ -105,7 +105,7 @@ namespace NeoAxis
 	/// </summary>
 	[HCExpandable]
 	public struct UIMeasureValueVector2
-	//public sealed class SizeValueType. ����� ����� ������ ���� �������������, � �� ����� ���� ��������� �������� ���� �������.
+	//public sealed class SizeValueType. класс тогда должен быть иммутабельным, а то можно двум контролям присвить один инстанс.
 	{
 		public UIMeasureValueVector2( UIMeasure measure, double x, double y )
 		{

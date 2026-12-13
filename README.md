@@ -34,7 +34,7 @@ How to compile for Windows:
 
 More:
 <ul>
-<li>For information on building for other platforms, please check https://www.NeoAxisplatform.io/docs/html/Platforms.htm.</li>
+<li>For information on building for other platforms, please check https://www.neoaxis.com/docs/html/Platforms.htm.</li>
 <li>To compile project assemblies, you can use Visual Studio Code or another C# IDE. Use NeoAxis.ProjectOnly.AnyIDE.sln.</li>
 </ul>
 
@@ -42,17 +42,17 @@ More:
 <ul>
 <li>Set up the NeoAxis.Editor assembly as the startup project to run it with the debugger.</li>
 <li>Add new code to the Project assembly by default. The source code of the Project assembly can be changed in the NeoAxis Editor.</li>
-<li>Consider using the built-in editor C# scripting to create scene and GUI scripts. https://www.NeoAxisplatform.io/docs/html/Scripting_Overview.htm</li>
+<li>Consider using the built-in editor C# scripting to create scene and GUI scripts. https://www.neoaxis.com/docs/html/Scripting_Overview.htm</li>
 <li>Use the English code page for your project if possible.</li>
 </ul>
 
 <h2>License</h2>
 
-NeoAxis Engine is distributed under the NeoAxis Engine End User License Agreement. https://www.NeoAxisplatform.io/licensing
+NeoAxis Engine is distributed under the NeoAxis Engine End User License Agreement. https://www.neoaxis.com/licensing
 
 <h2>Frequently Asked Questions</h2>
 <ul>
-<li><b>What is the difference between the version on the GitHub and the installer from www.NeoAxisplatform.io?</b>
+<li><b>What is the difference between the version on the GitHub and the installer from www.neoaxis.com?</b>
 
 It is the same. The GitHub version has slightly more recent updates.
 

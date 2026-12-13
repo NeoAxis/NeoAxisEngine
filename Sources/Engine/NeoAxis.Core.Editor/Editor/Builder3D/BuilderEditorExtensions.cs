@@ -760,7 +760,7 @@ namespace NeoAxis.Editor
 				//group.AddAction( "Modeling Set Material" );
 				//group.AddAction( "Modeling UV Editor" );
 
-				//!!!!Clone, Delete СЃ РїРѕРјРѕС‰СЊСЋ Р±Р°Р·РѕРІС‹С… РґРµР№СЃС‚РІРёР№
+				//!!!!Clone, Delete с помощью базовых действий
 
 				//group.AddAction( "Modeling Clone Faces" );
 				group.AddAction( "Modeling Merge Faces" );

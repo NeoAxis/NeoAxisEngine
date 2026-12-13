@@ -7,7 +7,7 @@ namespace NeoAxis.Editor
 {
 	public static class ScreenNotifications2
 	{
-		//!!!!� ������
+		//!!!!to config
 		static int durationInSeconds = 5;
 		static List<NotificationItem> items = new List<NotificationItem>();
 		static Queue<(string, bool, bool)> notificationsInQueue = new Queue<(string, bool, bool)>();

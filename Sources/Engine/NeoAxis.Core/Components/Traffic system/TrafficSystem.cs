@@ -334,7 +334,7 @@ namespace NeoAxis
 		//public event Action<TrafficSystem> StaticObjectsMaxObjectsInGroupChanged;
 		//ReferenceField<int> _staticObjectsMaxObjectsInGroup = 2000;
 
-		//!!!!РјРѕР¶РµС‚ СЂР°Р·РґРµР»РёС‚СЊ РЅР° РѕС‚РґРµР»СЊРЅС‹Рµ СЃРІРѕР№СЃС‚РІР°?
+		//!!!!может разделить на отдельные свойства?
 
 		/// <summary>
 		/// Whether to simulate dynamic objects.
@@ -622,7 +622,7 @@ namespace NeoAxis
 				DestroyObjects();
 
 				//lastCameraPosition = null;
-				//!!!!С‡С‚Рѕ РµС‰Рµ РѕС‡РёСЃС‚РёС‚СЊ
+				//!!!!что еще очистить
 			}
 		}
 
@@ -1255,7 +1255,7 @@ namespace NeoAxis
 		}
 
 		//!!!!
-		////!!!!Р»СѓС‡С€Рµ РѕС‚РґРµР»СЊРЅРѕ РёС… С…СЂР°РЅРёС‚СЊ РµСЃР»Рё РјРѕР¶РµРј РІРёРґРµС‚СЊ РЅРµСЃРєРѕР»СЊРєРѕ РєР°РјРµСЂ РЅР° Р±РѕР»СЊС€РѕРј СЂР°СЃСЃС‚РѕСЏРЅРёРё
+		////!!!!лучше отдельно их хранить если можем видеть несколько камер на большом расстоянии
 		//public Vector2? GetCamerasPosition()
 		//{
 
@@ -1380,7 +1380,7 @@ namespace NeoAxis
 					if( obj.SceneObject != null )
 					{
 
-						//!!!!РїРѕРјРёРјРѕ РїСЂРµРґСЃРєР°Р·Р°РЅРёСЏ bounds РјРѕР¶РЅРѕ С‚СѓС‚ СЂРµР¶Рµ РґРµР»Р°С‚СЊ С€Р°Рі РґР»СЏ РѕР±СЉРµРєС‚РѕРІ РІРґР°Р»РµРєРµ
+						//!!!!помимо предсказания bounds можно тут реже делать шаг для объектов вдалеке
 
 
 						var previousTransform = obj.SceneObject.TransformV;
@@ -1494,7 +1494,7 @@ namespace NeoAxis
 				var roadBounds = road.RoadData.GetBounds().ToRectangle();
 				if( circle.Intersects( ref roadBounds ) )
 				{
-					//!!!!РјРѕР¶РЅРѕ Р±РѕР»РµРµ С‚РѕС‡РЅРѕ РѕРїСЂРµРґРµР»РёС‚СЊ С…РѕС‚СЏ РґРѕР»СЊС€Рµ
+					//!!!!можно более точно определить хотя дольше
 
 					result.Add( road );
 				}
@@ -1737,7 +1737,7 @@ namespace NeoAxis
 				//	if( obj.SceneObject != null )
 				//	{
 
-				//		//!!!!РїРѕРјРёРјРѕ РїСЂРµРґСЃРєР°Р·Р°РЅРёСЏ bounds РјРѕР¶РЅРѕ С‚СѓС‚ СЂРµР¶Рµ РґРµР»Р°С‚СЊ С€Р°Рі РґР»СЏ РѕР±СЉРµРєС‚РѕРІ РІРґР°Р»РµРєРµ
+				//		//!!!!помимо предсказания bounds можно тут реже делать шаг для объектов вдалеке
 
 
 				//		var previousTransform = obj.SceneObject.TransformV;
@@ -1773,7 +1773,7 @@ namespace NeoAxis
 					var cameraPosition = lastCameraPosition.Value;
 					var cameraPosition2 = cameraPosition.ToVector2();
 
-					//!!!!РЅСѓР¶РЅР° РїРѕРґРґРµСЂР¶РєР° РЅРµСЃРєРѕР»СЊРєРёС… РєР°РјРµСЂ РµСЃР»Рё РѕРЅРё РЅР° Р±РѕР»СЊС€РѕРј СЂР°СЃСЃС‚РѕСЏРЅРёРё
+					//!!!!нужна поддержка нескольких камер если они на большом расстоянии
 					var circle = new Circle( cameraPosition2, WalkingPedestriansCreateDistance.Value );
 					//var sphere = new Sphere( camerasPosition.Value, WalkingPedestriansCreateDistance.Value );
 
@@ -2132,7 +2132,7 @@ namespace NeoAxis
 
 //		public static RoadSystem GetOrCreateRoadSystemForScene( Scene scene )
 //		{
-//			//!!!!slowly. РєРµС€РёСЂРѕРІР°С‚СЊ РІС‹С€Рµ
+//			//!!!!slowly. кешировать выше
 
 //			var system = scene.GetComponent<RoadSystem>( onlyEnabledInHierarchy: true );
 //			if( system == null )
@@ -2194,7 +2194,7 @@ namespace NeoAxis
 //			}
 //		}
 
-//		//!!!!public. РїСЂРѕСЃС‚Рѕ С‚Р°Рє РјРѕР¶РЅРѕ Р»Рё РІС‹Р·С‹РІР°С‚СЊ. РјРµРґР»РµРЅРЅРѕ
+//		//!!!!public. просто так можно ли вызывать. медленно
 //		public RoadSystemPoint FindNearestRoad( Vector3 point )
 //		{
 //			//!!!!

@@ -372,7 +372,7 @@ namespace NeoAxis
 
 				for( int i = 0; i < structureToAppend.Faces.Length; i++ )
 				{
-					//??? РЈС‡РµСЃС‚СЊ СЃРѕРіР»Р°С€РµРЅРёСЏ, РѕР± РѕСЃРѕР±С‹С… РіСЂСѓРїРїР°С…(Р·РЅР°С‡РµРЅРёСЏС…) СЃРіР»Р°Р¶РёРІР°РЅРёСЏ. РџРѕРєР° С‚РѕР»СЊРєРѕ 0 РЅРµ РјРµРЅСЏРµС‚СЃСЏ, РµСЃР»Рё Р±СѓРґСѓС‚ РґСЂСѓРіРёРµ - РёС… С‚РѕР¶Рµ РЅРµ РєРѕСЂСЂРµРєС‚РёСЂРѕРІР°С‚СЊ.
+					//??? Учесть соглашения, об особых группах(значениях) сглаживания. Пока только 0 не меняется, если будут другие - их тоже не корректировать.
 
 					//correct the smoothing group, so that it will not intersect with an existing group.
 					if( structureToAppend.Faces[ i ].SmoothingGroup != 0 )
@@ -586,7 +586,7 @@ namespace NeoAxis
 			(int lowVertex, int highVertex) OrderVertices( int vertex1, int vertex2 ) => vertex1 < vertex2 ? (vertex1, vertex2) : (vertex2, vertex1);
 
 			int triangleCount = faceVertices.Count / 3;
-			var triangleInfo = new (Vector3F normal, int faСЃeIndex)[ triangleCount ];
+			var triangleInfo = new (Vector3F normal, int faceIndex)[ triangleCount ];
 			int nextFaceIndex = 0;
 			for( int i = 0; i < triangleCount; i++ )
 			{
@@ -598,7 +598,7 @@ namespace NeoAxis
 				var p1 = positionGetter( (fv1.RawGeometry, fv1.RawVertex) );
 				var p2 = positionGetter( (fv2.RawGeometry, fv2.RawVertex) );
 				triangleInfo[ i ].normal = Vector3F.Cross( p1 - p0, p2 - p0 ).GetNormalize();
-				triangleInfo[ i ].faСЃeIndex = -1;
+				triangleInfo[ i ].faceIndex = -1;
 			}
 
 			//fill the edges dictionary
@@ -625,7 +625,7 @@ namespace NeoAxis
 
 			for( int i = 0; i < triangleCount; i++ )
 			{
-				if( triangleInfo[ i ].faСЃeIndex != -1 )
+				if( triangleInfo[ i ].faceIndex != -1 )
 					continue; //already assigned
 
 				MarkAllSameNormalNeighbours( i, nextFaceIndex++, triangleInfo[ i ].normal );
@@ -639,11 +639,10 @@ namespace NeoAxis
 				while( triangleIndicesStack.Count != 0 )
 				{
 					int ti = triangleIndicesStack.Pop();
-					if( triangleInfo[ ti ].faСЃeIndex != -1 ) //???
+					if( triangleInfo[ ti ].faceIndex != -1 ) //???
 						continue;
 
-					triangleInfo[ ti ].faСЃeIndex = faceIndexMark;
-					//ToDo ??? Р•СЃР»Рё РЅРѕСЂРјР°Р»Рё РїРѕСЃС‚РµРїРµРЅРЅРѕ РѕС‡РµРЅСЊ РјР°Р»Рѕ РјРµРЅСЏСЋС‚СЃСЏ, СЃС…РѕРґСЃС‚РІРѕ РѕРїСЂРµРґРµР»СЏРµС‚СЃСЏ РЅРµ РїРѕ СЃРѕСЃРµРґРЅРµРјСѓ, Р° РїРѕ РїРµСЂРІРѕРјСѓ. Рў.Рµ. Сѓ С†РёР»РёРЅРґСЂР° Р±РѕРєРѕРІС‹Рµ С„РµР№СЃС‹ РЅРµ РѕР±СЉРµРґРёРЅСЏС‚СЃСЏ РІ РѕРґРЅСѓ. РҐРѕС‚СЏ РјРѕР¶РЅРѕ СЃРґРµР»Р°С‚СЊ Рё С‚Р°Рє.
+					triangleInfo[ ti ].faceIndex = faceIndexMark;
 					//normal = triangleInfo[ triangleIndex ].normal;
 
 					int triangleStart = ti * 3;
@@ -652,18 +651,18 @@ namespace NeoAxis
 					var lst2 = edges[ OrderVertices( faceVertices[ triangleStart + 2 ].Vertex, faceVertices[ triangleStart ].Vertex ) ];
 
 					foreach( var t in lst0 )
-						if( triangleInfo[ t ].faСЃeIndex == -1 && normal.Equals( triangleInfo[ t ].normal, normalComparisonEpsilon ) )
+						if( triangleInfo[ t ].faceIndex == -1 && normal.Equals( triangleInfo[ t ].normal, normalComparisonEpsilon ) )
 							triangleIndicesStack.Push( t );
 					foreach( var t in lst1 )
-						if( triangleInfo[ t ].faСЃeIndex == -1 && normal.Equals( triangleInfo[ t ].normal, normalComparisonEpsilon ) )
+						if( triangleInfo[ t ].faceIndex == -1 && normal.Equals( triangleInfo[ t ].normal, normalComparisonEpsilon ) )
 							triangleIndicesStack.Push( t );
 					foreach( var t in lst2 )
-						if( triangleInfo[ t ].faСЃeIndex == -1 && normal.Equals( triangleInfo[ t ].normal, normalComparisonEpsilon ) )
+						if( triangleInfo[ t ].faceIndex == -1 && normal.Equals( triangleInfo[ t ].normal, normalComparisonEpsilon ) )
 							triangleIndicesStack.Push( t );
 				}
 			}
 
-			////Р’Р°СЂРёР°РЅС‚ СЃ СЂРµРєСѓСЂСЃРёРµР№, РЅРѕ РЅРµ Р¶РµР»Р°С‚РµР»СЊРЅРѕ С‚.Рє. РіР»СѓР±РёРЅР° РјРѕР¶РµС‚ Р±С‹С‚СЊ Р±РѕР»СЊС€Р°СЏ.
+			////Вариант с рекурсией, но не желательно т.к. глубина может быть большая.
 			//void MarkAllSameNormalNeighboursRec( int triangleIndex, int faceIndexMark, Vector3F normal )
 			//{
 			//	if( triangleInfo[ triangleIndex ].faСЃeIndex != -1 ) //???
@@ -694,9 +693,9 @@ namespace NeoAxis
 			for( int i = 0; i < triangleCount; i++ )
 			{
 				int triangleStart = i * 3;
-				facesLst[ triangleInfo[ i ].faСЃeIndex ].Add( faceVertices[ triangleStart ] );
-				facesLst[ triangleInfo[ i ].faСЃeIndex ].Add( faceVertices[ triangleStart + 1 ] );
-				facesLst[ triangleInfo[ i ].faСЃeIndex ].Add( faceVertices[ triangleStart + 2 ] );
+				facesLst[ triangleInfo[ i ].faceIndex ].Add( faceVertices[ triangleStart ] );
+				facesLst[ triangleInfo[ i ].faceIndex ].Add( faceVertices[ triangleStart + 1 ] );
+				facesLst[ triangleInfo[ i ].faceIndex ].Add( faceVertices[ triangleStart + 2 ] );
 			}
 			var ret = new StructureClass.Face[ nextFaceIndex ];
 			for( int i = 0; i < ret.Length; i++ )
@@ -707,7 +706,7 @@ namespace NeoAxis
 			return ret;
 		}
 
-		//РџРµСЂРµРЅРµСЃРµРЅРѕ, РїРѕС‡С‚Рё Р±РµР· РёР·РјРµРЅРµРЅРёР№ РёР· SimpleMeshGenerator.cs
+		//Перенесено, почти без изменений из SimpleMeshGenerator.cs
 		static StructureClass.Edge[] BuildEdges( StructureClass.Face[] faces, int vertexMaxIndex )
 		{
 			//edges
@@ -875,7 +874,7 @@ namespace NeoAxis
 				if( minDist > positions[ positions.Count - 1 ].Distance )
 					return results;
 
-				//int index = BinarySerach( positions, minDist ); //Warning : Р’ Assimp Р±С‹Р» С‚Р°РєРѕР№ BinarySearch
+				//int index = BinarySerach( positions, minDist ); //Warning : В Assimp был такой BinarySearch
 
 				// do a binary search for the minimal distance to start the iteration there
 				int index = positions.BinarySearch( new Entry( default, new Vector3F(), minDist ), new EntryComparer() );
@@ -898,7 +897,7 @@ namespace NeoAxis
 			//vertexEqualityComparer compares vertices(not references)
 			//vertex is included in return
 
-			//??? Р•СЃР»Рё РЅР°РґРѕ Р±СѓРґРµС‚ РІРѕР·РІСЂР°С‰Р°С‚СЊ РІРєР»СЋС‡Р°СЏ РёСЃРєРѕРјС‹Р№ РІРµСЂС‚РµРєСЃ, С‚Рѕ СЃРґРµР»Р°С‚СЊ РєР°Рє РѕРїС†РёСЋ РґРѕР±Р°РІРёС‚СЊ bool С„Р»Р°Р¶РѕРє.
+			//??? Если надо будет возвращать включая искомый вертекс, то сделать как опцию добавить bool флажок.
 			/// <summary>
 			/// 
 			/// </summary>

@@ -262,7 +262,7 @@ namespace NeoAxis.Editor
 								//borders
 								rectangle.Expand( imageEmptyBorder );
 
-								//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+								//!!!!станет не квадратный
 								////clamp
 								//if( rectangle.Left < 0 )
 								//	rectangle.Left = 0;
@@ -683,7 +683,7 @@ namespace NeoAxis.Editor
 			var item = GetLoadedPreview( virtualFileName );
 			if( item != null )
 			{
-				//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!может не сразу обновлять, с задержкой
 
 				var realFileName = VirtualPathUtility.GetRealPathByVirtual( virtualFileName );
 				AddResourceToProcess( realFileName );

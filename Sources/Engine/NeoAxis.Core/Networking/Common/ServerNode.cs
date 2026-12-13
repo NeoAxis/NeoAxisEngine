@@ -742,7 +742,7 @@ namespace NeoAxis.Networking
 					{
 						//Console.WriteLine( "EXITED FROM ReceiveAsync" );
 
-						//!!!!пїЅпїЅпїЅпїЅ reconnect пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ 400 пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!если reconnect то может статус 400 ставить
 
 						//maybe exists better solution to detect normal close
 						if( e.Message.Contains( "The remote party closed the WebSocket connection without completing the close handshake." ) && !owner.AllowReconnect )

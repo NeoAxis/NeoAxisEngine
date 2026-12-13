@@ -142,7 +142,7 @@ namespace NeoAxis
 							ref var vertex1 = ref vertices[ indices[ triangleIndex * 3 + 1 ] ];
 							ref var vertex2 = ref vertices[ indices[ triangleIndex * 3 + 2 ] ];
 
-							//!!!!РЅР°РґРѕ Р»Рё РґРІР° СЂР°Р· РёСЃРєР°С‚СЊ IntersectTriangleRay?
+							//!!!!надо ли два раз искать IntersectTriangleRay?
 							var found = MathAlgorithms.IntersectTriangleRay( ref vertex0, ref vertex1, ref vertex2, ref ray, out float scale );
 							var normal = Vector3F.Zero;
 							if( found )
@@ -221,7 +221,7 @@ namespace NeoAxis
 					//		ref var vertex1 = ref vertices[ indices[ triangleIndex * 3 + 1 ] ];
 					//		ref var vertex2 = ref vertices[ indices[ triangleIndex * 3 + 2 ] ];
 
-					//		//!!!!РЅР°РґРѕ Р»Рё РґРІР° СЂР°Р· РёСЃРєР°С‚СЊ IntersectTriangleRay?
+					//		//!!!!надо ли два раз искать IntersectTriangleRay?
 					//		var found = MathAlgorithms.IntersectTriangleRay( ref vertex0, ref vertex1, ref vertex2, ref ray, out float scale );
 					//		var normal = Vector3F.Zero;
 					//		if( found )
@@ -296,7 +296,7 @@ namespace NeoAxis
 			if( vertices.Length == 0 || indices.Length == 0 )
 				return false;
 
-			//СЃР°РјРё С‚СЂРµСѓРіРѕР»СЊРЅРёРєРё С‚РѕР¶Рµ РјРѕР¶РЅРѕ РїСЂРѕРІРµСЂСЏС‚СЊ. С‚РѕРіРґР° СЌС‚Рѕ РЅРµ Fast method
+			//сами треугольники тоже можно проверять. тогда это не Fast method
 
 			unsafe
 			{
@@ -319,7 +319,7 @@ namespace NeoAxis
 			if( vertices.Length == 0 || indices.Length == 0 )
 				return false;
 
-			//СЃР°РјРё С‚СЂРµСѓРіРѕР»СЊРЅРёРєРё С‚РѕР¶Рµ РјРѕР¶РЅРѕ РїСЂРѕРІРµСЂСЏС‚СЊ. С‚РѕРіРґР° СЌС‚Рѕ РЅРµ Fast method
+			//сами треугольники тоже можно проверять. тогда это не Fast method
 
 			unsafe
 			{
@@ -342,7 +342,7 @@ namespace NeoAxis
 			if( vertices.Length == 0 || indices.Length == 0 )
 				return Array.Empty<int>();
 
-			//СЃР°РјРё С‚СЂРµСѓРіРѕР»СЊРЅРёРєРё С‚РѕР¶Рµ РјРѕР¶РЅРѕ РїСЂРѕРІРµСЂСЏС‚СЊ. С‚РѕРіРґР° СЌС‚Рѕ РЅРµ Fast method
+			//сами треугольники тоже можно проверять. тогда это не Fast method
 
 			var octreeObjects = octreeContainer.GetObjects( planes, bounds, 0xFFFFFFFF, OctreeContainer.ModeEnum.All, IntPtr.Zero );
 			return octreeObjects;
@@ -360,7 +360,7 @@ namespace NeoAxis
 			if( vertices.Length == 0 || indices.Length == 0 )
 				return Array.Empty<int>();
 
-			//СЃР°РјРё С‚СЂРµСѓРіРѕР»СЊРЅРёРєРё С‚РѕР¶Рµ РјРѕР¶РЅРѕ РїСЂРѕРІРµСЂСЏС‚СЊ. С‚РѕРіРґР° СЌС‚Рѕ РЅРµ Fast method
+			//сами треугольники тоже можно проверять. тогда это не Fast method
 
 			var octreeObjects = octreeContainer.GetObjects( bounds, 0xFFFFFFFF, OctreeContainer.ModeEnum.All );
 			return octreeObjects;

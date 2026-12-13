@@ -24,7 +24,7 @@ namespace NeoAxis
 			errorString = null;
 			fileNotFound = false;
 
-			//!!!!��� ����� � ������ ������� ������
+			//!!!!имя файла в ошибке снаружи метода
 
 			try
 			{

@@ -84,7 +84,7 @@ namespace NeoAxis
 			return ( Minimum.GetHashCode() ^ Maximum.GetHashCode() );
 		}
 
-		//!!!!�������, ������ �� Vector3F
+		//!!!!множить, делить на Vector3F
 
 		[MethodImpl( MethodImplOptions.AggressiveInlining | (MethodImplOptions)512 )]
 		public static RangeColorValue operator *( RangeColorValue v, float s )

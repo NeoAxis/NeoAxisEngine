@@ -284,7 +284,7 @@ namespace NeoAxis
 
 						fixed( ushort* pIndices = indices16 )
 						{
-							//!!!!РјРѕР¶РЅРѕ Р·Р°Р»РёРІР°С‚СЊ СЃСЂР°Р·Сѓ РІ memory. public MemoryBlock (int size). РіРґРµ РµС‰Рµ С‚Р°Рє
+							//!!!!можно заливать сразу в memory. public MemoryBlock (int size). где еще так
 
 							var memory = new MemoryBlock( pIndices, indices.Length * 2 );
 

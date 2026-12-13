@@ -19,8 +19,7 @@ namespace NeoAxis
 		//!!!!
 		//double lodBias = 1;
 
-		////!!!!!� viewport?
-		////!!!!!��������� ����
+		////!!!!!to viewport?
 		//bool allowFrustumCullingTestMode;
 		////bool allowZonesAndPortalsSceneManagement = true;
 
@@ -202,7 +201,7 @@ namespace NeoAxis
 			base.OnMetadataGetMembersFilter( context, member, ref skip );
 
 			//!!!!slowly?
-			//!!!!���?
+			//!!!!good?
 			var p = member as Metadata.Property;
 			if( p != null )
 			{

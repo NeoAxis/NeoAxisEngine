@@ -325,7 +325,6 @@ namespace NeoAxis.Editor
 			InitializeComponent();
 
 			//AutoScroll = false;
-			////!!!!так?
 			//HorizontalScroll.Maximum = 0;
 			//AutoScroll = false;
 			//VerticalScroll.Visible = false;
@@ -523,7 +522,6 @@ namespace NeoAxis.Editor
 				splitterState |= SplitterState.Dragged;
 				splitterDragPos = e.Location;
 				splitterDragValue = this.SplitterPosition;
-				//!!!!было
 				//if( EnableCompositionOnDragging )
 				//	SetFormLevelDoubleBuffering( this, true );
 				//timer50ms.Stop();
@@ -539,7 +537,6 @@ namespace NeoAxis.Editor
 			if( splitterState.HasFlag( SplitterState.Dragged ) )
 			{
 				splitterState &= ~SplitterState.Dragged;
-				//!!!!было
 				//if( EnableCompositionOnDragging )
 				//	SetFormLevelDoubleBuffering( this, false );
 				//timer50ms.Start();
@@ -599,7 +596,6 @@ namespace NeoAxis.Editor
 			//	splitterState |= SplitterState.Dragged;
 			//	splitterDragPos = e.Location;
 			//	splitterDragValue = this.SplitterPosition;
-			//	//!!!!было
 			//	//if( EnableCompositionOnDragging )
 			//	//	SetFormLevelDoubleBuffering( this, true );
 			//	//timer50ms.Stop();
@@ -619,7 +615,6 @@ namespace NeoAxis.Editor
 			//if( splitterState.HasFlag( SplitterState.Dragged ) )
 			//{
 			//	splitterState &= ~SplitterState.Dragged;
-			//	//!!!!было
 			//	//if( EnableCompositionOnDragging )
 			//	//	SetFormLevelDoubleBuffering( this, false );
 			//	//timer50ms.Start();
@@ -696,7 +691,7 @@ namespace NeoAxis.Editor
 			if( cancel )
 				return;
 
-			//!!!!когда не обновлять?
+			//!!!!����� �� ���������?
 			PerformUpdate();
 
 			if( doubleBufferCompositedTime.HasValue && ( DateTime.Now - doubleBufferCompositedTime.Value ).TotalSeconds > 0 )
@@ -923,7 +918,6 @@ namespace NeoAxis.Editor
 						//var unrefType = ReferenceUtils.GetUnreferencedType( originalType );
 						//Type itemType = HCPropertyItemTypes.GetSuitableType( unrefType );
 
-						//!!!!может быть null. Component.MetadataGetMembers в _InvokeMember
 						if( itemType != null )
 						{
 							var property = member as Metadata.Property;
@@ -961,7 +955,7 @@ namespace NeoAxis.Editor
 			}
 		}
 
-		//!!!!temp. не обновляется в Shortcuts
+		//!!!!temp. �� ����������� � Shortcuts
 		internal void UpdateItems()
 		//void UpdateItems()
 		{
@@ -1075,8 +1069,6 @@ namespace NeoAxis.Editor
 
 		protected override void AdjustFormScrollbars( bool displayScrollbars )
 		{
-			//!!!!было
-
 			//// update items layout before scroll appears. it prevent
 			//// redrawing with the horizontal scroll showing.
 
@@ -1300,7 +1292,6 @@ namespace NeoAxis.Editor
 							return false;
 					}
 
-					//!!!!было
 					//if( !( foundControl is IHCProperty ) )
 					//	return false;
 

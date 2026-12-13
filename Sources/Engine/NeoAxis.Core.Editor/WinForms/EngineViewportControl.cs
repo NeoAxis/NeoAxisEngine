@@ -151,7 +151,6 @@ namespace NeoAxis.Editor
 			////	}
 			////}
 
-			////!!!!!���? ����� �������� �����
 			//if( viewport != null && viewport.MouseRelativeMode )
 			//	MouseRelativeModeResetPosition();
 		}
@@ -303,7 +302,6 @@ namespace NeoAxis.Editor
 
 
 
-			////!!!!new. ���� ��. ���������� �.�. �������� � UpdateTransformToolObjects �� "foreach( var obj in transformTool.Objects )" � OnPaint, � Tick
 			//if( !loaded )
 			//	return;
 			//if( EngineApp.Instance == null )
@@ -315,7 +313,6 @@ namespace NeoAxis.Editor
 			////	return;
 
 
-			////!!!!� OnPaint ��������?
 
 			////create render window
 			//if( needCreateRenderWindow && allowCreateRenderWindow && EngineApp.Instance != null && EngineApp.Instance.IsCreated )
@@ -324,7 +321,6 @@ namespace NeoAxis.Editor
 			//		needCreateRenderWindow = false;
 			//}
 
-			////!!!!��� ��� ����� RendererWorld.ViewportsDuringUpdate.Contains(viewport)
 
 			//if( renderWindow != null && !RendererWorld.ViewportsDuringUpdate.Contains( viewport ) )
 			//{
@@ -335,10 +331,8 @@ namespace NeoAxis.Editor
 			//	double step = time - lastRenderTime;
 			//	lastRenderTime = time;
 
-			//	//!!!!���?
 			//	OneFrameChangeCursor = Cursors.Default;
 
-			//	//!!!!��� ��. ��� ���
 			//	viewport.PerformTick( step );
 
 			//	//!!!!
@@ -346,20 +340,17 @@ namespace NeoAxis.Editor
 			//	//if( WinFormsAppEngineApp.Instance != null )
 			//	//	WinFormsAppEngineApp.Instance.DoTick();
 
-			//	//!!!!!����
 			//	//if( renderWindow.Size.X != 0 && renderWindow.Size.Y != 0 )
 			//	//	camera.AspectRatio = (float)renderWindow.Size.X / (float)renderWindow.Size.Y;
 			//	//if( renderWindow.Size.X != 0 && renderWindow.Size.Y != 0 )
 			//	//	guiRenderer.AspectRatio = (float)renderWindow.Size.X / (float)renderWindow.Size.Y;
 
 			//	//update
-			//	//!!!!���?
 			//	viewport.Update();
 			//	//!!!!wait vsync?
 			//	viewport.Parent.SwapBuffers( true );
 			//	//renderWindow.Update( true );
 
-			//	//!!!!���?
 			//	if( Cursor != OneFrameChangeCursor )
 			//		Cursor = OneFrameChangeCursor;
 			//	OneFrameChangeCursor = Cursors.Default;
@@ -367,8 +358,6 @@ namespace NeoAxis.Editor
 
 			//invalidated = false;
 		}
-
-		//!!!!!���� �����
 
 		//public delegate void RenderDelegate( RenderTargetUserControl sender, Camera camera );
 		//public event RenderDelegate Render;
@@ -438,7 +427,6 @@ namespace NeoAxis.Editor
 		{
 			base.OnKeyDown( e );
 
-			//!!!!����� base.OnKeyDown ��������? ��� � KeyUp �����?
 			if( Viewport != null )
 			{
 				EKeys eKey;
@@ -853,7 +841,7 @@ namespace NeoAxis.Editor
 						needCreateRenderWindow = false;
 				}
 
-				//!!!!��� ��� ����� RendererWorld.ViewportsDuringUpdate.Contains(viewport)
+				//!!!!where else RendererWorld.ViewportsDuringUpdate.Contains(viewport)
 
 				if( RenderWindow != null && !RenderingSystem.ViewportsDuringUpdate.Contains( Viewport ) )
 				{

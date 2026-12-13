@@ -142,7 +142,7 @@ namespace NeoAxis
 			//PixelFormat.A8R8G8B8 );
 
 			//bright pass
-			//!!!!пїЅпїЅпїЅ A8R8G8B8?
+			//!!!!или A8R8G8B8?
 			//R8G8B8
 			var brightTexture = context.RenderTarget2D_Alloc( actualTexture.Result.ResultSize, PixelFormat.A8R8G8B8 );//!!!! PixelFormat.R8G8B8 );
 			{

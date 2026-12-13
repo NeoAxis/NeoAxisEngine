@@ -7,11 +7,11 @@ using System.Runtime.InteropServices;
 
 namespace NeoAxis
 {
-	//!!!!������. ��� ����, ����� ��������� �������� ����� ���������� ��������
-	//!!!!!!���� ��� ���� � ������
+	//!!!!группы. для того, чтобы корректно рисовать пачку прозрачных объектов
+	//!!!!!!тени тут тоже в группе
 	//BeginGroup, EndGroup?
 
-	//!!!!NearClipDistance �� ���� ����� ���� �������� �� �����
+	//!!!!NearClipDistance по идее можно быть отличной от сцены
 
 
 	/// <summary>
@@ -41,7 +41,7 @@ namespace NeoAxis
 
 		public void SetColor( ColorValue color, bool depthTest = true )//, bool depthWrite = false )
 		{
-			//!!!!����� ��� ������ ������, ����� ����� �� ���������, �� �� 1 ��� ��������. � ������ ������� ����� ������ 1 ��� ��������
+			//!!!!можно три режима ввести, чтобы когда не проверять, то за 1 раз рисовать. с другой стороны можно всегда 1 раз рисовать
 
 			SetColor( color, depthTest ? new ColorValue( 0, 0, 0, 0 ) : color );//, depthWrite );
 		}
@@ -65,7 +65,7 @@ namespace NeoAxis
 		///// </summary>
 		//public abstract ColorValue Color { get; set; }
 
-		////!!!!!������ ������� ���������, ���� ��������� � ����� �� ����������������� ���� ����� � �����-�� ���� �� �����
+		////!!!!!особые способы рисования, типа прозрачно с такой то полупрозрачностью если видно и такой-то если не видно
 		///// <summary>
 		///// Sets the depth test and depth write settings.
 		///// Must call <see cref="RestoreDefaultDepthSettings"/> after adding geometry.
@@ -198,19 +198,19 @@ namespace NeoAxis
 		public abstract void AddCone( Matrix4 transform, int axis, SimpleMeshGenerator.ConeOrigin origin, double radius, double height, int edgeSegments, int basicSegments, bool solid = false, double lineThickness = 0 );
 		//public abstract void AddCone( Vec3 position, Quat rotation, double length, double radius, int edgeSegments, int basicSegments, bool solid = false, double lineThickness = 0 );
 
-		//!!!!�������� ��������� ������. ������� �����-��
+		//!!!!странная структура конуса. сложный какой-то
 		//public abstract void AddCone( Cone cone, int edgeSegments, int basicSegments, bool solid = false, double lineThickness = 0 );
 
-		//!!!!��� segments ��� � ������
+		//!!!!два segments как у конуса
 		public abstract void AddCapsule( Matrix4 transform, int axis, double radius, double height, int segments = 32, bool solid = false, double lineThickness = 0 );
 
-		//!!!!��� segments ��� � ������
+		//!!!!два segments как у конуса
 		public abstract void AddCapsule( Capsule capsule, int segments = 32, bool solid = false, double lineThickness = 0 );
 
-		//!!!!��� segments ��� � ������
+		//!!!!два segments как у конуса
 		public abstract void AddCylinder( Matrix4 transform, int axis, double radius, double height, int segments = 32, bool solid = false, double lineThickness = 0 );
 
-		//!!!!��� segments ��� � ������
+		//!!!!два segments как у конуса
 		public abstract void AddCylinder( Cylinder cylinder, int segments = 32, bool solid = false, double lineThickness = 0 );
 
 		/// <summary>

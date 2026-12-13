@@ -258,7 +258,7 @@ namespace NeoAxis.Editor
 			ViewportUpdateGetCameraSettings?.Invoke( this, ref camera );
 		}
 
-		//!!!!РЅР°РґРѕ Р»Рё ref bool handled
+		//!!!!надо ли ref bool handled
 		protected virtual void OnEditorActionGetState( EditorActionGetStateContext context ) { }
 		public delegate void EditorActionGetStateDelegate( DocumentWindowWithViewportWorkareaMode sender, EditorActionGetStateContext context );
 		public event EditorActionGetStateDelegate EditorActionGetState;
@@ -268,7 +268,7 @@ namespace NeoAxis.Editor
 			EditorActionGetState?.Invoke( this, context );
 		}
 
-		//!!!!РЅР°РґРѕ Р»Рё ref bool handled
+		//!!!!надо ли ref bool handled
 		protected virtual void OnEditorActionClick( EditorActionClickContext context ) { }
 		public delegate void EditorActionClickDelegate( DocumentWindowWithViewportWorkareaMode sender, EditorActionClickContext context );
 		public event EditorActionClickDelegate EditorActionClick;
@@ -278,7 +278,7 @@ namespace NeoAxis.Editor
 			EditorActionClick?.Invoke( this, context );
 		}
 
-		//!!!!РЅР°РґРѕ Р»Рё ref bool handled
+		//!!!!надо ли ref bool handled
 		protected virtual void OnEditorActionClick2( EditorActionClickContext context ) { }
 		public event EditorActionClickDelegate EditorActionClick2;
 		internal void PerformEditorActionClick2( EditorActionClickContext context )

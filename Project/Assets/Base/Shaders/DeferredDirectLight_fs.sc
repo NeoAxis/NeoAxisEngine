@@ -323,7 +323,7 @@ void main()
 	{
 		//!!!!
 
-		//!!!!отступ от центра вокселя
+		//!!!!offset from voxel center
 
 
 		/*
@@ -364,7 +364,7 @@ void main()
 
 		int gridSize = int( giRayCastInfo[ 0 ].y );
 		
-		//!!!!что по стыкам каскадов
+		//!!!!what about cascade connections
 		
 		ivec3 gridIndex = ivec3( ( worldPosition - gridPosition ) / cellSize );
 		//!!!!sense?
@@ -454,7 +454,7 @@ void main()
 						{
 							count++;
 
-							//!!!!нормаль тут есть, как влиять будет
+							//!!!!normal exists, how will affect
 							
 							vec3 rayCastColor;
 							//float rayCastDistance;
@@ -536,7 +536,7 @@ void main()
 					count++;
 					
 					
-					//!!!!нормаль тут есть, как влиять будет
+					//!!!!normal exists, how will affect
 					
 					
 					vec3 rayCastColor;

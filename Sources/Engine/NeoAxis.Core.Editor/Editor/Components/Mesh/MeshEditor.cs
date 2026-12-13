@@ -250,7 +250,7 @@ namespace NeoAxis.Editor
 					var thickness = size / 20;
 					var headHeight = size / 3;
 					var headRadius = headHeight / 3;
-					//!!!!СЂРёСЃРѕРІР°С‚СЊ СЃ РїСЂРѕР·СЂР°С‡РЅРѕСЃС‚СЊ РЅРѕ РІ СЂРµР¶РёРјРµ С‡С‚РѕР±С‹ РЅРµ РїРµСЂРµРєСЂС‹РІР°Р»РѕСЃСЊ
+					//!!!!рисовать с прозрачность но в режиме чтобы не перекрывалось
 					var alpha = 1.0;// 0.5;
 
 					//viewport.Simple3DRenderer.SetColor( new ColorValue( 1, 0, 0, alpha ), false, true );
@@ -531,7 +531,7 @@ namespace NeoAxis.Editor
 
 						if( cachedTriangles != null )
 						{
-							//!!!!С†РІРµС‚Р° РЅР°СЃС‚СЂР°РёРІР°С‚СЊ РІ РѕРїС†РёСЏС…
+							//!!!!цвета настраивать в опциях
 							Viewport.Simple3DRenderer.SetColor( new ColorValue( 0, 0, 1, 0.7 ) );
 
 							//sort by distance
@@ -669,7 +669,7 @@ namespace NeoAxis.Editor
 
 						if( cachedNormals != null )
 						{
-							//!!!!С†РІРµС‚Р° РЅР°СЃС‚СЂР°РёРІР°С‚СЊ РІ РѕРїС†РёСЏС…
+							//!!!!цвета настраивать в опциях
 							Viewport.Simple3DRenderer.SetColor( new ColorValue( 0, 1, 0, 0.7 ) );
 							for( int n = 0; n < cachedNormals.Length; n++ )
 								Viewport.Simple3DRenderer.AddLineThin( cachedNormals[ n ] );
@@ -737,7 +737,7 @@ namespace NeoAxis.Editor
 
 						if( cachedTangents != null )
 						{
-							//!!!!С†РІРµС‚Р° РЅР°СЃС‚СЂР°РёРІР°С‚СЊ РІ РѕРїС†РёСЏС…
+							//!!!!цвета настраивать в опциях
 							Viewport.Simple3DRenderer.SetColor( new ColorValue( 1, 0, 0, 0.7 ) );
 							for( int n = 0; n < cachedTangents.Length; n++ )
 								Viewport.Simple3DRenderer.AddLineThin( cachedTangents[ n ] );
@@ -806,7 +806,7 @@ namespace NeoAxis.Editor
 
 						if( cachedBinormals != null )
 						{
-							//!!!!С†РІРµС‚Р° РЅР°СЃС‚СЂР°РёРІР°С‚СЊ РІ РѕРїС†РёСЏС…
+							//!!!!цвета настраивать в опциях
 							Viewport.Simple3DRenderer.SetColor( new ColorValue( 0, 0, 1, 0.7 ) );
 							for( int n = 0; n < cachedBinormals.Length; n++ )
 								Viewport.Simple3DRenderer.AddLineThin( cachedBinormals[ n ] );
@@ -1074,7 +1074,7 @@ namespace NeoAxis.Editor
 					float arrowLength = maxLength / 5;
 					float vertexRadius = maxLength / 40;
 
-					//!!!!РјРѕР¶РЅРѕ РµС‰Рµ Р±СѓРєРІР°РјРё РїРѕРґРїРёСЃР°С‚СЊ РєР°Рє РІ transform tool
+					//!!!!можно еще буквами подписать как в transform tool
 					//normals, tangents
 					foreach( var v in showVertices )//foreach( int nVertex in showVertices )
 					{
@@ -1637,7 +1637,7 @@ namespace NeoAxis.Editor
 							}
 						}
 
-						//!!!!РјРѕР¶РµС‚ РїРѕРєР°Р·С‹РІР°С‚СЊ С‚Рµ, РєРѕС‚РѕСЂС‹Рµ Р·Р° РіСЂР°РЅРёС†Р°РјРё 0-1
+						//!!!!может показывать те, которые за границами 0-1
 
 						var uvArrayConverted = new Vector2F[ resultVerticesUV.Count ];
 						for( int n = 0; n < uvArrayConverted.Length; n++ )
@@ -1696,7 +1696,7 @@ namespace NeoAxis.Editor
 						//var uvArray = (Vector2F[])StandardVertex.ExtractOneComponentArray( meshData.GetExtractedVertices( true ), component );
 						//var indices = meshData.ExtractedIndices;
 
-						////!!!!РјРѕР¶РµС‚ РїРѕРєР°Р·С‹РІР°С‚СЊ С‚Рµ, РєРѕС‚РѕСЂС‹Рµ Р·Р° РіСЂР°РЅРёС†Р°РјРё 0-1
+						////!!!!может показывать те, которые за границами 0-1
 
 						//var uvArrayConverted = new Vector2F[ uvArray.Length ];
 						//for( int n = 0; n < uvArrayConverted.Length; n++ )
@@ -1989,7 +1989,7 @@ namespace NeoAxis.Editor
 		//		//	var cameraDirection = Viewport.CameraSettings.Rotation.GetForward().ToVector3F();
 		//		//	var renderer = Viewport.Simple3DRenderer;
 
-		//		//	//!!!!РїРѕРґРґРµСЂР¶Р°С‚СЊ РЅРµ РєСѓР±РёС‡РµСЃРєРёРµ. РІС‹СЂР°РІРЅРёРІР°С‚СЊ РёР»Рё С…СЂР°РЅРёС‚СЊ РіР°Р±Р°СЂРёС‚С‹ РІРѕРєСЃРµР»РµР№
+		//		//	//!!!!поддержать не кубические. выравнивать или хранить габариты вокселей
 		//		//	var meshBounds = Mesh.Result.SpaceBounds.CalculatedBoundingBox.ToBoundsF();
 		//		//	var boundsMaxSide = meshBounds.GetSize().MaxComponent();
 		//		//	var cellSize = boundsMaxSide / size.MaxComponent();

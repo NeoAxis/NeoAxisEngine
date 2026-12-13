@@ -181,7 +181,7 @@ namespace NeoAxis
 			return Contains( ref box );
 		}
 
-		//!!!!пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅ.
+		//!!!!было. сложно.
 		//public bool Add( Vec3 p )
 		//{
 		//	if( radius < 0.0 )

@@ -18,7 +18,7 @@
 //	{
 //		//TriangleIndexVertexArray indexVertexArrays;
 
-//		//!!!!��� ���������
+//		//!!!!все настройки
 //		//PerTriangleMaterial[] perTriangleMaterials;
 //		//short[] perTriangleMaterialIndices;
 
@@ -53,7 +53,7 @@
 //		/// The reference to the height array of the heightfield.
 //		/// </summary>
 //		[Serialize]
-//		[Cloneable( CloneType.Shallow )]//!!!!��� ������ ��� ����� Shallow? � ��� ������ - ���������?
+//		[Cloneable( CloneType.Shallow )]//!!!!или только для типов Shallow? а как обычно - полностью?
 //		public Reference<float[]> Heights
 //		{
 //			get { if( _heights.BeginGet() ) Heights = _heights.Get( this ); return _heights.value; }

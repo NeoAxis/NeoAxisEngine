@@ -532,7 +532,7 @@ namespace NeoAxis
 				for( int n = billboards; n < billboards2; n++ )
 				{
 					ref var data2 = ref RenderSceneData.Billboards.Data[ n ];
-					//!!!!пїЅпїЅпїЅ?
+					//!!!!так?
 					//data2.BoundingBox.GetCenter( out var center );
 
 					var data = new BillboardItem();
@@ -935,8 +935,8 @@ namespace NeoAxis
 			////{
 			////	public Vector4F lightPosition;
 
-			////	////!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-			////	////!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ
+			////	////!!!!теперь не надо. делается в пиксельном шейдере
+			////	////!!!!если нет теней, то не надо
 			////	//public Vec4F lightShadowTextureViewProjMatrix0_0;
 			////	//public Vec4F lightShadowTextureViewProjMatrix0_1;
 			////	//public Vec4F lightShadowTextureViewProjMatrix0_2;
@@ -1082,7 +1082,7 @@ namespace NeoAxis
 					distanceToCameraSquared = 10000000000.0f;
 				else //if( data.transform != null )
 				{
-					//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!может проверять по сфере с учетом радиуса как у мешей и билбордов
 
 					distanceToCameraSquared = (float)( context.OwnerCameraSettingsPosition - data.Position ).LengthSquared();
 				}
@@ -1278,7 +1278,7 @@ namespace NeoAxis
 			//[MethodImpl( (MethodImplOptions)512 )]
 			//void InitLightDataBuffers( RenderingPipeline_Basic pipeline, ViewportRenderingContext context )//, double shadowIntensity )
 			//{
-			//	//!!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅ RenderSceneData пїЅпїЅ пїЅпїЅпїЅпїЅ
+			//	//!!!!!кешировать и раньше рассчитывать. в RenderSceneData по идее
 
 			//	Vector3F direction;
 			//	if( data.Type != Light.TypeEnum.Ambient )
@@ -1576,7 +1576,7 @@ namespace NeoAxis
 			[MethodImpl( (MethodImplOptions)512 )]
 			public unsafe void InitLightDataBuffersMultiLight( RenderingPipeline_Basic pipeline, ViewportRenderingContext context, LightDataFragmentMultiLight* output )
 			{
-				//!!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅ RenderSceneData пїЅпїЅ пїЅпїЅпїЅпїЅ
+				//!!!!!может что-то кешировать, раньше рассчитывать. в RenderSceneData по идее
 
 				output->lightType = (float)data.Type;
 				if( prepareShadows )
@@ -2522,7 +2522,7 @@ namespace NeoAxis
 						data.Owner = effect;
 						data.Levels = effect.Levels.Value;
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+						//!!!!плавное смещение центра или еще что
 
 						data.GridCenter = cameraSettings.Position;
 						data.GridResolution = effect.GetGridSize();
@@ -2605,8 +2605,8 @@ namespace NeoAxis
 
 						//split screen to 4 frustums, find objects on 4 threads
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
-						//!!!!bounds пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!лишние плоскости можно убрать
+						//!!!!bounds можно уменьшить
 
 						for( int n = 0; n < 4; n++ )
 						{
@@ -2770,7 +2770,7 @@ namespace NeoAxis
 				var shadowMapIndexCounterSpot = 0;
 				var shadowMapIndexCounterPoint = 0;
 
-				//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!так распределять? просто по расстоянию от центра
 				foreach( var lightIndex in frameData.LightsInFrustumSorted )
 				{
 					var item = frameData.Lights[ lightIndex ];
@@ -2857,7 +2857,7 @@ namespace NeoAxis
 
 										var pos = destinationPoint - dir * ShadowDirectionalLightExtrusionDistance;
 
-										//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+										//!!!!пока так
 										var up = Vector3.ZAxis;
 										if( Math.Abs( Vector3.Dot( up, dir ) ) >= .99f )
 											up = Vector3.YAxis;
@@ -2962,8 +2962,8 @@ namespace NeoAxis
 								//scene.GetObjectsInSpace( getObjectsItem );
 
 								//!!!!
-								//? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ.
-								//? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ.
+								//? проверить есль ли вообще тени у всего меша. не только по подмешам.
+								//? пообъектное отсечение делать после того как определено что это шадов кастер.
 
 								var cascadeFrustum = GetDirectionalLightShadowsFrustum( context, nIteration );
 								//need precalculate Planes array for Parallel
@@ -3039,7 +3039,7 @@ namespace NeoAxis
 										}
 
 
-										//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+										//!!!!толку в этом всём мало. да и глючит либа на больших объектах
 										//!!!!
 										//{
 										//	if( sceneOcclusionCullingBuffer != null && EngineApp._DebugCapsLock )
@@ -3049,9 +3049,9 @@ namespace NeoAxis
 										//		if( radius < 5 )
 										//		{
 
-										//			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+										//			//!!!!отсекать в группе объектов. только мелкие объекты?
 
-										//			//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+										//			//!!!!как индексы
 
 
 										//			Vector3F* pointsRelative = stackalloc Vector3F[ 8 ];
@@ -3068,7 +3068,7 @@ namespace NeoAxis
 
 										//					var result = sceneOcclusionCullingBuffer.TestTriangles( (float*)pointsRelative, (uint*)pIndices, boxIndices.Length / 3, modelToClipMatrix );
 
-										//					//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+										//					//!!!!билборды тоже
 
 										//					if( ( result & NeoAxis.OcclusionCullingBuffer.CullingResult.Occluded ) != 0 )
 										//						return;
@@ -3133,12 +3133,12 @@ namespace NeoAxis
 														ref var item = ref renderSceneDataMeshes.Data[ n ];
 														if( item.CastShadows )
 														{
-															//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+															//!!!!толку в этом всём мало. да и глючит либа на больших объектах
 
-															//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-															//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+															//!!!!достаточно геометрии которая к камере обращена
+															//!!!!может где-то делается такая форма
 															//!!!!threading
-															//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+															//!!!!свойством, а то вдруг глючить будет
 
 
 															//if( sceneOcclusionCullingBuffer != null && EngineApp._DebugCapsLock )
@@ -3159,7 +3159,7 @@ namespace NeoAxis
 
 															//			var result = sceneOcclusionCullingBuffer.TestTriangles( (float*)pPositions, (uint*)pIndices, indices.Length / 3, modelToClipMatrix );
 
-															//			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+															//			//!!!!билборды тоже
 
 															//			if( ( result & NeoAxis.OcclusionCullingBuffer.CullingResult.Occluded ) != 0 )
 															//				continue;
@@ -3464,7 +3464,7 @@ namespace NeoAxis
 			//		var obj = getObjectsItem.Result[ nObject ].Object;
 			//		if( obj.VisibleInHierarchy )//!!!!? && obj.SpaceBounds.CalculatedBoundingSphere.Intersects( ref sphere ) )
 			//		{
-			//			//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ?
+			//			//!!!!как еще отсечь?
 
 			//			var objIndex = frameData.RegisterObjectInSpace( context, obj, GetRenderSceneDataMode.GlobalIllumination, getObjectsItem );
 			//		}
@@ -3500,7 +3500,7 @@ namespace NeoAxis
 			////		var obj = getObjectsItem.Result[ nObject ].Object;
 			////		if( obj.VisibleInHierarchy )//!!!!? && obj.SpaceBounds.CalculatedBoundingSphere.Intersects( ref sphere ) )
 			////		{
-			////			//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ?
+			////			//!!!!как еще отсечь?
 
 			////			var objIndex = frameData.RegisterObjectInSpace( context, obj, GetRenderSceneDataMode.GlobalIllumination, getObjectsItem );
 			////		}
@@ -4252,7 +4252,7 @@ namespace NeoAxis
 
 					var pos = destinationPoint - dir * ShadowDirectionalLightExtrusionDistance;
 
-					//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+					//!!!!пока так
 					var up = Vector3.ZAxis;
 					if( Math.Abs( Vector3.Dot( up, dir ) ) >= .99f )
 						up = Vector3.YAxis;
@@ -4430,7 +4430,7 @@ namespace NeoAxis
 						//	else
 						//		lightPosition = lightItem.data.Position;
 
-						//	//!!!!maybe alloc native memory. пїЅпїЅпїЅ пїЅпїЅпїЅ
+						//	//!!!!maybe alloc native memory. где еще
 						//	var meshDistances = new float[ frameData.Meshes.Count ];
 						//	var billboardDistances = new float[ frameData.Billboards.Count ];
 						//	foreach( var renderableGroup in shadowsAffectedRenderableGroups )
@@ -4546,7 +4546,7 @@ namespace NeoAxis
 
 											if( allowStaticShadows == staticShadowsMode || !needStaticShadows ) // !context.StaticShadows )
 											{
-												//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ GroupOfObjects
+												//!!!!или если уже собран из GroupOfObjects
 												bool instancing = Instancing && billboardItem.CutVolumes == null && billboardItem.MaterialInstanceParameters == null;
 												manager.Add( renderableGroup.RenderableGroup, nOperation, oper, materialData2, instancing );
 											}
@@ -4846,7 +4846,7 @@ namespace NeoAxis
 			//	{
 			//		//!!!!
 
-			//		//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//		//!!!!если кубемапа
 
 			//		var blur = lightData.SourceRadiusOrAngle;//!!!! ShadowSoftness * ShadowSoftness;
 
@@ -4854,7 +4854,7 @@ namespace NeoAxis
 			//		//if( EngineApp._DebugCapsLock )
 			//		//	blur /= 4;
 
-			//		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ GaussianBlur
+			//		//!!!!пересмотреть везде GaussianBlur
 
 			//		//!!!!
 			//		if( blur > 0 )
@@ -5611,7 +5611,7 @@ namespace NeoAxis
 
 									RenderOperation( context, oper, materialData.decalShadingPass, null );
 
-									////!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ GroupOfObjects
+									////!!!!или если уже собран из GroupOfObjects
 									//bool instancing = Instancing && meshItem.AnimationData == null;
 									//outputInstancingManager.Add( renderableGroup, nOperation, oper, materialData, instancing );
 								}
@@ -5681,7 +5681,7 @@ namespace NeoAxis
 
 				////!!!!
 				////pass.CullingMode = CullingMode.None;
-				////!!!!пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅ
+				////!!!!с дептом тогда не то
 				////pass.CullingMode = CullingMode.Anticlockwise;
 
 				////if( TwoSided )
@@ -5765,7 +5765,7 @@ namespace NeoAxis
 
 			//		////!!!!
 			//		////pass.CullingMode = CullingMode.None;
-			//		////!!!!пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅ
+			//		////!!!!с дептом тогда не то
 			//		////pass.CullingMode = CullingMode.Anticlockwise;
 
 			//		////if( TwoSided )
@@ -5998,8 +5998,8 @@ namespace NeoAxis
 
 		//	bool skip = false;
 
-		//	//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ 3D пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ depth test
-		//	//!!!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//	//!!!!можно рисовать 3D геометрией если камера за пределами источника. тогда будет depth test
+		//	//!!!!!!нужно кешировать меши источников
 
 		//	if( tempScreenTrianglesForDeferred == null )
 		//		tempScreenTrianglesForDeferred = new List<CanvasRenderer.TriangleVertex>();
@@ -6240,7 +6240,7 @@ namespace NeoAxis
 		//						if( texture?.Result == null || texture.Result.TextureType != ImageComponent.TypeEnum.Cube )
 		//							texture = ResourceUtility.WhiteTextureCube;
 
-		//						//!!!!anisotropic? пїЅпїЅпїЅ пїЅпїЅпїЅ
+		//						//!!!!anisotropic? где еще
 
 		//						generalContainer.Set( new ViewportRenderingContext.BindTextureData( 4/*"s_lightMask"*/, texture,
 		//							TextureAddressingMode.Wrap, FilterOption.Linear, FilterOption.Linear, FilterOption.Linear ) );
@@ -6515,7 +6515,7 @@ namespace NeoAxis
 				//		if( texture?.Result == null || texture.Result.TextureType != ImageComponent.TypeEnum.Cube )
 				//			texture = ResourceUtility.WhiteTextureCube;
 
-				//		//!!!!anisotropic? пїЅпїЅпїЅ пїЅпїЅпїЅ
+				//		//!!!!anisotropic? где еще
 
 				//		generalContainer.Set( new ViewportRenderingContext.BindTextureData( 4/*"s_lightMask"*/, texture,
 				//			TextureAddressingMode.Wrap, FilterOption.Linear, FilterOption.Linear, FilterOption.Linear ) );
@@ -6795,7 +6795,7 @@ namespace NeoAxis
 			//		if( texture == null || texture.Result.TextureType != ImageComponent.TypeEnum.Cube )
 			//			texture = ResourceUtility.WhiteTextureCube;
 
-			//		//!!!!anisotropic? пїЅпїЅпїЅ пїЅпїЅпїЅ
+			//		//!!!!anisotropic? где еще
 
 			//		context.BindTexture( 7/*"s_lightMask"*/,
 			//			texture, TextureAddressingMode.Wrap, FilterOption.Linear, FilterOption.Linear, FilterOption.Linear, 0, false );
@@ -6949,7 +6949,7 @@ namespace NeoAxis
 		//			if( texture == null || texture.Result.TextureType != ImageComponent.TypeEnum.Cube )
 		//				texture = ResourceUtility.WhiteTextureCube;
 
-		//			//!!!!anisotropic? пїЅпїЅпїЅ пїЅпїЅпїЅ
+		//			//!!!!anisotropic? где еще
 
 		//			context.BindTexture( 7/*"s_lightMask"*/,
 		//				texture, TextureAddressingMode.Wrap, FilterOption.Linear, FilterOption.Linear, FilterOption.Linear, 0, false );
@@ -7184,7 +7184,7 @@ namespace NeoAxis
 										{
 											if( materialData.AllPasses.Count != 0 )//&& (int)lightItem.data.Type < materialData.passesByLightType.Length )
 											{
-												//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ GroupOfObjects
+												//!!!!или если уже собран из GroupOfObjects
 												bool instancing = Instancing && billboardItem.CutVolumes == null && billboardItem.MaterialInstanceParameters == null;
 												manager.Add( renderableGroup.RenderableGroup, nOperation, oper, materialData, instancing );
 											}
@@ -7774,7 +7774,7 @@ namespace NeoAxis
 		//									{
 		//										if( materialData.AllPasses.Count != 0 && (int)lightItem.data.Type < materialData.passesByLightType.Length )
 		//										{
-		//											//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ GroupOfObjects
+		//											//!!!!или если уже собран из GroupOfObjects
 		//											bool instancing = Instancing && billboardItem.CutVolumes == null && billboardItem.MaterialInstanceParameters == null;
 		//											manager.Add( renderableGroup.RenderableGroup, nOperation, oper, materialData, instancing );
 		//										}
@@ -8359,7 +8359,7 @@ namespace NeoAxis
 		//				ref var meshItem = ref frameDataRenderSceneDataMeshes.Data[ renderableGroup.Y ];
 		//				var meshData = meshItem.MeshData;
 
-		//				//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//				//!!!!не всегда нужно
 		//				var affectedLightsCount = ambientDirectionalLightCount + meshItem2.PointSpotLightCount;
 		//				var affectedLights = GetTempIntArray( affectedLightsCount );//var affectedLights = stackalloc int[ affectedLightsCount ];
 		//				for( int n = 0; n < ambientDirectionalLightCount; n++ )
@@ -8456,7 +8456,7 @@ namespace NeoAxis
 
 			bool applied = false;
 
-			//!!!!slowly. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!slowly. много раз вызывается при сортировке
 
 			//apply TransparentRenderingAddOffsetWhenSortByDistance
 			switch( item.RenderableGroup.X )
@@ -8534,13 +8534,13 @@ namespace NeoAxis
 
 
 
-		//		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+		//		//!!!!максимальный размер
 
 		//		//prepare oit buffers
 		//		ImageComponent oitScreen;
 		//		ImageComponent oitLists;
 		//		{
-		//			//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//			//!!!!на буферах может быстрее? для буферов нет манагера
 
 		//			//!!!!
 		//			var oitScreenSize = context.CurrentViewport.SizeInPixels;
@@ -8620,7 +8620,7 @@ namespace NeoAxis
 		//			BindForwardLightAndShadows( context, frameData );
 
 
-		//			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//			//!!!!переименовать метод
 		//			context.BindComputeImage( 3, oitScreen, 0, ComputeBufferAccessEnum.ReadWrite );
 		//			//context.BindComputeImage( 4, oitLists, 0, ComputeBufferAccessEnum.Write );
 
@@ -8688,7 +8688,7 @@ namespace NeoAxis
 		//								{
 		//									if( materialData.Transparent && materialData.AllPasses.Count != 0 )
 		//									{
-		//										//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ GroupOfObjects
+		//										//!!!!или если уже собран из GroupOfObjects
 		//										bool instancing = Instancing && billboardItem.CutVolumes == null && billboardItem.MaterialInstanceParameters == null;
 		//										manager.Add( renderableGroup, nOperation, oper, materialData, instancing );
 		//									}
@@ -8877,7 +8877,7 @@ namespace NeoAxis
 		//		}
 
 
-		//		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+		//		//!!!!удалить буферы
 
 		//	}
 
@@ -9872,8 +9872,8 @@ namespace NeoAxis
 
 
 		////		//!!!!
-		////		//пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-		////		//пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		////		//инстансить
+		////		//что про секторы
 
 
 		////		//draw
@@ -9889,7 +9889,7 @@ namespace NeoAxis
 		////				ref var meshItem = ref frameDataRenderSceneDataMeshes.Data[ renderableGroup.Y ];
 		////				var meshData = meshItem.MeshData;
 
-		////				//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		////				//!!!!не всегда нужно
 		////				var affectedLightsCount = ambientDirectionalLightCount + meshItem2.PointSpotLightCount;
 		////				var affectedLights = GetTempIntArray( affectedLightsCount );//var affectedLights = stackalloc int[ affectedLightsCount ];
 		////				for( int n = 0; n < ambientDirectionalLightCount; n++ )
@@ -10117,7 +10117,7 @@ namespace NeoAxis
 		////				ref var billboardItem2 = ref frameDataBillboards.Data[ renderableGroup.Y ];
 		////				ref var billboardItem = ref frameDataRenderSceneDataBillboards.Data[ renderableGroup.Y ];
 
-		////				//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		////				//!!!!не всегда нужно
 		////				var affectedLightsCount = ambientDirectionalLightCount + billboardItem2.PointSpotLightCount;
 		////				var affectedLights = GetTempIntArray( affectedLightsCount );//var affectedLights = stackalloc int[ affectedLightsCount ];
 		////				for( int n = 0; n < ambientDirectionalLightCount; n++ )
@@ -10874,7 +10874,7 @@ namespace NeoAxis
 		//				ref var meshItem = ref frameDataRenderSceneDataMeshes.Data[ renderableGroup.Y ];
 		//				var meshData = meshItem.MeshData;
 
-		//				//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//				//!!!!не всегда нужно
 		//				var affectedLightsCount = ambientDirectionalLightCount + meshItem2.PointSpotLightCount;
 		//				var affectedLights = GetTempIntArray( affectedLightsCount );//var affectedLights = stackalloc int[ affectedLightsCount ];
 		//				for( int n = 0; n < ambientDirectionalLightCount; n++ )
@@ -11102,7 +11102,7 @@ namespace NeoAxis
 		//				ref var billboardItem2 = ref frameDataBillboards.Data[ renderableGroup.Y ];
 		//				ref var billboardItem = ref frameDataRenderSceneDataBillboards.Data[ renderableGroup.Y ];
 
-		//				//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//				//!!!!не всегда нужно
 		//				var affectedLightsCount = ambientDirectionalLightCount + billboardItem2.PointSpotLightCount;
 		//				var affectedLights = GetTempIntArray( affectedLightsCount );//var affectedLights = stackalloc int[ affectedLightsCount ];
 		//				for( int n = 0; n < ambientDirectionalLightCount; n++ )
@@ -12049,7 +12049,7 @@ namespace NeoAxis
 
 					//////remove unused static shadows items
 					////{
-					////	//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ (пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ). пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					////	//!!!!может полезно чтобы не дребежжало (часто не создавалось, удалялось). добавить время неиспользования
 
 					////	List<ViewportRenderingContext.LightStaticShadowsItem> toRemove = null;
 
@@ -12764,7 +12764,7 @@ namespace NeoAxis
 				////indirect lighting full mode
 				//if( frameData.IndirectLightingFrameData != null )
 				//{
-				//	//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ deferred? пїЅпїЅпїЅ пїЅпїЅ forward пїЅпїЅпїЅпїЅпїЅпїЅ?
+				//	//!!!!только для deferred? как на forward влияет?
 
 				//	RenderIndirectLightingFullTechnique( context, frameData, ref deferredLightTexture, normalTexture, gBuffer2Texture, gBuffer3Texture, gBuffer4Texture, gBuffer5Texture, motionAndObjectIdTexture, depthTexture );
 				//}
@@ -12854,9 +12854,9 @@ namespace NeoAxis
 				RenderTransparentLayersOnOpaqueBaseObjectsForward( context, frameData );
 			}
 
-			//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ RenderDeferredShadingEnd пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!тоже типа как RenderDeferredShadingEnd сделать
 			//AO effect
-			//? AO пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ sceneTexture
+			//? AO не должен создавать, подменять sceneTexture
 			if( owner.Mode == Viewport.ModeEnum.Default )
 				RenderEffectsInternal( context, frameData, "Scene Effects", ref sceneTexture, true );
 
@@ -13203,7 +13203,7 @@ namespace NeoAxis
 					}
 				}
 
-				//!!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+				//!!!!!когда еще чистить?
 				owner.Simple3DRenderer.ViewportRendering_Clear();
 			}
 
@@ -13607,7 +13607,7 @@ namespace NeoAxis
 
 			//init outputInstancingManagers
 			{
-				//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ
+				//!!!!они статичные. что тут
 
 				var sectorsByDistance = context.SectorsByDistance;// SectorsByDistance.Value;
 				while( sectorsByDistance < outputInstancingManagers.Count )
@@ -14142,7 +14142,7 @@ namespace NeoAxis
 		/// <param name="getUniformData"></param>
 		public static void SetFogExtension(/* bool enable, */int shaderUniformVec4Count, string shaderCode, FogExtensionGetUniformDataDelegate getUniformData )
 		{
-			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ shaderUniformVec4Count, shaderCode
+			//!!!!дефайном shaderUniformVec4Count, shaderCode
 			Log.Fatal( "RenderingPipeline_Basic: SetFogExtension: impl." );
 
 			unsafe
@@ -14283,7 +14283,7 @@ namespace NeoAxis
 			//if( voxelDataImage != null )
 			if( drawBufferCurrentItem == null )
 			{
-				//!!!!slowly? пїЅпїЅпїЅпїЅпїЅ null пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!slowly? когда null остается может не обновлять
 
 				//!!!!
 				context.BindTexture( 2/*"s_voxelData"*/, voxelDataImage ?? ResourceUtility.BlackTexture2D, TextureAddressingMode.Clamp, FilterOption.None, FilterOption.None, FilterOption.None, 0, false );
@@ -14519,7 +14519,7 @@ namespace NeoAxis
 			if( sizeof( LightItem.LightDataFragmentMultiLight ) > 512 )
 				Log.Fatal( "RenderingPipeline_Basic: PrepareLightsTexture: sizeof( LightItem.LightDataFragmentMultiLight ) > 512." );
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!можно в ряд тоже выкладывать
 
 			var size = new Vector2I( 32, Math.Max( 32, MathEx.NextPowerOfTwo( frameData.LightsInFrustumSorted.Length ) ) );
 			if( size.Y > RenderingSystem.Capabilities.MaxTextureSize )

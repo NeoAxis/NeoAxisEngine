@@ -180,7 +180,6 @@ namespace NeoAxis
 			{
 				List<object> result = new List<object>();
 
-				//!!!!может это в Metadata.Property?
 				//Category
 				if( attributeType.IsAssignableFrom( typeof( CategoryAttribute ) ) )
 				{
@@ -401,7 +400,6 @@ namespace NeoAxis
 
 								if( !parameter.IsOut && !parameter.IsRetval )//if( !parameter.Output && !parameter.ReturnValue )
 								{
-									//!!!!имя еще как-то фиксить?
 									//string name = null;
 									//if( name == null )
 									var name = parameter.Name.Substring( 0, 1 ).ToUpper() + parameter.Name.Substring( 1 );
@@ -421,7 +419,6 @@ namespace NeoAxis
 									propertyMethodParameters.Add( p );
 								}
 
-								//!!!!может индекс юзать?
 								if( !parameter.IsRetval )//if( !parameter.ReturnValue )
 									invokeParameterIndexCounter++;
 							}

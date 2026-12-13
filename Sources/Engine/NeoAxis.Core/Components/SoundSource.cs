@@ -16,7 +16,6 @@ namespace NeoAxis
 		double replayIntervalRemainingTime;
 		double lastChannelTime;
 
-		//!!!!���?
 		double lastUpdateEngineTime;
 
 		bool playCalling;
@@ -379,7 +378,6 @@ namespace NeoAxis
 
 		void Update()//float delta )
 		{
-			//!!!!���?
 			var time = EngineApp.EngineTime;
 			var delta = time - lastUpdateEngineTime;
 			lastUpdateEngineTime = time;
@@ -473,8 +471,6 @@ namespace NeoAxis
 				double p2sin = Math.Sin( angle + angleStep );
 				double p2cos = Math.Cos( angle + angleStep );
 
-				//����� ������ ����� ��������. ��� ��� 45 ��������
-
 				viewport.Simple3DRenderer.AddLine( t * ( new Vector3( p1cos, p1sin, 0 ) * r ), t * ( new Vector3( p2cos, p2sin, 0 ) * r ) );
 				viewport.Simple3DRenderer.AddLine( t * ( new Vector3( 0, p1cos, p1sin ) * r ), t * ( new Vector3( 0, p2cos, p2sin ) * r ) );
 				viewport.Simple3DRenderer.AddLine( t * ( new Vector3( p1cos, 0, p1sin ) * r ), t * ( new Vector3( p2cos, 0, p2sin ) * r ) );
@@ -493,9 +489,6 @@ namespace NeoAxis
 				double near = AttenuationNear * scale;
 				double far = AttenuationFar * scale;
 
-				//!!!!���?
-				//!!!!.3? ����� �� ������ ������-�� �����?
-				//!!!!���������?
 				//viewport.DebugGeometry.AddSphere( Transform.Value.Position, .3 );
 
 				{

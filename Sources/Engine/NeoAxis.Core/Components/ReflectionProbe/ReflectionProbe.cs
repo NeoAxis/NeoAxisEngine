@@ -85,7 +85,7 @@ namespace NeoAxis
 		public event Action<ReflectionProbe> GlobalChanged;
 		ReferenceField<bool> _global = false;
 
-		//����� ColorMultiplier?
+		//может ColorMultiplier?
 		///// <summary>
 		///// The brightness of the reflection probe.
 		///// </summary>
@@ -182,7 +182,7 @@ namespace NeoAxis
 		//ReferenceField<Image> _cubemapIrradiance;
 
 
-		//!!!!��� ��������� �������� RealTime ������� �������
+		//!!!!при изменении свойства RealTime удалить ресурсы
 
 
 		/// <summary>
@@ -217,7 +217,7 @@ namespace NeoAxis
 			//_16384,
 		}
 
-		//!!!!����� �������� �� ������� ������. ��� realtime
+		//!!!!может зависеть от размера экрана. для realtime
 		/// <summary>
 		/// The resolution of the capture.
 		/// </summary>
@@ -632,7 +632,7 @@ namespace NeoAxis
 				double p2sin = Math.Sin( angle + angleStep );
 				double p2cos = Math.Cos( angle + angleStep );
 
-				//����� ������ ����� ��������. ��� ��� 45 ��������
+				//может больше линий рисовать. еще под 45 градусов
 
 				viewport.Simple3DRenderer.AddLine( pos + ( new Vector3( p1cos, p1sin, 0 ) * r ), pos + ( new Vector3( p2cos, p2sin, 0 ) * r ) );
 				viewport.Simple3DRenderer.AddLine( pos + ( new Vector3( 0, p1cos, p1sin ) * r ), pos + ( new Vector3( 0, p2cos, p2sin ) * r ) );
@@ -856,7 +856,7 @@ namespace NeoAxis
 				texture.CreateFSAA = 0;
 				texture.Enabled = true;
 
-				//!!!!���� �������� ��������� ��� � RealTime ����� ��� �������� ����������
+				//!!!!свой пайплайн создавать как в RealTime чтобы все свойства поддержать
 
 				var renderTexture = texture.Result.GetRenderTarget( 0, 0 );
 				//var viewport = renderTexture.AddViewport( true, false );
@@ -1230,7 +1230,7 @@ namespace NeoAxis
 			}
 		}
 
-		//!!!!�������� ����� �� �����. ����� �� ������������
+		//!!!!вызывать когда не нужен. когда не показывается
 		void RealTime_DestroyRenderTarget()
 		{
 			if( createdImage != null )
@@ -1325,7 +1325,7 @@ namespace NeoAxis
 							deferredShading = sourcePipeline.DeferredShading;
 						pipeline.DeferredShading = deferredShading;
 
-						//�� ������ ��� � ������, ������ ��� HDR ������ ����� �����
+						//не совсем так в идеале, потому что HDR раньше нужно знать
 						pipeline.HighDynamicRange = HighDynamicRange;
 
 						pipeline.MinimumVisibleSizeOfObjects = sourcePipeline.MinimumVisibleSizeOfObjects * 4;
@@ -1341,7 +1341,7 @@ namespace NeoAxis
 						}
 						pipeline.Shadows = shadows == AutoTrueFalse.True;
 
-						//!!!!����� ������ ����� ����� ��������
+						//!!!!может другие опции теней задавать
 
 
 						var transparentObjects = TransparentObjects.Value;
@@ -1350,7 +1350,7 @@ namespace NeoAxis
 						pipeline.DebugDrawForwardTransparentPass = transparentObjects == AutoTrueFalse.True;
 
 
-						//!!!!��� ���������
+						//!!!!про окклюдеры
 						pipeline.OcclusionCullingBufferScene = false;
 						pipeline.OcclusionCullingBufferDirectionalLight = false;
 

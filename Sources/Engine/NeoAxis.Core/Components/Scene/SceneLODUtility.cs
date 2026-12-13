@@ -334,7 +334,7 @@ namespace NeoAxis
 
 
 
-////struct? пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+////struct? для структуры менять в списке
 //public class RenderingContextItem
 //{
 //	public ViewportRenderingContext context;
@@ -363,7 +363,7 @@ namespace NeoAxis
 
 //!!!!squared
 
-//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+//!!!!если сфера есть то по ней можно
 
 //var cameraPosition = cameraSettings.Position;
 
@@ -395,10 +395,10 @@ namespace NeoAxis
 //	//result.lodLevel0Range = new RangeF( 0, 1000000 );
 
 
-//	////zzzzzz;//пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ -1000000, 1000000
+//	////zzzzzz;//на концах заменить на -1000000, 1000000
 
 
-//	////!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ -1, пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ/пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+//	////!!!!значение с минусом. чем ближе к -1, тем темнее/больше заполненных
 
 
 //	////!!!!
@@ -432,7 +432,7 @@ namespace NeoAxis
 //	//{
 //	//	var cameraSettings = context.Owner.CameraSettings;
 
-//	//	//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ LODScale пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ range
+//	//	//!!!!может для LODScale нужно иначе. выдавать другие range
 
 //	//	//!!!!
 //	//	var cameraDistance = (float)( objectPosition - cameraSettings.Position ).Length() * context.renderingPipeline.LODScale.Value;
@@ -540,7 +540,7 @@ namespace NeoAxis
 //	//	//	//previousLodDistance = lodDistance;
 //	//	//}
 
-//	//	//zzzzzzz;//пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+//	//	//zzzzzzz;//нулевой лод еще
 
 //	//}
 
@@ -562,7 +562,7 @@ namespace NeoAxis
 
 
 
-//	//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+//	//!!!!множители
 
 
 //	//int demandLOD;
@@ -587,14 +587,14 @@ namespace NeoAxis
 
 //	//demandLOD = 0;
 
-//	//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ mesh data пїЅпїЅпїЅпїЅпїЅпїЅ
+//	//!!!!меш всегда должен быть. можно mesh data давать
 
 //	//if( mesh != null )
 //	//{
 //	//	var lods = mesh.Result.MeshData.LODs;
 //	//	if( lods != null )
 //	//	{
-//	//		//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ squared
+//	//		//!!!!может множить не squared
 
 //	//		var distanceSquared = (float)( objectPosition - cameraSettings.Position ).LengthSquared() * context.renderingPipeline.LODScale.Value;
 //	//		var range = context.renderingPipeline.LODRange.Value.ToVector2I() - new Vector2I( 1, 1 );

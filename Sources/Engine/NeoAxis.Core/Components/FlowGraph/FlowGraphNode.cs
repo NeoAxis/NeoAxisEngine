@@ -20,7 +20,7 @@ namespace NeoAxis
 		//!!!!Reference support?
 		string comment = "";
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ-пїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!может это от стиля что-то. тогда тут нелогично
 		int width = 11;
 
 		Representation representation;
@@ -251,7 +251,7 @@ namespace NeoAxis
 
 				public override string ToString()
 				{
-					//!!!!пїЅпїЅпїЅ?
+					//!!!!так?
 					return string.Format( "Reference for {0}", "Object" );
 				}
 
@@ -294,7 +294,7 @@ namespace NeoAxis
 
 				public override string ToString()
 				{
-					//!!!!пїЅпїЅпїЅ?
+					//!!!!так?
 					return string.Format( "Reference for {0}", property.Name );
 				}
 
@@ -347,7 +347,7 @@ namespace NeoAxis
 					Component obj = owner.ControlledObject;
 					if( obj != null )
 					{
-						//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!может иконку показывать
 
 						string result = null;
 
@@ -786,7 +786,7 @@ namespace NeoAxis
 		//!!!!
 		//public class Link
 		//{
-		//	//!!!!пїЅпїЅпїЅпїЅ
+		//	//!!!!было
 		//	//FlowchartNode owner;
 
 		//	string outputName = "";
@@ -795,13 +795,13 @@ namespace NeoAxis
 
 		//	//
 
-		//	//!!!!пїЅпїЅпїЅпїЅ
+		//	//!!!!было
 		//	//public Link( FlowchartNode owner )
 		//	//{
 		//	//	this.owner = owner;
 		//	//}
 
-		//	//!!!!пїЅпїЅпїЅпїЅ
+		//	//!!!!было
 		//	//[Browsable( false )]
 		//	//public FlowchartNode Owner
 		//	//{
@@ -887,7 +887,7 @@ namespace NeoAxis
 			}
 		}
 
-		//[Category( "General" )]//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//[Category( "General" )]//!!!!везде категории
 		//[DefaultValue( 11 )]
 		//[Editor( typeof( IntegerValueEditor ), typeof( UITypeEditor ) )]
 		//[EditorLimitsRangeI( 4, 50 )]
@@ -920,7 +920,7 @@ namespace NeoAxis
 			set { comment = value; }
 		}
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!удалить несуществующие связи после загрузки
 
 		//public virtual bool Load( TextBlock block, out string error )
 		//{
@@ -945,14 +945,14 @@ namespace NeoAxis
 		//	}
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 		//public virtual void SettingsClickButton( string button ) { }
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 
 		//public void AddLink( string thisNodeOutputPin, FlowchartNode nodeTo, string pinTo )
 		//{
-		//	Link link = new Link();//!!!!пїЅпїЅпїЅпїЅ this );
+		//	Link link = new Link();//!!!!было this );
 		//	link.OutputName = thisNodeOutputPin;
 		//	link.InputNode = nodeTo.Name;
 		//	link.InputName = pinTo;
@@ -968,16 +968,16 @@ namespace NeoAxis
 		//	ParentFlowchart.backwardLinkCache = null;
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 
-		////!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅ, пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		////!!!!как помечать о том, что надо обновить. может версия внутри дикшенери
 		//[Browsable( false )]
 		//public Dictionary<string, string> InternalParameters
 		//{
 		//	get { return internalParameters; }
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 
 		//public bool IsInternalParameterDefined( string name )
 		//{
@@ -1029,7 +1029,7 @@ namespace NeoAxis
 		//	SettingsNeedUpdate();
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 		//public List<Link> GetAllOutputLinks( string outputPinName )
 		//{
 		//	List<Link> list = new List<Link>();
@@ -1051,7 +1051,7 @@ namespace NeoAxis
 		//   return null;
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 		//public bool GetFirstValidOutputLink( string outputPinName, out Link link, out FlowchartNode inputNode, out int inputPinIndex )
 		//{
 		//	foreach( Link link2 in links )
@@ -1100,7 +1100,7 @@ namespace NeoAxis
 		//	return null;
 		//}
 
-		//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//!!!!где вызывать?
 		//	SettingsNeedUpdate();
 
 		//protected override void OnClone( Metadata.CloneContext context, Component newObject )
@@ -1118,7 +1118,7 @@ namespace NeoAxis
 		//	SettingsNeedUpdate();
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 		//public virtual bool IsFlowEntry()
 		//{
 		//	return false;
@@ -1162,7 +1162,7 @@ namespace NeoAxis
 				{
 					var p = m as Metadata.Property;
 
-					//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ. пїЅ пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ COntentBrowser пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!унифицировать это всё. в том же гриде и COntentBrowser подобно
 					if( p != null && p.Browsable && !p.Static )
 					{
 						bool add = true;
@@ -1204,7 +1204,7 @@ namespace NeoAxis
 							bool isFlow = MetadataManager.GetTypeOfNetType( typeof( FlowInput ) ).IsAssignableFrom( p.TypeUnreferenced );
 							if( isFlow )
 							{
-								//!!!!пїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+								//!!!!так? всегда на правую сторону
 								if( p.ReadOnly )
 								{
 									if( mode2 == ModeEnum.Default || mode2 == ModeEnum.Inputs )
@@ -1240,7 +1240,7 @@ namespace NeoAxis
 								bool mergeIndexWithPreviousItem = false;
 								if( representation.Items.Count != 0 )
 								{
-									//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+									//!!!!можно атрибут юзать
 
 									if( isFlow && !p.ReadOnly && previousIsFlowAndReadOnly )
 										mergeIndexWithPreviousItem = true;
@@ -1292,7 +1292,7 @@ namespace NeoAxis
 					representation = new Representation( this );
 				RepresentationUpdate();
 
-				//!!!!пїЅпїЅпїЅпїЅ
+				//!!!!было
 				//for( int n = 0; n < settingsCached.Inputs.Length; n++ )
 				//{
 				//	settingsCached.Inputs[ n ].index = n;

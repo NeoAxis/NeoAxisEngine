@@ -110,7 +110,7 @@ namespace NeoAxis
 
 		static OgreSceneManager sceneManager;
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!неудаленное может тут накапливаться в оконныъ приложениях
 		static RenderWindow applicationRenderWindow;
 
 		static internal ESet<RenderTarget> renderTargets = new ESet<RenderTarget>();
@@ -120,18 +120,18 @@ namespace NeoAxis
 		//static internal Dictionary<IntPtr, RenderCamera> cameras = new Dictionary<IntPtr, RenderCamera>();
 		static internal ESet<CanvasRendererImpl> canvasRenderers = new ESet<CanvasRendererImpl>();
 
-		//!!!!!пїЅпїЅпїЅпїЅ
-		//пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅ пїЅпїЅпїЅ step. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ?
+		//!!!!!было
+		//для каждой карты своё получается, раз там step. как для тиков будет?
 		//float updateViewportTime;//frameRenderTime;
 		//float updateViewportTimeStep;//frameRenderTimeStep;
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-		//!!!!!пїЅпїЅпїЅпїЅ
+		//!!!!выставлять
+		//!!!!!было
 		//float previousUpdateViewportTime;
 
 		//!!!!!
 		//bool enableTimeProgress = true;
 
-		//!!!!!пїЅпїЅпїЅпїЅ
+		//!!!!!надо
 		//internal RenderStatisticsInfo statistics = new RenderStatisticsInfo();
 
 		static unsafe MyOgreLogListener* logListener;
@@ -296,7 +296,7 @@ namespace NeoAxis
 
 		//public void UpdateRenderTargets( IList<RenderTarget> renderTargets, bool swapBuffers )
 		//{
-		//	//!!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ render time
+		//	//!!!!!про первое render time
 
 		//	//!!!!!beginNewRenderFrame
 
@@ -316,10 +316,10 @@ namespace NeoAxis
 		//		  //      Log.Fatal( "RendererWorld: _RenderOneFrame: Unable to render frame, because right a now new frame is already during rendering." );
 
 
-		//!!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!!взять из метода нужное. потом удалить
 		//void UpdateRenderTargets223( RenderTarget renderTargetForUpdate, bool beginNewRenderFrame )
 		//{
-		//	//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//	//!!!!когда свапать?
 
 
 		//	//bool needChangeInsideRenderOneFrameFlag = insideRenderOneFrame == false;
@@ -359,27 +359,27 @@ namespace NeoAxis
 		//		//frameRenderTime = time;
 		//		//frameRenderTimeStep = frameRenderTime - oldTime;
 
-		//		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ step пїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//		//!!!!слишком большой step урезать?
 
-		//		//!!!!!!пїЅпїЅпїЅпїЅ
-		//		//if( !EngineApp.Instance.EnginePaused )//!!!!!!пїЅпїЅпїЅ? пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ setEnableTimeProgress
+		//		//!!!!!!надо
+		//		//if( !EngineApp.Instance.EnginePaused )//!!!!!!так? ведь сейчас не включается setEnableTimeProgress
 		//		//{
 		//		//	unsafe
 		//		//	{
 		//		//		OgreRoot.setEnableTimeProgress( RendererWorld.realRoot, EnableTimeProgress );
 		//		//		double t = (double)frameRenderTime * 1000.0;
 
-		//		//		//!!!!!пїЅпїЅ пїЅпїЅпїЅ?
+		//		//		//!!!!!не так?
 		//		//		OgreRoot.setTimerMilliseconds( RendererWorld.realRoot, (uint)t );
 		//		//	}
 		//		//}
 
-		//		//!!!!пїЅпїЅпїЅпїЅпїЅ
+		//		//!!!!иначе
 		//		////reset statistics
 		//		//statistics.BeginNewFrame();
 
 		//		//!!!!!here?
-		//		//!!!!!пїЅпїЅпїЅпїЅ
+		//		//!!!!!было
 		//		//if( !LongOperationCallbackManager.DuringCallingCallback )
 		//		//SceneManager.Instance.UpdateConstShadowSettings();
 
@@ -398,7 +398,7 @@ namespace NeoAxis
 		//		//   insideBeginRenderFrameEvent = false;
 		//		//}
 
-		//		//!!!!!пїЅпїЅпїЅ? пїЅпїЅпїЅ?
+		//		//!!!!!так? тут?
 		//		//EngineApp.Instance.Call_MainViewport_OnUpdateCameraSettings();
 		//		//EngineApp.Instance.Call_MainViewport_OnRenderUI();
 		//	}
@@ -435,7 +435,7 @@ namespace NeoAxis
 		//	////reset current pass
 		//	//SceneManager.Instance.ResetCurrentRenderPass();
 
-		//	////пїЅпїЅпїЅ пїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ, пїЅпїЅпїЅ пїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ Simulation pause.
+		//	////тут ли? обновляется там, где тик. проверить всё по тикам и Simulation pause.
 		//	////update particle systems bounds
 		//	//if( newFrame )
 		//	//{
@@ -443,7 +443,7 @@ namespace NeoAxis
 		//	//		SceneManager.Instance.UpdateParticleSystemsBounds();
 		//	//}
 
-		//	//!!!!пїЅпїЅпїЅпїЅ
+		//	//!!!!было
 		//	////recreate viewport compositors if need
 		//	//if( !RenderSystem.Instance.IsDeviceLost() )
 		//	//{
@@ -465,7 +465,7 @@ namespace NeoAxis
 		//	//   //clear not rendered debug geometries
 		//	//   foreach( RenderCamera camera in cameras.Values )
 		//	//   {
-		//	//      xx xx;//пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅ GuiRenderer?
+		//	//      xx xx;//это как с GuiRenderer?
 
 		//	//      if( !camera.lastFrameRendered )
 		//	//      {
@@ -493,7 +493,7 @@ namespace NeoAxis
 		//   UpdateRenderTargets( null, true );
 		//}
 
-		//!!!!!пїЅпїЅпїЅпїЅ
+		//!!!!!надо
 		///// <summary>
 		///// Gets the render statistics.
 		///// </summary>
@@ -502,7 +502,7 @@ namespace NeoAxis
 		//   get { return statistics; }
 		//}
 
-		//!!!!пїЅпїЅпїЅпїЅ
+		//!!!!было
 		//public void _ResetFrameRenderTimeAndRenderTimeStep()
 		//{
 		//	frameRenderTime = EngineApp.Instance.Time;
@@ -715,7 +715,7 @@ namespace NeoAxis
 			//		EngineApp.InitSettings.RenderingDeviceIndex );
 			//}
 
-			////!!!!!!пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ NULL пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+			////!!!!!!всё таки выключать можно для NULL рендеринга?
 			////renderSystem.MaxPixelShadersVersion = MaxPixelShadersVersions.PS30;
 			////renderSystem.MaxVertexShadersVersion = MaxVertexShadersVersions.VS30;
 			//RenderingSystem.Direct3DFPUPreserve = EngineApp.InitSettings.RenderingDirect3DFPUPreserve;
@@ -802,8 +802,8 @@ namespace NeoAxis
 
 			EngineFontManager.Shutdown();
 
-			//!!!!!temp. пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ?
-			//!!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅ пїЅпїЅпїЅ?
+			//!!!!!temp. как делать?
+			//!!!!!какие еще ресурсы так удалять? и где?
 			//delete resources of renderer
 			//{
 			//	List<Resource> toDelete = new List<Resource>();
@@ -862,7 +862,7 @@ namespace NeoAxis
 			//!!!!
 			var message = OgreNativeWrapper.GetOutString( messagePointer, false );
 
-			////!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ?
+			////!!!!только из основного может прийти?
 			//EngineThreading.CheckMainThread();
 
 

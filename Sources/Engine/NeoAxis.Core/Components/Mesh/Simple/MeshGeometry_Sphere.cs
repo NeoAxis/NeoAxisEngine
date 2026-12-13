@@ -73,7 +73,7 @@ namespace NeoAxis
 		public event Action<MeshGeometry_Sphere> RadiusChanged;
 		ReferenceField<double> _radius = 0.5;
 
-		//!!!!defaults. ����� ���
+		//!!!!defaults. везде так
 		/// <summary>
 		/// The number of horizontal segments used.
 		/// </summary>
@@ -87,7 +87,7 @@ namespace NeoAxis
 			{
 				if( value < 3 )
 					value = new Reference<int>( 3, value.GetByReference );
-				//!!!!����� ������� �����
+				//!!!!очень большое число
 
 				if( _segmentsHorizontal.BeginSet( this, ref value ) )
 				{
@@ -117,7 +117,7 @@ namespace NeoAxis
 			{
 				if( value < 2 )
 					value = new Reference<int>( 2, value.GetByReference );
-				//!!!!����� ������� �����
+				//!!!!очень большое число
 
 				if( _segmentsVertical.BeginSet( this, ref value ) )
 				{
@@ -189,7 +189,7 @@ namespace NeoAxis
 
 		public override void GetProceduralGeneratedData( ref VertexElement[] vertexStructure, ref byte[] vertices, ref int[] indices, ref Material material, ref byte[] voxelData, ref byte[] clusterData, ref Mesh.StructureClass structure )
 		{
-			//!!!!!����� ���� �� �� ��������� ���� ����� �� ���������
+			//!!!!!можно было бы не обновлять если такие же параметры
 
 			vertexStructure = StandardVertex.MakeStructure( StandardVertex.Components.StaticOneTexCoord, true, out int vertexSize );
 			unsafe

@@ -17,14 +17,14 @@ namespace NeoAxis
 	/// </summary>
 	class ShaderGenerator
 	{
-		//!!!!������ �������� ��������, ����� �� ���� ������������
+		//!!!!другой алгоритм генерить, чтобы не было дублирований
 
 		string parametersNamePrefix;
 
 		int variableNameCounter = 1;
 		int parameterNameCounter = 1;
 
-		//������������ �� ������ Process
+		//выставляется из метода Process
 		int textureRegisterCounter;// = 10;
 								   //int samplerRegisterCounter = 10;
 
@@ -69,7 +69,7 @@ namespace NeoAxis
 			public class TextureItem
 			{
 				public ShaderTextureSample component;
-				//!!!!��� � ����������
+				//!!!!что с семплерами
 				public string nameInShader;
 				//!!!!
 				public int textureRegister;
@@ -371,7 +371,7 @@ namespace NeoAxis
 								s.Append( returnLine );
 							//var typeString = GetTypeString( item.type, false );
 							//!!!!bgfx
-							//!!!!mat3, mat4 ���
+							//!!!!mat3, mat4 еще
 							var line = string.Format( "uniform vec4 {0};", item.nameInShader );
 							//var line = string.Format( "{0} {1};", typeString, item.nameInShader );
 							s.Append( line );
@@ -388,7 +388,7 @@ namespace NeoAxis
 								s.Append( returnLine );
 							//var typeString = GetTypeString( item.type, false );
 							//!!!!bgfx
-							//!!!!mat3, mat4 ���
+							//!!!!mat3, mat4 еще
 							var line = string.Format( "uniform vec4 {0};", item.nameInShader );
 							//var line = string.Format( "{0} {1};", typeString, item.nameInShader );
 							s.Append( line );
@@ -638,7 +638,7 @@ namespace NeoAxis
 					{
 						iReference.GetMember( variableToCreate.owner, out object outObject, out Metadata.Member outMember );
 
-						//!!!!������ ����������? ��������� �������� ���� ������?
+						//!!!!только компоненты? статичные свойства тоже нельзя?
 						var component = outObject as Component;
 						if( component != null )
 						{
@@ -680,9 +680,9 @@ namespace NeoAxis
 							{
 								//texture sample
 
-								//!!!!�� ������ 2D
+								//!!!!не только 2D
 
-								//!!!!sampler: ���� ���
+								//!!!!sampler: пока так
 
 								bool useSourceTexture;
 								if( shaderTextureSample.TextureType.Value == ShaderTextureSample.TextureTypeEnum.Mask )

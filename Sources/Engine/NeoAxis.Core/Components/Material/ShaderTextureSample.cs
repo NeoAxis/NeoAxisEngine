@@ -79,7 +79,7 @@ namespace NeoAxis
 			get { return Vector4.Zero; }
 		}
 
-		//!!!!���������� ��� 'L' ��� L8, L16 ��������
+		//!!!!показывать как 'L' для L8, L16 форматов
 		[ShaderGenerationPropertyPostfix( "r" )]
 		public double R
 		{
@@ -178,7 +178,6 @@ namespace NeoAxis
 				data.NodeImage = Texture.Value;
 			else
 			{
-				//!!!!���?
 				var res = ResourceManager.LoadResource( @"Base\Images\Grid256.png", true );
 				if( res != null )
 					data.NodeImage = res.ResultComponent as ImageComponent;
@@ -201,7 +200,6 @@ namespace NeoAxis
 		//	{
 		//		if( !Texture.ReferenceSpecified )
 		//		{
-		//			//!!!!���?
 		//			var res = ResourceManager.LoadResource( @"Base\Textures\Grid256.png", true );
 		//			if( res != null )
 		//				return res.ResultComponent as Texture;

@@ -287,7 +287,7 @@ namespace NeoAxis
 
 										var normalsRot = tr.Rotation;
 
-										//!!!!РЅР° РєСЂР°СЏС… СЂРёР±Р±РѕРЅ РёР»Рё РїРѕСЃРµСЂРµРґРёРЅРµ Р»РёСЃС‚Р°
+										//!!!!на краях риббон или посередине листа
 										if( element.VolumeNormalsDegree != 0 )
 										{
 											{

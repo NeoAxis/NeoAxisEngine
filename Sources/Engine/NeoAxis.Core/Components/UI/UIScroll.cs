@@ -207,8 +207,6 @@ namespace NeoAxis
 
 		void UpdateValueByCursor( Vector2? cursorScreenPosition = null )
 		{
-			//!!!!может в стиль
-
 			var rectangle = GetScreenRectangle() * new Vector2( ParentContainer.AspectRatio, 1 );
 			//var baseSize = GetScreenTextureBaseSize();
 			//rectangle.LeftTop *= baseSize;
@@ -332,7 +330,6 @@ namespace NeoAxis
 		//	get { return barControl; }
 		//	set
 		//	{
-		//		//!!!!!видать по другому это всё
 		//		Log.Fatal( "impl" );
 		//		//if( barControl != null )
 		//		//	Controls.Remove( barControl );

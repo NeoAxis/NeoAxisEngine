@@ -1182,11 +1182,6 @@ namespace NeoAxis
 							//				var position = new Vector3I( x, y, z );
 
 
-							//				zzzzz;
-							//				//!!!!угловая или нет. в угловой можно увидеть все стороны
-
-							//				zzzzz;
-
 							//				var element = GetSuitableCellElement( random, cellElements, cellModifiers, position );
 							//				if( element != null )
 							//				{
@@ -1204,7 +1199,6 @@ namespace NeoAxis
 							//					//var cullingByCameraDirectionLocalNormal = Vector3F.Zero;
 
 
-							//					//!!!!угловые
 
 
 							//					//!!!!
@@ -1354,8 +1348,6 @@ namespace NeoAxis
 
 		public LogicalData GetLogicalData()// bool canCreate = true )
 		{
-			//!!!!если сейчас внутри вызова. где еще так. visual data, другие компоненты
-
 			if( logicalData == null && EnabledInHierarchyAndIsInstance )//&& canCreate )
 			{
 				logicalData = new LogicalData();
@@ -1435,7 +1427,7 @@ namespace NeoAxis
 			return group;
 		}
 
-		//!!!!удалять элементы? где еще так
+		//!!!!delete elements? where else
 		ushort GetOrCreateGroupOfObjectsElement( GroupOfObjects group, Mesh mesh, Material replaceMaterial )//, bool collision )
 		{
 			var key = (mesh, replaceMaterial/*, collision*/);
@@ -1490,7 +1482,6 @@ namespace NeoAxis
 
 		//		var obj = new GroupOfObjects.Object( elementIndex, 0, 0, GroupOfObjects.Object.FlagsEnum.Enabled | GroupOfObjects.Object.FlagsEnum.Visible, pos, rot, scl, Vector4F.Zero, color, Vector4F.Zero, Vector4F.Zero );
 
-		//		//!!!!может обновление сразу вызывается, тогда не круто
 		//		var objects = group.ObjectsAdd( &obj, 1 );
 		//		visualData.groupOfObjectObjects.AddRange( objects );
 		//	}
@@ -1758,11 +1749,6 @@ namespace NeoAxis
 
 		//private void Scene_ViewportUpdateBefore( Scene scene, Viewport viewport, Viewport.CameraSettingsClass overrideCameraSettings )
 		//{
-		//	//!!!!лучше всё же в OnGetRenderSceneData
-		//	//хотя SpaceBounds видимо больше должен быть, учитывать габариты мешей
-		//	//когда долго не видим объект, данные можно удалять. лишь бы не было что создается/удаляется каждый раз
-
-		//	//!!!!может VisibleInHierarchy менять флаг в объектах
 
 		//	if( VisibleInHierarchy )
 		//		GetVisualData();

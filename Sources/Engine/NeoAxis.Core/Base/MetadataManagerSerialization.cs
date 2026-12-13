@@ -178,10 +178,6 @@ namespace NeoAxis
 
 						if( value != null )
 						{
-							//!!!!где еще также сделать
-
-							//!!!!можно было бы еще конвертить в похожий тип. например float в double
-
 							bool equal = false;
 							if( context.UseDefaultValue && defaultValue != null )//if( defaultValue != null )
 							{
@@ -384,8 +380,6 @@ namespace NeoAxis
 
 									for( int n = 0; n < strings.Length; n++ )
 									{
-										//!!!!!check exception. где еще
-
 										var s = strings[ n ];
 										var v = (char)int.Parse( s );
 										methodSetValue.Invoke( value, new object[] { v, n } );
@@ -501,9 +495,8 @@ namespace NeoAxis
 								return;
 							}
 
-							//!!!!int[] можно тоже зиповать как byte[]. на небольших значениях можно конвертить в ushort[], short[]
 
-							//толку нет, почти такой же размер
+							//no sense. close to similar size
 							////special format for big int[]
 							//if( value is int[] )
 							//{
@@ -580,7 +573,7 @@ namespace NeoAxis
 								if( elementValue != null )
 								{
 									var member = new ContainerElementData( n.ToString(), elementType, elementValue );
-									//!!!!value странно
+									//!!!!value strange
 									if( !Serialization_SaveMemberRecursive( context, ref value, member, b, out var error2 ) )
 									{
 										error = error2;
@@ -595,7 +588,7 @@ namespace NeoAxis
 				serializableTypes_Array.clone =
 					delegate ( Metadata.CloneContext context, object sourceObject, object newObject, Metadata.Property property, ref object value )
 					{
-						//!!!!!!не только одноуровневые поддерживать
+						//!!!!support not only 1 level
 						if( value.GetType().GetArrayRank() != 1 )
 							Log.Fatal( "Only one rank arrays supports cloning. value.GetType().GetArrayRank() != 1" );
 
@@ -665,7 +658,6 @@ namespace NeoAxis
 							type.GetNetType().GetMethod( "Clear", new Type[ 0 ] ).Invoke( value, new object[ 0 ] );
 						}
 
-						//!!!!!число по сути только списку
 						int count = int.Parse( b.GetAttribute( "Count", "0" ) );
 						if( count != 0 )
 						{
@@ -733,8 +725,6 @@ namespace NeoAxis
 
 									foreach( var s in strings )
 									{
-										//!!!!!check exception. где еще
-
 										methodAdd.Invoke( value, new object[] { (char)int.Parse( s ) } );
 									}
 
@@ -839,9 +829,6 @@ namespace NeoAxis
 						int count = (int)value.GetType().GetProperty( "Count" ).GetValue( value, null );
 						b.SetAttribute( "Count", count.ToString() );
 
-						//!!!!!можно делить на части если большие. везде так
-						//!!!!!еще можно сохранять в более бинарном виде
-
 						var referenceList = value as IReferenceList;
 
 						Type elementNetType;
@@ -918,7 +905,7 @@ namespace NeoAxis
 								if( elementValue != null )
 								{
 									ContainerElementData member = new ContainerElementData( n.ToString(), elementType, elementValue );
-									//!!!!value странно
+									//!!!!value strange
 									if( !Serialization_SaveMemberRecursive( context, ref valueEnumerate, member, b, out var error2 ) )
 									{
 										error = error2;
@@ -1082,7 +1069,7 @@ namespace NeoAxis
 
 							{
 								ContainerElementData member = new ContainerElementData( "Key", GetTypeOfNetType( elementKey.GetType() ), elementKey );
-								//!!!!value странно. не юзается вроде как
+								//!!!!value strange, not used?
 								if( !Serialization_SaveMemberRecursive( context, ref pair, member, elementBlock, out var error2 ) )
 								{
 									error = error2;
@@ -1093,7 +1080,7 @@ namespace NeoAxis
 							if( elementValue != null )
 							{
 								ContainerElementData member = new ContainerElementData( "Value", GetTypeOfNetType( elementValue.GetType() ), elementValue );
-								//!!!!value странно. не юзается вроде как
+								//!!!!value strange, not used?
 								if( !Serialization_SaveMemberRecursive( context, ref pair, member, elementBlock, out var error2 ) )
 								{
 									error = error2;
@@ -1174,7 +1161,6 @@ namespace NeoAxis
 			//				type.GetNetType().GetMethod( "Clear", new Type[ 0 ] ).Invoke( value, new object[ 0 ] );
 			//			}
 
-			//			//!!!!!число по сути только списку
 			//			int count = int.Parse( b.GetAttribute( "Count", "0" ) );
 			//			if( count != 0 )
 			//			{
@@ -1271,9 +1257,6 @@ namespace NeoAxis
 			//			int count = (int)value.GetType().GetProperty( "Count" ).GetValue( value, null );
 			//			b.SetAttribute( "Count", count.ToString() );
 
-			//			//!!!!!можно делить на части если большие. везде так
-			//			//!!!!!еще можно сохранять в более бинарном виде
-
 			//			var elementNetType = GetGenericArgumentInBaseTypes( value.GetType(), containerType, 0 );
 			//			var elementType = GetTypeOfNetType( elementNetType );
 
@@ -1295,7 +1278,6 @@ namespace NeoAxis
 			//					var reference = (IReference)elementValue;
 			//					if( reference.ReferenceSpecified )
 			//					{
-			//						//!!!!где еще так?
 			//						string typeName = "";
 			//						//if( !elementType.GetNetType().IsValueType )
 			//						//{
@@ -1324,7 +1306,7 @@ namespace NeoAxis
 			//					{
 			//						ContainerElementData member = new ContainerElementData( n.ToString(), elementType, elementValue );
 			//						string error2 = "";
-			//						//!!!!value странно
+			//						//!!!!value strange
 			//						if( !Serialization_SaveMemberRecursive( context, ref valueEnumerate, member, b, out error2 ) )
 			//						{
 			//							//!!!!!
@@ -1504,7 +1486,7 @@ namespace NeoAxis
 
 					//default implementation
 					{
-						//!!!!для Reference<> default value сделать
+						//!!!!for Reference<> make default value
 
 						TextBlock memberBlock = block.AddChild( parameterName );
 
@@ -1602,7 +1584,7 @@ namespace NeoAxis
 					//!!!!
 
 					//if( value != null )
-					////!!!!!так?
+					////!!!!!good?
 					////if( !Equals( value, SimpleTypesUtils.GetDefaultValue( parameterType ) ) )
 					//{
 					//	//!!!!
@@ -1641,7 +1623,7 @@ namespace NeoAxis
 			//	},
 			//	delegate ( Metadata.SaveContext context, Metadata.TypeInfo type, string parameterName, TextBlock block, object value, bool defaultValueSpecified, object defaultValue, ref string error )
 			//	{
-			//		//!!!!!так?
+			//		//!!!!!good?
 			//		//if( !Equals( value, SimpleTypesUtils.GetDefaultValue( parameterType ) ) )
 			//		{
 			//			block.SetAttribute( parameterName, value.ToString() );
@@ -1713,7 +1695,6 @@ namespace NeoAxis
 				//create object
 				object value = currentValue;
 
-				//if( value != null )//!!!!!!так? а если default value не null?
 				TextBlock memberBlock = block.FindChild( member.ParameterName );
 				if( memberBlock != null )
 				{
@@ -1728,11 +1709,7 @@ namespace NeoAxis
 							return false;
 						}
 
-						//!!!!!возможно нужно сделать, чтобы можно было юзать текуший объект. грузить только параметры.
-						//!!!!!обрабатывать ошибки?
 						value = type.InvokeInstance( null );
-
-						//!!!!!new, раньше было внутри
 					}
 					else
 					{
@@ -1746,7 +1723,6 @@ namespace NeoAxis
 						}
 					}
 
-					//!!!!!new, раньше было внутри
 					if( value != null )
 					{
 						if( !LoadSerializableMembers( context, value, memberBlock, out error ) )
@@ -1791,8 +1767,6 @@ namespace NeoAxis
 					var type = property.Serializable;
 					if( type == SerializeType.Enable || ( type == SerializeType.Auto && property.Browsable && !property.ReadOnly ) )
 					{
-						//!!!!может еще что-то проверять
-
 						//var memberData = new MetadataPropertyData( property );
 
 						//if( !Serialization_LoadMemberRecursive( context, ref obj, memberData, block, out var error2 ) )
@@ -1804,8 +1778,6 @@ namespace NeoAxis
 						return true;
 					}
 				}
-
-				//!!!!другое
 
 				return false;
 			}
@@ -1828,8 +1800,6 @@ namespace NeoAxis
 						}
 					}
 				}
-
-				//!!!!другое
 
 				error = "";
 				return true;
@@ -1883,11 +1853,11 @@ namespace NeoAxis
 			{
 				object value = member.GetValue( obj );
 
-				//!!!!!проверять default value можно
+				//!!!!!maybe check default value
 
-				if( value != null )//!!!!!!так? а если default value не null?
+				if( value != null )
 				{
-					//!!!!где еще так?
+					//!!!!where else?
 					string typeName = "";
 					if( !member.Type.GetNetType().IsValueType )
 					{
@@ -1965,8 +1935,6 @@ namespace NeoAxis
 					}
 				}
 
-				//!!!!другое
-
 				error = "";
 				return true;
 			}
@@ -1990,7 +1958,6 @@ namespace NeoAxis
 				//members
 				foreach( var member in MetadataGetMembers( sourceObject, new Metadata.GetMembersContext( false ) ) )
 				{
-					//!!!!!если разные классы. TypeInfo еще
 					if( sourceObject.GetType() != newObject.GetType() )
 						Log.Fatal( "Clone: Different types. obj.GetType() != newObject.GetType()." );
 
@@ -2113,7 +2080,6 @@ namespace NeoAxis
 						}
 					}
 
-					//!!!!!другие типы мемберов
 				}
 			}
 
@@ -2125,7 +2091,6 @@ namespace NeoAxis
 					obj = cloneable.Clone();
 				else
 				{
-					//!!!!!так?
 					object newObject = GetTypeOfNetType( obj.GetType() ).InvokeInstance( null );
 					CloneMemberValues( context, obj, newObject );
 

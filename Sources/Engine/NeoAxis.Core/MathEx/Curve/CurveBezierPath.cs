@@ -21,7 +21,7 @@ namespace NeoAxis
 		public unsafe override void CalculateValueByTime( double time, out Vector3 result )
 		{
 			//!!!!slowly
-			//!!!!������ �������� �������. ��� ����� ����������
+			//!!!!искать делением пополам. или метод встроенный
 
 			for( int nInterval = 0; nInterval < Points.Count - 1; nInterval++ )
 			{
@@ -63,7 +63,7 @@ namespace NeoAxis
 		//public unsafe override Vector3 CalculateValueByTime( double time )
 		//{
 		//	//!!!!slowly
-		//	//!!!!������ �������� �������. ��� ����� ����������
+		//	//!!!!искать делением пополам. или метод встроенный
 
 		//	for( int nInterval = 0; nInterval < Points.Count - 1; nInterval++ )
 		//	{

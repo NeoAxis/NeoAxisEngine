@@ -201,7 +201,6 @@ namespace NeoAxis
 		//!!!!VolumeDamage, VolumeImpulse
 
 
-		////!!!!сделать как итемы, чтобы расширять? как в MeshInSpace. с другой стороны Item сложнее настраивать, чем просто тип выбрать. где еще так
 		///// <summary>
 		///// The list of objects to create when the bullet get a collision.
 		///// </summary>

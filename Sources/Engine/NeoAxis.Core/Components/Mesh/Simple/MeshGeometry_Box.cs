@@ -19,7 +19,7 @@ namespace NeoAxis
 		/// </summary>
 		[Serialize]
 		[DefaultValue( "1 1 1" )]
-		//!!!!applicable range. ������� ��������� �������� � �������� ������.
+		//!!!!applicable range. сделать поддержку крутилок в чилдовых итемах.
 		public Reference<Vector3> Dimensions
 		{
 			get { if( _dimensions.BeginGet() ) Dimensions = _dimensions.Get( this ); return _dimensions.value; }
@@ -170,8 +170,8 @@ namespace NeoAxis
 		//public event Action<MeshData_Parallelepiped> SegmentsVerticalChanged;
 
 
-		//!!!!�����������
-		//!!!!���������� ����� ��� Shape volume
+		//!!!!полусферной
+		//!!!!закрытость сферы как Shape volume
 
 
 		/////////////////////////////////////////
@@ -269,7 +269,7 @@ namespace NeoAxis
 			//			pVertex->position = positions[ n ].ToVec3F();
 			//			pVertex->normal = normals[ n ].ToVec3F();
 
-			//			//!!!!temp. ���-�� ��������� ������ �����������?
+			//			//!!!!temp. как-то указывать способ натягивания?
 			//			pVertex->texCoord = pVertex->position.ToVec2() * 2;
 
 			//			pVertex++;

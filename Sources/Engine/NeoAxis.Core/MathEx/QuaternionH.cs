@@ -602,7 +602,7 @@ namespace NeoAxis
 		//	set { this = value.ToQuaternion(); }
 		//}
 
-		////!!!![AutoConvertType]? РіРґРµ РµС‰Рµ С‚Р°Рє
+		////!!!![AutoConvertType]? где еще так
 		//[MethodImpl( MethodImplOptions.AggressiveInlining | (MethodImplOptions)512 )]
 		//public AnglesF ToAngles()
 		//{

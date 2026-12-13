@@ -7,8 +7,6 @@ using System.IO;
 
 namespace NeoAxis
 {
-	//!!!!!�������� optimize code � ������� ��� �������
-
 	/// <summary>
 	/// Defines a directory for virtual file system.
 	/// </summary>
@@ -30,7 +28,7 @@ namespace NeoAxis
 			if( VirtualFileSystem.LoggingFileOperations )
 				Log.Info( "Logging file operations: VirtualDirectory.Exists( \"{0}\" )", path );
 
-			//!!!!��� ��� �� �������������� � ���������? � ���� ��? ����� ��� �� ������ ��������
+			//!!!!как это всё переопределять и дополнять? и надо ли? может это на уровне ресурсов
 
 			string realPath = VirtualPathUtility.GetRealPathByVirtual( path );
 			if( Directory.Exists( realPath ) )

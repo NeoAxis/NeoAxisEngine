@@ -427,7 +427,6 @@ namespace NeoAxis
 			{
 				List<object> result = new List<object>();
 
-				//!!!!РјРѕР¶РµС‚ СЌС‚Рѕ РІ Metadata.Property?
 				//Category
 				if( attributeType.IsAssignableFrom( typeof( CategoryAttribute ) ) )
 				{
@@ -460,7 +459,6 @@ namespace NeoAxis
 				//always obj == Owner
 				var c = (CSharpScript)obj;
 
-				//!!!!С‚Р°Рє?
 				if( allowInvoke && invoke && !c.FlowSupport )
 					c.Invoke();
 
@@ -473,8 +471,6 @@ namespace NeoAxis
 						IReference iReference = value as IReference;
 						if( iReference != null )
 						{
-							//!!!!try catch? РіРґРµ РµС‰Рµ С‚Р°Рє
-
 							//get value by reference
 							//!!!!
 							value = iReference.GetValue( obj );
@@ -787,7 +783,7 @@ namespace NeoAxis
 					//	{
 					//		var parameter = method.Parameters[ nParameter ];
 
-					//		////!!!!РёРјСЏ РµС‰Рµ РєР°Рє-С‚Рѕ С„РёРєСЃРёС‚СЊ?
+					//		////!!!!имя еще как-то фиксить?
 					//		//string name = null;
 					//		//!!!!
 					//		//if( parameter.ReturnValue )
@@ -795,7 +791,7 @@ namespace NeoAxis
 					//		//if( name == null )
 					//		var name = parameter.Name.Substring( 0, 1 ).ToUpper() + parameter.Name.Substring( 1 );
 
-					//		//!!!!РїРѕРґРґРµСЂР¶Р°С‚СЊ ByReference. РµС‰Рµ РєР°РєРёРµ?
+					//		//!!!!поддержать ByReference. еще какие?
 					//		bool readOnly = parameter.Output || parameter.ReturnValue;
 
 					//		//!!!!
@@ -831,7 +827,7 @@ namespace NeoAxis
 					//		properties.Add( p );
 					//		propertyBySignature[ p.Signature ] = p;
 
-					//		//!!!!С‚Р°Рє? РµСЃР»Рё РЅРµСЃРєРѕР»СЊРєРѕ?
+					//		//!!!!так? если несколько?
 					//		if( parameter.ReturnValue )
 					//			propertyMethodReturnParameter = p;
 					//		else
@@ -862,7 +858,6 @@ namespace NeoAxis
 				properties.Add( prop );
 				propertyBySignature[ prop.Signature ] = prop;
 
-				//!!!!С‚Р°Рє? РµСЃР»Рё РЅРµСЃРєРѕР»СЊРєРѕ?
 				if( parameter.ReturnValue )
 					propertyMethodReturnParameter = prop;
 				else
@@ -872,14 +867,13 @@ namespace NeoAxis
 
 		MethodParameterPropertyImpl OneMethod_AddPropertyOfParameter( Metadata.Parameter parameter )
 		{
-			////!!!!РёРјСЏ РµС‰Рµ РєР°Рє-С‚Рѕ С„РёРєСЃРёС‚СЊ?
 			string name = null;
 			if( parameter.ReturnValue )
 				name = "ReturnValue";
 			else
 				name = parameter.Name.Substring( 0, 1 ).ToUpper() + parameter.Name.Substring( 1 );
 
-			//!!!!РїРѕРґРґРµСЂР¶Р°С‚СЊ ByReference. РµС‰Рµ РєР°РєРёРµ?
+			//!!!!поддержать ByReference. еще какие?
 			bool readOnly = parameter.Output || parameter.ReturnValue || parameter.ByReference;
 			//bool readOnly = parameter.Output || parameter.ReturnValue;
 
@@ -1002,12 +996,11 @@ namespace NeoAxis
 
 		/////////////////////////////////////////
 		//Invoke Method
-
+		
 		public virtual void GetFlowGraphRepresentationData( FlowGraphRepresentationData data )
 		{
 			if( compiledOneMethod != null )
 			{
-				//!!!!РјРѕР¶РµС‚ РїРѕ РґСЂСѓРіРѕРјСѓ
 				data.NodeTitle = compiledOneMethod.ToString();
 
 				if( cachedFlowGraphNodeImageScriptPrinter == null )
@@ -1017,7 +1010,7 @@ namespace NeoAxis
 					//cachedFlowGraphNodeImageScriptPrinter = new ScriptPrinter() { FontSize = 10, BackgroundBrush = System.Windows.Media.Brushes.Gray };
 				}
 
-				//!!!!РїСЂР°РІРёР»СЊРЅРµРµ Р·РЅР°С‚СЊ РєР°РєРѕРµ С‚РѕС‡РЅРѕ СЂР°Р·СЂРµС€РµРЅРёРµ. С‚Р°РєР¶Рµ СЃРєСЂРёРїС‚ РјРѕР¶РµС‚ РѕРґРЅРѕРІСЂРµРјРµРЅРЅРѕ Р±С‹С‚СЊ РІ РЅРµСЃРєРѕР»СЊРєРёС… СЂР°Р·РЅС‹С… РЅРѕРґР°С… СЂР°Р·РЅС‹С… СЂР°Р·РјРµСЂРѕРІ.
+				//!!!!правильнее знать какое точно разрешение. также скрипт может одновременно быть в нескольких разных нодах разных размеров.
 				if( cachedFlowGraphNodeImage == null )
 					cachedFlowGraphNodeImage = cachedFlowGraphNodeImageScriptPrinter.PrintToTexture( Code, new Vector2I( 512, 256 ) );
 				//if( cachedNodeTexture == null )
@@ -1072,8 +1065,8 @@ namespace NeoAxis
 				{
 					var value = ReferenceUtility.GetUnreferencedValue( propertyMethodParameters[ n ].GetValue( this, null, false ) );
 
-					//РїРѕРґРІРёСЃР°РµС‚ С‚РѕР»СЊРєРѕ РІ РґРµР±Р°РіРіРµСЂРµ.
-					////!!!!С‡С‚РѕР±С‹ РЅРµ РїРѕРґРІРёСЃР°Р»Рѕ. РґР°Р¶Рµ СЃ try, catch. РЅР° int.Parse
+					//подвисает только в дебаггере.
+					////!!!!чтобы не подвисало. даже с try, catch. на int.Parse
 					//{
 					//	var type = propertyMethodParameters[ n ].TypeUnreferenced;
 
@@ -1088,7 +1081,7 @@ namespace NeoAxis
 
 				//if( compiledOneMethod.Static )//|| method.Constructor || obj != null )
 				{
-					//!!!!РїРѕРєР° С‚Р°Рє
+					//!!!!пока так
 					try
 					{
 						var result = compiledOneMethod.Invoke( obj, parameters );

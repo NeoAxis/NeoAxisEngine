@@ -258,7 +258,7 @@ namespace NeoAxis
 		{
 			//render luma
 
-			//!!!!!A8R8G8B8  пїЅпїЅпїЅ пїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ tonemapping
+			//!!!!!A8R8G8B8  где еще. когда tonemapping
 			//!!!!Optionally do AA after tonemapping?
 
 			var resultSize = actualTexture.Result.ResultSize;
@@ -447,7 +447,7 @@ namespace NeoAxis
 		{
 			base.OnEnabledInHierarchyChanged();
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!может удалять если долго не юзается
 			//if( !EnabledInHierarchy )
 			//	TAADestroyPreviousColorTexture();
 		}

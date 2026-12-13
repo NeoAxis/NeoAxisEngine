@@ -413,7 +413,7 @@ namespace Project
 				return r;
 			}
 
-			//!!!!���?
+			//!!!!here?
 			//update scroll bar properties
 			if( scrollBar != null )
 			{

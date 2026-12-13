@@ -502,7 +502,7 @@ namespace NeoAxis
 								return;
 							}
 
-							//!!!!РЅРµ СѓС‡РёС‚С‹РІР°РµС‚СЃСЏ РµСЃР»Рё С…РѕС‚РёРј Р·Р°РµС…Р°С‚СЊ РЅР° РїРµСЂРµРєСЂРµСЃС‚РѕРє
+							//!!!!не учитывается если хотим заехать на перекресток
 
 							//find end junction which need to reach
 							var endJunctionItem = endRoad.FindEndJunctionItem( context.EndTimeOnCurve, endLaneForwardDirection );
@@ -936,7 +936,7 @@ namespace NeoAxis
 			var roadMinimalDistanceBetweenPointsSquared = roadMinimalDistanceBetweenPoints * roadMinimalDistanceBetweenPoints;
 			var junctionMinimalDistanceBetweenPointsSquared = junctionMinimalDistanceBetweenPoints * junctionMinimalDistanceBetweenPoints;
 
-			//!!!!РїРµСЂРµСЃС‚СЂРѕРµРЅРёРµ РєРѕРіРґР° РЅРµС‚ junction. С‚Р°Рє Р¶Рµ РєРѕРіРґР° Р±СѓРґСѓС‚ Р±РѕР»РµРµ СЃР»РѕР¶РЅС‹Рµ junctions
+			//!!!!перестроение когда нет junction. так же когда будут более сложные junctions
 			var startLane = context.StartLane;
 
 			//calculate start lane offset from center of the road

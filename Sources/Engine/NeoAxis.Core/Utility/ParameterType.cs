@@ -57,7 +57,7 @@ namespace NeoAxis
 		//Matrix4x3,
 		Matrix4x4,
 
-		//!!!!������ ������
+		//!!!!лишние убрать
 
 		//Double,
 		//RadianD,
@@ -94,7 +94,7 @@ namespace NeoAxis
 		TextureCube,
 
 		//!!!!Shader?
-		//!!!!��� ���?
+		//!!!!что еще?
 
 
 	}

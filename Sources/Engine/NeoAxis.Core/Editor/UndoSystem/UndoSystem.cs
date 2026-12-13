@@ -43,7 +43,7 @@ namespace NeoAxis.Editor
 			this.maxLevel = maxLevel;
 		}
 
-		//!!!!!��������. � ���� ��
+		//!!!!!вызывать. а надо ли
 		public void Dispose()
 		{
 			Clear();

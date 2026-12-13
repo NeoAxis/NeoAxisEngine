@@ -1064,7 +1064,6 @@ namespace NeoAxis.Editor
 					if( drawShadows )
 						DebugGeometry.SetColor( shadowColor * new ColorValue( 1, 1, 1, 0.25 ), false );//, true );
 
-					////!!!!���?
 					////render axes of objects
 					//if( !drawShadows && Owner.Objects.Count <= 30 )
 					//{

@@ -251,7 +251,7 @@ namespace NeoAxis
 		///// Scene node.
 		//WeakPtr<Node> node_;
 
-		//РЅР°РґРѕ Р»Рё
+		//надо ли
 		//[Browsable( false )]
 		//public Bone ParentNode
 		//{

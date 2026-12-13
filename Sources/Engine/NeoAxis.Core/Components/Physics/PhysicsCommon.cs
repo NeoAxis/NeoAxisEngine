@@ -196,7 +196,7 @@ namespace NeoAxis
 			public float DistanceScale;
 			//public bool BackFaceHit;
 
-			//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ shape index, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+			//!!!!если иметь shape index, тогда может быть несколько результатов на одно тело
 			//public int ShapeIndex;
 			//public PhysicalBody Body { get; set; }
 			//public CollisionShape Shape { get; set; }
@@ -349,7 +349,7 @@ namespace NeoAxis
 
 	//!!!!impl
 
-	////!!!!пїЅ Scene?
+	////!!!!в Scene?
 	///// <summary>
 	///// The data to perform a search query of physical objects at a specified volume which is defined as transfer an object from one point to another.
 	///// </summary>
@@ -401,7 +401,7 @@ namespace NeoAxis
 	//	/// </summary>
 	//	public class ResultItem
 	//	{
-	//		//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+	//		//!!!!все параметры
 
 	//		//!!!!!
 	//		public Scene.PhysicsWorldClass.Body Body { get; set; }
@@ -423,7 +423,7 @@ namespace NeoAxis
 	//	{
 	//	}
 
-	//	//!!!!пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅпїЅ?
+	//	//!!!!что-то еще?
 	//	public PhysicsConvexSweepTestItem( Matrix4 from, Matrix4 to, int collisionFilterGroup, int collisionFilterMask, ModeEnum mode, object/*!!!!ConvexShape*/ shape, bool shapeAutoDispose )
 	//	{
 	//		this.OriginalFrom = from;

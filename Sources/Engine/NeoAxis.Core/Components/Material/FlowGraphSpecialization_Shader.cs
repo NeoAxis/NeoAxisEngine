@@ -37,7 +37,7 @@ namespace NeoAxis
 				var obj = node.CreateComponent<ShaderTextureSample>();
 				obj.Name = "Texture Sample";
 
-				//!!!!���� �� �� �������
+				//!!!!если не из ресурса
 				obj.Texture = ReferenceUtility.MakeReference<ImageComponent>( null, context.createComponentType.Name );
 
 				context.controlledObject = obj;

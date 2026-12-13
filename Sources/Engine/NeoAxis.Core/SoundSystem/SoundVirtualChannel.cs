@@ -144,7 +144,6 @@ namespace NeoAxis
 				RolloffGraph = attachedToScene.soundDefaultRolloffGraph;
 			}
 
-			//!!!!����
 			//sound.playingCount++;
 			//if( ( sound.Mode & SoundModes.Stream ) != 0 )
 			//{
@@ -163,7 +162,6 @@ namespace NeoAxis
 			if( currentRealChannel != null )
 				Log.Fatal( "SoundVirtualChannel: Stop: currentRealChannel != null." );
 
-			//!!!!����
 			//data.currentSound.playingCount--;
 			//if( data.currentSound.playingCount < 0 )
 			//	Log.Fatal( "SoundVirtualChannel: Stop: data.currentSound.playingCount < 0." );

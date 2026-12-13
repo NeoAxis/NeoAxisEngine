@@ -392,7 +392,7 @@ namespace NeoAxis
 
 		//	OnUITick( delta );
 
-		//	//!!!!РіРґРµ РµС‰Рµ РІС‹Р·С‹РІР°С‚СЊ СЌС‚Рѕ? Рё РґР»СЏ РєР°РєРёС… С‚РёРїРѕРІ РѕР±СЉРµРєС‚РѕРІ
+		//	//!!!!где еще вызывать это? и для каких типов объектов
 		//}
 
 		//Render
@@ -404,7 +404,7 @@ namespace NeoAxis
 
 		//CurrentCursor = defaultCursor;
 
-		//Р±С‹Р»Рѕ, РЅРµ РЅСѓР¶РЅРѕ
+		//было, не нужно
 		//OnRenderWithChildren();
 		//}
 
@@ -416,7 +416,7 @@ namespace NeoAxis
 			if( MouseRelativeMode )
 				currentCursor = null;
 
-			//!!!!!!focused РёРЅР°С‡Рµ РїСЂРѕРІРµСЂСЏС‚СЊ
+			//!!!!!!focused иначе проверять
 			//!!!!!!EngineApp.Instance.ApplicationWindow.Focused?
 			if( !string.IsNullOrEmpty( currentCursor ) )//!!!!!EngineApp.Instance.ApplicationWindow.Focused/*IsWindowFocused()*/ && EngineApp.Instance.IsCreated && !LongOperationCallbackManager.DuringCallingCallback )
 			{
@@ -425,7 +425,7 @@ namespace NeoAxis
 				GpuTexture texture = textureIns?.Result;
 				if( texture != null )
 				{
-					//!!!!Р±С‹Р»Рѕ
+					//!!!!было
 					//texture._ThisIsGuiTexture = true;
 
 					if( drawCursorWithPerPixelAccuracy )
@@ -673,7 +673,7 @@ namespace NeoAxis
 			{
 				aspectRatio = viewport.CanvasRenderer.AspectRatio;
 				ResetCachedScreenRectangleRecursive();
-				//!!!!Р±С‹Р»Рѕ
+				//!!!!было
 				//AfterUpdateAspectRatioRecursive();
 			}
 		}

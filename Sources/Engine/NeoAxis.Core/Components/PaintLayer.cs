@@ -294,7 +294,7 @@ namespace NeoAxis
 			if( !base.OnLoad( context, block, out error ) )
 				return false;
 
-			//!!!!Mask пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ
+			//!!!!Mask хранить в файле
 
 			return true;
 		}
@@ -358,7 +358,7 @@ namespace NeoAxis
 				{
 					if( createdMaskImage == null )
 					{
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ TriangleData
+						//!!!!проверять если фигня всякая или формат маски TriangleData
 
 						//!!!!
 
@@ -445,7 +445,7 @@ namespace NeoAxis
 
 		public float GetMaskValue( Vector2I position )//public byte GetMaskValue( Vector2I position )
 		{
-			//!!!!slowly. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!slowly. когда не проверять
 
 			var mask = Mask.Value;
 			if( mask != null )
@@ -464,7 +464,7 @@ namespace NeoAxis
 
 		public void SetMaskValue( Vector2I position, float value )
 		{
-			//!!!!slowly. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!slowly. когда не проверять
 
 			var mask = Mask.Value;
 			if( mask != null )
@@ -477,7 +477,7 @@ namespace NeoAxis
 					var i = (int)v;
 					mask[ ( size - 1 - position.Y ) * size + position.X ] = (byte)MathEx.Clamp( i, 0, 255 );
 
-					//!!!!пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!не всю обновлять
 					createdMaskImageNeedUpdate = true;
 
 					unchecked
@@ -545,7 +545,7 @@ namespace NeoAxis
 
 		public static byte[] ResizeMask( byte[] mask, int newSize )
 		{
-			//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!если маска нестандартного размера
 
 			var current = mask;
 

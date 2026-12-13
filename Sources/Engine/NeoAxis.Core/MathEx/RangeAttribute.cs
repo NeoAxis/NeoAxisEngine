@@ -54,8 +54,6 @@ namespace NeoAxis
 		}
 
 
-		//!!!!���?
-
 		public void GetTrackBarMinMax( bool isInteger, out int trackBarMinimum, out int trackBarMaximum )
 		{
 			if( ConvenientDistribution == ConvenientDistributionEnum.Exponential )

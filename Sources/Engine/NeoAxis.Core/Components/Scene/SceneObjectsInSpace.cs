@@ -899,11 +899,11 @@ namespace NeoAxis
 			{
 				var item = items[ itemIndex ];
 
-				//!!!!пїЅпїЅпїЅ пїЅ bounding sphere?
+				//!!!!что с bounding sphere?
 
 				var octree = GetOctreeByGetFromOctree( item.GetFromOctree );
 
-				//!!!!пїЅпїЅпїЅпїЅпїЅ groupmask пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!можно groupmask тоже оставить для детализации, но нужно указывать из объекта
 				var groupMask = 0xFFFFFFFF;
 				//var groupMask = item.GroupMask;
 
@@ -1067,11 +1067,11 @@ namespace NeoAxis
 					if( item.SelectedTypeOnly != null && !item.SelectedTypeOnly.IsAssignableFrom( obj.BaseType ) )
 						continue;
 
-					//!!!!пїЅпїЅпїЅ пїЅ bounding sphere?
+					//!!!!что с bounding sphere?
 
 					var bounds = obj.SpaceBounds.boundingBox;
 
-					//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ (пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ)
+					//!!!!если уже внутри бокса, то вроде как не надо (не выделять в редакторе)
 
 					if( item.Bounds != null && item.Planes != null )
 					{

@@ -26,7 +26,7 @@ namespace NeoAxis
 		internal List<Viewport> viewports = new List<Viewport>();
 		ReadOnlyCollection<Viewport> viewportsReadOnly;
 
-		//!!!!����. ��� � viewport ������
+		//!!!!было. это в viewport скорее
 		//internal bool scissorEnabled;
 		//internal RectI scissorRectangle;
 
@@ -172,14 +172,12 @@ namespace NeoAxis
 		//	}
 		//}
 
-		//!!!!!����
 		//public void SetScissorTest( RectI rectangle )
 		//{
 		//	scissorEnabled = true;
 		//	scissorRectangle = rectangle;
 		//}
 
-		//!!!!!����
 		//public void ResetScissorTest()
 		//{
 		//	scissorEnabled = false;

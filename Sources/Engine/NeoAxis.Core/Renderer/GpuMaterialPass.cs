@@ -30,7 +30,6 @@ namespace NeoAxis
 		CullingMode cullingMode = CullingMode.Clockwise;
 		//CompareFunction alphaRejectFunction = CompareFunction.AlwaysPass;
 		//int alphaRejectValue = 0;
-		//!!!!� bgfx ���
 		//PolygonMode polygonMode = PolygonMode.Solid;
 		//bool normalizeNormals;
 		bool colorWriteRed = true;
@@ -38,7 +37,6 @@ namespace NeoAxis
 		bool colorWriteBlue = true;
 		bool colorWriteAlpha = true;
 
-		//!!!!����
 		//AvailableParameterItem[] availableParameters;
 		//Dictionary<string, AvailableParameterItem> availableParameterByName;
 
@@ -66,7 +64,7 @@ namespace NeoAxis
 		////!!!!struct?
 		//public struct AvailableParameterItem
 		//{
-		//	internal string name;//!!!!!!���?
+		//	internal string name;
 		//	internal ParameterType type;
 		//	internal int elementCount;
 
@@ -413,10 +411,8 @@ namespace NeoAxis
 		//		if( normalizeNormals == value )
 		//			return;
 		//		normalizeNormals = value;
-		//		//!!!!����. ����� ���
 		//		//unsafe
 		//		//{
-		//		//	//!!!!!slowly �� �����?
 		//		//	OgrePass.setNormaliseNormals( realObject, value );
 		//		//}
 		//	}
@@ -552,8 +548,6 @@ namespace NeoAxis
 		{
 			//!!!!use array by index
 
-			//!!!!��� ���������?
-
 			switch( factor )
 			{
 			case SceneBlendFactor.One: return RenderState.BlendOne;
@@ -683,11 +677,9 @@ namespace NeoAxis
 
 			//state |= RenderState.LineAA;
 
-			//!!!!������ � ��������. � ��������� ���-�� ��� ���� ��� ��������
 			////CompareFunction alphaRejectFunction = CompareFunction.AlwaysPass;
 			////int alphaRejectValue = 0;
 
-			////!!!!����
 			////AvailableParameterItem[] availableParameters;
 			////Dictionary<string, AvailableParameterItem> availableParameterByName;
 

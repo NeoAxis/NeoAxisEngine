@@ -459,9 +459,9 @@ namespace NeoAxis.Editor
 
 		//	//!!!!mutliselection
 
-		//	//!!!!РІР»РѕР¶РµРЅС‹Рµ РґСЂСѓРі РІ РґСЂСѓРіР° СѓР±СЂР°С‚СЊ. РіРґРµ РµС‰Рµ С‚Р°Рє
+		//	//!!!!вложеные друг в друга убрать. где еще так
 
-		//	//!!!!РёР»Рё РёР· transform tool Р±СЂР°С‚СЊ?
+		//	//!!!!или из transform tool брать?
 		//	foreach( var obj in SelectedObjects )
 		//	{
 		//		var component = obj as Component;
@@ -477,7 +477,7 @@ namespace NeoAxis.Editor
 
 		//public virtual void TryCloneObjects()
 		//{
-		//	//!!!!!РёРіРЅРѕСЂРёС‚СЊ РІС‹РґРµР»РµРЅРЅС‹Рµ-РІР»РѕР¶РµРЅРЅС‹Рµ. РіРґРµ РµС‰Рµ С‚Р°Рє
+		//	//!!!!!игнорить выделенные-вложенные. где еще так
 
 		//	if( !CanCloneObjects( out var objectsToClone ) )
 		//		return;
@@ -492,7 +492,7 @@ namespace NeoAxis.Editor
 		//	//select objects
 		//	{
 		//		var selectObjects = new List<object>();
-		//		//!!!!РІСЃРµ РІС‹РґРµР»РёС‚СЊ?
+		//		//!!!!все выделить?
 		//		selectObjects.AddRange( newObjects );
 
 		//		SelectObjects( selectObjects );
@@ -529,7 +529,7 @@ namespace NeoAxis.Editor
 
 		//public virtual bool TryDeleteObjects()
 		//{
-		//	//!!!!!РёРіРЅРѕСЂРёС‚СЊ РІС‹РґРµР»РµРЅРЅС‹Рµ-РІР»РѕР¶РµРЅРЅС‹Рµ. РіРґРµ РµС‰Рµ С‚Р°Рє
+		//	//!!!!!игнорить выделенные-вложенные. где еще так
 
 		//	if( !CanDeleteObjects( out var objectsToDelete ) )
 		//		return false;
@@ -550,7 +550,7 @@ namespace NeoAxis.Editor
 		//	if( EditorMessageBox.ShowQuestion( text, MessageBoxButtons.YesNo ) == DialogResult.No )
 		//		return false;
 
-		//	//!!!!РјРѕР¶РµС‚ СЃС†РµРЅСѓ РІС‹Р±СЂР°С‚СЊ? РІРµР·РґРµ С‚Р°Рє
+		//	//!!!!может сцену выбрать? везде так
 		//	//clear selected objects
 		//	SelectObjects( null );
 
@@ -824,7 +824,7 @@ namespace NeoAxis.Editor
 		//		ViewportUpdateGetCameraSettings?.Invoke( this, ref camera );
 		//	}
 
-		//	//!!!!РЅР°РґРѕ Р»Рё ref bool handled
+		//	//!!!!надо ли ref bool handled
 		//	protected virtual void OnEditorActionGetState( IEditorAction.GetStateContext context ) { }
 		//	public delegate void EditorActionGetStateDelegate( WorkareaModeClass sender, IEditorAction.GetStateContext context );
 		//	public event EditorActionGetStateDelegate EditorActionGetState;
@@ -834,7 +834,7 @@ namespace NeoAxis.Editor
 		//		EditorActionGetState?.Invoke( this, context );
 		//	}
 
-		//	//!!!!РЅР°РґРѕ Р»Рё ref bool handled
+		//	//!!!!надо ли ref bool handled
 		//	protected virtual void OnEditorActionClick( IEditorAction.ClickContext context ) { }
 		//	public delegate void EditorActionClickDelegate( WorkareaModeClass sender, IEditorAction.ClickContext context );
 		//	public event EditorActionClickDelegate EditorActionClick;

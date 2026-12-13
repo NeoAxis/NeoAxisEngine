@@ -11,8 +11,6 @@ using System.Runtime.CompilerServices;
 
 namespace NeoAxis
 {
-	//!!!!!threading ���� ����?
-
 	/// <summary>
 	/// Represents a sound system of the engine.
 	/// </summary>
@@ -293,7 +291,7 @@ namespace NeoAxis
 			return instance.Internal_SoundCreate( fileName, mode );
 		}
 
-		//!!!!����. file stream �������, ���� ���������
+		//!!!!было. file stream менялся, пока отключено
 		//protected abstract Sound _SoundCreate( VirtualFileStream stream, bool closeStreamAfterReading, SoundType soundType, SoundModes mode );
 		//public Sound SoundCreate( VirtualFileStream stream, bool closeStreamAfterReading, SoundType soundType, SoundModes mode )
 		//{
@@ -430,7 +428,6 @@ namespace NeoAxis
 
 			//!!!!
 
-			////!!!!���?
 			//if( ( sound.Mode & SoundModes.Loop ) == 0 && ( sound.Mode & SoundModes.Stream ) == 0 )
 			//{
 			//	if( attachedToScene != null && listenerCurrentScene != attachedToScene )
@@ -439,8 +436,6 @@ namespace NeoAxis
 
 			//!!!!
 
-			//!!!!����
-			////!!!!���?
 			//if( ( sound.Mode & SoundModes.Loop ) == 0 && ( sound.Mode & SoundModes.Stream ) == 0 )
 			//{
 			//	List<RealChannel> realChannels = ( sound.Mode & SoundModes.Mode3D ) != 0 ? real3DChannels : real2DChannels;
@@ -464,7 +459,6 @@ namespace NeoAxis
 
 			//!!!!
 
-			//!!!!����
 			//if( ( sound.Mode & SoundModes.Stream ) != 0 )
 			//{
 			//	if( sound.playingCount == 1 )
@@ -883,8 +877,6 @@ namespace NeoAxis
 
 
 		//	//calculate priority
-
-		//	//!!!!slowly. ����� ����������� �����
 
 		//	for( int n = 0; n < activeVirtualChannels.Length; n++ )
 		//	{

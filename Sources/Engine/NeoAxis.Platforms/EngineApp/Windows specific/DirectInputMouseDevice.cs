@@ -113,7 +113,7 @@ namespace DirectInput
 				return false;
 			}
 
-			//!!!!��� Game.exe ��������
+			//!!!!для Game.exe включать
 			//if( windowHandle != IntPtr.Zero )
 			//	Acquire( windowHandle );
 

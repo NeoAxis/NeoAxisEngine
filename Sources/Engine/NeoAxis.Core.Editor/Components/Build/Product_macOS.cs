@@ -11,8 +11,6 @@ using Internal;
 
 namespace NeoAxis
 {
-	//!!!!�� ���
-
 	/// <summary>
 	/// Represents the product build settings for macOS.
 	/// </summary>
@@ -187,7 +185,7 @@ namespace NeoAxis
 			//		var sourceFolder = Path.Combine( VirtualFileSystem.Directories.Project, folder );
 			//		var destFolder = Path.Combine( buildInstance.DestinationFolder, folder );
 
-			//		//!!!!�������� �� ������� �����
+			//		//!!!!проценты от размера папки
 			//		var percentRange = new Range( currentPercent, currentPercent + percentStep );
 
 			//		bool skipDefaultBehavior = false;
@@ -486,7 +484,7 @@ namespace NeoAxis
 
 			//paths.Add( "Binaries" );
 			paths.Add( @"Binaries\NeoAxis.Internal" );
-			//!!!!����� Publish ������?
+			//!!!!может Publish делать?
 
 			//exclude from Binaries
 			{

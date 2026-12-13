@@ -15,7 +15,7 @@ namespace NeoAxis
 	/// </summary>
 	public class RigidBody : PhysicalBody
 	{
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!хранить тут как можно меньше
 
 		Scene.PhysicsWorldClass.Body physicalBody;
 		Vector3 physicalBodyCreatedTransformScale;
@@ -59,7 +59,7 @@ namespace NeoAxis
 					{
 						MotionTypeChanged?.Invoke( this );
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+						//!!!!обязательно ли пересоздавать? констрейнты?
 						if( physicalBody != null )
 							RecreateBody();
 					}
@@ -115,7 +115,7 @@ namespace NeoAxis
 					{
 						MassChanged?.Invoke( this );
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+						//!!!!обязательно ли пересоздавать? констрейнты?
 						if( physicalBody != null )
 							RecreateBody();
 					}
@@ -143,7 +143,7 @@ namespace NeoAxis
 					{
 						CenterOfMassOffsetChanged?.Invoke( this );
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+						//!!!!обязательно ли пересоздавать? констрейнты?
 						if( physicalBody != null )
 							RecreateBody();
 					}
@@ -171,7 +171,7 @@ namespace NeoAxis
 		//			{
 		//				CenterOfMassManualChanged?.Invoke( this );
 
-		//				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//				//!!!!обязательно ли пересоздавать? констрейнты?
 		//				if( physicalBody != null )
 		//					RecreateBody();
 		//			}
@@ -199,7 +199,7 @@ namespace NeoAxis
 		//			{
 		//				CenterOfMassPositionChanged?.Invoke( this );
 
-		//				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//				//!!!!обязательно ли пересоздавать? констрейнты?
 		//				if( physicalBody != null )
 		//					RecreateBody();
 		//			}
@@ -538,7 +538,7 @@ namespace NeoAxis
 		//			{
 		//				CenterOfMassPositionChanged?.Invoke( this );
 
-		//				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//				//!!!!обязательно ли пересоздавать? где еще такое
 		//				if( rigidBody != null )
 		//					RecreateBody();
 		//			}
@@ -567,9 +567,9 @@ namespace NeoAxis
 		//			{
 		//				InertiaTensorFactorChanged?.Invoke( this );
 
-		//				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//				//!!!!обязательно ли пересоздавать?
 
-		//				//!!!!new, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//				//!!!!new, вроде как не работает
 		//				//if( rigidBody != null )
 		//				//{
 		//				//	rigidBody.SetMassProps( Mass.Value, rigidBody.CollisionShape.CalculateLocalInertia( Mass.Value ) * BulletUtils.Convert( value ) );
@@ -648,7 +648,7 @@ namespace NeoAxis
 		//ReferenceField<double> _angularSleepingThreshold = 0.5;
 
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅ 2D?
+		//!!!!сделать как в 2D?
 
 		////!!!!name: ContactGroup, ContactMask
 		///// <summary>
@@ -826,9 +826,9 @@ namespace NeoAxis
 		public bool CharacterMode { get; set; }
 
 
-		//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+		//!!!!как часто вызывать? ведь контакты разные могут быть
 
-		//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//!!!!при каких условиях проигрывать. максимальный импульс или изменение скорости. нужно для статичных?
 
 
 		/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -1084,7 +1084,7 @@ namespace NeoAxis
 				if( !EnabledInHierarchy )
 					Log.Fatal( "RigidBody: CreateBody: !EnabledInHierarchy." );
 
-				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!обновлять положение где-то не только тут. или пересоздавать
 
 				var bodyTransform = Transform.Value;
 				//var bodyTransformScaleMatrix = Matrix3.FromScale( bodyTransform.Scale ).ToMatrix4();
@@ -1365,8 +1365,8 @@ namespace NeoAxis
 		{
 			duringCreateDestroy = true;
 
-			//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
-			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ?
+			//!!!!что еще удалять?
+			//!!!!правильно ли тут всё?
 
 			if( physicalBody != null )
 			{
@@ -1410,7 +1410,7 @@ namespace NeoAxis
 
 			if( EnabledInHierarchy )
 			{
-				//пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ, пїЅ.пїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ RecreateBody()
+				//после загрузки создается через шейп, т.к. срабатывает RecreateBody()
 				if( physicalBody == null )
 					CreateBody();
 			}
@@ -1436,7 +1436,7 @@ namespace NeoAxis
 		void SetMaterial( Scene.PhysicsWorldClass.Body b )
 		{
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!когда не нужно всё обновлять
 
 
 			//material settings
@@ -1772,7 +1772,7 @@ namespace NeoAxis
 					//else
 					//	color = ProjectSettings.Get.Colors.SceneShowPhysicsDynamicActiveColor;
 
-					//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+					//!!!!или невидимое лучше габаритами подсвечивать?
 
 					color.Alpha *= .5f;
 					viewport.Simple3DRenderer.SetColor( color, color * ProjectSettings.Get.Colors.HiddenByOtherObjectsColorMultiplier );
@@ -1931,7 +1931,7 @@ namespace NeoAxis
 
 		//public void WantsDeactivation()
 		//{
-		//	//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//	//!!!!если сразу деактивирует, то переименовать
 
 		//	physicalBody?.Deactivate();
 		//}

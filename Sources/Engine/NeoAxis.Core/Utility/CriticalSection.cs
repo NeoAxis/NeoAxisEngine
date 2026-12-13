@@ -152,7 +152,6 @@ namespace NeoAxis
 
 	//	//
 
-	//	//!!!!name. �� ���� .dll
 	//	const string library = "libNeoAxisCoreNative";
 
 	//	[DllImport( library, EntryPoint = "UtilsNativeWrapper_pthread_mutex_init" )]

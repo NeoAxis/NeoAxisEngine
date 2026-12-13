@@ -39,7 +39,7 @@ namespace NeoAxis
 		ReferenceField<bool> _autoAlign = true;
 
 
-		//!!!!����� ����� ���������� ��� ������ �����������
+		//!!!!потом может добавиться как именно выравнивать
 
 
 		//
@@ -504,7 +504,7 @@ namespace NeoAxis
 		ReferenceField<bool> _collision = false;
 
 		//!!!!
-		//� ������ ����� � PaintLayer
+		//и другие какие в PaintLayer
 		//LODScale
 		//public Material replaceMaterial;
 		//public bool receiveDecals;

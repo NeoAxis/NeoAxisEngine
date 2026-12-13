@@ -1084,7 +1084,7 @@ namespace NeoAxis
 		{
 			base.OnSimulationStep();
 
-			//!!!!slowly? С‡С‚Рѕ-С‚Рѕ РјРѕР¶РµС‚ СЂРµР¶Рµ РІС‹Р·С‹РІР°С‚СЊ
+			//!!!!slowly? что-то может реже вызывать
 
 			isOnGroundHasValue = false;
 
@@ -1411,7 +1411,7 @@ namespace NeoAxis
 		[MethodImpl( MethodImplOptions.AggressiveInlining | (MethodImplOptions)512 )]
 		void GetVolumeCapsule( out Capsule capsule )
 		{
-			//!!!!scaling С‚СѓС‚ РЅРµ СѓС‡С‚РµРЅ
+			//!!!!scaling тут не учтен
 
 			var tr = TransformV;
 			var height = TypeCached.Height.Value;
@@ -2208,7 +2208,7 @@ namespace NeoAxis
 				//		globalItem.ToMatrix( out var globalMatrix );
 				//		//controller.GetBoneGlobalTransform( boneIndex, out var globalMatrix );
 
-				//		//!!!!С‡С‚Рѕ СЃ RotateRootBone
+				//		//!!!!что с RotateRootBone
 
 				//		var m = tr.ToMatrix4() * globalMatrix;
 
@@ -4016,11 +4016,11 @@ namespace NeoAxis
 
 							//!!!!motion blur factor?
 
-							//!!!!С‡С‚Рѕ РµС‰Рµ? weapon Transform?
+							//!!!!что еще? weapon Transform?
 						}
 					}
 
-					//!!!!Сѓ РїСѓС€РєРё РЅР°РґРѕ СѓРјРµРЅСЊС€Р°С‚СЊ scale, РµСЃР»Рё РїРµСЂСЃРѕРЅР°Р¶ СѓРІРµР»РёС‡РµРЅ. РіРґРµ РµС‰Рµ СѓС‡РёС‚С‹РІР°С‚СЊ
+					//!!!!у пушки надо уменьшать scale, если персонаж увеличен. где еще учитывать
 
 					var weapon = item as Weapon;
 
@@ -4043,7 +4043,7 @@ namespace NeoAxis
 									var localCenter = Vector3F.Lerp( boneRightHand.Position, boneRightHandMiddle1.Position, 0.75f );
 									//var center = TransformV * localCenter;
 
-									//!!!!offset С‚РѕР¶Рµ
+									//!!!!offset тоже
 
 									transformOffset.PositionOffset = localCenter.ToVector3();// boneItem.Position.ToVector3();
 
@@ -4177,7 +4177,7 @@ namespace NeoAxis
 		////		var weapon = item as Weapon;
 
 
-		////		//!!!!Сѓ РїСѓС€РєРё РЅР°РґРѕ СѓРјРµРЅСЊС€Р°С‚СЊ scale, РµСЃР»Рё РїРµСЂСЃРѕРЅР°Р¶ СѓРІРµР»РёС‡РµРЅ. РіРґРµ РµС‰Рµ СѓС‡РёС‚С‹РІР°С‚СЊ
+		////		//!!!!у пушки надо уменьшать scale, если персонаж увеличен. где еще учитывать
 
 
 
@@ -4218,7 +4218,6 @@ namespace NeoAxis
 
 
 
-		////		//zzzz;//РјС‹ РµРіРѕ РєР°Рє СЂР°Р· СЃС‡РёС‚Р°РµРј
 		////		//var weaponPosition = weapon.TransformV.Position;
 		////		//var lookDirection = worldTargetToPosition/*WeaponTargetToPosition.Value*/ - weaponPosition;
 
@@ -4317,7 +4316,7 @@ namespace NeoAxis
 
 
 		//		//var positionOffset = weapon.TypeCached.PositionOffsetWhenAttachedFirstPerson.Value;
-		//		////!!!!Р±С‹Р»Рѕ
+		//		////!!!!было
 		//		////var rotationOffset = weapon.TypeCached.RotationOffsetWhenAttachedFirstPerson.Value;
 
 		//		////idle, walking
@@ -4389,7 +4388,7 @@ namespace NeoAxis
 
 
 		//		//var positionOffset = weapon.TypeCached.PositionOffsetWhenAttachedFirstPerson.Value;
-		//		////!!!!Р±С‹Р»Рѕ
+		//		////!!!!было
 		//		////var rotationOffset = weapon.TypeCached.RotationOffsetWhenAttachedFirstPerson.Value;
 
 		//		////idle, walking
@@ -4464,9 +4463,9 @@ namespace NeoAxis
 
 
 
-		//		//!!!!РЅР°РґРѕ
-		//		//!!!!РЅР°РґРѕ
-		//		//!!!!РЅР°РґРѕ
+		//		//!!!!надо
+		//		//!!!!надо
+		//		//!!!!надо
 		//		//RotateWeaponIfCollided( weapon, offset, new Radian( CurrentTurnToDirection.Vertical ).InDegrees() );
 
 
@@ -4636,7 +4635,7 @@ namespace NeoAxis
 		}
 
 
-		//!!!!СЂРµР·РєРѕ РѕР±РЅРѕРІР»СЏРµС‚ РјРѕРґРµР»СЊ
+		//!!!!резко обновляет модель
 		//[MethodImpl( (MethodImplOptions)512 )]
 		//void FixTurnToDirectionWhenItInvalidForAnimation()
 		//{

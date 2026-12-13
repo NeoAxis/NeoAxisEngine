@@ -927,7 +927,6 @@ namespace NeoAxis
 			//		int count2;
 			//		if( !GetObjectsRay( ref inputData, array, out count2 ) )
 			//			Log.Fatal( "OctreeCointainer: GetObjects: Internal error: !GetObjects( ref inputData, array, out count2 )." );
-			//		zzzz;//����� ���������� �� ������� ������
 			//		if( count != count2 )
 			//			Log.Fatal( "OctreeCointainer: GetObjects: Internal error: count != count2." );
 			//		return array;

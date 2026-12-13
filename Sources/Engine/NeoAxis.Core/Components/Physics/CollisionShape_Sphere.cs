@@ -21,7 +21,7 @@ namespace NeoAxis
 			get { if( _radius.BeginGet() ) Radius = _radius.Get( this ); return _radius.value; }
 			set
 			{
-				//!!!!check value. ����� � ������
+				//!!!!check value. везде в шейпах
 
 				if( _radius.BeginSet( this, ref value ) )
 				{

@@ -126,7 +126,7 @@ namespace NeoAxis
 				foreach( var resultItem in item.Result )
 				{
 
-					//!!!!РІСЃРµ РґСЂСѓРіРёРµ РІР»РѕР¶РµРЅРЅС‹Рµ С‚РѕР¶Рµ РїСЂРѕРїСѓСЃС‚РёС‚СЊ
+					//!!!!все другие вложенные тоже пропустить
 
 
 					//skip vehicle body
@@ -445,7 +445,7 @@ namespace NeoAxis
 				{
 					//send data to the server
 
-					//!!!!РЅРµ РЅСѓР¶РЅРѕ СЃР»Р°С‚СЊ РµСЃР»Рё РЅРµ РјРµРЅСЏР»РѕСЃСЊ
+					//!!!!не нужно слать если не менялось
 
 					var m = BeginNetworkMessageToServer( "UpdateObjectControlVehicle" );
 					if( m != null )

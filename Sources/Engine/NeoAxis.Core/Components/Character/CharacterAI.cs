@@ -252,7 +252,7 @@ namespace NeoAxis
 		public event Action<CharacterAI> TrafficWalkingModeCurrentRoadLaneChanged;
 		ReferenceField<int> _trafficWalkingModeCurrentRoadLane = 0;
 
-		//!!!!impl? Р·РЅР°С‡РёС‚ Рё СЃРѕР·РґР°РІР°С‚СЊ РјРѕР¶РЅРѕ
+		//!!!!impl? значит и создавать можно
 		//[Category( "Traffic Walking Mode" )]
 		//[DefaultValue( false )]
 		//public Reference<bool> TrafficWalkingModeDeleteObjectAtEndOfRoad
@@ -1400,9 +1400,9 @@ namespace NeoAxis
 				var maxDistanceWhenOutsideRoad = 30.0;
 
 
-				//!!!!С‡С‚РѕР±С‹ СЂР°СЃС…РѕРґРёР»РёСЃСЊ РµСЃР»Рё Р·Р°СЃС‚СЂСЏР»Рё
+				//!!!!чтобы расходились если застряли
 
-				//!!!!СЃРµР№С‡Р°СЃ С…РѕРґСЏС‚ Р±РµР· С†РµР»Рё. РїРѕРІРѕСЂР°С‡РёРІР°СЋС‚ РЅР° РїРµСЂРµРєСЂРµСЃС‚РєРµ С‚РѕР»СЊРєРѕ РµСЃР»Рё РєРѕРЅС‡Р°РµС‚СЃСЏ С‚РµРєСѓС‰Р°СЏ РґРѕСЂРѕРіР°
+				//!!!!сейчас ходят без цели. поворачивают на перекрестке только если кончается текущая дорога
 
 
 
@@ -1499,7 +1499,7 @@ namespace NeoAxis
 									//don't select same road
 									if( roadData != connectedRoadData )
 									{
-										//!!!!РјРѕР¶РЅРѕ РїРѕ РёРґРµРµ СѓРєР°Р·С‹РІР°С‚СЊ lane
+										//!!!!можно по идее указывать lane
 										connectedRoadData.GetClosestCurveTimeToPosition( objPosition, maxDistanceWhenOutsideRoad, 0.5, out var connectedRoadTime );
 
 										//calculate lane on new road. don't change lane?

@@ -419,8 +419,8 @@ namespace Internal
 			//						ClipCursor( IntPtr.Zero );
 			//					}
 
-			//					//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ, 
-			//					//пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ -> ChangeVUdeMode.
+			//					//!!!!просто обновляем. ведь внутри и так проверка есть. еще можно зафорсить. но не будет ли так, 
+			//					//что отключится слишком быстро? нужно там где включает ставить флаг -> ChangeVUdeMode.
 			//					EngineApp.EnginePauseUpdateState( false, true );
 			//					//if( App.SuspendWorkingWhenApplicationIsNotActive )
 			//					//   App.DoSystemPause( true, true );
@@ -894,7 +894,7 @@ namespace Internal
 			//mouse relative mode
 			if( viewport.MouseRelativeMode )
 			{
-				//!!!!пїЅ EngineViewportControl пїЅпїЅпїЅпїЅ?
+				//!!!!в EngineViewportControl тоже?
 				//clip cursor by window rectangle
 				if( IsFocused() )
 				{
@@ -1053,11 +1053,11 @@ namespace Internal
 			//	//minimize window
 			//	SetWindowState( WindowState.Minimized );
 
-			//	//!!!!!пїЅпїЅпїЅ?
+			//	//!!!!!так?
 			//	//change video mode
 			//	if( !SystemSettings.ChangeVideoMode( EngineApp.FullscreenSize ) )
 			//		return;
-			//	//пїЅпїЅпїЅпїЅ
+			//	//было
 			//	//App.lastFullScreenWindowSize = App.FullScreenSize;
 
 			//	//update window
@@ -1070,7 +1070,7 @@ namespace Internal
 			//{
 			//	goingToWindowedMode = true;
 
-			//	//!!!!!пїЅпїЅпїЅ?
+			//	//!!!!!так?
 			//	//change video mode
 			//	SystemSettings.RestoreVideoMode();
 			//}

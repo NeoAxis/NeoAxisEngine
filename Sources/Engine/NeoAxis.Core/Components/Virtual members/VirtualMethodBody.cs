@@ -182,7 +182,6 @@ namespace NeoAxis
 			{
 				List<object> result = new List<object>();
 
-				//!!!!может это в Metadata.Property?
 				//Category
 				if( attributeType.IsAssignableFrom( typeof( CategoryAttribute ) ) )
 				{
@@ -220,8 +219,6 @@ namespace NeoAxis
 						break;
 					}
 				}
-
-				//!!!!надо это?
 
 				//check the type. result can contains value with another type after change the type of property.
 				if( result != null && !Type.IsAssignableFrom( MetadataManager.MetadataGetType( result ) ) )
@@ -368,7 +365,6 @@ namespace NeoAxis
 
 						if( !parameter.Output && !parameter.ReturnValue )
 						{
-							//!!!!имя еще как-то фиксить?
 							//string name = null;
 							//if( name == null )
 							var name = parameter.Name.Substring( 0, 1 ).ToUpper() + parameter.Name.Substring( 1 );
@@ -386,7 +382,6 @@ namespace NeoAxis
 							propertyMethodParameters.Add( p );
 						}
 
-						//!!!!может индекс юзать?
 						if( !parameter.ReturnValue )
 							invokeParameterIndexCounter++;
 					}
@@ -416,8 +411,6 @@ namespace NeoAxis
 					//value
 					if( PropertyAccessorType.Value == PropertyAccessorTypeEnum.Set )
 					{
-						//!!!!может быть тип свойства со ссылкой. так как сейчас норм?
-
 						string namePrefix = "__value_";
 						var p = new PropertyImpl( this, namePrefix + "Value", false, property.Type, property.TypeUnreferenced, new Metadata.Parameter[ 0 ], true, this, "Members", "Value", PropertyImpl.ParameterType.Parameter, 0 );
 						p.Description = "";
@@ -432,7 +425,6 @@ namespace NeoAxis
 
 				}
 
-				//!!!!другие
 			}
 		}
 

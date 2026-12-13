@@ -890,7 +890,7 @@ namespace NeoAxis
 			return result;
 		}
 
-		//!!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//!!!!!везде такие
 		//public static implicit operator BoundsD( Bounds b )
 		//{
 		//	return b.ToBoundsD();

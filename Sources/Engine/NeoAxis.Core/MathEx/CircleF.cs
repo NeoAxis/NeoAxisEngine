@@ -67,7 +67,7 @@ namespace NeoAxis
 			return true;
 		}
 
-		//!!!!��� Is. ����� ���
+		//!!!!без Is. везде так
 		[MethodImpl( MethodImplOptions.AggressiveInlining | (MethodImplOptions)512 )]
 		public bool IsCleared()
 		{
@@ -157,7 +157,7 @@ namespace NeoAxis
 		//	return Contains( ref box );
 		//}
 
-		//!!!!����. ������.
+		//!!!!было. сложно.
 		//public bool Add( Vec3F p )
 		//{
 		//	if( radius < 0.0f )

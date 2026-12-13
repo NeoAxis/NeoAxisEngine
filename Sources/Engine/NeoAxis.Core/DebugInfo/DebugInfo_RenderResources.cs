@@ -143,7 +143,7 @@ namespace Internal//NeoAxis
 
 							if( result.MeshData != null )
 							{
-								//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+								//!!!!могут повторяться одинаковые
 
 								foreach( var oper in result.MeshData.RenderOperations )
 								{

@@ -1066,7 +1066,7 @@ namespace Internal//NeoAxis
 			//	}
 			//	else
 			//	{
-			//		//!!!!!EngineApp.InitializationParameters.MultiMonitorMode.Value? пїЅпїЅ False?
+			//		//!!!!!EngineApp.InitializationParameters.MultiMonitorMode.Value? не False?
 			//		if( !EngineApp.FullscreenEnabled || EngineApp.InitSettings.MultiMonitorMode.Value )
 			//			position = EngineApp.InitSettings.CreateWindowPosition.Value;
 			//		else
@@ -1290,8 +1290,8 @@ namespace Internal//NeoAxis
 		//										ClipCursor( IntPtr.Zero );
 		//									}
 
-		//									//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ, 
-		//									//пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ -> ChangeVUdeMode.
+		//									//!!!!просто обновляем. ведь внутри и так проверка есть. еще можно зафорсить. но не будет ли так, 
+		//									//что отключится слишком быстро? нужно там где включает ставить флаг -> ChangeVUdeMode.
 		//									EngineApp.EnginePauseUpdateState( false, true );
 		//									//if( App.SuspendWorkingWhenApplicationIsNotActive )
 		//									//   App.DoSystemPause( true, true );
@@ -2220,9 +2220,9 @@ namespace Internal//NeoAxis
 			////				if( goingToWindowedMode )
 			////				{
 			////					SetWindowBorderStyle( PlatformFunctionality.WindowBorderStyle.Sizeable );
-			////					//!!!!пїЅпїЅпїЅпїЅ .VideoMode
+			////					//!!!!было .VideoMode
 			////					Vector2I pos = ( GetScreenSize() - EngineApp.FullscreenSize ) / 2;
-			////					//!!!!пїЅпїЅпїЅпїЅ .VideoMode
+			////					//!!!!было .VideoMode
 			////					Vector2I size = EngineApp.FullscreenSize - new Vector2I( 1, 1 );
 			////					SetWindowPos( EngineApp.ApplicationWindowHandle, HWND_NOTOPMOST, pos.X, pos.Y, size.X, size.Y, 0 );
 			////					goingToWindowedMode = false;
@@ -2260,7 +2260,7 @@ namespace Internal//NeoAxis
 			//		needIdle = false;
 			//}
 
-			////!!!!!пїЅпїЅпїЅ?
+			////!!!!!так?
 			//if( EngineApp.FullscreenEnabled && GetForegroundWindow() != EngineApp.ApplicationWindowHandle )
 			//	needIdle = false;
 
@@ -2286,7 +2286,7 @@ namespace Internal//NeoAxis
 			//!!!!
 			return true;
 
-			////!!!!!пїЅпїЅпїЅ пїЅпїЅпїЅ?
+			////!!!!!что тут?
 			//return EngineApp.ApplicationWindowHandle != IntPtr.Zero;
 		}
 
@@ -2735,9 +2735,9 @@ namespace Internal//NeoAxis
 		{
 			//!!!!
 
-			////!!!!!пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			////!!!!!всё тут проверить
 
-			////!!!!//пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+			////!!!!//ничего не обновлять, если отрублены?
 
 			//Viewport viewport = RenderingSystem.ApplicationRenderTarget.Viewports[ 0 ];//App.CreatedInsideEngineWindow.Viewport;
 
@@ -2829,7 +2829,7 @@ namespace Internal//NeoAxis
 			////mouse relative mode
 			//if( viewport.MouseRelativeMode )
 			//{
-			//	//!!!!пїЅ EngineViewportControl пїЅпїЅпїЅпїЅ?
+			//	//!!!!в EngineViewportControl тоже?
 			//	//clip cursor by window rectangle
 			//	if( IsFocused() )
 			//	{
@@ -2861,7 +2861,7 @@ namespace Internal//NeoAxis
 			//	}
 			//	else
 			//	{
-			//		//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅ
+			//		//!!!!надо ли
 
 			//		if( !EngineApp.Closing && IsFocused() )
 			//			CreatedWindow_SetMousePosition( new Vector2F( .5f, .5f ) );
@@ -3117,11 +3117,11 @@ namespace Internal//NeoAxis
 			//	//minimize window
 			//	SetWindowState( WindowState.Minimized );
 
-			//	//!!!!!пїЅпїЅпїЅ?
+			//	//!!!!!так?
 			//	//change video mode
 			//	if( !SystemSettings.ChangeVideoMode( EngineApp.FullscreenSize ) )
 			//		return;
-			//	//пїЅпїЅпїЅпїЅ
+			//	//было
 			//	//App.lastFullScreenWindowSize = App.FullScreenSize;
 
 			//	//update window
@@ -3136,7 +3136,7 @@ namespace Internal//NeoAxis
 			//{
 			//	goingToWindowedMode = true;
 
-			//	//!!!!!пїЅпїЅпїЅ?
+			//	//!!!!!так?
 			//	//change video mode
 			//	SystemSettings.RestoreVideoMode();
 			//}
@@ -3197,7 +3197,7 @@ namespace Internal//NeoAxis
 			//SetWindowPos( EngineApp.ApplicationWindowHandle, IntPtr.Zero, rectangle.Left, rectangle.Top, rectangle.Size.X, rectangle.Size.Y, 0 );
 			//goingToChangeWindowRectangle = false;
 
-			////!!!!!пїЅпїЅпїЅ?
+			////!!!!!так?
 			//EngineApp.CreatedWindowProcessResize();
 		}
 

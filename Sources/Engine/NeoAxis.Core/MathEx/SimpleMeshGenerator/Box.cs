@@ -329,8 +329,6 @@ namespace NeoAxis
 
 		public static void GenerateBox( Vector3 size, bool insideOut, out Vector3F[] positions, out Vector3F[] normals, out Vector4F[] tangents, out Vector2F[] texCoords, out int[] indices, out Face[] faces )
 		{
-			//!!!!slowly? ����� ���
-
 			GenerateBox( size, insideOut, out Vector3[] positionsD, out Vector3[] normalsD, out Vector4[] tangentsD, out Vector2[] texCoordsD, out indices, out faces );
 			positions = ToVector3F( positionsD );
 			normals = ToVector3F( normalsD );

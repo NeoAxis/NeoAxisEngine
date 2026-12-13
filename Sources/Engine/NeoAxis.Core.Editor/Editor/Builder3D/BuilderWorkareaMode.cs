@@ -313,10 +313,10 @@ namespace NeoAxis.Editor
 			{
 				if( new Rectangle( 0, 0, 1, 1 ).Contains( ref screenPosition ) )
 				{
-					//!!!!РІ РєРѕРЅС„РёРі
-					//!!!!РјРѕР¶РµС‚ СѓРєР°Р·С‹РІР°С‚СЊ РІ РїРёРєСЃРµР»СЏС…? РёР»Рё РІРµСЂС‚РёРєР°Р»СЊРЅС‹Рј СЂР°Р·РјРµСЂРѕРј?
-					//!!!!РіСЂР°С„РёРєРѕРј РЅР°СЃС‚СЂР°РёРІР°С‚СЊ
-					//!!!!РјРѕР¶РµС‚ РєР°СЂС‚РёРЅРєСѓ СЂРёСЃРѕРІР°С‚СЊ, РјРѕР¶РµС‚ СЂР°Р·РЅС‹Рј С†РІРµС‚РѕРј
+					//!!!!в конфиг
+					//!!!!может указывать в пикселях? или вертикальным размером?
+					//!!!!графиком настраивать
+					//!!!!может картинку рисовать, может разным цветом
 					Vector2 maxSize = new Vector2( 20, 20 );
 					Vector2 minSize = new Vector2( 5, 5 );
 					double maxDistance = 100;
@@ -711,7 +711,7 @@ namespace NeoAxis.Editor
 		{
 			if( meshToEditData != null )
 			{
-				//!!!!РјРѕР¶РµС‚ РіСЂР°РЅРё Рё С„РµР№СЃС‹ РїРµСЂРµРґ СЌС‚РёРј СЂРёСЃРѕРІР°С‚СЊ
+				//!!!!может грани и фейсы перед этим рисовать
 				if( transformToolModifing )
 					DrawMeshTransformToolModifing( viewport );
 
@@ -894,7 +894,7 @@ namespace NeoAxis.Editor
 					context.ResultObject = null;
 				else
 				{
-					//РїРѕ РёРґРµРµ РЅРµ РЅСѓР¶РЅРѕ РїРѕРєР°Р·С‹РІР°С‚СЊ РјРµС‚РєРё РєР°РєРёС… РЅРµР»СЊР·СЏ РІС‹РґРµР»РёС‚СЊ
+					//по идее не нужно показывать метки каких нельзя выделить
 
 					//check object is editable by the Builder
 					if( GetEditableSelectedObject( new object[] { context.ResultObject }, out var meshInSpace ) )//, out var mesh ) )
@@ -1208,7 +1208,7 @@ namespace NeoAxis.Editor
 			return ret;
 		}
 
-		//ToDo ??? РЈРґР°Р»РёС‚СЊ  GetSelectedVertices,GetSelectedEdges,GetSelectedFaces
+		//ToDo ??? Удалить  GetSelectedVertices,GetSelectedEdges,GetSelectedFaces
 		public static int[] GetSelectedVertices( IDocumentWindow documentWindow )
 		{
 			var workareaMode = GetWorkareaMode( documentWindow );
@@ -1317,7 +1317,7 @@ namespace NeoAxis.Editor
 			//	return;
 			//}
 
-			////!!!!РЅРµ С‚РѕР»СЊРєРѕ РІРµСЂС€РёРЅС‹
+			////!!!!не только вершины
 			////get last selected objects
 			//var lastSelectedVertices = new List<int>();
 			//foreach( var obj in DocumentWindow.SelectedObjects )
@@ -1357,7 +1357,7 @@ namespace NeoAxis.Editor
 				vertex.Scale = new Vector3( 1, 1, 1 );
 			}
 
-			//!!!!РєРѕРіРґР° РЅСѓР¶РЅРѕ edges?
+			//!!!!когда нужно edges?
 			if( selectionMode == BuilderSelectionMode.Edge )//|| selectionMode == SelectionMode.Face )
 			{
 				//create edges
@@ -1449,7 +1449,7 @@ namespace NeoAxis.Editor
 						int[] selectedFaces = GetSelectedFaces( DocumentWindow );
 						if( selectedFaces.Length != 0 )
 						{
-							var vs = selectedFaces //ToDo ??? РЎРѕРїС‚РёРјРёР·РёСЂРѕРІР°С‚СЊ?
+							var vs = selectedFaces //ToDo ??? Соптимизировать?
 								.SelectMany( _ => meshToEditData.Faces[ _ ].Triangles )
 								.Select( _ => _.Vertex ).ToArray();
 							oldSelectedVertices = new HashSet<int>();
@@ -1490,12 +1490,12 @@ namespace NeoAxis.Editor
 
 				//----------------------------
 
-				selectionMode = value; //Р—Р°РґР°РІР°С‚СЊ РґРѕ Select, РёРЅР°С‡Рµ select РЅРµ СЃСЂР°Р±РѕС‚Р°РµС‚.
+				selectionMode = value; //Задавать до Select, иначе select не сработает.
 
 				if( oldSelectedVertices == null || oldSelectedVertices.Count == 0 )
 				{
 					DocumentWindow.SelectObjects( null );
-					UpdateMeshData(); //Todo ??? РќСѓР¶РЅРѕ Р»Рё Р·РґРµСЃСЊ.
+					UpdateMeshData(); //Todo ??? Нужно ли здесь.
 					return;
 				}
 
@@ -1539,7 +1539,7 @@ namespace NeoAxis.Editor
 					break;
 				}
 
-				UpdateMeshData(); //Todo ??? РќСѓР¶РЅРѕ Р»Рё Р·РґРµСЃСЊ.
+				UpdateMeshData(); //Todo ??? Нужно ли здесь.
 			}
 		}
 
@@ -1549,7 +1549,7 @@ namespace NeoAxis.Editor
 
 			var verticesSet = new ESet<int>();
 			foreach( var v in vertices )
-				if( 0 <= v )  //РџРѕСЃР»Рµ СѓРґР°Р»РµРЅРёСЏ РѕР±СЉРµРєС‚РѕРІ, РјРѕР¶РµС‚ СѓРєР°Р·С‹РІР°С‚СЊ РЅР° -1, РїСЂРѕС‰Рµ Р·РґРµСЃСЊ РѕС‚СЃРµРєР°С‚СЊ.
+				if( 0 <= v )  //После удаления объектов, может указывать на -1, проще здесь отсекать.
 					verticesSet.Add( v );
 
 			var objectsToSelect = new List<Vertex>();
@@ -1602,15 +1602,15 @@ namespace NeoAxis.Editor
 
 		static bool GetEditableSelectedObject( object[] objectsToCheck, out MeshInSpace meshInSpace )//, out Mesh mesh )
 		{
-			//!!!!С‡С‚Рѕ РµС‰Рµ РїСЂРѕРІРµСЂСЏС‚СЊ
-			//!!!!!РєР°Рє РєРѕРіРґР° РЅРµСЃРєРѕР»СЊРєРѕ РѕР±СЉРµРєС‚РѕРІ РІС‹РґРµР»РµРЅРѕ
+			//!!!!что еще проверять
+			//!!!!!как когда несколько объектов выделено
 			if( objectsToCheck.Length != 0 )
 			{
 				var meshInSpace2 = objectsToCheck[ 0 ] as MeshInSpace;
 				if( meshInSpace2 != null )
 				{
-					//var mesh2 = meshInSpace2.GetComponent<Mesh>(); //ToDo ???  Р‘С‹Р»Рѕ С‚Р°Рє. РќРѕ С‚Р°Рє РЅРµ СЂРµРґР°РєС‚РёСЂСѓСЋС‚СЃСЏ РѕР±СЉРµРєС‚С‹ Сѓ РєРѕС‚РѕСЂС‹С… РЅРµС‚ РґРѕС‡РµСЂРЅРµРіРѕ Mesh, РЅРѕ РµСЃС‚СЊ meshInSpace2.Mesh.Value
-					var mesh2 = meshInSpace2.Mesh.Value; //ToDo ??? РўР°Рє РїСЂР°РІРёР»СЊРЅРѕ? Р° РЅРµ С‡РµСЂРµР· meshInSpace2.GetComponent<Mesh>(); 
+					//var mesh2 = meshInSpace2.GetComponent<Mesh>(); //ToDo ???  Было так. Но так не редактируются объекты у которых нет дочернего Mesh, но есть meshInSpace2.Mesh.Value
+					var mesh2 = meshInSpace2.Mesh.Value; //ToDo ??? Так правильно? а не через meshInSpace2.GetComponent<Mesh>(); 
 
 					if( mesh2 != null )
 					{
@@ -1628,7 +1628,7 @@ namespace NeoAxis.Editor
 
 		private void DocumentWindow_SelectedObjectsChanged( IDocumentWindow sender, object[] oldSelectedObjects )
 		{
-			////!!!!РЅРµ С‚РѕР»СЊРєРѕ РІРµСЂС€РёРЅС‹
+			////!!!!не только вершины
 			//if( oldSelectedObjects.FirstOrDefault( obj => obj is Vertex ) == null )
 			//{
 			//	//save selected objects

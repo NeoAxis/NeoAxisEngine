@@ -272,7 +272,7 @@ namespace NeoAxis.Editor
 				var componentType = objectType as Metadata.ComponentTypeInfo;
 				if( componentType != null && componentType.BasedOnObject != null )
 				{
-					//!!!!РїРѕРєР° С‚РѕР»СЊРєРѕ СЂРµСЃСѓСЂСЃРЅС‹Рµ СЃСЃС‹Р»РєРё РїРѕРґРґРµСЂР¶РёРІР°СЋС‚СЃСЏ
+					//!!!!пока только ресурсные ссылки поддерживаются
 
 					//Material
 					var material = componentType.BasedOnObject as Material;
@@ -312,7 +312,7 @@ namespace NeoAxis.Editor
 					if( Mode == TerrainEditorMode.PaintClear )
 						deleting = ( Control.ModifierKeys & Keys.Shift ) == 0;
 
-					//!!!!РІ РЅР°СЃС‚СЂРѕР№РєРё СЂРµРґР°РєС‚РѕСЂР°
+					//!!!!в настройки редактора
 					var color = !deleting ? new ColorValue( 1, 1, 0 ) : new ColorValue( 1, 0, 0 );
 
 					//ColorValue color = GetCurrentToolType() == ToolTypes.Paint ? new ColorValue( 0, 1, 0 ) : new ColorValue( 1, 1, 0 );
@@ -694,7 +694,7 @@ namespace NeoAxis.Editor
 			//find layer or add
 			if( layer == null )
 			{
-				//!!!!РµСЃР»Рё РЅРµСЃРєРѕР»СЊРєРѕ С‚РµСЂСЂРµР№РЅРѕРІ
+				//!!!!если несколько террейнов
 
 				var layers = selectedTerrain.GetComponents<PaintLayer>();
 				foreach( var l in layers )

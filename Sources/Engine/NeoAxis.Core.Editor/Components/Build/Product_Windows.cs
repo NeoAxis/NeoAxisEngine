@@ -654,7 +654,7 @@ namespace NeoAxis
 		//	//		var sourceFolder = Path.Combine( VirtualFileSystem.Directories.Project, folder );
 		//	//		var destFolder = Path.Combine( buildInstance.DestinationFolder, folder );
 
-		//	//		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//	//		//!!!!проценты от размера папки
 		//	//		var percentRange = new Range( currentPercent, currentPercent + percentStep );
 
 		//	//		bool skipDefaultBehavior = false;

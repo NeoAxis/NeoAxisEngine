@@ -137,7 +137,7 @@ namespace NeoAxis
 		public event Action<PlantMaterial> FiredChanged;
 		ReferenceField<double> _fired = 0.0;
 
-		//!!!!РјРѕР¶РµС‚ РёРЅР°С‡Рµ. СЌС‚Рѕ РґРѕРїРѕР»РЅРµРЅРёРµ, РµРіРѕ РјРѕР¶РЅРѕ СѓР±СЂР°С‚СЊ
+		//!!!!может иначе. это дополнение, его можно убрать
 		//[DefaultValue( 0.0 )]
 		//[Range( 0, 1 )]
 		//public Reference<double> Lichen

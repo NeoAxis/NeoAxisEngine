@@ -317,7 +317,7 @@ namespace NeoAxis
 		unsafe void RenderAMDFSR1( ViewportRenderingContext context, RenderingPipeline_Basic.FrameData frameData, ref ImageComponent actualTexture )
 		{
 
-			//!!!!sRGB пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ?
+			//!!!!sRGB на входе?
 
 			//!!!!format?
 
@@ -395,13 +395,13 @@ namespace NeoAxis
 			//actualTexture = sharpedTexture;
 
 
-			////!!!!пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+			////!!!!надо ли копировать еще раз
 
 
 			////!!!!format
 			//var rescaledTexture = context.DynamicTexture_Alloc( ViewportRenderingContext.DynamicTextureType.ComputeWrite, ImageComponent.TypeEnum._2D, context.Owner.SizeInPixels, actualTexture.Result.ResultFormat, 0, false );
 
-			////!!!!TEMP пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ view number counter
+			////!!!!TEMP чтобы обновить view number counter
 			//context.SetComputeView();
 
 			//zzzzzz;

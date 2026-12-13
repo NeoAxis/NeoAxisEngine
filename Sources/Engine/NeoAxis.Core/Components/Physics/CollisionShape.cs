@@ -91,7 +91,6 @@ namespace NeoAxis
 			return null;
 		}
 
-		//!!!!���?
 		[Browsable( false )]
 		public RigidBody ParentRigidBody
 		{

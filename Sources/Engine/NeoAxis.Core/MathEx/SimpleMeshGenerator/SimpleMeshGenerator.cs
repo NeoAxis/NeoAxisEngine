@@ -13,7 +13,7 @@ namespace NeoAxis
 	public static partial class SimpleMeshGenerator
 	{
 		static Matrix3 axisRotationXToY = new Matrix3( 0, 1, 0, -1, 0, 0, 0, 0, 1 ); 
-		//static Matrix3 axisRotationXToY = new Matrix3( 0, 1, 0, 1, 0, 0, 0, 0, -1 ); // ToDo !!!! ������ ���� ���. �� ����� ����� ������ ���������������� 
+		//static Matrix3 axisRotationXToY = new Matrix3( 0, 1, 0, 1, 0, 0, 0, 0, -1 ); // ToDo !!!! Раньше было так. Но тогда вверх ногами переворачивается 
 		static Matrix3 axisRotationXToZ = new Matrix3( 0, 0, 1, 0, 1, 0, -1, 0, 0 );
 
 		/////////////////////////////////////////
@@ -219,14 +219,14 @@ namespace NeoAxis
 
 		#region CommonPipeBuilder
 
-		//ToDo : ����������� � ����������(������ ��� �������� ���������������).
+		//ToDo : Сглаживание и индексация(сейчас все вертексы деиндексированы).
 
 		static Vector2[][] CalculateUV( Point[][] positionsLegs, bool flipU, bool flipV )
 		{
 			int lastLegIndex = positionsLegs.Length - 1;
 			int legPointCount = positionsLegs[ 0 ].Length;
 
-			var texCoords = new Vector2[ positionsLegs.Length ][]; //�������� U,V ���������� ��� ������ ����� � ������ leg. 
+			var texCoords = new Vector2[ positionsLegs.Length ][]; //значение U,V координаты для каждой точки в каждом leg. 
 
 			texCoords[ 0 ] = new Vector2[ legPointCount ];
 			for( int leg = 1; leg < positionsLegs.Length; leg++ )
@@ -307,8 +307,8 @@ namespace NeoAxis
 			}
 		}
 
-		//ToDo ? ������� � ���������� axis, ����� �� �������� ����� ToAxis?
-		//����� circumference 360 ��������, ������ � ��������� ����� ���������.
+		//ToDo ? Сделать с параметром axis, чтобы не вызывать потом ToAxis?
+		//Когда circumference 360 градусов, первая и последняя точки совпадают.
 		static Point[] GenerateCircleZ( int pointCount, double radius, Degree circumference, ref int nextVertex, double startAngle = 0 )
 		{
 			if( 360 < circumference )
@@ -316,7 +316,7 @@ namespace NeoAxis
 			bool loop = circumference == 360;
 			var ret = new Point[ pointCount ];
 
-			double angleStep = circumference.InRadians().ToDouble() / ( pointCount - 1 ); //���������� ����� �� 1 ������ ��� ���������� ����� �������.
+			double angleStep = circumference.InRadians().ToDouble() / ( pointCount - 1 ); //количество точек на 1 больше чем интервалов между точками.
 			for( int n = 0; n < pointCount; n++ )
 			{
 				double angle = startAngle + angleStep * n;
@@ -345,7 +345,7 @@ namespace NeoAxis
 			return ret;
 		}
 
-		//������ � ��������� Z=0, ������������ � ������ ���������.
+		//Фигуру в плоскости Z=0, поворачивает в другую плоскость.
 		static void FromZAxisToAxis( Point[] polygon, int normalAxis )
 		{
 			switch( normalAxis )
@@ -365,7 +365,7 @@ namespace NeoAxis
 			}
 		}
 
-		//�������� ������������ ��� �������� � axis2 ���������� ���� 2. ���������� � axis0,axis1 ��� ����� ��� 0,1, ����� ��� ����� ������� ��������� �������� ��������������.
+		//Заменяет координатные оси значение в axis2 становится осью 2. Результаты в axis0,axis1 это новые оси 0,1, такие что новая система координат остается правосторонней.
 		static void ReplaceAxes( out int axis0, out int axis1, int axis2 )
 		{
 			switch( axis2 )
@@ -409,7 +409,7 @@ namespace NeoAxis
 		/// <summary>
 		/// 
 		/// </summary>
-		/// <param name="matrixCount">���������� ������ � return value. ��� �� 1 ������ ��� ����������.</param>
+		/// <param name="matrixCount">Количество матриц в return value. Оно на 1 больше чем интервалов.</param>
 		/// <param name="circumference"></param>
 		/// <param name="offset"></param>
 		/// <returns></returns>
@@ -431,7 +431,7 @@ namespace NeoAxis
 			}
 
 			var ret = new Matrix4[ matrixCount ];
-			double angleStep = circumference.InRadians().ToDouble() / ( matrixCount - 1 ); //���������� �������� �� 1 ������, ��� ���������� ������ ��������.
+			double angleStep = circumference.InRadians().ToDouble() / ( matrixCount - 1 ); //количество отрезков на 1 меньше, чем количество концов отрезков.
 			for( int i = 0; i < matrixCount; i++ )
 			{
 				double angle = angleStep * i;
@@ -451,7 +451,7 @@ namespace NeoAxis
 
 			var ret = new Matrix4[ matrixCount ];
 			Vector3 shiftNormalized = shift.GetNormalize();
-			double step = len / ( matrixCount - 1 ); //���������� �������� �� 1 ������, ��� ���������� ������ ��������.
+			double step = len / ( matrixCount - 1 ); //количество отрезков на 1 меньше, чем количество концов отрезков.
 			for( int i = 0; i < matrixCount; i++ )
 				ret[ i ] = Matrix4.FromTranslate( start + shiftNormalized * step * i );
 			return ret;
@@ -682,7 +682,7 @@ namespace NeoAxis
 					EndFace();
 			}
 
-			//��� ����������� ����� loopInLeg==true, � ���������� ���������� ������ ����� ������ ���� ��������������. ���� ������������� ����� leg, �� ������ leg ���� �������������� � �����.� ������ loopInLeg, bool loopOfLegs ������ ����� �������� ������� ������ 
+			//Для зацикленных фигур loopInLeg==true, в переданных параметрах первая точка должна быть продублирована. Если зацикленность между leg, то первую leg надо продублировать в конце.А флажки loopInLeg, bool loopOfLegs только чтобы вертексы сделать общими 
 			public void AddLegs( Point[][] positionsLegs, bool insideOut, int smoothingGroup = 0, bool flipU = false, bool flipV = false )
 			{
 				if( positionsLegs.Length < 2 )
@@ -697,7 +697,7 @@ namespace NeoAxis
 						throw new Exception(); //ToDo : ...
 				}
 
-				//����� A,B ������������ ������� � ��������� leg. �������� ������������ ����� ������ leg
+				//через A,B обозначаются текущий и следующий leg. Номерами обозначаются точки внутри leg
 
 				Vector2[][] tx = CalculateUV( positionsLegs, flipU, flipV );
 
@@ -713,7 +713,7 @@ namespace NeoAxis
 						int i0 = i;
 						int i1 = i + 1;
 
-						//���� ��� ����������(��� ������ �����). ���� (A0,A1) �� ��������� (B0,B1), �� ������ ������� � ������ �����. ���� �������(������������� �����), ���� ����� ��������� �� �������������.
+						//Пока без индексации(бес сжатия точек). Если (A0,A1) не паралелен (B0,B1), то разные нормали и нельзя сжать. Либо сжимать(индексировать потом), либо здесь проверять на паралельность.
 
 						ref Point a0 = ref positionsA[ i0 ];
 						ref Point a1 = ref positionsA[ i1 ];
@@ -737,7 +737,7 @@ namespace NeoAxis
 			public void CalculateTexCoordForFlatPolygon2( Point[] points1, Point[] points2, Vector3 normal, Vector3 uDirection, out Vector2[] texCoord1, out Vector2[] texCoord2, out Vector4 tangent )
 			{
 				//ToDo !!!!! Uncomment
-				Debug.Assert( Math.Abs( Vector3.Dot( normal, uDirection ) ) < 1e-5 ); //ToDo ? ���� uDirection �� ��������������� normal, ������ ����������������?
+				Debug.Assert( Math.Abs( Vector3.Dot( normal, uDirection ) ) < 1e-5 ); //ToDo ? Если uDirection не перпендикулярен normal, делать перпендикулярным?
 
 				Vector3 vDirection = -Vector3.Cross( normal, uDirection ).GetNormalize();
 
@@ -772,7 +772,7 @@ namespace NeoAxis
 
 			public void CalculateTexCoordForFlatPolygon2( Point[][] points, Vector3 normal, Vector3 uDirection, out Vector2[][] texCoord, out Vector4 tangent )
 			{
-				Debug.Assert( Math.Abs( Vector3.Dot( normal, uDirection ) ) < 1e-5 ); //ToDo ? ���� uDirection �� ��������������� normal, ������ ����������������?
+				Debug.Assert( Math.Abs( Vector3.Dot( normal, uDirection ) ) < 1e-5 ); //ToDo ? Если uDirection не перпендикулярен normal, делать перпендикулярным?
 
 				Vector3 vDirection = -Vector3.Cross( normal, uDirection ).GetNormalize();
 
@@ -857,8 +857,8 @@ namespace NeoAxis
 				tangent = new Vector4( uDirection, -1 );
 			}
 
-			//ToDO ? ���������� ����� Vector3 uDirection ?
-			//������ ��� ������ ����� outerPoints.Length == innerPoints.Length. ������ �������������� ����� ������������ ������ �����.
+			//ToDO ? передавать сразу Vector3 uDirection ?
+			//Только для случая когда outerPoints.Length == innerPoints.Length. Строит прямоугольники между одноименными парами точек.
 			public void AddPolygon2( Point[] outerPoints, Point[] innerPoints, bool insideOut, bool flipU )
 			{
 				Debug.Assert( outerPoints.Length == innerPoints.Length );
@@ -901,7 +901,7 @@ namespace NeoAxis
 			}
 
 			//Only for convex polygons.
-			//������������ ����������������. ����� ����� ����������� �������� �������� ����������������. ���� ����� ��������� �� ������, �� ������ ������ ���������������� ���� �����������.
+			//Триангуляция прямоугольниками. Между двумя половинками полигона строятся четырехугольники. Если число сегментов не четное, то вместо одного четырехугольника один треугольник.
 			public void AddPolygonSliced( Point[] points, bool insideOut, bool flipU )
 			{
 				int pointCount = points.Length;
@@ -922,7 +922,7 @@ namespace NeoAxis
 				int quadCount = pointCount / 2 - 1;
 
 				BeginFace( ( additionalTriangle ? 3 : 0 ) + quadCount * 6 );
-				if( additionalTriangle ) //��� �������� ���� �����������, ��������� ����������������.
+				if( additionalTriangle ) //при нечетном один треугольник, остальные четырехугольники.
 				{
 					AddTriangle(
 						points[ 0 ], points[ pointCount - 1 ], points[ pointCount ],

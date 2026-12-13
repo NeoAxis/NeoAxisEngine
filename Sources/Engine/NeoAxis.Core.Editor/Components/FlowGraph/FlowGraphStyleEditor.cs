@@ -31,7 +31,7 @@ namespace NeoAxis
 		{
 			RenderBackgroundGrid( window );
 
-			//!!!!����
+			//!!!!было
 			//bool processed = false;
 			//RenderBackgroundEvent?.Invoke( this, window, ref processed );
 			//if( !processed )
@@ -43,7 +43,7 @@ namespace NeoAxis
 			RenderSpecializationName( window );
 		}
 
-		//!!!!����
+		//!!!!было
 		//public delegate void RenderBackgroundEventDelegate( FlowchartStyle sender, Flowchart_DocumentWindow window, ref bool processed );
 		//public event RenderBackgroundEventDelegate RenderBackgroundEvent;
 
@@ -138,7 +138,7 @@ namespace NeoAxis
 			return ( p - projection ).Length();// distance( p, projection );
 		}
 
-		//!!!!��� �� ������������� ��� ������ �� ����� ���������
+		//!!!!для не прямоугольных нод видать не такие параметры
 		public override void RenderReference( IFlowGraphEditor window2, Vector2 from, bool fromInput, Vector2 to, ColorValue color, out bool mouseOver )
 		{
 			var window = (FlowGraphEditor)window2;
@@ -155,7 +155,7 @@ namespace NeoAxis
 				return;
 			}
 
-			//!!!!!!���� �� ��������� ������, �� �� ���������. � ������ ������ ����.
+			//!!!!!!если за пределами экрана, то не проверять. в других местах тоже.
 			Vector2 mousePositionInUnits = window.ConvertScreenToUnit( viewport.MousePosition, true );
 
 			double diff = to.X - from.X + 4;
@@ -258,10 +258,10 @@ namespace NeoAxis
 				inputPointsDoubles[ n * 2 + 1 ] = inputPoints[ n ].Y;
 			}
 
-			//!!!!!������ ���������� � ����������� �� ��������
-			//!!!!!��������� ������ ����������. �� ������������ ������ �����.
-			//!!!!!��� �� ���������� ���������� �����
-			//!!!!!��� ����� �������, ������� ���� ������� ������ ���������� �����
+			//!!!!!менять количество в зависимости от масштаба
+			//!!!!!нелинейно менять количество. на загруглениях больше точек.
+			//!!!!!или от растяжения количество точек
+			//!!!!!или найти сплайну, которая сама считает нужное количество точек
 			double pointsOnCurveD = 10 + Math.Abs( from.X - to.X ) / 1.5 + Math.Abs( from.Y - to.Y ) / 1.5;
 			//int pointsOnCurve = 25;
 			if( window.GetZoom() < .5f )
@@ -289,7 +289,7 @@ namespace NeoAxis
 
 				if( n != 0 && !mouseOver )
 				{
-					////!!!!!��� ������ �� Title �������
+					////!!!!!или только за Title цеплять
 					//if( rect.IsContainsPoint( renderTargetUserControl1.GetFloatMousePosition() ) )
 					//   mouseOverObjects.Add( node );
 

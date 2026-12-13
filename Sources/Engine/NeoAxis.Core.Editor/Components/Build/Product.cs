@@ -310,7 +310,6 @@ namespace NeoAxis
 			// filter if needed.
 			if( excludePaths != null )
 			{
-				//!!!!good? пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ rooted пїЅпїЅпїЅпїЅ пїЅ excludePaths
 				allFiles = allFiles.Where( file => excludePaths.All( p => !file.FullName.Contains( p ) ) );
 				allDirs = allDirs.Where( dir => excludePaths.All( p => !dir.Contains( p ) ) );
 			}
@@ -491,7 +490,7 @@ namespace NeoAxis
 					var sourcePath = Path.Combine( VirtualFileSystem.Directories.Project, includePath );
 					var destPath = Path.Combine( buildInstance.DestinationFolder, includePath );
 
-					//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+					//!!!!проценты от размера папки
 					var percentRange = new Range( currentPercent, currentPercent + percentStep );
 
 					if( File.Exists( sourcePath ) )

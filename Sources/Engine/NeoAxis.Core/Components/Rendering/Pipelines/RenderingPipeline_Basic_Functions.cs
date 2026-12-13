@@ -226,7 +226,7 @@ namespace NeoAxis
 			}
 			planes = planesList.ToArray();
 
-			////!!!!пїЅпїЅпїЅпїЅпїЅпїЅ
+			////!!!!глючит
 			//ConvexHullAlgorithm.Create( inputVertices.ToArray(), out planes );
 
 			bounds = Bounds.Cleared;
@@ -288,8 +288,8 @@ namespace NeoAxis
 
 		//	var newFrustum = viewportOwner.CameraSettings.Frustum.Clone( false );
 
-		//	//!!!!пїЅпїЅпїЅпїЅ
-		//	//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ pssmTextureIndex
+		//	//!!!!надо
+		//	//!!!!настроить pssmTextureIndex
 		//	//if( ShadowDirectionalLightCascades != 1 )
 		//	//{
 		//	//float[] splitDistances = SceneManager.Instance.ShadowDirectionalLightSplitDistances;
@@ -942,7 +942,7 @@ namespace NeoAxis
 
 		public virtual void ConvertToLDR( ViewportRenderingContext context, ref ImageComponent actualTexture )
 		{
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ FloatXX?
+			//!!!!может другие тоже форматы? проверять на FloatXX?
 			var demandFormat = PixelFormat.A8R8G8B8;
 
 			if( actualTexture.Result.ResultFormat != demandFormat )

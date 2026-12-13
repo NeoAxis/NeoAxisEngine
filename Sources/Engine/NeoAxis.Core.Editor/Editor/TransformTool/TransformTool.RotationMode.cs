@@ -440,7 +440,6 @@ namespace NeoAxis.Editor
 						DebugGeometry.AddTriangles( vertices, Matrix4.Identity, false, false );
 					}
 
-					//!!!!���?
 					//render axes of objects
 					if( !drawShadows && Owner.Objects.Count <= 30 )
 					{

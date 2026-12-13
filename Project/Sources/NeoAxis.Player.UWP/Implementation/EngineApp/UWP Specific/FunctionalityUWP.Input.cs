@@ -185,10 +185,6 @@ namespace NeoAxis
 
 		public unsafe override void CreatedWindow_UpdateInputDevices()
 		{
-			//!!!!!�� ��� ���������
-
-			//!!!!//������ �� ���������, ���� ���������?
-
 			Viewport viewport = RenderingSystem.ApplicationRenderTarget.Viewports[ 0 ];
 
 			//!!!!new
@@ -279,7 +275,7 @@ namespace NeoAxis
 			//mouse relative mode
 			if( viewport.MouseRelativeMode )
 			{
-				//!!!!� EngineViewportControl ����?
+				//!!!!to EngineViewportControl too?
 				//clip cursor by window rectangle
 				if( IsFocused() )
 				{
@@ -317,7 +313,7 @@ namespace NeoAxis
 				//}
 				//else
 				{
-					//!!!!���� ��
+					//!!!!need?
 
 					if( !EngineApp.Closing && IsFocused() )
 						CreatedWindow_SetMousePosition( new Vector2F( .5f, .5f ) );

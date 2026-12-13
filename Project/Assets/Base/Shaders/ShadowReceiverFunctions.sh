@@ -677,7 +677,7 @@ float getShadowValueCHS(sampler2DArrayShadow shadowMapArray, int cascadeIndex, v
 
 /*#ifdef GLOBAL_SHADOW_TECHNIQUE_EVSM
 
-//!!!!не тут
+//!!!!not here
 float2 GetEVSMExponents(float positiveExponent, float negativeExponent)
 {
     const float maxExponent = 42.0f;
@@ -689,7 +689,7 @@ float2 GetEVSMExponents(float positiveExponent, float negativeExponent)
 }
 
 
-//!!!!не тут
+//!!!!not here
 // Applies exponential warp to shadow map depth, input depth should be in [0, 1]
 float2 WarpDepth(float depth, float2 exponents)
 {
@@ -700,7 +700,7 @@ float2 WarpDepth(float depth, float2 exponents)
 	return float2(pos, neg);
 }
 
-//!!!!не тут
+//!!!!not here
 
 float Linstep(float a, float b, float v)
 {

@@ -14,7 +14,7 @@ namespace NeoAxis
 	{
 		bool valuePropertyNeedUpdate = true;
 		ValueProperty valueProperty;
-		//!!!!ValueChanged event? ��� ��� ������ � ���������� ����������
+		//!!!!ValueChanged event? где еще эвенты с созданными свойствами
 		object valuePropertyValue;
 
 		/////////////////////////////////////////

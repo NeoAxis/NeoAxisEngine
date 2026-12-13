@@ -179,7 +179,7 @@ namespace NeoAxis
 				//send data to the server
 				if( NetworkIsClient )
 				{
-					//!!!!РїРѕС‡РµРјСѓ РЅРµ РѕСЃС‚Р°РЅР°РІР»РёРІР°РµС‚СЃСЏ? РІРµРґСЊ РґРѕР»Р¶РЅРѕ Р±С‹С‚СЊ РїРѕСЃС‚РѕСЏРЅРЅРѕ SetMoveVector
+					//!!!!почему не останавливается? ведь должно быть постоянно SetMoveVector
 					//if( networkSentVector != vector || networkSentRun != run || networkSentLookDirection != lookDirection )
 					//{
 					//	networkSentVector = vector;

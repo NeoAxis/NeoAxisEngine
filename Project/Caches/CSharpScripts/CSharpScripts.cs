@@ -1352,5 +1352,253 @@ public class DynamicClass2DF7B4DD291979A88C71843ABCADCF979DCD0328C02F21A9E2BB60B
     //lines.Add($"0 - multithreaded scene octree - {multithreadedSceneOctreeString}");
     }
 }
+
+[CSharpScriptGeneratedAttribute("Ly9zdGF0aWMgYm9vbCBwcm9jZXNzZWQ7Cgp2b2lkIENyZWF0ZU9ic3RhY2xlKFNjZW5lIHNjZW5lLCBWZWN0b3IyIHBvc2l0aW9uLCBSYWRpYW4gcm90YXRpb24sIFZlY3RvcjIgZGltZW5zaW9ucyApCnsKCXZhciBtZXNoSW5TcGFjZSA9IHNjZW5lLkNyZWF0ZUNvbXBvbmVudDxNZXNoSW5TcGFjZT4oZW5hYmxlZDogZmFsc2UsIHNldFVuaXF1ZU5hbWU6IHRydWUpOwoJbWVzaEluU3BhY2UuVHJhbnNmb3JtID0gbmV3IFRyYW5zZm9ybSggbmV3IFZlY3RvcjMoIHBvc2l0aW9uLCAwLjUgKSwgUXVhdGVybmlvbi5Gcm9tUm90YXRlQnlaKCByb3RhdGlvbiApICk7CQkKCW1lc2hJblNwYWNlLkNvbGxpc2lvbiA9IHRydWU7CgoJdmFyIG1lc2ggPSBtZXNoSW5TcGFjZS5DcmVhdGVDb21wb25lbnQ8TWVzaD4oKTsKCW1lc2guTmFtZSA9ICJNZXNoIjsKCgl2YXIgZ2VvbWV0cnkgPSBtZXNoLkNyZWF0ZUNvbXBvbmVudDxNZXNoR2VvbWV0cnlfQm94PigpOwoJZ2VvbWV0cnkuTmFtZSA9ICJNZXNoIEdlb21ldHJ5IjsKCWdlb21ldHJ5LkRpbWVuc2lvbnMgPSBuZXcgVmVjdG9yMyhkaW1lbnNpb25zLCAxKTsKCgltZXNoSW5TcGFjZS5NZXNoID0gUmVmZXJlbmNlVXRpbGl0eS5NYWtlVGhpc1JlZmVyZW5jZShtZXNoSW5TcGFjZSwgbWVzaCk7CgoJbWVzaEluU3BhY2UuUmVwbGFjZU1hdGVyaWFsID0gUmVmZXJlbmNlVXRpbGl0eS5NYWtlUmVmZXJlbmNlKCJCYXNlXFxNYXRlcmlhbHNcXEdyZWVuLm1hdGVyaWFsIik7CgkKCW1lc2hJblNwYWNlLkVuYWJsZWQgPSB0cnVlOwp9Cgp2b2lkIENyZWF0ZUNoZWNrcG9pbnQoU2NlbmUgc2NlbmUsIFZlY3RvcjIgZnJvbSwgVmVjdG9yMiB0bywgaW50IGluZGV4ICkKewoJZm9yIChpbnQgbiA9IDA7IG4gPCAyO24rKykKCXsKCQl2YXIgbWVzaEluU3BhY2UgPSBzY2VuZS5DcmVhdGVDb21wb25lbnQ8TWVzaEluU3BhY2U+KCk7CgkJbWVzaEluU3BhY2UuTmFtZSA9ICJDaGVja3BvaW50ICIgKyAoaW5kZXggKyAxKS5Ub1N0cmluZygpICsgIiAiICsgKG4gKyAxKS5Ub1N0cmluZygpOwoJCW1lc2hJblNwYWNlLkNvbGxpc2lvbiA9IHRydWU7CgoJCW1lc2hJblNwYWNlLlRyYW5zZm9ybSA9IG5ldyBUcmFuc2Zvcm0obmV3IFZlY3RvcjMobiA9PSAwID8gZnJvbSA6IHRvLCAyLjUpKTsKCgkJdmFyIG1lc2ggPSBtZXNoSW5TcGFjZS5DcmVhdGVDb21wb25lbnQ8TWVzaD4oKTsKCQltZXNoLk5hbWUgPSAiTWVzaCI7CgoJCXZhciBnZW9tZXRyeSA9IG1lc2guQ3JlYXRlQ29tcG9uZW50PE1lc2hHZW9tZXRyeV9DeWxpbmRlcj4oKTsKCQlnZW9tZXRyeS5OYW1lID0gIk1lc2ggR2VvbWV0cnkiOwoJCWdlb21ldHJ5LlJhZGl1cyA9IDAuMjU7CgkJZ2VvbWV0cnkuSGVpZ2h0ID0gNTsKCQoJCW1lc2hJblNwYWNlLk1lc2ggPSBSZWZlcmVuY2VVdGlsaXR5Lk1ha2VUaGlzUmVmZXJlbmNlKG1lc2hJblNwYWNlLCBtZXNoKTsKCQoJCW1lc2hJblNwYWNlLlJlcGxhY2VNYXRlcmlhbCA9IFJlZmVyZW5jZVV0aWxpdHkuTWFrZVJlZmVyZW5jZSgiQmFzZVxcTWF0ZXJpYWxzXFxCbGFjay5tYXRlcmlhbCIpOwoJCQoJCW1lc2hJblNwYWNlLkVuYWJsZWQgPSB0cnVlOwoJfQkKCQoJLy9hZGQgbGluZSBiZXR3ZWVuIHBvc2l0aW9ucyBvbiB0aGUgZ3JvdW5kCgl7CgkJdmFyIG1lc2hPYmplY3QgPSBzY2VuZS5DcmVhdGVDb21wb25lbnQ8TWVzaEluU3BhY2U+KCk7CgkJbWVzaE9iamVjdC5OYW1lID0gIkNoZWNrcG9pbnQgIiArIChpbmRleCArIDEpLlRvU3RyaW5nKCkgKyAiIDMiOwoJCQoJCXZhciBwb3NpdGlvbiA9IChuZXcgVmVjdG9yMyhmcm9tLCAwKSArIG5ldyBWZWN0b3IzKHRvLCAwKSkgLyAyICsgbmV3IFZlY3RvcjMoMCwgMCwgMC4wMTUpOwoJCXZhciByb3RhdGlvbiA9IFF1YXRlcm5pb24uRnJvbURpcmVjdGlvblpBeGlzVXAobmV3IFZlY3RvcjModG8gLSBmcm9tLCAwKSk7CgkJbWVzaE9iamVjdC5UcmFuc2Zvcm0gPSBuZXcgVHJhbnNmb3JtKCBwb3NpdGlvbiwgcm90YXRpb24gKTsKCQltZXNoT2JqZWN0LlJlcGxhY2VNYXRlcmlhbCA9IG5ldyBSZWZlcmVuY2VOb1ZhbHVlKCBAIkJhc2VcTWF0ZXJpYWxzXFdoaXRlLm1hdGVyaWFsIiApOwoKCQl2YXIgbWVzaCA9IG1lc2hPYmplY3QuQ3JlYXRlQ29tcG9uZW50PE1lc2g+KCk7CgkJbWVzaC5OYW1lID0gIk1lc2giOwoJCW1lc2hPYmplY3QuTWVzaCA9IG5ldyBSZWZlcmVuY2VOb1ZhbHVlKCAidGhpczokTWVzaCIgKTsKCgkJdmFyIHNoYXBlID0gbWVzaC5DcmVhdGVDb21wb25lbnQ8TWVzaEdlb21ldHJ5X0JveD4oKTsKCQlzaGFwZS5EaW1lbnNpb25zID0gbmV3IFZlY3RvcjMoICggdG8gLSBmcm9tICkuTGVuZ3RoKCksIDAuNSwgMC4wMyApOwoKCQkvL29iai5NZXNoT2JqZWN0cy5BZGQoIG1lc2hPYmplY3QgKTsKCX0KCgkvL2FkZCBiZWFtIGJldHdlZW4gcG9zaXRpb25zIG9uIHRoZSBhaXIKCXsKCQl2YXIgbWVzaE9iamVjdCA9IHNjZW5lLkNyZWF0ZUNvbXBvbmVudDxNZXNoSW5TcGFjZT4oKTsKCQltZXNoT2JqZWN0Lk5hbWUgPSAiQ2hlY2twb2ludCAiICsgKGluZGV4ICsgMSkuVG9TdHJpbmcoKSArICIgNCI7CgkJCgkJdmFyIHBvc2l0aW9uID0gKG5ldyBWZWN0b3IzKGZyb20sIDApICsgbmV3IFZlY3RvcjModG8sIDApKSAvIDIgKyBuZXcgVmVjdG9yMygwLCAwLCA1KTsKCQl2YXIgcm90YXRpb24gPSBRdWF0ZXJuaW9uLkZyb21EaXJlY3Rpb25aQXhpc1VwKG5ldyBWZWN0b3IzKHRvIC0gZnJvbSwgMCkpOwoJCW1lc2hPYmplY3QuVHJhbnNmb3JtID0gbmV3IFRyYW5zZm9ybSggcG9zaXRpb24sIHJvdGF0aW9uICk7CgkJbWVzaE9iamVjdC5SZXBsYWNlTWF0ZXJpYWwgPSBuZXcgUmVmZXJlbmNlTm9WYWx1ZSggQCJCYXNlXE1hdGVyaWFsc1xCbGFjay5tYXRlcmlhbCIgKTsKCgkJdmFyIG1lc2ggPSBtZXNoT2JqZWN0LkNyZWF0ZUNvbXBvbmVudDxNZXNoPigpOwoJCW1lc2guTmFtZSA9ICJNZXNoIjsKCQltZXNoT2JqZWN0Lk1lc2ggPSBuZXcgUmVmZXJlbmNlTm9WYWx1ZSggInRoaXM6JE1lc2giICk7CgoJCXZhciBzaGFwZSA9IG1lc2guQ3JlYXRlQ29tcG9uZW50PE1lc2hHZW9tZXRyeV9Cb3g+KCk7CgkJc2hhcGUuRGltZW5zaW9ucyA9IG5ldyBWZWN0b3IzKCAoIHRvIC0gZnJvbSApLkxlbmd0aCgpLCAwLjUsIDAuMSApOwoKCQkvL29iai5NZXNoT2JqZWN0cy5BZGQoIG1lc2hPYmplY3QgKTsKCX0KfQoKCnB1YmxpYyB2b2lkIF9FbmFibGVkSW5IaWVyYXJjaHlDaGFuZ2VkKE5lb0F4aXMuQ29tcG9uZW50IG9iaikKewoJLy90byByZXN0b3JlIG90aGVyIDIgc2NlbmVzCgkKCS8qCglpZiAob2JqLkdldENvbXBvbmVudCgiTWVzaEluU3BhY2UgMSIpICE9IG51bGwpCgkJcmV0dXJuOwoKCWlmIChvYmouRW5hYmxlZEluSGllcmFyY2h5ICYmICFwcm9jZXNzZWQpCgl7CgkJcHJvY2Vzc2VkID0gdHJ1ZTsKCgkJaW50W10gb2JzdGFjbGVzID0gbnVsbDsKCQlpbnRbXSBjaGVja3BvaW50cyA9IG51bGw7CgoJCWlmKCBzY2VuZU5hbWUgPT0gSW1wbGVtZW50YXRpb24uU2NlbmVOYW1lRW51bS5TbmFrZSApCgkJewoJCQlvYnN0YWNsZXMgPQoJCQlbCgkJCQk2LCA4LCAxNiwgOCwKCQkJCTE2LCA4LCAxNywgNywKCQkJCTE3LCA3LCAxNywgNCwKCQkJCTE3LCA0LCAxNiwgMywKCQkJCTE2LCAzLCAxMywgMywKCQkJCTEzLCAzLCAxMywgNiwKCQkJCTEzLCA2LCAxMiwgNywKCQkJCTEyLCA3LCA3LCA3LAoJCQkJNywgNywgNiwgNiwKCQkJCTYsIDYsIDYsIDQsCgkJCQk2LCA0LCA1LCAzLAoJCQkJNSwgMywgNCwgNCwKCQkJCTQsIDQsIDQsIDExLAoJCQkJNCwgMTEsIDMsIDEyLAoJCQkJMywgMTIsIDMsIDE2LAoJCQkJMywgMTYsIDUsIDE4LAoJCQkJNSwgMTgsIDksIDE4LAoJCQkJOSwgMTgsIDExLCAxNiwKCQkJCTExLCAxNiwgMTcsIDE2LAoJCQkJMTcsIDE2LCAxNywgMTUsCgkJCQkxNywgMTUsIDcsIDE1LAoJCQkJNywgMTUsIDUsIDEzLAoJCQkJNSwgMTMsIDUsIDksCgkJCQk1LCA5LCA2LCA4LAoKCQkJCTcsIDEyLCAxNywgMTIsCgkJCQkxNywgMTIsIDIwLCA5LAoJCQkJMjAsIDksIDIwLCAzLAoJCQkJMjAsIDMsIDE3LCAwLAoJCQkJMTcsIDAsIDExLCAwLAoJCQkJMTEsIDAsIDEwLCAxLAoJCQkJMTAsIDEsIDEwLCA0LAoJCQkJMTAsIDQsIDksIDQsCgkJCQk5LCA0LCA5LCAxLAoJCQkJOSwgMSwgOCwgMCwKCQkJCTgsIDAsIDMsIDAsCgkJCQkzLCAwLCAwLCAzLAoJCQkJMCwgMywgMCwgMTAsCgkJCQkwLCAxMCwgMSwgMTEsCgkJCQkxLCAxMSwgMSwgMTcsCgkJCQkxLCAxNywgNCwgMjAsCgkJCQk0LCAyMCwgMTgsIDIwLAoJCQkJMTgsIDIwLCAyMCwgMTgsCgkJCQkyMCwgMTgsIDIwLCAxNSwKCQkJCTIwLCAxNSwgMTgsIDEzLAoJCQkJMTgsIDEzLCA4LCAxMywKCQkJCTgsIDEzLCA3LCAxMiwKCgkJCQkyLCA1LCAyLCA4LAoKCQkJCTEyLCAxOCwgMTgsIDE4CgkJCV07CgoJCQljaGVja3BvaW50cyA9CgkJCVsKCQkJCTEwLCAxMiwgMTAsIDgsCgkJCQk1LCAwLCA1LCAzLAoJCQkJOSwgMjAsIDksIDE4CgkJCV07CgkJfQoJCWVsc2UgaWYoIHNjZW5lTmFtZSA9PSBJbXBsZW1lbnRhdGlvbi5TY2VuZU5hbWVFbnVtLkZvcmsgKQoJCXsKCQkJb2JzdGFjbGVzID0KCQkJWwoJCQkJMywgMCwgMTUsIDAsCgkJCQkxNSwgMCwgMjAsIDUsCgkJCQkyMCwgNSwgMjAsIDE3LAoJCQkJMjAsIDE3LCAxNywgMjAsCgkJCQkxNywgMjAsIDEwLCAyMCwKCQkJCTEwLCAyMCwgNiwgMTYsCgkJCQk2LCAxNiwgNCwgMTgsCgkJCQk0LCAxOCwgMiwgMTgsCgkJCQkyLCAxOCwgMCwgMTYsCgkJCQkwLCAxNiwgMCwgMywKCQkJCTAsIDMsIDMsIDAsCgoJCQkJMTYsIDUsIDE3LCA2LAoJCQkJMTcsIDYsIDE3LCAxNiwKCQkJCTE3LCAxNiwgMTUsIDE4LAoJCQkJMTUsIDE4LCAxMSwgMTgsCgkJCQkxMSwgMTgsIDEwLCAxNywKCQkJCTEwLCAxNywgMTQsIDE3LAoJCQkJMTQsIDE3LCAxNSwgMTYsCgkJCQkxNSwgMTYsIDE1LCAxNCwKCQkJCTE1LCAxNCwgMTMsIDEyLAoJCQkJMTMsIDEyLCAxMywgMTAsCgkJCQkxMywgMTAsIDE2LCA3LAoJCQkJMTYsIDcsIDE2LCA1LAoKCQkJCTcsIDQsIDEzLCA0LAoJCQkJMTMsIDQsIDE0LCA1LAoJCQkJMTQsIDUsIDE0LCA2LAoJCQkJMTQsIDYsIDExLCA5LAoJCQkJMTEsIDksIDExLCAxMywKCQkJCTExLCAxMywgMTIsIDE0LCAvLzExLCAxMywgMTMsIDE1LAoJCQkJMTIsIDE0LCAxMiwgMTUsCgkJCQkxMiwgMTUsIDEwLCAxNSwgLy8xMywgMTUsIDEwLCAxNSwKCQkJCTEwLCAxNSwgOSwgMTQsCgkJCQk5LCAxNCwgOSwgOSwKCQkJCTksIDksIDYsIDYsCgkJCQk2LCA2LCA3LCA1LAoJCQkJNywgNSwgNywgMywKCQkJCTcsIDMsIDYsIDIsCgkJCQkvLzYsIDIsIDUsIDIsCgoJCQkJMywgMTUsIDMsIDUsCgkJCQkzLCA1LCA0LCA0LAoJCQkJNCwgNCwgNSwgNCwKCQkJCTUsIDQsIDQsIDUsCgkJCQk0LCA1LCA0LCA3LAoJCQkJNCwgNywgNywgMTAsCgkJCQk3LCAxMCwgNywgMTMsCgkJCQk3LCAxMywgNCwgMTMsCgkJCQk0LCAxMywgMywgMTQKCQkJXTsKCgkJCWNoZWNrcG9pbnRzID0KCQkJWwoJCQkJMTIsIDQsIDEyLCAwLAoJCQkJMTAsIDE1LCA4LCAxOAoJCQldOwoJCX0KCgkJdmFyIHNjZW5lID0gKFNjZW5lKW9iajsKCgkJZm9yIChpbnQgbiA9IDA7IG4gPCBvYnN0YWNsZXMuTGVuZ3RoIC8gNDsgbisrKQoJCXsKCQkJdmFyIHgxID0gb2JzdGFjbGVzW24gKiA0ICsgMF07CgkJCXZhciB5MSA9IG9ic3RhY2xlc1tuICogNCArIDFdOwoJCQl2YXIgeDIgPSBvYnN0YWNsZXNbbiAqIDQgKyAyXTsKCQkJdmFyIHkyID0gb2JzdGFjbGVzW24gKiA0ICsgM107CgoJCQl2YXIgcG9zaXRpb24xID0gbmV3IFZlY3RvcjIoKHgxIC0gMTApICogNSwgKHkxIC0gMTApICogNSk7CgkJCXZhciBwb3NpdGlvbjIgPSBuZXcgVmVjdG9yMigoeDIgLSAxMCkgKiA1LCAoeTIgLSAxMCkgKiA1KTsKCgkJCXZhciBjZW50ZXIgPSAocG9zaXRpb24xICsgcG9zaXRpb24yKSAqIDAuNTsKCQkJdmFyIGRpcmVjdGlvbiA9IChwb3NpdGlvbjIgLSBwb3NpdGlvbjEpLkdldE5vcm1hbGl6ZSgpOwoJCQlDcmVhdGVPYnN0YWNsZShzY2VuZSwgY2VudGVyLCAtTWF0aC5BdGFuMihkaXJlY3Rpb24uWSwgZGlyZWN0aW9uLlgpLCBuZXcgVmVjdG9yMigocG9zaXRpb24yIC0gcG9zaXRpb24xKS5MZW5ndGgoKSArIDAuNCwgMSkpOwoJCX0KCgkJZm9yIChpbnQgbiA9IDA7IG4gPCBjaGVja3BvaW50cy5MZW5ndGggLyA0OyBuKyspCgkJewoJCQl2YXIgeDEgPSBjaGVja3BvaW50c1tuICogNCArIDBdOwoJCQl2YXIgeTEgPSBjaGVja3BvaW50c1tuICogNCArIDFdOwoJCQl2YXIgeDIgPSBjaGVja3BvaW50c1tuICogNCArIDJdOwoJCQl2YXIgeTIgPSBjaGVja3BvaW50c1tuICogNCArIDNdOwoKCQkJdmFyIHBvc2l0aW9uMSA9IG5ldyBWZWN0b3IyKCh4MSAtIDEwKSAqIDUsICh5MSAtIDEwKSAqIDUpOwoJCQl2YXIgcG9zaXRpb24yID0gbmV3IFZlY3RvcjIoKHgyIC0gMTApICogNSwgKHkyIC0gMTApICogNSk7CgoJCQlDcmVhdGVDaGVja3BvaW50KHNjZW5lLCBwb3NpdGlvbjEsIHBvc2l0aW9uMiwgbik7CgkJfQoKCX0KCSovCn0K")]
+public class DynamicClassD47A0D7943CCB9AB09497352FCB566752BC8F8C29485FE4A53A3AC271E833B46
+{
+    public NeoAxis.CSharpScript Owner;
+    //static bool processed;
+    void CreateObstacle(Scene scene, Vector2 position, Radian rotation, Vector2 dimensions)
+    {
+        var meshInSpace = scene.CreateComponent<MeshInSpace>(enabled: false, setUniqueName: true);
+        meshInSpace.Transform = new Transform(new Vector3(position, 0.5), Quaternion.FromRotateByZ(rotation));
+        meshInSpace.Collision = true;
+        var mesh = meshInSpace.CreateComponent<Mesh>();
+        mesh.Name = "Mesh";
+        var geometry = mesh.CreateComponent<MeshGeometry_Box>();
+        geometry.Name = "Mesh Geometry";
+        geometry.Dimensions = new Vector3(dimensions, 1);
+        meshInSpace.Mesh = ReferenceUtility.MakeThisReference(meshInSpace, mesh);
+        meshInSpace.ReplaceMaterial = ReferenceUtility.MakeReference("Base\\Materials\\Green.material");
+        meshInSpace.Enabled = true;
+    }
+
+    void CreateCheckpoint(Scene scene, Vector2 from, Vector2 to, int index)
+    {
+        for (int n = 0; n < 2; n++)
+        {
+            var meshInSpace = scene.CreateComponent<MeshInSpace>();
+            meshInSpace.Name = "Checkpoint " + (index + 1).ToString() + " " + (n + 1).ToString();
+            meshInSpace.Collision = true;
+            meshInSpace.Transform = new Transform(new Vector3(n == 0 ? from : to, 2.5));
+            var mesh = meshInSpace.CreateComponent<Mesh>();
+            mesh.Name = "Mesh";
+            var geometry = mesh.CreateComponent<MeshGeometry_Cylinder>();
+            geometry.Name = "Mesh Geometry";
+            geometry.Radius = 0.25;
+            geometry.Height = 5;
+            meshInSpace.Mesh = ReferenceUtility.MakeThisReference(meshInSpace, mesh);
+            meshInSpace.ReplaceMaterial = ReferenceUtility.MakeReference("Base\\Materials\\Black.material");
+            meshInSpace.Enabled = true;
+        }
+
+        //add line between positions on the ground
+        {
+            var meshObject = scene.CreateComponent<MeshInSpace>();
+            meshObject.Name = "Checkpoint " + (index + 1).ToString() + " 3";
+            var position = (new Vector3(from, 0) + new Vector3(to, 0)) / 2 + new Vector3(0, 0, 0.015);
+            var rotation = Quaternion.FromDirectionZAxisUp(new Vector3(to - from, 0));
+            meshObject.Transform = new Transform(position, rotation);
+            meshObject.ReplaceMaterial = new ReferenceNoValue(@"Base\Materials\White.material");
+            var mesh = meshObject.CreateComponent<Mesh>();
+            mesh.Name = "Mesh";
+            meshObject.Mesh = new ReferenceNoValue("this:$Mesh");
+            var shape = mesh.CreateComponent<MeshGeometry_Box>();
+            shape.Dimensions = new Vector3((to - from).Length(), 0.5, 0.03);
+        //obj.MeshObjects.Add( meshObject );
+        }
+
+        //add beam between positions on the air
+        {
+            var meshObject = scene.CreateComponent<MeshInSpace>();
+            meshObject.Name = "Checkpoint " + (index + 1).ToString() + " 4";
+            var position = (new Vector3(from, 0) + new Vector3(to, 0)) / 2 + new Vector3(0, 0, 5);
+            var rotation = Quaternion.FromDirectionZAxisUp(new Vector3(to - from, 0));
+            meshObject.Transform = new Transform(position, rotation);
+            meshObject.ReplaceMaterial = new ReferenceNoValue(@"Base\Materials\Black.material");
+            var mesh = meshObject.CreateComponent<Mesh>();
+            mesh.Name = "Mesh";
+            meshObject.Mesh = new ReferenceNoValue("this:$Mesh");
+            var shape = mesh.CreateComponent<MeshGeometry_Box>();
+            shape.Dimensions = new Vector3((to - from).Length(), 0.5, 0.1);
+        //obj.MeshObjects.Add( meshObject );
+        }
+    }
+
+    public void _EnabledInHierarchyChanged(NeoAxis.Component obj)
+    {
+    //to restore other 2 scenes
+    /*
+	if (obj.GetComponent("MeshInSpace 1") != null)
+		return;
+
+	if (obj.EnabledInHierarchy && !processed)
+	{
+		processed = true;
+
+		int[] obstacles = null;
+		int[] checkpoints = null;
+
+		if( sceneName == Implementation.SceneNameEnum.Snake )
+		{
+			obstacles =
+			[
+				6, 8, 16, 8,
+				16, 8, 17, 7,
+				17, 7, 17, 4,
+				17, 4, 16, 3,
+				16, 3, 13, 3,
+				13, 3, 13, 6,
+				13, 6, 12, 7,
+				12, 7, 7, 7,
+				7, 7, 6, 6,
+				6, 6, 6, 4,
+				6, 4, 5, 3,
+				5, 3, 4, 4,
+				4, 4, 4, 11,
+				4, 11, 3, 12,
+				3, 12, 3, 16,
+				3, 16, 5, 18,
+				5, 18, 9, 18,
+				9, 18, 11, 16,
+				11, 16, 17, 16,
+				17, 16, 17, 15,
+				17, 15, 7, 15,
+				7, 15, 5, 13,
+				5, 13, 5, 9,
+				5, 9, 6, 8,
+
+				7, 12, 17, 12,
+				17, 12, 20, 9,
+				20, 9, 20, 3,
+				20, 3, 17, 0,
+				17, 0, 11, 0,
+				11, 0, 10, 1,
+				10, 1, 10, 4,
+				10, 4, 9, 4,
+				9, 4, 9, 1,
+				9, 1, 8, 0,
+				8, 0, 3, 0,
+				3, 0, 0, 3,
+				0, 3, 0, 10,
+				0, 10, 1, 11,
+				1, 11, 1, 17,
+				1, 17, 4, 20,
+				4, 20, 18, 20,
+				18, 20, 20, 18,
+				20, 18, 20, 15,
+				20, 15, 18, 13,
+				18, 13, 8, 13,
+				8, 13, 7, 12,
+
+				2, 5, 2, 8,
+
+				12, 18, 18, 18
+			];
+
+			checkpoints =
+			[
+				10, 12, 10, 8,
+				5, 0, 5, 3,
+				9, 20, 9, 18
+			];
+		}
+		else if( sceneName == Implementation.SceneNameEnum.Fork )
+		{
+			obstacles =
+			[
+				3, 0, 15, 0,
+				15, 0, 20, 5,
+				20, 5, 20, 17,
+				20, 17, 17, 20,
+				17, 20, 10, 20,
+				10, 20, 6, 16,
+				6, 16, 4, 18,
+				4, 18, 2, 18,
+				2, 18, 0, 16,
+				0, 16, 0, 3,
+				0, 3, 3, 0,
+
+				16, 5, 17, 6,
+				17, 6, 17, 16,
+				17, 16, 15, 18,
+				15, 18, 11, 18,
+				11, 18, 10, 17,
+				10, 17, 14, 17,
+				14, 17, 15, 16,
+				15, 16, 15, 14,
+				15, 14, 13, 12,
+				13, 12, 13, 10,
+				13, 10, 16, 7,
+				16, 7, 16, 5,
+
+				7, 4, 13, 4,
+				13, 4, 14, 5,
+				14, 5, 14, 6,
+				14, 6, 11, 9,
+				11, 9, 11, 13,
+				11, 13, 12, 14, //11, 13, 13, 15,
+				12, 14, 12, 15,
+				12, 15, 10, 15, //13, 15, 10, 15,
+				10, 15, 9, 14,
+				9, 14, 9, 9,
+				9, 9, 6, 6,
+				6, 6, 7, 5,
+				7, 5, 7, 3,
+				7, 3, 6, 2,
+				//6, 2, 5, 2,
+
+				3, 15, 3, 5,
+				3, 5, 4, 4,
+				4, 4, 5, 4,
+				5, 4, 4, 5,
+				4, 5, 4, 7,
+				4, 7, 7, 10,
+				7, 10, 7, 13,
+				7, 13, 4, 13,
+				4, 13, 3, 14
+			];
+
+			checkpoints =
+			[
+				12, 4, 12, 0,
+				10, 15, 8, 18
+			];
+		}
+
+		var scene = (Scene)obj;
+
+		for (int n = 0; n < obstacles.Length / 4; n++)
+		{
+			var x1 = obstacles[n * 4 + 0];
+			var y1 = obstacles[n * 4 + 1];
+			var x2 = obstacles[n * 4 + 2];
+			var y2 = obstacles[n * 4 + 3];
+
+			var position1 = new Vector2((x1 - 10) * 5, (y1 - 10) * 5);
+			var position2 = new Vector2((x2 - 10) * 5, (y2 - 10) * 5);
+
+			var center = (position1 + position2) * 0.5;
+			var direction = (position2 - position1).GetNormalize();
+			CreateObstacle(scene, center, -Math.Atan2(direction.Y, direction.X), new Vector2((position2 - position1).Length() + 0.4, 1));
+		}
+
+		for (int n = 0; n < checkpoints.Length / 4; n++)
+		{
+			var x1 = checkpoints[n * 4 + 0];
+			var y1 = checkpoints[n * 4 + 1];
+			var x2 = checkpoints[n * 4 + 2];
+			var y2 = checkpoints[n * 4 + 3];
+
+			var position1 = new Vector2((x1 - 10) * 5, (y1 - 10) * 5);
+			var position2 = new Vector2((x2 - 10) * 5, (y2 - 10) * 5);
+
+			CreateCheckpoint(scene, position1, position2, n);
+		}
+
+	}
+	*/
+    }
+}
 }
 #endif

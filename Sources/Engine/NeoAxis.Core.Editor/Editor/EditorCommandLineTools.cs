@@ -137,7 +137,6 @@
 //						var sourcePath = Path.Combine( ProjectFolder, includePath );
 //						var destPath = Path.Combine( DestinationFolder, includePath );
 
-//						//!!!!проценты от размера папки
 //						var percentRange = new Range( currentPercent, currentPercent + percentStep );
 
 //						if( File.Exists( sourcePath ) )
@@ -707,8 +706,6 @@
 //					//ClCompile Include
 //					{
 //						var list = xmldoc2.SelectNodes( "//df:ClCompile", mgr2 );
-
-//						//!!!!есть еще ClInclude, None
 
 //						foreach( XmlNode node in list )
 //						{

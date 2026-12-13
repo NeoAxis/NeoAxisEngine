@@ -900,8 +900,6 @@ namespace NeoAxis
 
 		//static IEnumerable<string> GetAllSolutionFiles( string solutionDir )
 		//{
-		//	//!!!!не добавленные не добавлять
-
 		//	//TODO: use Roslyn and parse Project to check real project items.
 		//	// simple solution:
 		//	return Directory.EnumerateFiles( solutionDir, "*.*", SearchOption.AllDirectories )

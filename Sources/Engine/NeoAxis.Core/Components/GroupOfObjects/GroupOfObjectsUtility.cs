@@ -29,7 +29,6 @@ namespace NeoAxis
 
 			public ushort GetOrCreateGroupOfObjectsElement( Mesh mesh, Material replaceMaterial, bool castShadows, double visibilityDistanceFactor, bool receiveDecals, double motionBlurFactor, bool staticShadows, bool collision )
 			{
-				//!!!!����� �����-�� ��������� � Object
 				var key = (mesh, replaceMaterial, castShadows, visibilityDistanceFactor, receiveDecals, motionBlurFactor, staticShadows, collision);
 
 				GroupOfObjectsElement_Mesh element = null;
@@ -56,7 +55,7 @@ namespace NeoAxis
 
 					elementsDictionary[ key ] = new ElementsDictionaryValue() { key = key, element = element };
 
-					//!!!!how without it? ����� ���
+					//!!!!how without it? where else
 					groupOfObjects.ElementTypesCacheNeedUpdate();
 				}
 

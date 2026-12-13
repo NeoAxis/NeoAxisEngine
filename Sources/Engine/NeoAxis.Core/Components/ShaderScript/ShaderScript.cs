@@ -229,7 +229,6 @@ namespace NeoAxis
 			{
 				List<object> result = new List<object>();
 
-				//!!!!РјРѕР¶РµС‚ СЌС‚Рѕ РІ Metadata.Property?
 				//Category
 				if( attributeType.IsAssignableFrom( typeof( CategoryAttribute ) ) )
 				{
@@ -262,8 +261,6 @@ namespace NeoAxis
 						IReference iReference = value as IReference;
 						if( iReference != null )
 						{
-							//!!!!try catch? РіРґРµ РµС‰Рµ С‚Р°Рє
-
 							//get value by reference
 							//!!!!
 							value = iReference.GetValue( obj );
@@ -527,7 +524,6 @@ namespace NeoAxis
 				properties.Add( prop );
 				propertyBySignature[ prop.Signature ] = prop;
 
-				////!!!!С‚Р°Рє? РµСЃР»Рё РЅРµСЃРєРѕР»СЊРєРѕ?
 				//if( parameter.ReturnValue )
 				//	propertyMethodReturnParameter = prop;
 				//else
@@ -537,7 +533,6 @@ namespace NeoAxis
 
 		MethodParameterPropertyImpl OneMethod_AddPropertyOfParameter( CompiledShaderScript.Parameter parameter )
 		{
-			////!!!!РёРјСЏ РµС‰Рµ РєР°Рє-С‚Рѕ С„РёРєСЃРёС‚СЊ?
 			string name = null;
 			if( parameter.ReturnValue )
 				name = "ReturnValue";
@@ -656,7 +651,6 @@ namespace NeoAxis
 		//{
 		//	if( compiledOneMethod != null )
 		//	{
-		//		//!!!!РјРѕР¶РµС‚ РїРѕ РґСЂСѓРіРѕРјСѓ
 		//		data.NodeTitle = compiledOneMethod.ToString();
 
 		//		if( cachedFlowGraphNodeImageScriptPrinter == null )
@@ -666,7 +660,7 @@ namespace NeoAxis
 		//			//cachedFlowGraphNodeImageScriptPrinter = new ScriptPrinter() { FontSize = 10, BackgroundBrush = System.Windows.Media.Brushes.Gray };
 		//		}
 
-		//		//!!!!РїСЂР°РІРёР»СЊРЅРµРµ Р·РЅР°С‚СЊ РєР°РєРѕРµ С‚РѕС‡РЅРѕ СЂР°Р·СЂРµС€РµРЅРёРµ. С‚Р°РєР¶Рµ СЃРєСЂРёРїС‚ РјРѕР¶РµС‚ РѕРґРЅРѕРІСЂРµРјРµРЅРЅРѕ Р±С‹С‚СЊ РІ РЅРµСЃРєРѕР»СЊРєРёС… СЂР°Р·РЅС‹С… РЅРѕРґР°С… СЂР°Р·РЅС‹С… СЂР°Р·РјРµСЂРѕРІ.
+		//		//!!!!правильнее знать какое точно разрешение. также скрипт может одновременно быть в нескольких разных нодах разных размеров.
 		//		if( cachedFlowGraphNodeImage == null )
 		//			cachedFlowGraphNodeImage = cachedFlowGraphNodeImageScriptPrinter.PrintToTexture( Code, new System.Windows.Size( 512, 256 ) );
 		//		//if( cachedNodeTexture == null )

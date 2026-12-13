@@ -120,7 +120,6 @@ namespace NeoAxis
 		[AutoConvertType]
 		public override string ToString()
 		{
-			//!!!!slowly? ����� ���
 			return ToString( 8 );
 			//return string.Format( "{0} {1} {2} {3}", x, y, z, w );
 		}

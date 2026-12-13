@@ -163,8 +163,8 @@ namespace NeoAxis
 			Item3.W = 1.0;
 		}
 
-		//!!!!!пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
-		//!!!!Quat пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//!!!!!по сути не надо. само должно
+		//!!!!Quat добавить?
 		/// <summary>
 		/// Constructs a matrix with the given rotation and translation components.
 		/// </summary>

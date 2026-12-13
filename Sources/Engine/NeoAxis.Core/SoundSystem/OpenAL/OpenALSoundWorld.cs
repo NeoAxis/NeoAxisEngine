@@ -340,7 +340,7 @@ namespace OpenALSoundSystem
 			return sound;
 		}
 
-		//!!!!пїЅпїЅпїЅпїЅ. file stream пїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!было. file stream менялся, пока отключено
 		//protected override Sound _SoundCreate( VirtualFileStream stream, bool closeStreamAfterReading, SoundType soundType, SoundModes mode )
 		//{
 		//	criticalSection.Enter();

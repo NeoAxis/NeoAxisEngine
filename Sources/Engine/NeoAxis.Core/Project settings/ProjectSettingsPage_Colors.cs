@@ -66,8 +66,8 @@ namespace NeoAxis
 		public event Action<ProjectSettingsPage_Colors> CanSelectColorChanged;
 
 
-		//!!!!���� ������ ��������� �����. ����� �� ������ ���������
-		//!!!!����� ������ "double AlphaMultiplier"
+		//!!!!надо каждой настройке такое. тогда их парами указывать
+		//!!!!может просто "double AlphaMultiplier"
 		//HiddenByOtherObjectsColorMultiplier
 		ReferenceField<ColorValue> _hiddenByOtherObjectsColorMultiplier = new ColorValue( 1, 1, 1, .3 );
 		/// <summary>
@@ -96,7 +96,7 @@ namespace NeoAxis
 		public event Action<ProjectSettingsPage_Colors> HiddenByOtherObjectsColorMultiplierChanged;
 
 
-		//!!!!name: ����� ��� "Draw" ��� ��� "Debug", ���� Debug - ��� ������. ����� ���
+		//!!!!name: может без "Draw" или без "Debug", хотя Debug - это секция. везде так
 		//SceneShowLightColor
 		ReferenceField<ColorValue> _sceneShowLightColor = new ColorValue( 1, 1, 0, .8 );
 		/// <summary>

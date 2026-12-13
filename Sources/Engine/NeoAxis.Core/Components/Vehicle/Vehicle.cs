@@ -527,7 +527,7 @@ namespace NeoAxis
 				//if( dynamicData != null )
 				//	SetDriverInput( currentSteering, true );
 
-				//!!!!С‡С‚Рѕ РµС‰Рµ РІРѕСЃСЃС‚Р°РЅР°РІР»РёРІР°С‚СЊ РїРѕРјРёРјРѕ СЃРєРѕСЂРѕСЃС‚Рё
+				//!!!!что еще восстанавливать помимо скорости
 				//if( mainBody != null )
 				//	mainBody.LinearVelocity = linearVelocityForSerialization;
 
@@ -574,7 +574,7 @@ namespace NeoAxis
 		//	if( !Transform.ReferenceSpecified )
 		//		Transform = value;
 
-		//	//!!!!СЃСЂР°Р·Сѓ РѕР±РЅРѕРІР»СЏС‚СЊ?
+		//	//!!!!сразу обновлять?
 		//	CreateDynamicData();
 		//}
 
@@ -881,7 +881,7 @@ namespace NeoAxis
 							var m = BeginNetworkMessageToEveryone( "UpdateWheels" );
 							var writer = m.Writer;
 
-							//!!!!СЂРµР¶Рµ РІС‹СЃС‹Р»Р°С‚СЊ, РЅРµ РІС‹СЃС‹Р»Р°С‚СЊ С‚РѕР¶Рµ СЃР°РјРѕРµ, РґРёСЃРєСЂРµС‚РёР·Р°С†РёСЏ, РёРЅС‚РµСЂРїРѕР»РёСЂРѕРІР°С‚СЊ
+							//!!!!реже высылать, не высылать тоже самое, дискретизация, интерполировать
 
 							writer.Write( (byte)dynamicData.Wheels.Length );
 							for( int n = 0; n < dynamicData.Wheels.Length; n++ )
@@ -1318,7 +1318,7 @@ namespace NeoAxis
 									renderer.AddCylinder( cylinder );
 								}
 
-								//РјРѕР¶РЅРѕ transform СѓРєР°Р·С‹РІР°С‚СЊ
+								//можно transform указывать
 								//var wheelTransform = Matrix4.FromTranslate(tr
 								//renderer.AddCylinder( z, 1, WheelDiameter * 0.5, WheelWidth );
 
@@ -3772,9 +3772,9 @@ namespace NeoAxis
 		//	////{
 		//	////}
 
-		//	//!!!!РЅРµ РїРµСЂРµС…РѕРґРёС‚ Р»Рё РѕР±СЂР°С‚РЅРѕ СЃСЂР°Р·Сѓ
+		//	//!!!!не переходит ли обратно сразу
 
-		//	//!!!!Jolt Р°РєС‚РёРІРёСЂСѓРµС‚ РµСЃР»Рё РїРµСЂСЃРѕРЅР°Р¶ С…РѕРґРёС‚ РїРѕ РіСЂР°СѓРЅРґСѓ
+		//	//!!!!Jolt активирует если персонаж ходит по граунду
 		//	//if( PhysicalBody != null && PhysicalBody.LinearVelocity.LengthSquared() > 0.01f )// != Vector3F.Zero )
 		//	//	return false;
 		//	if( PhysicalBody != null && PhysicalBody.Active )
@@ -3799,10 +3799,10 @@ namespace NeoAxis
 		//	//if( value )
 		//	//	return;
 
-		//	//!!!!РјРѕР¶РµС‚ СЂРµРєСѓСЂСЃРёРІРЅРѕ С‡С‚Рѕ-С‚Рѕ РѕР±РЅРѕРІР»СЏРµС‚СЃСЏ
+		//	//!!!!может рекурсивно что-то обновляется
 
-		//	//!!!!РјРѕР¶РµС‚ РєР»РѕРЅСЃС‚СЂРµРЅС‚ СЃРѕР·РґР°РІР°С‚СЊ РїРѕ СЃРѕР±С‹С‚РёСЋ СЃРѕР·РґР°РЅРёСЏ CollisionBody
-		//	//!!!!СЃРјРѕС‚СЂРµС‚СЊ С‡С‚РѕР±С‹ РіРґРµ-С‚Рѕ РЅРµ Р±С‹Р»Рѕ need update
+		//	//!!!!может клонстрент создавать по событию создания CollisionBody
+		//	//!!!!смотреть чтобы где-то не было need update
 
 		//	//Log.Info( "SetStatic: " + value.ToString() );
 

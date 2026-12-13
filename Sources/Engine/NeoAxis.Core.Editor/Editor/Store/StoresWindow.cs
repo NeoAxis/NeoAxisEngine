@@ -1799,7 +1799,7 @@ namespace NeoAxis.Editor
 				}
 			}
 
-			//!!!!РјРѕР¶РµС‚ С‡РёСЃС‚РёС‚СЊ С„Р°Р№Р»С‹ РІ РЅС‘Рј
+			//!!!!может чистить файлы в нём
 			////delete archive file
 			//{
 			//	try
@@ -2206,7 +2206,7 @@ namespace NeoAxis.Editor
 									storeItem.imageKey = null;
 									storeItem.image = storeItem.createdImage;
 
-									//!!!!РЅРµ РІСЃРµ РѕР±РЅРѕРІР»СЏС‚СЊ
+									//!!!!не все обновлять
 									contentBrowser1.needUpdateImages = true;
 								}
 
@@ -2227,7 +2227,7 @@ namespace NeoAxis.Editor
 
 							storeItem.imageKey = "Default_512";
 
-							//!!!!РЅРµ РІСЃРµ РѕР±РЅРѕРІР»СЏС‚СЊ
+							//!!!!не все обновлять
 							contentBrowser1.needUpdateImages = true;
 						}
 					}
@@ -2265,7 +2265,7 @@ namespace NeoAxis.Editor
 			}
 
 			//!!!!needDetailedInfo
-			//!!!!РµСЃР»Рё Р°СЂС…РёРІ СЃРєР°С‡Р°РЅ, С‚Рѕ РєР°С‡Р°С‚СЊ СЃРїРёСЃРѕРє С„Р°Р№Р»РѕРІ РЅРµ РЅСѓР¶РЅРѕ
+			//!!!!если архив скачан, то качать список файлов не нужно
 
 			//package data from stores
 			{
@@ -2396,7 +2396,7 @@ namespace NeoAxis.Editor
 
 		private void toolStripButtonFilter_Click( object sender, EventArgs e )
 		{
-			//!!!!SpecifyParametersForm: РєРЅРѕРїРєР° РґР»СЏ СЃР±СЂРѕСЃР° РІСЃРµС… РІ РґРµС„РѕР»С‚С‹
+			//!!!!SpecifyParametersForm: кнопка для сброса всех в дефолты
 
 			var settings = filterSettings.Clone();
 

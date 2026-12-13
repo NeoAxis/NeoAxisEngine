@@ -268,7 +268,7 @@ namespace NeoAxis
 			normals = RotateByAxis( axis, normals );
 			tangents = RotateByAxis( axis, tangents );
 
-			//??? пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ: rawVerticesInFace = rawVerticesInFaceForMiddle = 6
+			//??? Если нужно каждый фейс сделать прямоугольником то задать: rawVerticesInFace = rawVerticesInFaceForMiddle = 6
 			faces = BuildFacesForGeoSphere( hSegments, vSegments, 3, 6, indices );
 			
 			////positions

@@ -471,7 +471,7 @@ namespace NeoAxis.Editor
 			if( !ownerControl.IsHandleCreated )
 				return;
 
-			// РµСЃР»Рё СѓРґР°Р»СЏРµС‚СЃСЏ РІРѕСЂРєСЃРїРµР№СЃ, РёРіРЅРѕСЂРёСЂСѓРµРј Р»РѕРіРёРєСѓ СѓРґР°Р»РµРЅРёСЏ РµРіРѕ РґРѕС‡РµСЂРЅРёС… РѕРєРѕРЅ.
+			// если удаляется воркспейс, игнорируем логику удаления его дочерних окон.
 			if( ownerControl.Disposing || ownerControl.IsDisposed )
 				return;
 

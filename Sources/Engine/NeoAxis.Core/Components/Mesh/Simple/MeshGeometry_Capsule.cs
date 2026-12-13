@@ -113,7 +113,7 @@ namespace NeoAxis
 			{
 				if( value < 3 )
 					value = new Reference<int>( 3, value.GetByReference );
-				//!!!!����� ������� �����
+				//!!!!очень большое число
 
 				if( _segmentsHorizontal.BeginSet( this, ref value ) )
 				{
@@ -143,7 +143,7 @@ namespace NeoAxis
 			{
 				if( value < 3 )
 					value = new Reference<int>( 3, value.GetByReference );
-				//!!!!����� ������� �����
+				//!!!!очень большое число
 
 				if( _segmentsVertical.BeginSet( this, ref value ) )
 				{
@@ -234,7 +234,7 @@ namespace NeoAxis
 			}
 		}
 
-		//!!!!�������� �������� Vertices, INdices, etc
-		//!!!!!!!� ��������?
+		//!!!!скрывать свойства Vertices, INdices, etc
+		//!!!!!!!а материал?
 	}
 }

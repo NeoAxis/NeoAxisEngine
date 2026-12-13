@@ -861,8 +861,8 @@ public:
 
 		virtual bool Contains( const BoundsD& bounds, const Vector3D& boundsCenter, const Vector3D& boundsHalfSize )
 		{
-			//TO DO: пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ contains пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ getObjectsBounds пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
-			//  пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+			//TO DO: никогда не будет contains если одна из сторон getObjectsBounds меньше размера ноды
+			//  где еще также сделать?
 			return getObjectsBounds.contains( bounds );
 		}
 
@@ -873,8 +873,8 @@ public:
 
 		virtual bool Contains(const BoundsD& bounds )
 		{
-			//TO DO: пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ contains пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ getObjectsBounds пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
-			//  пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+			//TO DO: никогда не будет contains если одна из сторон getObjectsBounds меньше размера ноды
+			//  где еще также сделать?
 			return getObjectsBounds.contains(bounds);
 		}
 
@@ -1056,8 +1056,6 @@ public:
 
 	/////////////////////////////////////////////
 
-	//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ ExtensionDataIntersects пїЅ ExtensionDataContains
-
 	bool ExtensionDataIntersects( GetObjectsContext* context, const BoundsD& bounds, bool isNode )
 	{
 		OctreeContainer::GetObjectsExtensionData* data = context->extensionData;
@@ -1124,7 +1122,7 @@ public:
 		{
 			//!!!!slowly
 			
-			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ TestRect
+			//!!!!модифицированный TestRect
 
 			return false;
 		}

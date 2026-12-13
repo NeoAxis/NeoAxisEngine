@@ -115,7 +115,7 @@ namespace NeoAxis.Editor
 							var newArray = Array.CreateInstance( array.GetType().GetElementType(), newLength );
 							Array.Copy( (Array)array, newArray, Math.Min( newLength, array.Count ) );
 
-							//!!!!multiselection. РІРјРµСЃС‚Рµ undo РІСЃРµ
+							//!!!!multiselection. вместе undo все
 
 							data.parentItemProperty.SetValue( newArray, data.addUndo );
 						}

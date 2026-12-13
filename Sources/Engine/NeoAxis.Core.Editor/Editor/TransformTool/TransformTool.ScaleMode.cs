@@ -408,7 +408,7 @@ namespace NeoAxis.Editor
 				if( size == 0 )
 					return;
 
-				//!!!!review. пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+				//!!!!review. везде в этом файле
 				//DebugGeometry.SetSpecialDepthSettings( false, true );
 
 				Vector3 xOffset, yOffset, zOffset;

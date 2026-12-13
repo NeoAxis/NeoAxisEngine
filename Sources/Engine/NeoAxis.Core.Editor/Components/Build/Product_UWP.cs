@@ -100,7 +100,7 @@ namespace NeoAxis
 		public event Action<Product_UWP> PackagePublisherChanged;
 		ReferenceField<string> _packagePublisher = "CN=DefaultPublisher";
 
-		////!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ
+		////!!!!странное свойство, меняется из кода
 		////TODO: make prop read only in grid !
 		///// <summary>
 		///// The name of the package publisher.

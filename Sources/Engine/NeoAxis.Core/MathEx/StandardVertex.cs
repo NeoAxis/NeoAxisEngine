@@ -47,7 +47,6 @@ namespace NeoAxis
 			BlendWeights = 512,
 			All = Position | Normal | Tangent | Color | TexCoord0 | TexCoord1 | TexCoord2 | TexCoord3 | BlendIndices | BlendWeights,
 
-			//!!!!���?
 			StaticOneTexCoord = Position | Normal | Tangent | Color | TexCoord0,
 		}
 

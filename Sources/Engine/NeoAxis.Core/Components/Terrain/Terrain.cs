@@ -674,7 +674,7 @@ namespace NeoAxis
 
 						baseSurfaceObjectsDataCache = null;
 
-						//!!!!пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+						//!!!!не всё обновлять. где еще так
 						if( EnabledInHierarchyAndIsInstance )
 						{
 							SetNeedUpdateAllTiles( NeedUpdateEnum.Layers );
@@ -708,7 +708,7 @@ namespace NeoAxis
 
 						baseSurfaceObjectsDataCache = null;
 
-						//!!!!пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+						//!!!!не всё обновлять. где еще так
 						if( EnabledInHierarchyAndIsInstance )
 						{
 							SetNeedUpdateAllTiles( NeedUpdateEnum.Layers );
@@ -741,7 +741,7 @@ namespace NeoAxis
 
 						baseSurfaceObjectsDataCache = null;
 
-						//!!!!пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+						//!!!!не всё обновлять. где еще так
 						if( EnabledInHierarchyAndIsInstance )
 						{
 							SetNeedUpdateAllTiles( NeedUpdateEnum.Layers );
@@ -774,7 +774,7 @@ namespace NeoAxis
 
 						baseSurfaceObjectsDataCache = null;
 
-						//!!!!пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+						//!!!!не всё обновлять. где еще так
 						if( EnabledInHierarchyAndIsInstance )
 						{
 							SetNeedUpdateAllTiles( NeedUpdateEnum.Layers );
@@ -1312,8 +1312,8 @@ namespace NeoAxis
 			public Scene.PhysicsWorldClass.Body CollisionBody;
 			//public RigidBody CollisionBody;
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-			//!!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!когда слоя нет в тайле. результирующая маска нулевая
+			//!!!!!для материалов тоже полезно
 
 			//!!!!impl. OnUpdate
 			public double LastTimeVisibledByCamera;
@@ -1351,7 +1351,7 @@ namespace NeoAxis
 				//!!!!bounding sphere?
 
 				//!!!!camera context
-				//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+				//!!!!как делать быструю загрузку вначале?
 
 				public double RenderGroupsLastVisibleTime;
 				public SurfaceObjectsRenderGroup[] RenderGroups;
@@ -1403,7 +1403,7 @@ namespace NeoAxis
 				//for transparent materials
 				public bool NoBatchingGroup;
 
-				//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ MeshResult пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!может хранить MeshResult и параметры
 				public int/*byte */VariationGroup;
 				public int/*byte */VariationElement;
 
@@ -1559,7 +1559,7 @@ namespace NeoAxis
 
 							foreach( var hole in holes )
 							{
-								////пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ EnabledInHierarchy, пїЅ.пїЅ. пїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+								////еще не посчитан при загрузке. объект еще не EnabledInHierarchy, т.к. ниже в иерархии
 								if( hole.SpaceBounds.BoundingBox.Intersects( ref bounds ) )
 								{
 									var mesh = hole.Mesh.Value;
@@ -1767,7 +1767,7 @@ end:;
 					{
 						var level = lodIndex;// * 2;
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!лишние вершины
 
 						var fixedCellIndices = new List<Vector2I>( cellIndices.Length );
 
@@ -1951,7 +1951,7 @@ end:;
 				//	vertex.Position = position.ToVector3F();
 				//	vertex.Normal = normal;
 				//	vertex.Tangent = new Vector4F( normal.Z, normal.Y, -normal.X, -1 );
-				//	//!!!!double. пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//	//!!!!double. или врапать
 				//	var offset = position - owner.cachedBounds.Minimum;
 				//	var uv = owner.MaterialUVTilesPerUnit.Value * offset.ToVector2();
 				//	vertex.TexCoord0 = new Vector2( uv.X, 1.0 - uv.Y ).ToVector2F();
@@ -2062,7 +2062,7 @@ end:;
 						sectors.Enabled = true;
 					}
 
-					//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ?
+					//!!!!раскладывать во вложенную группу, чтобы меньше было в одном списке?
 
 					ObjectInSpace = sectors.CreateComponent<MeshInSpace>( enabled: false );
 					ObjectInSpace.AnyData = this;
@@ -2090,7 +2090,7 @@ end:;
 				//create mesh geometry
 				var meshGeometry = Mesh.CreateComponent<MeshGeometry>();
 				meshGeometry.Name = "Mesh Geometry";
-				//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!копии индексных массивов
 				meshGeometry.VertexStructure = GetVertexStructure();
 				meshGeometry.UnwrappedUV = UnwrappedUVEnum.TextureCoordinate2;
 				meshGeometry.Vertices = vertices;
@@ -2101,7 +2101,7 @@ end:;
 				{
 
 					//!!!!LODRange
-					//!!!!пїЅпїЅпїЅпїЅпїЅ LODRange.Minimum > 0
+					//!!!!когда LODRange.Minimum > 0
 
 
 					for( int n = 0; n < lods.Count; n++ )
@@ -2289,7 +2289,7 @@ end:;
 
 					//	int vertexCountByAxis = owner.tileSize + 1;
 
-					//	//!!!!пїЅпїЅпїЅ пїЅ minHeight, maxHeight пїЅ position.Z
+					//	//!!!!что с minHeight, maxHeight и position.Z
 
 					//	var pos = owner.GetPosition( cellIndexMin );
 
@@ -2343,7 +2343,7 @@ end:;
 
 					////	int vertexCountByAxis = owner.tileSize + 1;
 
-					////	//!!!!пїЅпїЅпїЅ пїЅ minHeight, maxHeight пїЅ position.Z
+					////	//!!!!что с minHeight, maxHeight и position.Z
 
 					////	var pos = owner.GetPosition( cellIndexMin );
 
@@ -2456,7 +2456,7 @@ end:;
 									{
 										for( int x = min.X; x <= max.X; x++ )
 										{
-											//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+											//!!!!слой может быть полностью перекрыт, тогда не нужен
 
 											if( layerMask[ ( maskSize - 1 - y ) * maskSize + x ] != 0 )
 											{
@@ -2569,7 +2569,7 @@ toSkip:
 					//	groupOfObjects = owner.GetOrCreateGroupOfObjects( true );
 					//var element = GetOrCreateElement( groupOfObjects, surface );
 
-					//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+					//!!!!может есть общий множитель для всех слоев
 					//var color = surfaceObjectsItem.Layer != null ? surfaceObjectsItem.Layer.Value.SurfaceObjectsColor : owner.SurfaceObjectsColor.Value;
 					//var color = owner.SurfaceObjectsColor.Value;
 					//if( layer != null )
@@ -2761,7 +2761,7 @@ toSkip:
 						var transform = new Transform( obj.Position, obj.Rotation, obj.Scale );
 						if( mesh.Result != null )
 						{
-							//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+							//!!!!можно считать оптимальнее?
 							var b = SpaceBounds.Multiply( transform, mesh.Result.SpaceBounds );
 							objectItem.BoundingBox = b.BoundingBox;
 							objectItem.BoundingSphere = b.boundingSphere;
@@ -2796,9 +2796,9 @@ toSkip:
 					//			{
 					//				unsafe
 					//				{
-					//					//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//					//!!!!если равномерно то можно раскладывать на две стороны без сортировки
 
-					//					//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+					//					//!!!!группы объектов сделать тоже как тут
 
 					//					var objectsArray = group.Objects.Data;
 					//					var objectCount = group.Objects.Count;
@@ -2918,7 +2918,7 @@ toSkip:
 						{
 							ref var objectItem = ref group.Objects.Data[ nObject ];
 
-							//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+							//!!!!не только меши
 							surface.GetMesh( group.VariationGroup, group.VariationElement, out var enabled, out var mesh, out _, out var visibilityDistanceFactor, out _, out _, out _ );
 
 							if( !enabled )
@@ -3188,7 +3188,7 @@ toSkip:
 					//		var sourceBody = item.Item1;
 					//		var objTransformLocal = item.Item2;
 
-					//		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//		//!!!!несколько тел создавать если разные свойства
 					//		body.Material = sourceBody.Material.Value;
 					//		//!!!!
 					//		//body.MaterialFrictionMode = sourceBody.MaterialFrictionMode.Value;
@@ -3896,7 +3896,7 @@ toSkip:
 			}
 			//Log.Warning( EngineApp.GetSystemTime() - t );
 
-			//пїЅпїЅ OnPostCreate
+			//из OnPostCreate
 
 			//if( !Editor_IsExcludedFromWorld() )
 			//{
@@ -3934,7 +3934,7 @@ toSkip:
 			//OnDestroy
 
 
-			//пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ Enabled
+			//при изменении Enabled
 
 			//if( IsPostCreated && loadingStatus == LoadingStatuses.Loaded && !streamingEnable )
 			//{
@@ -3976,7 +3976,7 @@ toSkip:
 			if( !EnabledInHierarchyAndIsInstance )
 				return;
 
-			//!!!!пїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅпїЅпїЅ
+			//!!!!так? где еще
 			CalculateCachedGeneralData();
 
 			//calculate tile count
@@ -4027,7 +4027,7 @@ toSkip:
 				tile.NeedUpdate = 0;
 			}
 
-			//!!!!пїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅпїЅпїЅ?
+			//!!!!тут? где еще?
 			NetworkSendData( null );
 		}
 
@@ -4528,8 +4528,8 @@ toSkip:
 			var scene = ParentScene;
 			if( scene != null )
 			{
-				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ
-				//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+				//!!!!фильтр
+				//!!!!маски в менеджере сцены
 				var item = new Scene.GetObjectsInSpaceItem( Scene.GetObjectsInSpaceItem.CastTypeEnum.All, null, false, ray );
 				scene.GetObjectsInSpace( item );
 
@@ -5135,7 +5135,7 @@ toSkip:
 
 		public Range GetHeightMinMaxWithoutPosition()
 		{
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ heightMinMaxNeedUpdate
+			//!!!!когда еще обновлять heightMinMaxNeedUpdate
 
 			if( heightMinMaxNeedUpdate && heightmapBuffer != null )
 			{
@@ -5185,7 +5185,7 @@ toSkip:
 
 		public Bounds CalculateBounds()
 		{
-			//!!!!пїЅпїЅпїЅпїЅ пїЅ cachedBounds
+			//!!!!есть в cachedBounds
 
 			var position = Position.Value;
 			var horizontalSize = HorizontalSize.Value;
@@ -5223,7 +5223,7 @@ toSkip:
 		}
 
 		[Browsable( false )]
-		[Cloneable( CloneType.Disable )]//in the OnClone CloneType.Deep )]//!!!!пїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ set
+		[Cloneable( CloneType.Disable )]//in the OnClone CloneType.Deep )]//!!!!так? или копию делать в set
 		public float[,] HeightmapBuffer
 		{
 			get { return heightmapBuffer; }
@@ -5261,7 +5261,7 @@ toSkip:
 					if( intersected )
 						return false;
 
-					////!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ
+					////!!!!может кешировать данные в тайле
 
 					//var vertices = GenerateTileVertices( tile, 0 );
 
@@ -5299,7 +5299,7 @@ toSkip:
 
 						if( tile.Vertices != null && tile.Bounds != null && tile.Bounds.BoundingBox.Intersects( ray ) )
 						{
-							////!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ
+							////!!!!может кешировать данные в тайле
 
 							//var vertices = ter.GenerateTileVertices( tile, 0 );
 
@@ -5503,7 +5503,7 @@ toSkip:
 		[MethodImpl( (MethodImplOptions)512 )]
 		unsafe void RenderObjectsDynamicBatched( ViewportRenderingContext context, GetRenderSceneDataMode mode, Scene.GetObjectsInSpaceItem modeGetObjectsItem, Tile.SurfaceObjectsItem surfaceObjectsItem, Tile.SurfaceObjectsRenderGroup group )
 		{
-			//!!!!пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ 1
+			//!!!!те что по одному не инстансить. а может и больше чем 1
 
 			var surface = surfaceObjectsItem.GetSurface().Result;
 			if( surface == null )
@@ -5622,7 +5622,7 @@ toSkip:
 
 						var lodObjectItem = new LodItem.ObjectItem();
 						lodObjectItem.ObjectIndex = nObject;
-						//!!!!threading. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!threading. может потом посчитать
 						lodObjectItem.LODValue = SceneLODUtility.GetLodValue( context, lodRange, localItem.cameraDistanceMin );
 						lodObjectItem.VisibilityDistance = localItem.visibilityDistance;
 
@@ -5781,7 +5781,7 @@ toSkip:
 
 						ref var item = ref outputMeshes.Data[ lodItem.MeshesListIndex ];
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+						//!!!!нужно собрать из тех что есть в списке? или ничего не делать, это же только сфера
 						item.BoundingSphere = group.BoundingSphere;
 						//item.BoundingBoxCenter = item.BoundingSphere.Center;
 						//item.BoundingSphere = objectItem.BoundingSphere;
@@ -5993,7 +5993,7 @@ toSkip:
 
 					ref var objectItem = ref group.Objects.Data[ nObject ];
 
-					//!!!!пїЅпїЅпїЅ-пїЅпїЅ пїЅ Parallel. GetMesh пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!что-то в Parallel. GetMesh нужно предрасчитать заранее
 
 					surface.GetMesh( group.VariationGroup, group.VariationElement, out var enabled, out var mesh, out var replaceMaterial, out var visibilityDistanceFactor, out var castShadows, out var receiveDecals, out var motionBlurFactor );
 					if( mesh?.Result == null )
@@ -6019,7 +6019,7 @@ toSkip:
 						item.Creator = this;
 						item.BoundingSphere = objectItem.BoundingSphere;
 						//item.MeshData = mesh.Result.MeshData;
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+						//!!!!выключать тени. где еще так. что еще помимо теней
 						//item.CastShadows = castShadows && item.MeshData.CastShadows && localItem.cameraDistanceMinSquared < context.GetShadowVisibilityDistanceSquared( visibilityDistance ); ;
 						item.ReceiveDecals = receiveDecals;
 						item.MotionBlurFactor = motionBlurFactor;
@@ -6175,7 +6175,7 @@ toSkip:
 		//{
 		//	var surfaceObjectsItem = (Tile.SurfaceObjectsItem)data;
 
-		//	//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ?
+		//	//!!!!как для теней?
 
 		//	surfaceObjectsItem.RenderGroupsTaskResult = Tile.CalculateSurfaceObjectsRenderGroups( surfaceObjectsItem );
 		//}
@@ -6593,14 +6593,14 @@ toSkip:
 			{
 				if( context != null )
 				{
-					//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-					//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ
+					//!!!!чтобы при загрузке камеры сразу загрузилось
+					//!!!!метод для подгрузки заранее и сразу
 
 					var cameraDistanceToItemSquared = SceneLODUtility.GetCameraDistanceMinSquared( cameraSettings, ref surfaceObjectsItem.Bounds );
 
 					var visibilityDistance = context.GetVisibilityDistanceByObjectSize( surfaceObjectsItem.ObjectsMaxSize ) * surfaceObjectsItem.ObjectsMaxVisibilityDistanceFactor;// * already applied surfaceObjectsItem.GetObjectsVisibilityDistanceFactor();
 
-					//!!!!пїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!что с тенями
 					if( cameraDistanceToItemSquared < visibilityDistance * visibilityDistance/* || mode == GetRenderSceneDataMode.ShadowCasterOutsideFrustum*/ )
 					{
 						//if( cameraDistanceToItemSquared < surfaceObjectsItem.MaxVisibilityDistanceSquared )
@@ -6707,7 +6707,7 @@ toSkip:
 			if( NetworkIsServer && HeightmapBuffer != null )// && ObjectsNetworkMode.Value )
 			{
 
-				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!частичное обновление
 
 				{
 					var m = client != null ? BeginNetworkMessage( client, "HeightmapBuffer" ) : BeginNetworkMessageToEveryone( "HeightmapBuffer" );

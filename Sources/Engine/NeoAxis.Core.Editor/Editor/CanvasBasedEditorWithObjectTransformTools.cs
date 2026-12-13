@@ -405,7 +405,7 @@ namespace NeoAxis.Editor
 			////update create by click
 			//if( CreateObjectsMode == CreateObjectsModeEnum.Click && ( WorkareaMode == null || WorkareaMode.AllowCreateObjectsByClick ) && createByClickEntered )
 			//{
-			//	//РґР»СЏ IMeshInSpaceChild РїРѕС‚РѕРјСѓ РєР°Рє РѕРЅ СЃРѕР·РґР°РµС‚ РїСЂРё РЅР°РІРµРґРµРЅРёРё
+			//	//для IMeshInSpaceChild потому как он создает при наведении
 			//	//if( objectToCreate == null )
 			//	//	DragDropCreateObject_Create( e );
 
@@ -1701,7 +1701,7 @@ namespace NeoAxis.Editor
 			{
 				( (EngineViewportControl)ViewportControl )?.PerformMouseMove();
 
-				//РґР»СЏ IMeshInSpaceChild РїРѕС‚РѕРјСѓ РєР°Рє РѕРЅ СЃРѕР·РґР°РµС‚ РїСЂРё РЅР°РІРµРґРµРЅРёРё
+				//для IMeshInSpaceChild потому как он создает при наведении
 				//if( objectToCreate == null )
 				//	DragDropCreateObject_Create( e );
 
@@ -1725,7 +1725,7 @@ namespace NeoAxis.Editor
 				CreateSetProperty_Cancel();
 				createByDropEntered = false;
 
-				//!!!!РЅРµ РІСЃРµРіРґР° СЂР°Р±РѕС‚Р°РµС‚
+				//!!!!не всегда работает
 				( (EngineViewportControl)ViewportControl ).TryRender();
 			}
 		}
@@ -1801,7 +1801,7 @@ namespace NeoAxis.Editor
 		//		var componentType = objectType as Metadata.ComponentTypeInfo;
 		//		if( componentType != null && componentType.BasedOnObject != null )
 		//		{
-		//			//РµСЃР»Рё РѕРґРёРЅ РІР»РѕР¶РµРЅРЅС‹Р№ ObjectInSpace, С‚Рѕ РјРѕР¶РЅРѕ РєРѕСЂРЅРµРІРѕР№ РЅРµ СЃРѕР·РґР°РІР°С‚СЊ. РЅРѕ С‚РѕРіРґР° СЃР±СЂР°СЃС‹РІР°РµС‚СЃСЏ С‚СЂР°РЅСЃС„РѕСЂРј Сѓ РІР»РѕР¶РµРЅРЅРѕРіРѕ.
+		//			//если один вложенный ObjectInSpace, то можно корневой не создавать. но тогда сбрасывается трансформ у вложенного.
 
 		//			var mesh = componentType.BasedOnObject.GetComponent( "Mesh" ) as Mesh;
 		//			if( mesh != null )
@@ -1892,7 +1892,6 @@ namespace NeoAxis.Editor
 				var meshInSpace = createTo.CreateComponent<MeshInSpace>( -1, false );
 				newObject = meshInSpace;
 
-				//!!!!СЃСЃС‹Р»РєР° С‚Р°РєР°СЏ РґР»СЏ РІСЃРµС…?
 				meshInSpace.Mesh = new Reference<Mesh>( null, referenceToObject );
 			}
 
@@ -1940,8 +1939,6 @@ namespace NeoAxis.Editor
 				var componentType = objectType as Metadata.ComponentTypeInfo;
 				if( componentType != null && componentType.BasedOnObject != null )
 				{
-					//!!!!РµСЃР»Рё РѕРґРёРЅ РІР»РѕР¶РµРЅРЅС‹Р№ ObjectInSpace, С‚Рѕ РјРѕР¶РЅРѕ РєРѕСЂРЅРµРІРѕР№ РЅРµ СЃРѕР·РґР°РІР°С‚СЊ. РЅРѕ С‚РѕРіРґР° СЃР±СЂР°СЃС‹РІР°РµС‚СЃСЏ С‚СЂР°РЅСЃС„РѕСЂРј Сѓ РІР»РѕР¶РµРЅРЅРѕРіРѕ.
-
 					var mesh = componentType.BasedOnObject.GetComponent( "Mesh" ) as Mesh;
 					if( mesh != null )
 					{
@@ -2007,7 +2004,6 @@ namespace NeoAxis.Editor
 				var soundSource = createTo.CreateComponent<SoundSource>( -1, false );
 				newObject = soundSource;
 
-				//!!!!СЃСЃС‹Р»РєР° С‚Р°РєР°СЏ РґР»СЏ РІСЃРµС…?
 				soundSource.Sound = new Reference<Sound>( null, referenceToObject );
 			}
 
@@ -2354,7 +2350,7 @@ namespace NeoAxis.Editor
 					{
 						var member = memberItem.Member;
 
-						//СЃРІРѕР№СЃС‚РІРѕ РµС‰Рµ РЅРµРёР·РІРµСЃС‚РЅРѕ
+						//свойство еще неизвестно
 						ContentBrowserUtility.CalculateReferenceValueForMemberItem( overObject, null, memberItem, out referenceValue, out referenceValueAddSeparator );
 
 						if( member is Metadata.Property )
@@ -2500,7 +2496,7 @@ namespace NeoAxis.Editor
 				var dragDropDataSetReferenceData = (DragDropSetReferenceData)dragEventArgs.Data.GetData( typeof( DragDropSetReferenceData ) );
 				if( dragDropDataSetReferenceData != null )
 				{
-					//!!!!РЅРµ РѕР±СЏР·Р°С‚РµР»СЊРЅРѕ СЌС‚РѕС‚ Р¶Рµ РґРѕРєСѓРјРµРЅС‚
+					//!!!!не обязательно этот же документ
 					if( dragDropDataSetReferenceData.document == Document )
 					{
 						var propertyTypeUnref = dragDropDataSetReferenceData.property.TypeUnreferenced;

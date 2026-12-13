@@ -527,7 +527,7 @@ namespace NeoAxis
 		///// <summary>
 		///// Whether to calculate the UV unwrapping channel.
 		///// </summary>
-		//[DefaultValue( false )]пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+		//[DefaultValue( false )]включить по дефолту?
 		//[Category( "Material" )]
 		//[DisplayName( "UV Unwrap" )]
 		//public Reference<bool> UVUnwrap
@@ -814,7 +814,7 @@ namespace NeoAxis
 					if( Components.Count == 0 )
 						return true;
 
-					//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ: пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ (пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ)
+					//!!!!хотя проверять тоже долго ведь. варианты: в дейплойменте сорцы удалить (сделать пустые файлы)
 				}
 			}
 			return false;
@@ -1371,7 +1371,7 @@ namespace NeoAxis
 				//set EditorDocumentConfiguration
 				//if( createDocumentConfig )
 				{
-					//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ Mode = Scene
+					//!!!!что еще при Mode = Scene
 
 					var toSelect = new List<Component>();
 
@@ -1811,7 +1811,7 @@ namespace NeoAxis
 		//{
 		//	error = "";
 
-		//	//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//	//!!!!если канал есть то не нужно
 
 		//	var sourceMeshes = new List<Mesh>();
 		//	{
@@ -1849,9 +1849,9 @@ namespace NeoAxis
 		//			if( geometry.UnwrappedUV.Value == UnwrappedUVEnum.None )
 		//			{
 
-		//				//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ VerticesExtractStandardVertex. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ-пїЅпїЅ
+		//				//!!!!может для генерации лодов применить VerticesExtractStandardVertex. или еще где-то
 
-		//				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//				//!!!!настройки генератора
 
 		//				//!!!!
 		//				var structure = geometry.VertexStructure.Value;

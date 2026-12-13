@@ -211,7 +211,7 @@ namespace NeoAxis
 		public event Action<MeshGeometry_Torus> TubeCircumferenceChanged;
 		ReferenceField<Degree> _tubeCircumference = new Degree( 360 );
 
-		////!!!!РґСЂСѓРіРёРј С„РёРіСѓСЂР°Рј Smooth
+		////!!!!другим фигурам Smooth
 		///// <summary>
 		///// Whether to smooth the edges of the polygons.
 		///// </summary>

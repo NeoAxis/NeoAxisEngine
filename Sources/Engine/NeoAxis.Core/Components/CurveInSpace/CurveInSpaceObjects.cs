@@ -777,7 +777,7 @@ namespace NeoAxis
 
 						var obj = new GroupOfObjects.Object( groupOfObjectsElementIndex.Value, 0, 0, GroupOfObjects.Object.FlagsEnum.Enabled | GroupOfObjects.Object.FlagsEnum.Visible, p, r, s, Vector4F.Zero, Color, Vector4F.Zero, Vector4F.Zero, 0 );
 
-						//!!!!РјРѕР¶РµС‚ РѕР±РЅРѕРІР»РµРЅРёРµ СЃСЂР°Р·Сѓ РІС‹Р·С‹РІР°РµС‚СЃСЏ, С‚РѕРіРґР° РЅРµ РєСЂСѓС‚Рѕ
+						//!!!!может обновление сразу вызывается, тогда не круто
 						var objects = groupOfObjects.ObjectsAdd( &obj, 1 );
 						createdGroupOfObjectsObjects.AddRange( objects );
 					}
@@ -1005,7 +1005,7 @@ namespace NeoAxis
 				var group = GetOrCreateGroupOfObjects( false );
 				if( group != null )
 				{
-					//!!!!РјРѕР¶РµС‚ РѕР±РЅРѕРІР»РµРЅРёРµ СЃСЂР°Р·Сѓ РІС‹Р·С‹РІР°РµС‚СЃСЏ, С‚РѕРіРґР° РЅРµ РєСЂСѓС‚Рѕ
+					//!!!!может обновление сразу вызывается, тогда не круто
 					group.ObjectsRemove( createdGroupOfObjectsObjects.ToArray() );
 
 					group.NeedRemoveEmptyElements();
@@ -1084,7 +1084,7 @@ namespace NeoAxis
 
 				//group.AnyData = new Dictionary<(Mesh, Material), int>();
 
-				//!!!!РїР°СЂР°РјРµС‚СЂРѕРј
+				//!!!!параметром
 				group.SectorSize = new Vector3( 50, 50, 10000 );
 
 				group.Enabled = true;

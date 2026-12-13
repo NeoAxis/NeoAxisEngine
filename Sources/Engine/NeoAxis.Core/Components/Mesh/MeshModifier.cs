@@ -83,7 +83,7 @@ namespace NeoAxis
 				//!!!!?
 				bool hasOrdinary = meshGeometries.Any( g => !( g is MeshGeometry_Procedural ) );
 				if( !hasOrdinary )
-					needUndoForNextActions = false; //??? ���� ���� � ������� geometry � procedural? ��� ��������� needUndoForNextActions? ���� ���: undo �� ����� ������ ���� ��� procedural
+					needUndoForNextActions = false; //??? Если были и обычные geometry и procedural? Как правильно needUndoForNextActions? Пока так: undo не нужен только если все procedural
 
 				//!!!!right? !needUndoForNextActions
 				if( undoMultiAction != null && !needUndoForNextActions )

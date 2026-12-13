@@ -57,8 +57,8 @@ namespace NeoAxis
 
 		bool disposed;
 
-		////!!!!����� ��� Push/Pop ���� ������
-		////!!!!��� ��������
+		////!!!!такое как Push/Pop надо делать
+		////!!!!еще вращение
 		//bool outGeometryTransformEnabled;
 		//Vec2F outGeometryTransformScale;
 		//Vec2F outGeometryTransformOffset;
@@ -133,7 +133,6 @@ namespace NeoAxis
 			{
 				if( clipRectangle != obj.clipRectangle )
 					return false;
-				//!!!!��� ����������?
 				if( shader != obj.shader )
 					return false;
 				//if( sourceFileName != obj.sourceFileName )
@@ -446,7 +445,6 @@ namespace NeoAxis
 			//public GpuVertexDeclaration vertexDeclaration;
 			public GpuVertexBuffer vertexBuffer;
 			public int vertexCount;
-			//!!!!!����� �� ������ ���������� �������?
 			public MaterialData material;
 
 			public double lastReleaseRenderTime;
@@ -678,9 +676,9 @@ namespace NeoAxis
 
 		public void ChangeViewport( Viewport newViewport )
 		{
-			//!!!!!������������� �����? ��� �����?
-			//���-�� ���������?
-			//����� ������������� �����?
+			//!!!!!переименовать метод? как лучше?
+			//что-то обновлять?
+			//может пересоздавать лучше?
 			Log.Fatal( "impl" );
 
 			if( !isScreen )
@@ -727,7 +725,6 @@ namespace NeoAxis
 
 		public override void AddQuad( RectangleF rectangle, RectangleF textureCoordRectangle, ImageComponent texture, ColorValue color, bool clamp )
 		{
-			//!!!!����� �����������
 			//if( RenderSystem.Instance.IsDeviceLost() )
 			//	return;
 			if( RenderingSystem.BackendNull )
@@ -743,7 +740,6 @@ namespace NeoAxis
 			RectangleF newTextureCoordRectangle = textureCoordRectangle;
 
 			//remove fullscreen quad artefacts on screen edges when FSAA enabled.
-			//!!!!!����
 			//if( IsScreen && !RendererWorld.isEditor )
 			//{
 			//	Rect clip;
@@ -976,9 +972,9 @@ namespace NeoAxis
 			GetCurrentClipRectangle( out var clipRectangle );
 
 			//check culled
-			//!!!!����� ��������� ��� ���� �� clipRectangle
+			//!!!!можно проверить что весь за clipRectangle
 
-			//!!!!!float. ����� ���
+			//!!!!!float. везде так
 			Vector2F startPos = position;
 
 			if( horizontalAlign == EHorizontalAlignment.Center )
@@ -1157,7 +1153,7 @@ namespace NeoAxis
 									//	correctedTextureCoordRectangle = textureCoordRectangle;
 
 									//align rectangle coordinates to screen pixels. for true type fonts.
-									//!!!!���� font.Definition.Type == EngineFontDefinition.Types.TrueType
+									//!!!!было font.Definition.Type == EngineFontDefinition.Types.TrueType
 
 									if( IsScreen && !compiledData.trueTypeFontSizeYInPixelsScaled && ( ( options & AddTextOptions.PixelAlign ) != 0 ) )//&& font.Definition.Type == EngineFontDefinition.Types.TrueType /*&& !outGeometryTransformEnabled*/ )
 									{
@@ -1676,7 +1672,7 @@ namespace NeoAxis
 
 		public unsafe override void AddLines( IList<LineItem> lines )
 		{
-			//!!!!����� ���� � ������ �� ����������, ���� ����� < 1
+			//!!!!чтобы друг с другом не блендились, если альфа < 1
 
 			if( lines.Count == 0 )
 				return;
@@ -2217,7 +2213,7 @@ namespace NeoAxis
 			if( RenderingSystem.BackendNull )
 				return;
 
-			//!!!!����� ��������� �� �������� �� ���������
+			//!!!!можно проверять не отсечено ли полностью
 
 			AddTrianglesWithoutClipRectangles( vertices, texture, clamp );
 			//if( !clipRectangle.IsCleared() )
@@ -2265,7 +2261,7 @@ namespace NeoAxis
 				if( indices.Count % 3 != 0 )
 					Log.Fatal( "CanvasRenderer: AddTriangles: Invalid index count." );
 
-				//!!!!����� �� ������������� �������
+				//!!!!может не разворачивать индексы
 				var vertices2 = new TriangleVertex[ indices.Count ];
 				for( int n = 0; n < vertices2.Length; n++ )
 					vertices2[ n ] = vertices[ indices[ n ] ];
@@ -2541,14 +2537,14 @@ namespace NeoAxis
 					if( renderableItem.vertexBuffer.Disposed )
 						continue;
 
-					//!!!!!����� ��� �����. ���� �� ������� ������ ����
+					//!!!!!может все пассы. хотя по дефолту всегда один
 
 					var pass = renderableItem.material.MaterialPass;// Result.AllPasses[ 0 ];
 					if( pass != null )
 					{
 						//bind texture
 						{
-							//!!!!� ���� �� ��������� ���? �� ���� ����������� ������? �����?
+							//!!!!а если не загружена еще? то ниже подставлять другую? какую?
 							var texture = renderableItem.texture;
 							if( texture == null )
 								texture = ResourceUtility.WhiteTexture2D;
@@ -2674,8 +2670,8 @@ namespace NeoAxis
 
 
 						//!!!!!!gpu parameters
-						//���� �������� gpu ��������� ��� ������������ ��������
-						//� ����� ��������� ��������
+						//надо обновить gpu параметры для выставленныъ программ
+						//а также выставить текстуры
 
 						//!!!!!!
 						//virtual void _setTextureLayerAnisotropy( size_t unit, unsigned int maxAnisotropy ) = 0;
@@ -2683,7 +2679,7 @@ namespace NeoAxis
 
 
 
-						//!!!!!������ �� RenderSystem
+						//!!!!!нужное из RenderSystem
 						//Stencil
 						//virtual void setStencilCheckEnabled( bool enabled ) = 0;
 						//virtual void setStencilBufferParams( CompareFunction func = CMPF_ALWAYS_PASS,
@@ -2693,7 +2689,7 @@ namespace NeoAxis
 						//	StencilOperation passOp = SOP_KEEP,
 						//	bool twoSidedOperation = false ) = 0;
 
-						//!!!!!������ �� RenderSystem
+						//!!!!!нужное из RenderSystem
 						//Clip planes
 						//virtual void setClipPlanes(const PlaneList& clipPlanes);
 						//virtual void resetClipPlanes();
@@ -2819,7 +2815,7 @@ namespace NeoAxis
 				updateTimePrevious = updateTime;
 			updateTime = time;
 
-			//!!!!!��������
+			//!!!!!вызывать
 
 			if( !Log.FatalActivated )
 				CheckForAllPushedParameters();
@@ -2989,7 +2985,7 @@ namespace NeoAxis
 
 		void RenderSystem_RenderSystemEvent( RenderSystemEvent name )
 		{
-			//!!!!!threading. ����� ���������
+			//!!!!!threading. везде разрулить
 
 			if( name == RenderSystemEvent.DeviceLost || name == RenderSystemEvent.DeviceRestored )
 				DestroyAllRenderableItems();
@@ -2998,7 +2994,7 @@ namespace NeoAxis
 		//!!!!
 		//internal void RemoveCachedTexture( Image texture )
 		//{
-		//	//!!!!!!��� �������. �������� ����
+		//	//!!!!!!где юзается. медленно ведь
 
 		//	replyQuad:
 		//	foreach( KeyValuePair<QuadItemKey, Item> pair in quadItemCache )
@@ -3301,7 +3297,7 @@ namespace NeoAxis
 			//set blending
 			foreach( RenderableItem renderableItem in item.renderableItems )
 			{
-				//!!!!!����� ��� �����. ���� �� ������� ������ ����
+				//!!!!!может все пассы. хотя по дефолту всегда один
 
 				GpuMaterialPass pass = renderableItem.material.MaterialPass;// Result.AllPasses[ 0 ];
 				if( pass != null )
@@ -3421,8 +3417,8 @@ namespace NeoAxis
 
 		void FreeRenderableItem( RenderableItem renderableItem )
 		{
-			//!!!!!������ ���� �� null?
-			//!!!!!�� ������ ���������� null
+			//!!!!!всегда ведь не null?
+			//!!!!!на выходе получилось null
 			//!!!!!
 			var m = renderableItem.material;
 			if( m == null )

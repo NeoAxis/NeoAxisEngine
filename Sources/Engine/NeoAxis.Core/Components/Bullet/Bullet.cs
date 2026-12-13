@@ -962,7 +962,6 @@ namespace NeoAxis
 		//{
 		//	if( PhysicalBodyMode )
 		//	{
-		//		z но тут уже было столновение, скорость уже другая. получается нужно предыдущее юзать
 		//		return Vector3.Zero;
 		//	}
 		//	else

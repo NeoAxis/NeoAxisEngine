@@ -5,7 +5,7 @@
 
 //namespace NeoAxis
 //{
-//	//!!!!!����?
+//	//!!!!!надо?
 
 //	/// <summary>
 //	/// This class is used to perform engine's operations in a background.
@@ -19,12 +19,12 @@
 
 //		public static void PerformUpdate()
 //		{
-//			//!!!!!��������
+//			//!!!!!вызывать
 
 //			//!!!!!!
 //			Log.Fatal( "impl" );
-//			//xx xx;//��������
-//			//��� ����: Log.FlushCachedLog();
+//			//xx xx;//вызывать
+//			//это тоже: Log.FlushCachedLog();
 
 //			Update?.Invoke();
 //		}

@@ -663,7 +663,7 @@ namespace NeoAxis.Editor
 						{
 							item.image = image;
 
-							//!!!!РЅРµ РІСЃРµ РѕР±РЅРѕРІР»СЏС‚СЊ
+							//!!!!не все обновлять
 							contentBrowserStoreItems.needUpdateImages = true;
 						}
 					}

@@ -229,7 +229,6 @@ namespace NeoAxis.Editor
 			ControlInsidePropertyItemControlWasCreated();
 			control2.EditorControl = child;
 
-			//!!!!С‚Р°Рє?
 			//subscribe for context menu
 			control.MouseUp += Control_MouseUp_ResetDefaultValue;
 			if( control2.LabelName != null )
@@ -536,7 +535,6 @@ namespace NeoAxis.Editor
 
 		public object[] GetValues()
 		{
-			//!!!!try, catch - anti crash. СЃСЂР°Р±Р°С‚С‹РІР°РµС‚ РЅР° undo, РµСЃР»Рё Р±С‹Р» С„РѕРєСѓСЃ РЅР° СЌР»РµРјРµРЅС‚Рµ РІ СЃРїРёСЃРєРµ. TextBox1_LostFocus. С…РѕСЂРѕС€Рѕ Р±С‹ Р±РµР· СЌС‚РѕРіРѕ.
 			try
 			{
 				object[] result = new object[ ControlledObjects.Length ];
@@ -902,7 +900,7 @@ namespace NeoAxis.Editor
 							{
 								var value = values[ 0 ];
 
-								//!!!!РїРѕ СЃСѓС‚Рё РЅСѓР¶РЅРѕ СЃСЃС‹Р»РєСѓ РѕС‚РєСЂС‹С‚СЊ, РЅРµ РѕР±СЉРµРєС‚
+								//!!!!по сути нужно ссылку открыть, не объект
 
 								var unrefValue = ReferenceUtility.GetUnreferencedValue( value );
 								if( unrefValue != null )
@@ -964,7 +962,7 @@ namespace NeoAxis.Editor
 							{
 								var value = values[ 0 ];
 
-								//!!!!РїРѕ СЃСѓС‚Рё РЅСѓР¶РЅРѕ СЃСЃС‹Р»РєСѓ РѕС‚РєСЂС‹С‚СЊ, РЅРµ РѕР±СЉРµРєС‚
+								//!!!!по сути нужно ссылку открыть, не объект
 
 								var unrefValue = ReferenceUtility.GetUnreferencedValue( value );
 								if( unrefValue != null )
@@ -974,7 +972,7 @@ namespace NeoAxis.Editor
 										EditorAPI2.OpenDocumentWindowForObject( document, unrefValue );
 									else
 									{
-										//!!!!РѕС‚РєСЂС‹С‚СЊ С„Р°Р№Р» РµСЃР»Рё РєРѕСЂРЅРµРІРѕР№ РІ С„Р°Р№Р»Рµ
+										//!!!!открыть файл если корневой в файле
 									}
 
 									//select in Resources Window
@@ -1068,7 +1066,7 @@ namespace NeoAxis.Editor
 				{
 					CanExpand = true;
 
-					if( WasExpanded )//!!!!РјРѕР¶РµС‚ РїСЂРѕРІРµСЂСЏС‚СЊ СѓР¶Рµ РєРѕРіРґР° С‚РѕС‡РЅРѕ РїРѕРЅСЏС‚РЅРѕ С‡С‚Рѕ РµСЃС‚СЊ РІР»РѕР¶РµРЅРЅС‹Рµ
+					if( WasExpanded )
 					{
 						Dictionary<Metadata.Property, HCItemProperty> itemByProperty = new Dictionary<Metadata.Property, HCItemProperty>();
 						foreach( var item in Children )
@@ -1083,7 +1081,6 @@ namespace NeoAxis.Editor
 						{
 							var property = member as Metadata.Property;
 
-							//!!!!РІРµР·РґРµ РѕРґРёРЅР°РєРѕРіРѕ РїСЂРѕРІРµСЂСЏС‚СЊ
 							if( property != null && property.Browsable && !property.HasIndexers && !property.Static )//!!!!&& !property.ReadOnly )
 							{
 								bool skip = false;
@@ -1133,12 +1130,12 @@ namespace NeoAxis.Editor
 				{
 					CanExpand = true;
 
-					if( WasExpanded )//!!!!РјРѕР¶РµС‚ РїСЂРѕРІРµСЂСЏС‚СЊ СѓР¶Рµ РєРѕРіРґР° С‚РѕС‡РЅРѕ РїРѕРЅСЏС‚РЅРѕ С‡С‚Рѕ РµСЃС‚СЊ РІР»РѕР¶РµРЅРЅС‹Рµ
+					if( WasExpanded )
 					{
 						var elementType = unrefValueType.GetNetType().GetElementType();
 						int length = (int)unrefValue.GetType().GetProperty( "Length" ).GetValue( unrefValue, null );
 
-						//!!!!С‚РёРї РїРѕР»СѓС‡Р°С‚СЊ РёР· РёС‚РµРјР°, РµСЃР»Рё СЌС‚Рѕ РєР»Р°СЃСЃ. РґР»СЏ HCExpandableAttribute С‚РѕР¶Рµ?
+						//!!!!тип получать из итема, если это класс. для HCExpandableAttribute тоже?
 						var interfaceNet = unrefValueType.GetNetType().GetInterface( "IList`1" );
 						var _interface = MetadataManager.GetTypeOfNetType( interfaceNet );
 						var itemProperty = (Metadata.Property)_interface.MetadataGetMemberBySignature( "property:Item[System.Int32]" );
@@ -1229,12 +1226,12 @@ namespace NeoAxis.Editor
 				{
 					CanExpand = true;
 
-					if( WasExpanded )//!!!!РјРѕР¶РµС‚ РїСЂРѕРІРµСЂСЏС‚СЊ СѓР¶Рµ РєРѕРіРґР° С‚РѕС‡РЅРѕ РїРѕРЅСЏС‚РЅРѕ С‡С‚Рѕ РµСЃС‚СЊ РІР»РѕР¶РµРЅРЅС‹Рµ
+					if( WasExpanded )
 					{
 						//var elementType = unrefValueType.GetNetType().GetGenericArguments()[ 0 ];
 						int count = (int)unrefValue.GetType().GetProperty( "Count" ).GetValue( unrefValue, null );
 
-						//!!!!С‚РёРї РїРѕР»СѓС‡Р°С‚СЊ РёР· РёС‚РµРјР°, РµСЃР»Рё СЌС‚Рѕ РєР»Р°СЃСЃ. РґР»СЏ HCExpandableAttribute С‚РѕР¶Рµ?
+						//!!!!тип получать из итема, если это класс. для HCExpandableAttribute тоже?
 						var itemProperty = (Metadata.Property)unrefValueType.MetadataGetMemberBySignature( "property:Item[System.Int32]" );
 
 						HCItemProperty itemPropertyCount = null;
@@ -1335,7 +1332,6 @@ namespace NeoAxis.Editor
 			foreach( var item in itemsToDelete )
 				item.Dispose();
 
-			//!!!!new, Р±С‹Р»Рѕ РІРІРµСЂС…Сѓ. РїР°РґР°Р»Рѕ РЅР° РєРѕР»Р»РµРєС†РёСЏС….
 			base.Update();
 		}
 
@@ -1427,7 +1423,7 @@ namespace NeoAxis.Editor
 			var unrefType = ReferenceUtility.GetUnreferencedType( property.Type.GetNetType() );
 
 			//collections
-			//!!!!РІСЃРµ С‚РёРїС‹ РєРѕР»Р»РµРєС†РёР№
+			//!!!!все типы коллекций
 			if( ( IsOneDimensionArray( unrefType ) && !property.ReadOnly ) || IsListType( unrefType ) )
 			{
 				var values = GetValues();
@@ -1465,11 +1461,9 @@ namespace NeoAxis.Editor
 						bool equal;
 						if( defaultValue != null )
 						{
-							//!!!!РіРґРµ РµС‰Рµ С‚Р°РєР¶Рµ СЃРґРµР»Р°С‚СЊ
-
 							if( unrefValue != null )
 							{
-								//!!!!РјРѕР¶РЅРѕ РµС‰Рµ РєРѕРЅРІРµСЂС‚РёС‚СЊ РјРµР¶РґСѓ СЂР°Р·РЅС‹РјРё С‚РёРїР°РјРё. float Рё double Рё С‚.Рґ.
+								//!!!!можно еще конвертить между разными типами. float и double и т.д.
 
 								if( !( unrefValue is string ) && defaultValue is string )
 								{
@@ -1556,7 +1550,7 @@ namespace NeoAxis.Editor
 				return;
 			}
 
-			//!!!!РµСЃР»Рё DefaultValueSpecified РЅРµ СѓСЃС‚Р°РЅРѕРІР»РµРЅ?
+			//!!!!если DefaultValueSpecified не установлен?
 			GetPropertyDefaultValue( out var defaultValueSpecified, out var defaultValue );
 			//var defaultValue = property.DefaultValue;
 
@@ -1564,9 +1558,7 @@ namespace NeoAxis.Editor
 			{
 				object unrefValue = defaultValue;
 
-				//!!!!С‚Р°Рє?
-
-				//!!!!РјРѕР¶РЅРѕ РµС‰Рµ РєРѕРЅРІРµСЂС‚РёС‚СЊ РјРµР¶РґСѓ СЂР°Р·РЅС‹РјРё С‚РёРїР°РјРё. float Рё double Рё С‚.Рґ.
+				//!!!!можно еще конвертить между разными типами. float и double и т.д.
 
 				//convert from string
 				if( defaultValue != null )
@@ -1601,9 +1593,9 @@ namespace NeoAxis.Editor
 
 			//Reset To Default
 			{
-				//!!!!РґР»СЏ TypeInfo РїРѕС‚РѕРј РјРѕР¶РµС‚ default value РїРµСЂРµРѕРїСЂРµРґРµР»СЏС‚СЊСЃСЏ
+				//!!!!для TypeInfo потом может default value переопределяться
 
-				//!!!!РјРѕР¶РЅРѕ РїРѕРєР°Р·С‹РІР°С‚СЊ РґРµС„РѕР»С‚РЅРѕРµ Р·РЅР°С‡РµРЅРёРµ
+				//!!!!можно показывать дефолтное значение
 
 				var item = new KryptonContextMenuItem( Translate( "Reset To Default" ), null, delegate ( object s, EventArgs e2 )
 				{
@@ -1643,7 +1635,7 @@ namespace NeoAxis.Editor
 				var componentsFrom = dragDropData.controlledComponents;
 				var componentFrom0 = componentsFrom[ 0 ];
 
-				//!!!!РєР°Рє С‚СѓС‚ СЃ multiselection?
+				//!!!!как тут с multiselection?
 				var componentTo = components[ 0 ];
 
 				if( ReferenceUtility.CanMakeReferenceToObjectWithType( dragDropData.property.TypeUnreferenced, property.TypeUnreferenced ) &&

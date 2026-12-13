@@ -76,7 +76,7 @@ namespace NeoAxis
 				if( scene.PhysicsWorld != null )
 				{
 
-					//!!!!��������� ������ �� ��� �� ��������?
+					//!!!!проверять только те что во фрустуме?
 
 
 					var objects = new List<(object, float)>( scene.PhysicsWorld.allRigidBodies.Count );
@@ -485,9 +485,9 @@ namespace NeoAxis
 
 		//!!!!
 
-		////!!!!������� ��� ������������ RenderingMethod. ��������� �������
-		////!!!!������� ��� ���������� �������. ��� ���
-		////!!!!������� ��� �������� ���������
+		////!!!!чистить при переключении RenderingMethod. корректно чистить
+		////!!!!чистить при изменениях размера. что еще
+		////!!!!чистить при удалении пайплайна
 
 		//class PhysicallyCorrectRenderingData
 		//{
@@ -662,7 +662,7 @@ namespace NeoAxis
 		//		texture2.Enabled = true;
 		//	}
 
-		//	//!!!!stride. ��� ���
+		//	//!!!!stride. где еще
 
 		//	var texture = physicallyCorrectRenderingData.deferredLightingTexture;
 		//	var format = texture.Result.ResultFormat;

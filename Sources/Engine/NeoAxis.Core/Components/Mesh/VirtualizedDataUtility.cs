@@ -191,7 +191,7 @@
 //						}
 //					}
 
-//					//!!!!Р±С‹Р» РјР°РєСЃРёРјСѓРј 14 РЅР° Bag.obj
+//					//!!!!был максимум 14 на Bag.obj
 //					//Log.Info( maxStackIndex.ToString() + " " + steps.ToString() );
 
 //					if( bestResultVertex0 != null )

@@ -1087,7 +1087,7 @@ namespace NeoAxis
 		//ReferenceField<bool> _globalIlluminationLimitedDevice = false;
 
 
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅ.пїЅ. MaterialEnvironmentPreview пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!нельзя грузить до инициализации рендера, т.к. MaterialEnvironmentPreview загружается
 		//public enum RenderingAPIEnum
 		//{
 		//	Auto,

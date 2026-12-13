@@ -171,7 +171,7 @@ namespace NeoAxis.Editor
 				numericUpDownBlue.Enabled = false;
 				numericUpDownAlpha.Enabled = false;
 				numericUpDownPower.Enabled = false;
-				//!!!!РІРІРµСЂС…, РІРЅРёР· РІСЃС‘ СЂР°РІРЅРѕ СЂР°Р±РѕС‚Р°СЋС‚ РїСЂРё ReadOnly
+				//!!!!вверх, вниз всё равно работают при ReadOnly
 				//numericUpDownRed.ReadOnly = true;
 				//numericUpDownGreen.ReadOnly = true;
 				//numericUpDownBlue.ReadOnly = true;
@@ -512,7 +512,7 @@ namespace NeoAxis.Editor
 
 					button.Click += Button_Click;
 
-					//!!!!tooltips. С‚РѕРіРґР° РїРѕРІС‚РѕСЂСЏСЋС‰РёРµСЃСЏ РїРѕРєР°Р·С‹РІР°С‚СЊ?
+					//!!!!tooltips. тогда повторяющиеся показывать?
 				}
 			}
 

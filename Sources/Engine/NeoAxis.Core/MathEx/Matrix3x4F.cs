@@ -7,7 +7,7 @@ using System.Runtime.CompilerServices;
 
 namespace NeoAxis
 {
-	//!!!!�������� �� ������������ ��� Matrix4F
+	//!!!!доделать до полноценного как Matrix4F
 
 	/// <summary>
 	/// A structure encapsulating a single precision 3x4 matrix.

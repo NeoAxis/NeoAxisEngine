@@ -12,11 +12,6 @@ namespace NeoAxis
 	/// </summary>
 	public static partial class MetadataManager
 	{
-		//!!!!threading
-
-		//!!!!!посмотреть не накапливается ли. значит это нужно наглядно показывать. записывать как счетчик. графиком выводить. виды записывателей.
-		//!!!!!тут вроде как складируются еще генерики не дефинишены
-
 		static Dictionary<Type, Metadata.NetTypeInfo> netTypes = new Dictionary<Type, Metadata.NetTypeInfo>();
 		static Dictionary<string, Metadata.NetTypeInfo> netTypeByName = new Dictionary<string, Metadata.NetTypeInfo>();
 

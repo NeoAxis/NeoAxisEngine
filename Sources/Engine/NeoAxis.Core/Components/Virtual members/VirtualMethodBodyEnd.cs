@@ -96,7 +96,6 @@ namespace NeoAxis
 			{
 				List<object> result = new List<object>();
 
-				//!!!!����� ��� � Metadata.Property?
 				//Category
 				if( attributeType.IsAssignableFrom( typeof( CategoryAttribute ) ) )
 				{
@@ -127,8 +126,6 @@ namespace NeoAxis
 					IReference iReference = value as IReference;
 					if( iReference != null )
 					{
-						//!!!!try catch? ��� ��� ���
-
 						//get value by reference
 						//!!!!
 						value = iReference.GetValue( obj );
@@ -197,8 +194,6 @@ namespace NeoAxis
 
 		protected override Metadata.Member OnMetadataGetMemberBySignature( string signature )
 		{
-			//!!!!��� � ������������� ����
-
 			Update();
 			if( propertyBySignature.TryGetValue( signature, out PropertyImpl p ) )
 				return p;
@@ -277,9 +272,6 @@ namespace NeoAxis
 
 						if( parameter.ByReference || parameter.Output || parameter.ReturnValue )
 						{
-							//!!!!��� ��� ���-�� �������?
-							//string name = null;
-							////!!!!���?
 							//if( parameter.ReturnValue )
 							//	name = "Return";
 							//if( name == null )
@@ -340,7 +332,6 @@ namespace NeoAxis
 					}
 				}
 
-				//!!!!������
 			}
 		}
 

@@ -1013,8 +1013,8 @@ namespace NeoAxis.Cloud
 			//if( MatchChatEnabled && match.ChatID != 0 )
 			//{
 
-			//пїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ
-			//"пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ", "пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ" пїЅ пїЅ.пїЅ.
+			//что с чатами. пермишены проверять или добавить юзеров в чатах
+			//"к чату присоединился", "вышел из чата" и т.д.
 
 			//var addChatUserResult = Chats.AddChatUser( match.ChatID, callerID, context.Client.LoginDataUsername, anyData: null );
 			//if( !string.IsNullOrEmpty( addChatUserResult.Error ) )

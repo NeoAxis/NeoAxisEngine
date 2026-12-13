@@ -231,7 +231,7 @@ namespace NeoAxis.Editor
 
 				var oldValue = Script.Code;
 
-				//!!!!РІ РѕРїС†РёРё СЂРµРґР°РєС‚РѕСЂР°
+				//!!!!в опции редактора
 				var time = 3.0;
 				disableUpdateRestoreTime = EngineApp.GetSystemTime() + time;
 				Script.DisableUpdate = true;

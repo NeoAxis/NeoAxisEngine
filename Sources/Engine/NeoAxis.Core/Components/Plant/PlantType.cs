@@ -557,7 +557,7 @@ namespace NeoAxis
 
 								for( int n = 0; n < groupSize; n++ )
 								{
-									//!!!!Ñ‚Ð°Ðº Ð±Ð¾Ð»ÑŒÑˆÐµ Ð² Ñ†ÐµÐ½Ñ‚Ñ€Ðµ Ð±ÑƒÐ´ÐµÑ‚. Ð¼Ð¾Ð¶ÐµÑ‚ Ð¿Ð¾ ÐºÐ²Ð°Ð´Ñ€Ð°Ñ‚Ñƒ Ð¸ÑÐºÐ°Ñ‚ÑŒ
+									//!!!!òàê áîëüøå â öåíòðå áóäåò. ìîæåò ïî êâàäðàòó èñêàòü
 									var angle = random.Next( MathEx.PI * 2 );
 									var distance = random.Next( GroupRadius ) + 0.0001;
 

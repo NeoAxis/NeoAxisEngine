@@ -10,7 +10,7 @@ namespace NeoAxis
 	/// </summary>
 	public class ProjectSettingsPage_CSharpEditor : ProjectSettingsPage
 	{
-		//!!!!(����� ����� ������ �� ����� ��������) ������ � � ������ �������, ��� ������� ��������� �� �������������������. ������ � ������ ����� ����� ���������
+		//!!!!(через метод чтения из файла напрямую) нельзя в в опциях проекта, еще система компонент не проинициализирована. видать в другом месте такое сохранять
 		//[Category( "C# Editor" )]
 		//[DisplayName( "Build Configuration" )]
 		//[DefaultValue( "Release" )]

@@ -447,7 +447,7 @@ namespace NeoAxis
 		[HCExpandable]
 		public sealed class SingleProperty : Metadata.IMetadataProvider, ICanParseFromAndConvertToString
 		{
-			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!логичнее было бы использовать продолжение ссылок в таких классах
 
 			[Browsable( false )]
 			public ParticleEmitter Owner { get; set; }
@@ -481,7 +481,7 @@ namespace NeoAxis
 			}
 			RangeF range = new RangeF( 0, 1 );
 
-			//!!!!пїЅпїЅ ReferenceList
+			//!!!!не ReferenceList
 			[Serialize]
 			[Cloneable( CloneType.Deep )]
 			public ReferenceList<CurvePoint1F> Curve

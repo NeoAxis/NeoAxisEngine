@@ -295,7 +295,7 @@ float getDepth(vec2 coord)
 }
 
 //!!!!reconstructWorldPosition
-//!!!!можно проще получить вроде
+//!!!!maybe can get easier
 vec3 getViewPosition(vec2 coord)
 {
 	vec3 pos;
@@ -406,7 +406,7 @@ vec3 raymarch(vec3 position, vec3 direction)
 		vec2 screenCoord = getScreenCoordFromWorldPosition(currentPosition);
 		//vec2 screenCoord = getScreenCoord(currentPosition);
 		
-		//!!!!zFar проверять?
+		//!!!!check zFar?
 		if( screenCoord.x < 0.0 || screenCoord.x > 1.0 || screenCoord.y < 0.0 || screenCoord.y > 1.0)
 			return vec3_splat(0);
 		//if( screenCoord.x < 0.0 || screenCoord.x > 1.0 || screenCoord.y < 0.0 || screenCoord.y > 1.0 || currentPosition.z >  zFar.x || currentPosition.z <  zNear.x)
@@ -418,8 +418,8 @@ vec3 raymarch(vec3 position, vec3 direction)
 		vec3 position2 = getWorldPositionFromScreenCoord(screenCoord);
 		float penetration = length(currentPosition - cameraPosition.xyz) - length(position2 - cameraPosition.xyz);
 		
-		////!!!!в world координатах иначе
-		////!!!!может считать расстояние до луча?
+		////!!!!in worlds coorditates it is different
+		////!!!!maybe calculate distance to ray?
 		//float penetration = length(currentPosition) - length(getViewPosition(screenCoord));
 		
 		if (penetration > 0.0)
@@ -450,7 +450,7 @@ vec3 raymarch(vec3 position, vec3 direction)
 	vec3 color = vec3_splat(0);
 	int count = 0;
 
-	//!!!!нормаль проверять
+	//!!!!check normal
 
 	vec2 noiseUV = v_texCoord0 * viewportSize.xy * noiseTextureSize.zw;
 	vec4 noise = texture2D(s_noiseTexture, noiseUV);
@@ -492,7 +492,7 @@ vec3 raymarch(vec3 position, vec3 direction)
 			if(angleCoef <= 1.0f)
 			{
 
-				//!!!!расстояние учитывать
+				//!!!!use distance
 		
 				vec2 screenCoord = getScreenCoordFromWorldPosition(collision);
 				//vec2 screenCoord = getScreenCoord(collision);

@@ -5,10 +5,6 @@
 
 //namespace NeoAxis
 //{
-//	//!!!!� �����
-//	//!!!!� base types
-//	//!!!!� ����
-
 //	//!!!!name
 
 //	/// <summary>

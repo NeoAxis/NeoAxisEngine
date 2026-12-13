@@ -32,7 +32,7 @@
 //		static Program? giCalculateIndirectLightingProgram;
 //		static Program? giCopyToPreviousGridProgram;
 
-//		//!!!!temp? пїЅпїЅ пїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+//		//!!!!temp? не так. каждому свой счетчик
 //		static int giFrameCounter;
 
 //		///////////////////////////////////////////////
@@ -350,7 +350,7 @@
 //			}
 //			else
 //			{
-//				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ 5?
+//				//!!!!пустоту в буфер 5?
 
 //				Bgfx.SetUniform( giObjectDataUniform, objectData, 5 );
 
@@ -371,7 +371,7 @@
 //				//Bgfx.SetComputeBuffer( 0, indirectBuffer, ComputeBufferAccess.Write );
 //				context.BindComputeBuffer( 1, instanceDataBuffer, ComputeBufferAccessEnum.Write );
 
-//				//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ
+//				//!!!!может другие тоже выключить. где еще
 //				var discardFlags = DiscardFlags.None;// /*DiscardFlags.Bindings | */DiscardFlags.IndexBuffer | DiscardFlags.InstanceData | DiscardFlags.State | DiscardFlags.Transform | DiscardFlags.VertexStreams;
 
 //				var jobSizeX = (int)Math.Ceiling( instanceCount / 32.0 );
@@ -475,7 +475,7 @@
 
 //		protected internal unsafe virtual void GIRenderScene( ViewportRenderingContext context, int cascade )
 //		{
-//			//!!!!slowly? пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ?
+//			//!!!!slowly? выборка из всех это долго?
 
 //			var frameData = context.FrameData;
 //			var giData = frameData.GIData;
@@ -506,9 +506,9 @@
 //						{
 //							ref var meshItem = ref frameDataRenderSceneDataMeshes.Data[ renderableGroup.Y ];
 
-//							//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+//							//!!!!отсекать внутрений бокс
 
-//							//!!!!пїЅпїЅпїЅпїЅпїЅ BoundingBox пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+//							//!!!!может BoundingBox быстрее проверять
 //							if( cascadeBoundsWorld.Intersects( ref meshItem.BoundingSphere ) )
 //								add = true;
 //						}
@@ -673,7 +673,7 @@
 //									{
 //										if( materialData.giSupport && materialData.giVoxelProgram != Program.Invalid )
 //										{
-//											//!!!!пїЅпїЅпїЅ?
+//											//!!!!так?
 //											bool instancing = Instancing && meshItem.AnimationData == null && !meshItem.InstancingEnabled && meshItem.CutVolumes == null;
 //											manager.Add( renderableGroup.RenderableGroup, nOperation, oper, materialData, instancing );
 //										}
@@ -698,7 +698,7 @@
 //									{
 //										if( materialData.giSupport && materialData.giVoxelProgram != Program.Invalid )
 //										{
-//											//!!!!пїЅпїЅпїЅ?
+//											//!!!!так?
 //											bool instancing = Instancing && billboardItem.CutVolumes == null;
 //											manager.Add( renderableGroup.RenderableGroup, nOperation, oper, materialData, instancing );
 //										}
@@ -919,7 +919,7 @@
 //										ref var meshItem = ref frameData.RenderSceneData.Meshes.Data[ renderableItem.Y ];
 //										var meshData = meshItem.MeshData;
 
-//										//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+//										//!!!!один раз вызвать. везде так
 //										ForwardBindGeneralTexturesUniforms( context, frameData/*, ref meshItem.BoundingSphere, lightItem, receiveShadows*/, true/*!!!! nRenderableItem == 0*/ );
 
 //										GISetMeshBoundsUniform( ref meshData.SpaceBounds.boundingBox );
@@ -927,7 +927,7 @@
 //										BindRenderOperationData( context, frameData, materialData, meshItem.InstancingEnabled, meshItem.AnimationData, meshData.BillboardMode, meshData.BillboardShadowOffset * meshData.SpaceBounds.boundingSphere.Radius, meshItem.ReceiveDecals, ref meshItem.PreviousFramePositionChange, meshItem.LODValue, outputItem.operation.UnwrappedUV, ref meshItem.Color, outputItem.operation.VertexStructureContainsColor, false, meshItem.VisibilityDistance, meshItem.MotionBlurFactor, false, outputItem.operation.VoxelDataImage, outputItem.operation.VoxelDataInfo, meshItem.ObjectInstanceParameters, meshItem.CullingByCameraDirectionData, ref meshItem.InstancingPositionOffsetRelative/*!!!!, true*/ );
 
 //										//!!!!slowly
-//										//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+//										//!!!!можно точнее считать? везде так
 
 
 //										//!!!!batching
@@ -1098,7 +1098,7 @@
 
 //												//var gridIndexes = new BoundsI( 0, 0, 0, giData.GridSize, giData.GridSize, giData.GridSize );
 
-//												//!!!!пїЅпїЅпїЅ gi пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+//												//!!!!для gi необязательно внутри всё копировать
 //												meshItem.GetInstancingData( out var objectData );
 
 //												//objectData.GridIndexesMin = new Vector4F( gridIndexes.Minimum.ToVector3F(), 0 );
@@ -1516,7 +1516,7 @@
 ////	//var gridPosition = GridCenter - new Vector3( gridSizeHalf, gridSizeHalf, gridSizeHalf );
 ////	//var cellSizeOfLevelInv = 1.0f / cellSizeOfLevel;
 
-////	//!!!!temp пїЅпїЅпїЅ
+////	//!!!!temp так
 ////	var cellSize = 1.0 / cellSizeOfLevelInv;
 
 ////	//!!!!good?
@@ -1950,7 +1950,7 @@
 ////						BindRenderOperationData( context, frameData, materialData, meshItem.InstancingEnabled, meshItem.AnimationData, meshData.BillboardMode, meshData.BillboardShadowOffset * meshData.SpaceBounds.boundingSphere.Radius, meshItem.ReceiveDecals, ref meshItem.PreviousFramePositionChange, meshItem.LODValue, outputItem.operation.UnwrappedUV, ref meshItem.Color, outputItem.operation.VertexStructureContainsColor, false, meshItem.VisibilityDistance, meshItem.MotionBlurFactor, false, outputItem.operation.VoxelDataImage, outputItem.operation.VoxelDataInfo, meshItem.MaterialInstanceParameters, meshItem.CullingByCameraDirectionData, ref meshItem.InstancingPositionOffsetRelative );
 
 ////						//!!!!slowly
-////						//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+////						//!!!!можно точнее считать? везде так
 
 
 ////						//unsafe
@@ -1986,7 +1986,7 @@
 
 ////						if( meshItem.InstancingEnabled )
 ////						{
-////							//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+////							//!!!!или всегда везде выставлять
 ////							var instancingCount = meshItem.InstancingCount;
 ////							if( instancingCount < 0 )
 ////							{
@@ -2597,7 +2597,7 @@
 ////								BindRenderOperationData( context, frameData, materialData, meshItem.InstancingEnabled, meshItem.AnimationData, meshData.BillboardMode, meshData.BillboardShadowOffset * meshData.SpaceBounds.boundingSphere.Radius, meshItem.ReceiveDecals, ref meshItem.PreviousFramePositionChange, meshItem.LODValue, outputItem.operation.UnwrappedUV, ref meshItem.Color, outputItem.operation.VertexStructureContainsColor, false, meshItem.VisibilityDistance, meshItem.MotionBlurFactor, false, outputItem.operation.VoxelDataImage, outputItem.operation.VoxelDataInfo, meshItem.MaterialInstanceParameters, meshItem.CullingByCameraDirectionData, ref meshItem.InstancingPositionOffsetRelative );
 
 ////								//!!!!slowly
-////								//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+////								//!!!!можно точнее считать? везде так
 
 
 ////								//unsafe
@@ -2633,7 +2633,7 @@
 
 ////								if( meshItem.InstancingEnabled )
 ////								{
-////									//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+////									//!!!!или всегда везде выставлять
 ////									var instancingCount = meshItem.InstancingCount;
 ////									if( instancingCount < 0 )
 ////									{
@@ -2915,7 +2915,7 @@
 ////	var gridIndexes = new BoundsI( 0, 0, 0, gridSize - 1, gridSize - 1, gridSize - 1 );
 
 
-////	//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅ.пїЅ. пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ
+////	//!!!!можно без свапа текстур, т.к. полное копирование. где еще так
 
 
 ////	//make copy of lighting texture because can't image load and write from rgba16f
@@ -3065,7 +3065,7 @@
 ////		gridIndexes = new BoundsI( 0, 0, 0, gridSize - 1, gridSize - 1, gridSize - 1 );
 
 
-////	//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+////	//!!!!может использовать другой формат чтобы поменьше конвертировать
 
 ////	//!!!!? can be parallel if write to different images and combine at the end. depends how made gpu internally
 
@@ -3327,7 +3327,7 @@
 
 ////	//render lights
 ////	{
-////		//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+////		//!!!!может быть лучше перебирать источники, внутри перебирать уровни
 
 ////		for( int level = 0; level < levels; level++ )
 ////			RenderLightsDeferredGI( context, frameData, giGBufferGridTexture, giLightingGridTexture, level );
@@ -3367,8 +3367,8 @@
 ////		//NativeMethods.bgfx_set_vertex_buffer( 0, objectsBuffer.NativeObjectHandle, 0, -1 );
 ////		////Bgfx.SetVertexBuffer( 0, objectsBuffer.NativeObjectHandle );
 
-////		//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-////		//!!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ Intensity пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+////		//!!!!как лучше разложить настройки
+////		//!!!!!еще есть Intensity эффекта
 ////		shader.Parameters.Set( "diffuseIntensity", (float)indirectLighting.DiffuseOutput.Value );
 ////		shader.Parameters.Set( "specularIntensity", (float)indirectLighting.SpecularOutput.Value );
 ////		shader.Parameters.Set( "multiplier", (float)multiplier );
@@ -3405,7 +3405,7 @@
 ////	}
 
 
-////	//!!!!apply depth comparison. bilateral. пїЅпїЅпїЅ пїЅпїЅпїЅ
+////	//!!!!apply depth comparison. bilateral. где еще
 ////	//blur
 ////	var blurTexture = pipeline.GaussianBlur( context, lightingTexture, indirectLighting.BlurFactor, indirectLighting.BlurDownscalingMode, indirectLighting.BlurDownscalingValue );
 

@@ -165,7 +165,7 @@ namespace NeoAxis
 			[StructLayout( LayoutKind.Sequential, Pack = 1 )]
 			public struct DynamicParametersFragmentUniform
 			{
-				//!!!!пїЅпїЅпїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅпїЅ shading model
+				//!!!!какие-то можно склеить чтобы структура меньше была. разные shading model
 
 				//0
 				public Vector3H baseColor;
@@ -302,7 +302,7 @@ namespace NeoAxis
 				//set once at creation
 				materialDataDynamicParametersData.multiSubMaterialSeparatePassIndex = multiSubMaterialSeparatePassIndex;
 
-				//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ MaterialIndex пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+				//!!!!возможность юзать MaterialIndex прост выставляя из свойства?
 			}
 
 			[MethodImpl( MethodImplOptions.AggressiveInlining | (MethodImplOptions)512 )]
@@ -501,7 +501,7 @@ namespace NeoAxis
 			//			Bgfx.SetUniform( dynamicParametersFragmentUniform, p, vec4Count );
 			//	}
 
-			//	//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
+			//	//!!!!пока биндится выше
 			//	////bind shader generated parameters
 			//	//BindShaderGeneratedParameters( context, bindSpecialShadowCaster );
 			//}
@@ -564,7 +564,7 @@ namespace NeoAxis
 					data = currentFrameData;
 				}
 
-				//!!!!пїЅпїЅпїЅ shader caster пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+				//!!!!для shader caster что-то может не надо биндить
 
 				if( shaderGenerationEnable )
 				{
@@ -603,7 +603,7 @@ namespace NeoAxis
 							for( int nItem = 0; nItem < code.parameters.Count; nItem++ )//foreach( var item in code.parameters )
 							{
 								var item = code.parameters[ nItem ];
-								//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ-пїЅпїЅ пїЅпїЅпїЅ? пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅ
+								//!!!!надо ссылки сконвертить или как-то так? чтобы работало, если это в типе
 
 								var value = item.component.GetValue();
 								if( value != null )
@@ -620,7 +620,7 @@ namespace NeoAxis
 
 										if( typeIndexes == null )
 										{
-											//!!!!bool? пїЅпїЅпїЅ пїЅпїЅпїЅ?
+											//!!!!bool? что еще?
 
 											typeIndexes = new Dictionary<Type, TypeIndex>();
 											typeIndexes[ typeof( Vector4F ) ] = TypeIndex.Vector4F;
@@ -827,7 +827,7 @@ namespace NeoAxis
 								var item = code.textures[ nItem ];
 
 								ImageComponent texture = item.component.Texture;
-								//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ 2D
+								//!!!!не только 2D
 								if( texture == null )
 									texture = ResourceUtility.WhiteTexture2D;
 
@@ -1076,7 +1076,7 @@ namespace NeoAxis
 			{
 				if( voxelPass )
 				{
-					//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!мобилки
 
 					return forwardShadingPassVoxel;
 				}

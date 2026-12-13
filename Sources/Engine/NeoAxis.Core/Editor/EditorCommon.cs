@@ -286,7 +286,7 @@ namespace NeoAxis.Editor
 	public enum EditorActionHolder
 	{
 		RibbonQAT,
-		ContextMenu,//!!!!РїРѕС‚РѕРј РјРѕР¶РµС‚ РµС‰Рµ Р±С‹С‚СЊ РєР°РєРѕРµ РёРјРµРЅРЅРѕ РєРѕРЅС‚РµРєСЃС‚РЅРѕРµ РјРµРЅСЋ
+		ContextMenu,//!!!!потом может еще быть какое именно контекстное меню
 		ShortcutKey,
 	}
 

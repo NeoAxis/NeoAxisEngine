@@ -659,7 +659,7 @@ namespace NeoAxis
 	//      }
 	//   }
 
-	//   x пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ set
+	//   x плохо что только set
 	//   /// <summary>
 	//   /// Only to set new array.
 	//   /// To get value use GetSampleDataValue.

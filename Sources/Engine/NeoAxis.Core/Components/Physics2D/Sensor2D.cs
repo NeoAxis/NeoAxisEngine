@@ -49,7 +49,7 @@ namespace NeoAxis
 			//Ellipse,
 			//Capsule,
 			Ray,
-			//Spline � ������
+			//Spline и другие
 			//Mesh, ConvexMesh
 		}
 

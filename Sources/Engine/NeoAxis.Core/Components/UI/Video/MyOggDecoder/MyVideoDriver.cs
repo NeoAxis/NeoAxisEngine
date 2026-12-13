@@ -142,7 +142,7 @@ namespace MyOggDecoder
 
 			int totalSize = PixelFormatUtility.GetNumElemBytes( gpuTexture.ResultFormat ) * gpuTexture.ResultSize.X * gpuTexture.ResultSize.Y;
 
-			//!!!!����� ������ ��� �� ��������� ������
+			//!!!!можно каждый раз не создавать массив
 			byte[] data = new byte[ totalSize ];
 
 			//HardwarePixelBuffer pixelBuffer = texture.GetBuffer();
@@ -155,7 +155,7 @@ namespace MyOggDecoder
 			byte* pointer = (byte*)buffer;
 			for( int y = 0; y < size.Y; y++ )
 			{
-				//!!!!������ ���?
+				//!!!!всегда так?
 				int rowPitch = PixelFormatUtility.GetNumElemBytes( gpuTexture.ResultFormat ) * gpuTexture.ResultSize.X;
 
 				Marshal.Copy( (IntPtr)pointer, data, y * rowPitch, size.X * 4 );

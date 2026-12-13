@@ -5,7 +5,6 @@ using System.Text;
 
 namespace NeoAxis.Editor
 {
-	//!!!!��� ���������� ���-�� ���������
 	[AttributeUsage( AttributeTargets.Class | AttributeTargets.Struct )]
 	public class HCExpandableAttribute : Attribute
 	{

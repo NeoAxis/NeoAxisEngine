@@ -15,7 +15,7 @@ namespace NeoAxis
 		const string shaderDefault = @"Base\Shaders\Effects\Vignetting_fs.sc";
 		const string noiseTextureDefault = @"Base\Images\Noise.png";
 
-		//!!!!�������� ����������� noise, ����� ���� ����� ��������� ������� ��������� �����, �� ����� �������������
+		//!!!!добавить опционально noise, чтобы если очень небольшой перепад градиента цвета, то чтобы размазывалось
 
 
 		/// <summary>

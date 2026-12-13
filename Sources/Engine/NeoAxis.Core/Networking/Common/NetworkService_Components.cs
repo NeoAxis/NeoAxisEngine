@@ -162,8 +162,8 @@ namespace NeoAxis
 		Scene scene;
 		string sceneInfo = "";
 		long componentIDCounter;
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//!!!!проверить чтобы не копились
+		//!!!!объект может быть удален на клиенте. хотя это вроде как норм, просто он тут уже не нужен
 		Dictionary<long, Component> componentByNetworkID = new Dictionary<long, Component>();
 
 		Dictionary<ServerNetworkService_Users.UserInfo, ClientItem> clientItemByUser = new Dictionary<ServerNetworkService_Users.UserInfo, ClientItem>();
@@ -245,7 +245,7 @@ namespace NeoAxis
 
 		protected override void OnDispose()
 		{
-			//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ Server_OnClientDisconnected
+			//!!!!там вызывался Server_OnClientDisconnected
 			//if( EntitySystemWorld.Instance != null && networkingInterface != null )
 			//{
 			//	while( clientRemoteEntityWorlds.Count != 0 )
@@ -320,7 +320,7 @@ namespace NeoAxis
 
 			scene.HierarchyController.networkServerNode = Owner;
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+			//!!!!возможно не всем высылать
 			//send initial scene state to all clients
 			SendSceneCreate( null, simulationStepsPerSecond );
 		}
@@ -343,7 +343,7 @@ namespace NeoAxis
 					networkInterface.NetworkModeAddUser -= NetworkInterface_NetworkModeAddUser;
 					networkInterface.NetworkModeRemoveUser -= NetworkInterface_NetworkModeRemoveUser;
 
-					//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅ
+					//!!!!что еще
 				}
 
 				foreach( var clientItem in GetAllClientItems() )
@@ -420,7 +420,7 @@ namespace NeoAxis
 			var clientItem = GetClientItem( user );
 			if( clientItem != null )
 			{
-				//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ Server_OnClientDisconnected
+				//!!!!там вызывался Server_OnClientDisconnected
 				//networkingInterface.DisconnectRemoteEntityWorld( remoteEntityWorld );
 
 				clientItemByUser.Remove( user );
@@ -694,7 +694,7 @@ namespace NeoAxis
 				int insertIndex = -1;
 				if( sendInsertIndex )
 				{
-					//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+					//!!!!может для убыстрения с конца искать
 					insertIndex = parent != null ? parent.Components.IndexOf( component ) : -1;
 				}
 
@@ -763,7 +763,7 @@ namespace NeoAxis
 							if( !sendEnabled && property.Name == "Enabled" )
 								continue;
 
-							//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+							//!!!!какие не отправлять?
 
 							SendComponentSetPropertyValue( clientItem, component, property );
 						}
@@ -893,7 +893,7 @@ namespace NeoAxis
 				context.UseDefaultValue = false;
 
 				//!!!!slowly?
-				//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ special serialization. пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ network message пїЅпїЅпїЅпїЅпїЅ
+				//!!!!не нужно сериализовывать если потом special serialization. возможно лучше свойство вручную через network message слать
 				var block = new TextBlock();
 				if( MetadataManager.Serialization.SaveSerializableMember( context, component, property, block, out var serialized, out var error ) && serialized )
 				{
@@ -924,7 +924,7 @@ namespace NeoAxis
 
 							if( !sameValue )
 							{
-								//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+								//!!!!может лучше их тут всех сразу слать
 
 								//register property signature
 								if( signatureID == int.MaxValue )//- 1 )
@@ -1380,8 +1380,8 @@ namespace NeoAxis
 
 		int sceneInstanceID;
 		Scene scene;
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//!!!!проверить чтобы не копились
+		//!!!!объект может быть удален на клиенте. хотя это вроде как норм, просто он тут уже не нужен
 		Dictionary<long, Component> componentByNetworkID = new Dictionary<long, Component>();
 
 		List<string> receivedPropertyNameSignatures = new List<string>();
@@ -1449,7 +1449,7 @@ namespace NeoAxis
 
 		protected override void OnDispose()
 		{
-			//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ Server_OnClientDisconnected
+			//!!!!там вызывался Server_OnClientDisconnected
 			//if( EntitySystemWorld.Instance != null && networkingInterface != null && serverRemoteEntityWorld != null )
 			//{
 			//	networkingInterface.DisconnectRemoteEntityWorld( serverRemoteEntityWorld );
@@ -1486,7 +1486,7 @@ namespace NeoAxis
 			if( NetworkCommonSettings.NetworkLogging )
 				Log.Info( "Network log: Client: Receive scene create begin" );
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+			//!!!!проверить кастомный класс
 			var type = MetadataManager.GetType( typeName );
 			if( type == null )
 			{
@@ -1561,7 +1561,7 @@ namespace NeoAxis
 			if( NetworkCommonSettings.NetworkLogging )
 				Log.Info( "Network log: Client: Receive scene destroy" );
 
-			//!!!!пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ Destroy?
+			//!!!!не только когда Destroy?
 			if( scene != null )
 			{
 				var networkInterface = scene.HierarchyController.networkClientInterface;
@@ -1581,7 +1581,7 @@ namespace NeoAxis
 
 			Owner.SetInterpolation( false, 0, null );
 
-			//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ Server_OnClientDisconnected
+			//!!!!там вызывался Server_OnClientDisconnected
 			//if( EntitySystemWorld.Instance != null && networkingInterface != null )
 			//{
 			//	if( serverRemoteEntityWorld != null )
@@ -1612,8 +1612,8 @@ namespace NeoAxis
 			var parentComponentID = (long)reader.ReadVariableUInt64();
 			var componentID = (long)reader.ReadVariableUInt64();
 
-			//!!!!пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ id? typeNameID
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+			//!!!!тоже сделать id? typeNameID
+			//!!!!может ли быть динамическим?
 			var typeName = reader.ReadString() ?? "";
 
 			var insertIndex = reader.ReadVariableInt32();
@@ -1629,7 +1629,7 @@ namespace NeoAxis
 			if( scene != null )
 			{
 
-				//пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
+				//на всякий случай проверка если уже создан
 				if( GetComponentByNetworkID( componentID ) != null )
 					return true;
 
@@ -1722,7 +1722,7 @@ namespace NeoAxis
 				{
 					foreach( var child in component.GetComponents( checkChildren: true ) )
 					{
-						//!!!!пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ?
+						//!!!!у всех очищается?
 						if( child.networkID != 0 )
 						{
 							componentByNetworkID.Remove( child.networkID );

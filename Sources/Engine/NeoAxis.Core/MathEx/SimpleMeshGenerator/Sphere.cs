@@ -380,7 +380,7 @@ namespace NeoAxis
 					Log.Fatal( "SimpleMeshGenerator: GenerateSphere: indices.Length != currentIndex." );
 			}
 
-			//??? пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ: rawVerticesInFace = rawVerticesInFaceForMiddle = 6
+			//??? Если нужно каждый фейс сделать прямоугольником то задать: rawVerticesInFace = rawVerticesInFaceForMiddle = 6
 			faces = BuildFacesForGeoSphere( hSegments, vSegments, 3, 3, indices );
 		}
 
@@ -429,7 +429,7 @@ namespace NeoAxis
 							   isFirstDegenerate || IsDegenerate( faceTriangles[ 3 ].Vertex, faceTriangles[ 4 ].Vertex, faceTriangles[ 5 ].Vertex ) )
 						   ) );
 
-					//??? пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ?
+					//??? Сейчас отбрасываются вырожденные. Можно ли сделать чтобы вырожденные не перебирались совсем?
 					if( !isFirstDegenerate )
 						faces[ curFace++ ] = new Face( faceTriangles );
 

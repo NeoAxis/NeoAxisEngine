@@ -183,7 +183,6 @@ namespace NeoAxis
 			{
 				List<object> result = new List<object>();
 
-				//!!!!РјРѕР¶РµС‚ СЌС‚Рѕ РІ Metadata.Property?
 				//Category
 				if( attributeType.IsAssignableFrom( typeof( CategoryAttribute ) ) )
 				{
@@ -207,7 +206,6 @@ namespace NeoAxis
 				//always obj == Owner
 				InvokeMember c = (InvokeMember)obj;
 
-				//!!!!С‚Р°Рє?
 				if( invoke && !c.FlowSupport )
 					c.Invoke();
 
@@ -226,8 +224,6 @@ namespace NeoAxis
 						IReference iReference = value as IReference;
 						if( iReference != null )
 						{
-							//!!!!try catch? РіРґРµ РµС‰Рµ С‚Р°Рє
-
 							//get value by reference
 							//!!!!
 							value = iReference.GetValue( obj );
@@ -378,7 +374,6 @@ namespace NeoAxis
 					{
 						var parameter = method.Parameters[ nParameter ];
 
-						////!!!!РёРјСЏ РµС‰Рµ РєР°Рє-С‚Рѕ С„РёРєСЃРёС‚СЊ?
 						//string name = null;
 						//!!!!
 						//if( parameter.ReturnValue )
@@ -386,7 +381,7 @@ namespace NeoAxis
 						//if( name == null )
 						var name = parameter.Name.Substring( 0, 1 ).ToUpper() + parameter.Name.Substring( 1 );
 
-						//!!!!РїРѕРґРґРµСЂР¶Р°С‚СЊ ByReference. РµС‰Рµ РєР°РєРёРµ?
+						//!!!!поддержать ByReference. еще какие?
 						bool readOnly = parameter.Output || parameter.ReturnValue;
 
 						//!!!!
@@ -422,7 +417,6 @@ namespace NeoAxis
 						properties.Add( p );
 						propertyBySignature[ p.Signature ] = p;
 
-						//!!!!С‚Р°Рє? РµСЃР»Рё РЅРµСЃРєРѕР»СЊРєРѕ?
 						if( parameter.ReturnValue )
 							propertyMethodReturnParameter = p;
 						else
@@ -501,8 +495,6 @@ namespace NeoAxis
 					//!!!!Indexers
 
 				}
-
-				//!!!!РґСЂСѓРіРёРµ
 
 				//unableToInitLabel:
 				//if( unableToInit )
@@ -595,7 +587,7 @@ namespace NeoAxis
 							{
 								var expectedType = methodInputParameters[ n ].Type.GetNetType();
 
-								//!!!!РµС‰Рµ СЃР»СѓС‡Р°Р№ РєРѕРіРґР° РїСЂРёРІРµРґРµРЅРёРµ Рє Р±Р°Р·РѕРІРѕРјСѓ С‚РёРїСѓ (С‚РёРїС‹ - СЃСЃС‹Р»РєРё)
+								//!!!!еще случай когда приведение к базовому типу (типы - ссылки)
 								if( value != null && value.GetType() != expectedType )
 								{
 									value = ReferenceUtility.GetUnreferencedValue( value );
@@ -645,8 +637,8 @@ namespace NeoAxis
 							//}
 
 
-							//РїРѕРґРІРёСЃР°РµС‚ С‚РѕР»СЊРєРѕ РІ РґРµР±Р°РіРіРµСЂРµ.
-							////!!!!С‡С‚РѕР±С‹ РЅРµ РїРѕРґРІРёСЃР°Р»Рѕ. РґР°Р¶Рµ СЃ try, catch. РЅР° int.Parse
+							//подвисает только в дебаггере.
+							////!!!!чтобы не подвисало. даже с try, catch. на int.Parse
 							//{
 							//	var type = propertyMethodParameters[ n ].TypeUnreferenced;
 
@@ -661,7 +653,7 @@ namespace NeoAxis
 
 						if( method.Static || method.Constructor || obj != null )
 						{
-							//!!!!РїРѕРєР° С‚Р°Рє
+							//!!!!пока так
 							try
 							{
 
@@ -723,7 +715,7 @@ namespace NeoAxis
 
 									var expectedType = property.Type.GetNetType();
 
-									//!!!!РµС‰Рµ СЃР»СѓС‡Р°Р№ РєРѕРіРґР° РїСЂРёРІРµРґРµРЅРёРµ Рє Р±Р°Р·РѕРІРѕРјСѓ С‚РёРїСѓ (С‚РёРїС‹ - СЃСЃС‹Р»РєРё)
+									//!!!!еще случай когда приведение к базовому типу (типы - ссылки)
 									if( value != null && value.GetType() != expectedType )
 									{
 										value = ReferenceUtility.GetUnreferencedValue( value );
@@ -812,7 +804,7 @@ namespace NeoAxis
 		//{
 		//	get
 		//	{
-		//		//!!!!РјРѕР¶РµС‚ РїРѕ РґСЂСѓРіРѕРјСѓ
+		//		//!!!!может по другому
 
 		//		if( MemberObject != null )
 		//			return MemberObject.ToString();

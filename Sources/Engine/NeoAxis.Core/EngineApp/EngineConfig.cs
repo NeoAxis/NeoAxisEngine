@@ -9,9 +9,6 @@ using System.Collections.ObjectModel;
 
 namespace NeoAxis
 {
-	//!!!!�����-�� ���������� �����
-	//!!!!threading
-
 	/// <summary>
 	/// Class for working with the application config.
 	/// </summary>
@@ -528,7 +525,6 @@ namespace NeoAxis
 			return true;
 		}
 
-		//!!!!����� ������ ��� ������������� ���� ������
 		public static void RegisterClassParameters( Type classType )
 		{
 			Type loopClassType = classType;

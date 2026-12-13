@@ -27,7 +27,7 @@ namespace NeoAxis
 		/// Constant value over all time.
 		/// </summary>
 		[DefaultValue( "0 0 0" )]
-		//!!!!�� ��������������[Range( -100, 100, RangeAttribute.ConvenientDistributionEnum.Exponential )]
+		//!!!!не поддерживается[Range( -100, 100, RangeAttribute.ConvenientDistributionEnum.Exponential )]
 		public Reference<Vector3F> Constant
 		{
 			get { if( _constant.BeginGet() ) Constant = _constant.Get( this ); return _constant.value; }

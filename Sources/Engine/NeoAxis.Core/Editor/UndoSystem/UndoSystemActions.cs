@@ -249,8 +249,8 @@ namespace NeoAxis.Editor
 						window.SelectObjects( selectedObjects );
 				}
 			}
-			//!!!!С‚Р°Рє?
-			//!!!!!!РєР°Рє-С‚Рѕ СЃР»РёС€РєРѕРј РЅРёР·РєРѕСѓСЂРѕРІРЅРµРіРѕ РёР·-Р·Р° documentWindow?
+			//!!!!так?
+			//!!!!!!как-то слишком низкоуровнего из-за documentWindow?
 			//if( SettingsWindow.Instance != null )
 			//{
 			//	SettingsWindow.PanelData panel = SettingsWindow.Instance.SelectedPanel;
@@ -284,8 +284,8 @@ namespace NeoAxis.Editor
 
 		protected internal override void Destroy()
 		{
-			//!!!!СЃ СЌС‚РёРј РєРѕРґРѕРј РѕР±СЉРµРєС‚ РјРѕР¶РµС‚ СѓРґР°Р»РёС‚СЊСЃСЏ РЅР° СЃРѕРІСЃРµРј, С…РѕС‚СЏ РµРіРѕ РјРѕР¶РЅРѕ РІРѕСЃСЃС‚Р°РЅРѕРІРёС‚СЊ.
-			//!!!!!!РµСЃР»Рё СѓРґР°Р»РёС‚СЊ, РІРѕСЃСЃС‚Р°РЅРѕРІРёС‚СЊ, РѕРїСЏС‚СЊ СѓРґР°Р»РёС‚СЊ. Р° РµСЃР»Рё РїРѕСЃР»Рµ РІРѕСЃСЃС‚Р°РЅРѕРІР»РµРЅРёСЏ РїРѕРґРІРёРіР°С‚СЊ, С‚Рѕ РЅРѕСЂРј РІСЃС‘ (РёСЃС‚РѕСЂРёСЏ СѓРґР°Р»РµРЅРёСЏ СѓРґР°Р»РёС‚СЃСЏ)
+			//!!!!с этим кодом объект может удалиться на совсем, хотя его можно восстановить.
+			//!!!!!!если удалить, восстановить, опять удалить. а если после восстановления подвигать, то норм всё (история удаления удалится)
 			//foreach( var obj in Objects )
 			//{
 			//	if( obj.Parent == null )
@@ -634,7 +634,7 @@ namespace NeoAxis.Editor
 
 		/////////////////////////////////////////
 
-		//!!!!РёР»Рё UndoMultiAction СЋР·Р°С‚СЊ
+		//!!!!или UndoMultiAction юзать
 		/// <summary>
 		/// Represents an item of <see cref="UndoActionPropertiesChange"/>.
 		/// </summary>

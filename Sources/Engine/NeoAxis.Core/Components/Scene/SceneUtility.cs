@@ -6,7 +6,7 @@ namespace NeoAxis
 {
 	public static class SceneUtility
 	{
-		//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ Brush пїЅпїЅпїЅпїЅпїЅпїЅ
+		//!!!!подобное для Brush режима
 		//public delegate void CalculateCreateObjectPositionUnderCursorEventDelegate( ObjectInSpace objectInSpace, ref bool found, ref Vector3 position );
 		//public static event CalculateCreateObjectPositionUnderCursorEventDelegate CalculateCreateObjectPositionUnderCursorEvent;
 
@@ -40,7 +40,7 @@ namespace NeoAxis
 			//!!!!? clamp max distance
 			//ray.Direction = ray.Direction.GetNormalize() * 100;
 
-			//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+			//!!!!можно конвекс форму делать вместо бокса
 			Bounds localBounds = new Bounds();
 			if( objectInSpace != null )
 			{
@@ -152,7 +152,7 @@ namespace NeoAxis
 							}
 						}
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+						//!!!!какие еще
 					}
 				}
 			}
@@ -196,7 +196,7 @@ namespace NeoAxis
 						//}
 					}
 
-					//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
+					//!!!!какие еще
 				}
 
 			}
@@ -272,7 +272,7 @@ namespace NeoAxis
 			//}
 		}
 
-		//!!!!пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ? пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ?
+		//!!!!где юзается? где не нужно теперь?
 		public static (bool found, double positionZ, Vector3F normal) CalculateObjectPositionZ( Scene scene, GroupOfObjects toGroupOfObjects, double defaultPositionZ, Vector2 position, List<Component> destinationCachedBaseObjects = null )
 		{
 			var ray = new Ray( new Vector3( position, defaultPositionZ + 10000 ), new Vector3( 0, 0, -20000 ) );
@@ -374,7 +374,7 @@ namespace NeoAxis
 			public Reference<Surface> Surface;
 		}
 
-		//!!!!пїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ?
+		//!!!!как с референсами ссылаться внутри сцены?
 		static PaintLayer FindPaintLayer( Component component, Reference<Material> material, Reference<Surface> surface )
 		{
 			foreach( var layer in component.GetComponents<PaintLayer>() )
@@ -392,7 +392,7 @@ namespace NeoAxis
 			return null;
 		}
 
-		//!!!!пїЅ MathAlgoriths
+		//!!!!в MathAlgoriths
 		static bool IntersectTriangleCircle( ref Triangle2 triangle, ref Circle circle )
 		{
 			//!!!!slowly
@@ -413,7 +413,7 @@ namespace NeoAxis
 				circle.Intersects( new Line2( v0, v2 ) );
 		}
 
-		//!!!!undo пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ. пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ
+		//!!!!undo постепенный. не сразу
 		public static void PaintToLayer( PaintToLayerData data )//!!!!undo , Editor.DocumentInstance editorDocument )
 		{
 			//!!!!
@@ -424,7 +424,7 @@ namespace NeoAxis
 				var layer = FindPaintLayer( affectObject, data.Material, data.Surface );
 				if( layer == null )
 				{
-					//!!!!пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅ undo
+					//!!!!новый слой в undo
 
 					layer = affectObject.CreateComponent<PaintLayer>( enabled: false );
 					layer.Name = ComponentUtility.GetNewObjectUniqueName( layer );
@@ -449,12 +449,12 @@ namespace NeoAxis
 					if( mesh != null && mesh.Result != null )
 					{
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ MeshInSpace, Mesh пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!сделать в MeshInSpace, Mesh норм способ выбирать треугольники
 
 						var matrix = meshInSpace.TransformV.ToMatrix4();
 						matrix.GetInverse( out var invMatrix );
 
-						//!!!!slowly. пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!slowly. лишнее выбирает
 
 						//Transform.Value.ToMatrix4().GetInverse( out var transInv );
 						//Ray localRay = transInv * ray;
@@ -471,7 +471,7 @@ namespace NeoAxis
 						var localBounds = new Bounds( localPoints[ 0 ] );
 						localBounds.Add( localPoints );
 
-						//!!!!пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+						//!!!!лишнее выбирает
 						var triangles = mesh.Result._GetIntersectedTrianglesFast( ref localBounds );
 
 						var meshVertices = mesh.Result.ExtractedVerticesPositions;

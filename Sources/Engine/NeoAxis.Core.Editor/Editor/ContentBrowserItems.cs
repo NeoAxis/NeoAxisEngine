@@ -308,7 +308,6 @@ namespace NeoAxis.Editor
 								item = new ContentBrowserItem_File( Owner, this, fullPath, false );
 								item.imageKey = ResourceManager.GetResourceImageKey( fullPath );
 
-								//!!!!С‚Р°Рє?
 								if( Owner.Mode == ContentBrowser.ModeEnum.Resources /*&&
 									Owner.ResourcesModeData.selectionMode == ResourceSelectionMode.None*/ )
 									item.chooseByDoubleClickAndReturnKey = true;
@@ -501,18 +500,18 @@ namespace NeoAxis.Editor
 
 											////property
 											//var property = member as Metadata.Property;
-											////!!!!РєР°Рє РІРµР·РґРµ СѓРЅРёС„РёС†РёСЂРѕРІР°С‚СЊ РїРѕР»СѓС‡Р°РµРјС‹Р№ СЃРїРёСЃРѕРє РЅСѓР¶РЅС‹С… РјРµРјР±РµСЂРѕРІ. РІ РіСЂРёРґРµ С‚РѕР¶Рµ РїРѕРґРѕР±РЅРѕ РІРµРґСЊ. РіРґРµ-С‚Рѕ РµС‰Рµ
+											////!!!!как везде унифицировать получаемый список нужных мемберов. в гриде тоже подобно ведь. где-то еще
 											//if( property != null && property.Browsable && !property.HasIndexers && !property.Static )
 											//{
 											//	memberChildren.TryGetValue( property, out ContentBrowser.Item item );
 
 											//	if( item == null )
 											//	{
-											//		//!!!!РґР°Р»СЊС€Рµ РїРѕР»СѓС‡Р°РµРј Р»РёР±Рѕ С‚РёРї, Р»РёР±Рѕ РѕР±СЉРµРєС‚ С‚РёРїР°
-											//		//!!!!!!РѕР±СЉРµРєС‚ РІРєР»СЋС‡Р°РµС‚ РІ СЃРµР±СЏ РјРµРјР±РµСЂРѕРІ С‚РёРїР°
+											//		//!!!!дальше получаем либо тип, либо объект типа
+											//		//!!!!!!объект включает в себя мемберов типа
 
 											//		item = new ContentBrowserItem_Member( Owner, this, member );
-											//		//!!!!СЃС‚Р°С‚РёС‡РЅС‹Рµ РµС‰Рµ
+											//		//!!!!статичные еще
 											//		item.imageKey = "Property";
 
 											//		//item = new ContentBrowserItem_NoSpecialization( Owner, this, "property: " + p.Name, null );
@@ -635,11 +634,8 @@ namespace NeoAxis.Editor
 				{
 					//default behaviour
 
-					//!!!!РґРѕР»Р¶РµРЅ Р±С‹С‚СЊ Р·Р°РіСЂСѓР¶РµРЅ
-
-					//!!!!РЅРµ РґРµР»Р°С‚СЊ РїСЂРµРґРїСЂРѕСЃРјРѕС‚СЂ РґР»СЏ РєР°СЂС‚С‹, С‚.Рє. РґРѕР»РіРѕ. С‡С‚Рѕ РµС‰Рµ?
 					var ext = Path.GetExtension( FullPath );
-					if( ResourceManager.GetTypeByFileExtension( ext ) != null )//!!!!РЅР°РґРѕ?
+					if( ResourceManager.GetTypeByFileExtension( ext ) != null )
 					{
 						var res = ResourceManager.GetByName( referenceValue );
 						if( res != null && res.PrimaryInstance != null )
@@ -694,7 +690,7 @@ namespace NeoAxis.Editor
 
 		void UpdateShowDisabledFlag( bool fullUpdate )
 		{
-			//!!!!РІСЂСЏРґР»Рё С‚СѓС‚ Р±СѓРґРµС‚
+			//!!!!врядли тут будет
 			if( fullUpdate )
 			{
 				if( !isDirectory )
@@ -761,7 +757,7 @@ namespace NeoAxis.Editor
 				}
 			}
 
-			//!!!!РІСЂСЏРґР»Рё С‚СѓС‚ Р±СѓРґРµС‚
+			//!!!!врядли тут будет
 			if( !isDirectory && Path.GetExtension( fullPath ).ToLower() == ".cs" )
 			{
 				var newValue = false;
@@ -819,8 +815,6 @@ namespace NeoAxis.Editor
 //					var serverStateItem = RepositoryServerState.GetFileItem( projectFileName );
 //					var localItemExists = RepositoryLocal.GetFileItemData( projectFileName, out var localStatus, out var localSyncMode );
 
-//					//!!!!РјРѕР¶РµС‚ _16 С‚РѕР¶Рµ
-
 //					if( serverStateItem != null || localItemExists )
 //					{
 //						if( localStatus.HasValue && localStatus.Value == RepositoryLocal.Status.Added )
@@ -866,7 +860,6 @@ namespace NeoAxis.Editor
 
 //					//if( serverStateItem != null || localItemExists )
 //					//{
-//					//!!!!РјРѕР¶РµС‚ _16 С‚РѕР¶Рµ
 
 //					//var images = new Image[ 2 ];
 
@@ -917,7 +910,6 @@ namespace NeoAxis.Editor
 
 	public class ContentBrowserItem_Virtual : ContentBrowser.Item
 	{
-		//!!!!public. РІРµР·РґРµ С‚Р°Рє
 		public string text;
 		public List<ContentBrowser.Item> children = new List<ContentBrowser.Item>();
 
@@ -1083,8 +1075,6 @@ namespace NeoAxis.Editor
 		//{
 		//	base.SetWasExpanded();
 
-		//	//!!!!РЅРµ С‚СѓС‚ РґР»СЏ РїРѕРґРґРµСЂР¶РєРё СЂРµРєРѕРјРїРёР»СЏС†РёРё?
-
 		//	//if( Owner.Mode == ContentBrowser.ModeEnum.Resources &&
 		//	//	( Owner.ResourcesModeData.selectionMode == ResourceSelectionMode.None ||
 		//	//	Owner.ResourcesModeData.selectionMode == ResourceSelectionMode.Member ) ||
@@ -1231,7 +1221,7 @@ namespace NeoAxis.Editor
 			get
 			{
 				//!!!!
-				//РїРѕР»СѓС‡Р°С‚СЊ С†РІРµС‚Р°, Р¶РёСЂРЅРѕСЃС‚СЊ Рё С‚.Рґ.
+				//получать цвета, жирность и т.д.
 
 				var nameText = component.Name;
 
@@ -1244,7 +1234,7 @@ namespace NeoAxis.Editor
 				}
 
 				var typeName = component.BaseType.ToString();
-				//!!!!Р° РµСЃР»Рё СЌС‚Рѕ РёРјСЏ С„Р°Р№Р»Р°?
+				//!!!!а если это имя файла?
 				{
 					string prefix = "NeoAxis.";
 					if( typeName.Length > prefix.Length && typeName.Substring( 0, prefix.Length ) == prefix )
@@ -1330,18 +1320,18 @@ namespace NeoAxis.Editor
 
 						////property
 						//var property = member as Metadata.Property;
-						////!!!!РєР°Рє РІРµР·РґРµ СѓРЅРёС„РёС†РёСЂРѕРІР°С‚СЊ РїРѕР»СѓС‡Р°РµРјС‹Р№ СЃРїРёСЃРѕРє РЅСѓР¶РЅС‹С… РјРµРјР±РµСЂРѕРІ. РІ РіСЂРёРґРµ С‚РѕР¶Рµ РїРѕРґРѕР±РЅРѕ РІРµРґСЊ. РіРґРµ-С‚Рѕ РµС‰Рµ
+						////!!!!как везде унифицировать получаемый список нужных мемберов. в гриде тоже подобно ведь. где-то еще
 						//if( property != null && property.Browsable && !property.HasIndexers && !property.Static )
 						//{
 						//	memberChildren.TryGetValue( property, out ContentBrowser.Item item );
 
 						//	if( item == null )
 						//	{
-						//		//!!!!РґР°Р»СЊС€Рµ РїРѕР»СѓС‡Р°РµРј Р»РёР±Рѕ С‚РёРї, Р»РёР±Рѕ РѕР±СЉРµРєС‚ С‚РёРїР°
-						//		//!!!!!!РѕР±СЉРµРєС‚ РІРєР»СЋС‡Р°РµС‚ РІ СЃРµР±СЏ РјРµРјР±РµСЂРѕРІ С‚РёРїР°
+						//		//!!!!дальше получаем либо тип, либо объект типа
+						//		//!!!!!!объект включает в себя мемберов типа
 
 						//		item = new ContentBrowserItem_Member( Owner, this, member );
-						//		//!!!!СЃС‚Р°С‚РёС‡РЅС‹Рµ РµС‰Рµ
+						//		//!!!!статичные еще
 						//		item.imageKey = "Property";
 
 						//		//item = new ContentBrowserItem_NoSpecialization( Owner, this, "property: " + p.Name, null );
@@ -1391,7 +1381,7 @@ namespace NeoAxis.Editor
 		//{
 		//	base.SetWasExpanded();
 
-		//	////!!!!РєР°Рє РґРёРЅР°РјРёС‡РµСЃРєРё РѕР±РЅРѕРІР»СЏС‚СЊ?
+		//	////!!!!как динамически обновлять?
 		//	//if( NeedShowMembers() )
 		//	//	UpdateMemberChildren();
 
@@ -1463,7 +1453,6 @@ namespace NeoAxis.Editor
 						thisItem = new ContentBrowserItem_Component( Owner, this, component.Parent );
 						thisItem.imageKey = "GoUpper";
 
-						//!!!!РјРѕР¶РµС‚ РЅРµ С‚РѕС‡РєРё
 						thisItem.SpecialTextPrefix = ".. ";
 						thisItem.ReferenceSelectionMode = ReferenceSelectionModeEnum.This;
 
@@ -1598,7 +1587,6 @@ namespace NeoAxis.Editor
 	{
 		Metadata.Member member;
 		//ContentBrowser.Item[] children;
-		//!!!!РЅРµ С‚РѕР»СЊРєРѕ СЃРІРѕР№СЃС‚РІР°. РѕС‚РґРµР»СЊРЅС‹Рј СЃР»РѕРІР°СЂРµРј?
 		EDictionary<Metadata.Member, ContentBrowser.Item> memberChildren = new EDictionary<Metadata.Member, ContentBrowser.Item>();
 
 		/////////////////////////////////////////
@@ -1638,8 +1626,6 @@ namespace NeoAxis.Editor
 
 		public override void Dispose()
 		{
-			//!!!!С‡С‚Рѕ РµС‰Рµ СѓРґР°Р»СЏС‚СЊ. РіРґРµ РµС‰Рµ Р·Р°Р±С‹Р»РѕСЃСЊ
-
 			foreach( var item in memberChildren.Values )
 				item.Dispose();
 			memberChildren.Clear();
@@ -1669,8 +1655,6 @@ namespace NeoAxis.Editor
 			{
 				if( Owner.Mode == ContentBrowser.ModeEnum.SetReference )
 				{
-					//!!!!СЋР·Р°С‚СЊ РѕР±СЉРµРєС‚ РёР»Рё С‚РёРї? СЃРµР№С‡Р°СЃ СЋР·Р°РµС‚СЃСЏ С‚РёРї
-
 					//var expectedType = Owner.SetReferenceModeData.DemandedType;
 
 					//if( !MetadataManager.GetTypeOfNetType( typeof( ReferenceValueType_Member ) ).IsAssignableFrom( expectedType ) )
@@ -1697,7 +1681,7 @@ namespace NeoAxis.Editor
 							var members = new List<Metadata.Member>( 256 );
 							{
 								//the property with Reference<> type. get members of unreferenced types.
-								//РјРёРЅСѓСЃ СЌС‚РѕРіРѕ РІ С‚РѕРј, С‡С‚Рѕ РЅРµР»СЊР·СЏ РѕР±СЂР°С‚РёС‚СЊСЃСЏ Рє СЃРІРѕР№СЃС‚РІР° Reference<>, РЅР°РїСЂРёРјРµСЂ, Рє СЃРІРѕР№СЃС‚РІСѓ ReferenceSpecified.
+								//минус этого в том, что нельзя обратиться к свойства Reference<>, например, к свойству ReferenceSpecified.
 								if( property != null && ReferenceUtility.IsReferenceType( property.Type.GetNetType() ) )
 								{
 									foreach( var m in property.TypeUnreferenced.MetadataGetMembers() )
@@ -1783,7 +1767,7 @@ namespace NeoAxis.Editor
 			referenceValue = ContentBrowserUtility.CalculateReferenceValueForMemberItem( from, expectedType, this );
 			canSet = false;
 
-			//!!!!С‚РѕРіРґР° РјРѕР¶РЅРѕ Р±С‹Р»Рѕ Р±С‹ СѓРєР°Р·Р°С‚СЊ С‚РёРї, РєРѕС‚РѕСЂС‹Рµ РІС‹РґР°СЋС‚ РІ РјРµРјР±РµСЂРµ РїРѕ СЃСЃС‹Р»РєРµ
+			//!!!!тогда можно было бы указать тип, которые выдают в мембере по ссылке
 			////specialization for Metadata.TypeInfo
 			//if( MetadataManager.GetTypeOfNetType( typeof( Metadata.TypeInfo ) ).IsAssignableFrom( expectedType ) )
 			//{
@@ -1859,7 +1843,6 @@ namespace NeoAxis.Editor
 
 	public class ContentBrowserItem_Null : ContentBrowser.Item
 	{
-		//!!!!public. РІРµР·РґРµ С‚Р°Рє
 		public string text;
 
 		//
@@ -2075,7 +2058,7 @@ namespace NeoAxis.Editor
 
 	//		//		ListProvider provider = new ListProvider();
 
-	//		//		//!!!!РјРѕР¶РЅРѕ СЃРїРёСЃРєРѕРј РІС‹РІРµСЃС‚Рё РёС‚РµРјС‹, РµСЃР»Рё РѕРЅРё РїСЂРѕСЃС‚С‹Рµ
+	//		//		//!!!!можно списком вывести итемы, если они простые
 
 	//		//		//Metadata.TypeInfo type = MetadataManager.GetTypeOfNetType( GetListElementType( list ) );
 	//		//		//ListItemProperty property = new ListItemProperty( valueProvider, "Value", "", false, type, null, false );
@@ -2216,7 +2199,7 @@ namespace NeoAxis.Editor
 
 	//				//!!!!structures
 	//				//!!!!enums
-	//				//!!!!РµСЃР»Рё null
+	//				//!!!!если null
 
 
 	//				object sourceObject = null;
@@ -2229,7 +2212,7 @@ namespace NeoAxis.Editor
 
 	//					Metadata.TypeInfo type = MetadataManager.GetTypeOfNetType( GetListElementType( list ) );
 
-	//					//!!!!С‚Р°Рє?
+	//					//!!!!так?
 	//					var typeUnreferenced = type;
 
 	//					var property = new ListItemProperty( valueProvider, "Value", false, type, typeUnreferenced, null, false );
@@ -2343,7 +2326,7 @@ namespace NeoAxis.Editor
 
 	//	//	public override object[] GetCustomAttributes( Type attributeType, bool inherit )
 	//	//	{
-	//	//		//!!!!РєР°РєРёРµ РµС‰Рµ Р°С‚СЂРёР±СѓС‚С‹
+	//	//		//!!!!какие еще атрибуты
 
 	//	//		List<object> attribs = new List<object>();
 	//	//		if( attributeType.IsAssignableFrom( typeof( CategoryAttribute ) ) )
@@ -2441,7 +2424,7 @@ namespace NeoAxis.Editor
 
 	//		protected override object[] OnGetCustomAttributes( Type attributeType, bool inherit )
 	//		{
-	//			//!!!!РєР°РєРёРµ РµС‰Рµ Р°С‚СЂРёР±СѓС‚С‹
+	//			//!!!!какие еще атрибуты
 
 	//			List<object> attribs = new List<object>();
 
@@ -2544,7 +2527,7 @@ namespace NeoAxis.Editor
 
 	//				ListProvider provider = new ListProvider();
 
-	//				//!!!!РјРѕР¶РЅРѕ СЃРїРёСЃРєРѕРј РІС‹РІРµСЃС‚Рё РёС‚РµРјС‹, РµСЃР»Рё РѕРЅРё РїСЂРѕСЃС‚С‹Рµ
+	//				//!!!!можно списком вывести итемы, если они простые
 
 	//				//Metadata.TypeInfo type = MetadataManager.GetTypeOfNetType( GetListElementType( list ) );
 	//				//ListItemProperty property = new ListItemProperty( valueProvider, "Value", "", false, type, null, false );
@@ -2702,7 +2685,7 @@ namespace NeoAxis.Editor
 
 	//					//!!!!structures
 	//					//!!!!enums
-	//					//!!!!РµСЃР»Рё null
+	//					//!!!!если null
 
 
 	//					object sourceObject = null;
@@ -2715,7 +2698,7 @@ namespace NeoAxis.Editor
 
 	//						Metadata.TypeInfo type = MetadataManager.GetTypeOfNetType( GetListElementType( list ) );
 
-	//						//!!!!С‚Р°Рє?
+	//						//!!!!так?
 	//						var typeUnreferenced = type;
 
 	//						var property = new ListItemProperty( valueProvider, "Value", false, type, typeUnreferenced, null, false );
@@ -2807,7 +2790,7 @@ namespace NeoAxis.Editor
 
 	///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-	////!!!!С‚Р°Рє Р»Рё
+	////!!!!так ли
 	//public class ContentBrowserItem_Dictionary : ContentBrowser.Item
 	//{
 	//	object obj;
@@ -2877,7 +2860,7 @@ namespace NeoAxis.Editor
 	//		xx xx;
 	//		//EDictionary<int, int> cc;
 
-	//		//!!!!РјРѕРіСѓС‚ РїРѕРІС‚РѕСЂСЏС‚СЊСЃСЏ
+	//		//!!!!могут повторяться
 
 	//		xx xx;
 	//		var container = (IList)ContainedObject;
@@ -2946,7 +2929,7 @@ namespace NeoAxis.Editor
 
 	///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-	////!!!!С‚Р°Рє Р»Рё
+	////!!!!так ли
 	//public class ContentBrowserItem_DictionaryItem : ContentBrowser.Item
 	//{
 	//	xx xx;

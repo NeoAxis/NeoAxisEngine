@@ -216,7 +216,6 @@ namespace NeoAxis.Editor
 				a.QatSupport = true;
 				a.QatAddByDefault = false;
 
-				//!!!!может не так
 				a.GetState += delegate ( EditorActionGetStateContext context )
 				{
 					var items = context.ObjectsInFocus.Objects.OfType<ContentBrowser.Item>().ToArray();
@@ -322,8 +321,6 @@ namespace NeoAxis.Editor
 					var fileItems = context.ObjectsInFocus.Objects.OfType<ContentBrowserItem_File>().ToArray();
 					if( fileItems.Length != 0 )
 					{
-						//!!!!если не Assets
-
 						if( fileItems[ 0 ].Owner.CanDeleteObjects( out _ ) )
 							context.Enabled = true;
 					}
@@ -333,8 +330,6 @@ namespace NeoAxis.Editor
 					var fileItems = context.ObjectsInFocus.Objects.OfType<ContentBrowserItem_File>().ToArray();
 					if( fileItems.Length != 0 )
 					{
-						//!!!!если не Assets
-
 						fileItems[ 0 ].Owner.TryDeleteObjects();
 					}
 				};
@@ -438,7 +433,6 @@ namespace NeoAxis.Editor
 				a.Description = "Select 'move rotate and scale' tool.";
 				a.ImageSmall = Properties.Resources.Default_16;
 				a.ImageBig = Properties.Resources.Default_32;
-				//!!!!так? другие тоже
 				//a.ShortcutKeys = Keys.I;
 				a.QatSupport = true;
 				//a.qatAddByDefault = true;
@@ -1028,8 +1022,6 @@ namespace NeoAxis.Editor
 				a.ContextMenuText = "Display In Editor";// a.Name.Replace( "Scene ", "" );
 				a.GetState += delegate ( EditorActionGetStateContext context )
 				{
-					//!!!!сцена всегда корневая? везде так
-
 					var scene = context.ObjectsInFocus.DocumentWindow?.Document?.ResultComponent as Scene;
 					if( scene != null )
 					{
@@ -1066,8 +1058,6 @@ namespace NeoAxis.Editor
 				a.ContextMenuText = "Display In Simulation";// a.Name.Replace( "Scene ", "" );
 				a.GetState += delegate ( EditorActionGetStateContext context )
 				{
-					//!!!!сцена всегда корневая? везде так
-
 					var scene = context.ObjectsInFocus.DocumentWindow?.Document?.ResultComponent as Scene;
 					if( scene != null )
 					{
@@ -1609,8 +1599,6 @@ namespace NeoAxis.Editor
 			//	{
 			//		xx xx;
 
-			//		//!!!!сцена всегда корневая? везде так
-
 			//		var scene = documentWindow?.Document.ResultComponent as Scene;
 			//		if( scene != null )
 			//		{
@@ -1905,7 +1893,6 @@ namespace NeoAxis.Editor
 
 
 
-			//!!!!тут? это не только про сцену
 			//New Object
 			{
 				var a = new EditorAction();
@@ -4562,7 +4549,6 @@ namespace NeoAxis.Editor
 									return false;
 								}
 
-								//!!!!или спрашивать overwrite
 								if( File.Exists( text ) || Directory.Exists( text ) )
 								{
 									error = EditorLocalization2.Translate( "Baking", "A file or folder with the same name already exists." );
