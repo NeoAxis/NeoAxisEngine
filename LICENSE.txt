@@ -18,11 +18,11 @@ B. Modified versions of the Technology in binary or source form must be plainly 
 
 C. You agree to pay the Licensor a royalty equal to 5% of all worldwide gross revenue from each video game Product, excluding the first $200,000 USD (or local currency equivalent) in the lifetime of a Product. This includes gross revenue from any and all sales of a Product to end users through any and all media, revenue from any and all in-app purchases, in-app advertising, affiliate programs, downloadable content, microtransactions, subscriptions, sales, transfers, advance payments, exchange of content created by end users, and revenue in any other form. Payments must be made monthly, within fifteen (15) calendar days after the end of each applicable month. Notwithstanding the foregoing, gross revenue generated directly from the distribution of Products on the NeoAxis Cloud Service platform shall be exempt from the royalty obligations set forth in this Clause C.
 
-D. You agree to purchase seat-based licenses from the Licensor at a rate of $1,000 USD (or local currency equivalent) per seat, per year, for each user using the Technology to develop non-gaming projects, provided that your annual worldwide gross revenue exceeds $200,000 USD (or local currency equivalent) in the then-current or immediately preceding fiscal year. Payments must be made by purchasing the "NeoAxis Engine Subscription" product through the NeoAxis Cloud service, available at: https://www.neoaxisplatform.io/store/catalog/neoaxis-engine-subscription.
+D. You agree to purchase seat-based licenses from the Licensor at a rate of $1,000 USD (or local currency equivalent) per seat, per year, for each user using the Technology to develop non-gaming projects, provided that your annual worldwide gross revenue exceeds $200,000 USD (or local currency equivalent) in the then-current or immediately preceding fiscal year. Payments must be made by purchasing the "NeoAxis Engine Subscription" product through the NeoAxis Cloud service, available at: https://www.neoaxis.com/store/catalog/neoaxis-engine-subscription.
 
 E. A Product that uses Engine Code must display the Engine Logo upon startup for at least 3 seconds. The Engine Logo of NeoAxis Engine must be original, clearly readable, and be at least 1/15 of the horizontal or vertical size of the screen. Check the Engine Logo definition for more details. The Engine Logo can be displayed as a primary logo or as a secondary logo in addition to other information on the screen. You can run NeoAxis Player (Binaries/NeoAxis.Player.exe) to see the demonstration. To configure the logo use the project settings of the editor.
 
-F. The Product information must indicate that it is powered by NeoAxis Engine and include a link to the website www.neoaxisplatform.io. Example: "Made with NeoAxis Engine. www.neoaxisplatform.io."
+F. The Product information must indicate that it is powered by NeoAxis Engine and include a link to the website www.neoaxis.com. Example: "Made with NeoAxis Engine. www.neoaxis.com."
 
 G. Additional Content which is provided for an additional fee can be redistributed in its Source Code form only to those that have purchased the same products. It cannot be distributed in its Source Code form with a Product.
 
@@ -56,7 +56,7 @@ Licensee agrees that use of the Software is at their own risk. In no event shall
 
 7. DEFINITIONS
 
-"Additional Content" is add-on software or content which is using the Engine Code that is provided for an additional fee or for free under this license through www.neoaxisplatform.io or through authorized resellers of Ivan Efimov.
+"Additional Content" is add-on software or content which is using the Engine Code that is provided for an additional fee or for free under this license through www.neoaxis.com or through authorized resellers of Ivan Efimov.
 
 "Engine Code" means the Source Code and object code of the NeoAxis Engine software, including any future versions, as made available to you by Ivan Efimov under this Agreement, and any object code compiled from that Source Code.
 
@@ -68,7 +68,7 @@ Licensee agrees that use of the Software is at their own risk. In no event shall
 
 "Engine Logo" means one of 4 images placed in NeoAxis Engine software by paths "Assets\Base\UI\Images\NeoAxisLogo_DarkBackground.png", "Assets\Base\UI\Images\NeoAxisLogo_DarkBackground_Small.png", "Assets\Base\UI\Images\NeoAxisLogo_LightBackground.png", "Assets\Base\UI\Images\NeoAxisLogo_LightBackground_Small.png".
 
-"NeoAxis Cloud Service" is a cloud service provided by Ivan Efimov. The cloud service is provided through the neoaxisplatform.io website. It is based on the NeoAxis Engine code and license terms of this Agreement.
+"NeoAxis Cloud Service" is a cloud service provided by Ivan Efimov. The cloud service is provided through the neoaxis.com website. It is based on the NeoAxis Engine code and license terms of this Agreement.
 
 8. MISCELLANEOUS
 
@@ -80,4 +80,4 @@ If any provision in this Agreement is unenforceable or invalid, it shall not aff
 This Agreement will terminate automatically without notice if you fail to comply with any of its terms. Upon termination, you must immediately cease all use of the Technology and destroy all copies of the Engine Code in your possession. Sections 2.C, 2.D, 4, 5, 6, and 8 shall survive any termination of this Agreement.
 
 Copyright 2006-2026 Ivan Efimov. All rights reserved.
-https://www.neoaxisplatform.io/
+https://www.neoaxis.com/
