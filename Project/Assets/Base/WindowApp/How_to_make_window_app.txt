@@ -13,20 +13,8 @@ Now you can Run Player to see the form.
 
 2. Set 'Window State', 'Window Size' to configure app window settings.
 
-3. Change icon (TO DO).
-Now can change NeoAxis.Player.csproj.
-
 
 More configuring 
 --------------------------------
 
 If you want rename NeoAxis.Player.exe you can do it by changing sources in 'Project\Sources\NeoAxis.Player'.
-
-
-TO DO 
---------------------------------
-
-- The ability to create more executable apps inside a NeoAxis project.
-- The ability to create additional windows of the system.
-
-Read more: https://www.neoaxis.com/NeoAxis/roadmap
