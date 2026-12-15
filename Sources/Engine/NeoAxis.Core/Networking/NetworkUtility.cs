@@ -124,176 +124,206 @@ namespace NeoAxis
 				}
 			}
 
-			// Get info (best-effort): resume ability + total size.
-			long totalBytes = await TryGetRemoteFileSizeAsync( client, url, cancellationToken );
-			bool canResume = await ProbeResumeSupportAsync( client, url, cancellationToken );
-
-			long existingSize = 0;
-			if( canResume && File.Exists( targetFullPath ) )
+			try
 			{
-				try { existingSize = new FileInfo( targetFullPath ).Length; }
-				catch { existingSize = 0; }
+				// Get info (best-effort): resume ability + total size.
+				long totalBytes = await TryGetRemoteFileSizeAsync( client, url, cancellationToken );
+				bool canResume = await ProbeResumeSupportAsync( client, url, cancellationToken );
 
-				// If existing file is bigger than remote (or remote unknown), don't resume.
-				if( totalBytes >= 0 && existingSize > totalBytes )
+				//delete old file if exists. If cannot delete, wait 1 second, try again and if still cannot delete, return error.
+				long existingSize = 0;
+				if( File.Exists( targetFullPath ) )
 				{
-					existingSize = 0;
-					canResume = false;
-				}
-			}
-
-			if( maxFileSize.HasValue && totalBytes >= 0 && totalBytes > maxFileSize.Value )
-				return new SimpleResult() { Error = $"File size exceeds the maximum allowed size ({maxFileSize.Value} bytes)." };
-
-			long totalReadBytes = existingSize;
-			progressCallback?.Invoke( 0, totalReadBytes, totalBytes );
-
-			var buffer = new byte[ 8192 * 4 ];
-
-			var startNoConnectionTime = DateTime.UtcNow;
-			while( true )
-			{
-				cancellationToken.ThrowIfCancellationRequested();
-
-				try
-				{
-					using( var request = new HttpRequestMessage( HttpMethod.Get, url ) )
+					try
 					{
-						// resume from already downloaded bytes if supported
-						if( canResume && totalReadBytes > 0 )
-							request.Headers.Range = new RangeHeaderValue( totalReadBytes, null );
+						File.Delete( targetFullPath );
+					}
+					catch( Exception )
+					{
+						await Task.Delay( 1000, cancellationToken );
+						cancellationToken.ThrowIfCancellationRequested();
 
-						using( var response = await client.SendAsync( request, HttpCompletionOption.ResponseHeadersRead, cancellationToken ) )
+						try
 						{
-							// If asked for range but server ignored it, restart from 0 and truncate.
-							if( canResume && totalReadBytes > 0 && response.StatusCode == System.Net.HttpStatusCode.OK )
+							File.Delete( targetFullPath );
+						}
+						catch( Exception e )
+						{
+							return new SimpleResult() { Error = $"Cannot delete existing file '{targetFullPath}': {e.Message}" };
+						}
+					}
+				}
+
+				//if( canResume && File.Exists( targetFullPath ) )
+				//{
+				//	try { existingSize = new FileInfo( targetFullPath ).Length; }
+				//	catch { existingSize = 0; }
+
+				//	// If existing file is bigger than remote (or remote unknown), don't resume.
+				//	if( totalBytes >= 0 && existingSize > totalBytes )
+				//	{
+				//		existingSize = 0;
+				//		canResume = false;
+				//	}
+				//}
+
+				if( maxFileSize.HasValue && totalBytes >= 0 && totalBytes > maxFileSize.Value )
+					return new SimpleResult() { Error = $"File size exceeds the maximum allowed size ({maxFileSize.Value} bytes)." };
+
+				long totalReadBytes = existingSize;
+				progressCallback?.Invoke( 0, totalReadBytes, totalBytes );
+
+				var buffer = new byte[ 8192 * 4 ];
+
+				var startNoConnectionTime = DateTime.UtcNow;
+				while( true )
+				{
+					cancellationToken.ThrowIfCancellationRequested();
+
+					try
+					{
+						using( var request = new HttpRequestMessage( HttpMethod.Get, url ) )
+						{
+							// resume from already downloaded bytes if supported
+							if( canResume && totalReadBytes > 0 )
+								request.Headers.Range = new RangeHeaderValue( totalReadBytes, null );
+
+							using( var response = await client.SendAsync( request, HttpCompletionOption.ResponseHeadersRead, cancellationToken ) )
 							{
-								totalReadBytes = 0;
-								existingSize = 0;
-								canResume = false;
-
-								try
+								// If asked for range but server ignored it, restart from 0 and truncate.
+								if( canResume && totalReadBytes > 0 && response.StatusCode == System.Net.HttpStatusCode.OK )
 								{
-									if( File.Exists( targetFullPath ) )
-										File.Delete( targetFullPath );
+									totalReadBytes = 0;
+									existingSize = 0;
+									canResume = false;
+
+									try
+									{
+										if( File.Exists( targetFullPath ) )
+											File.Delete( targetFullPath );
+									}
+									catch
+									{
+										// fall through; FileMode.Create below will still overwrite if possible
+									}
+
+									progressCallback?.Invoke( 0, totalReadBytes, totalBytes );
 								}
-								catch
+
+								response.EnsureSuccessStatusCode();
+
+								// update totalBytes from headers when possible
+								if( response.StatusCode == System.Net.HttpStatusCode.PartialContent )
 								{
-									// fall through; FileMode.Create below will still overwrite if possible
+									var cr = response.Content.Headers.ContentRange;
+									if( cr != null && cr.Length.HasValue )
+										totalBytes = cr.Length.Value;
 								}
-
-								progressCallback?.Invoke( 0, totalReadBytes, totalBytes );
-							}
-
-							response.EnsureSuccessStatusCode();
-
-							// update totalBytes from headers when possible
-							if( response.StatusCode == System.Net.HttpStatusCode.PartialContent )
-							{
-								var cr = response.Content.Headers.ContentRange;
-								if( cr != null && cr.Length.HasValue )
-									totalBytes = cr.Length.Value;
-							}
-							else
-							{
-								var cl = response.Content.Headers.ContentLength;
-								if( cl.HasValue )
+								else
 								{
-									if( totalReadBytes == 0 )
-										totalBytes = cl.Value;
-									else if( totalBytes < 0 )
-										totalBytes = totalReadBytes + cl.Value;
+									var cl = response.Content.Headers.ContentLength;
+									if( cl.HasValue )
+									{
+										if( totalReadBytes == 0 )
+											totalBytes = cl.Value;
+										else if( totalBytes < 0 )
+											totalBytes = totalReadBytes + cl.Value;
+									}
 								}
-							}
 
-							if( maxFileSize.HasValue && totalBytes >= 0 && totalBytes > maxFileSize.Value )
-								return new SimpleResult() { Error = $"File size exceeds the maximum allowed size ({maxFileSize.Value} bytes)." };
+								if( maxFileSize.HasValue && totalBytes >= 0 && totalBytes > maxFileSize.Value )
+									return new SimpleResult() { Error = $"File size exceeds the maximum allowed size ({maxFileSize.Value} bytes)." };
 
 #if NETSTANDARD2_1
 							using( var contentStream = await response.Content.ReadAsStreamAsync() )
 #else
-							using( var contentStream = await response.Content.ReadAsStreamAsync( cancellationToken ) )
+								using( var contentStream = await response.Content.ReadAsStreamAsync( cancellationToken ) )
 #endif
-							{
-								// Append if resuming, otherwise create new.
-								var fileMode = ( canResume && totalReadBytes > 0 ) ? FileMode.Append : FileMode.Create;
-
-								using( var fileStream = new FileStream( targetFullPath, fileMode, FileAccess.Write, FileShare.None ) )
 								{
-									int bytesRead;
-									while( ( bytesRead = await contentStream.ReadAsync( buffer, 0, buffer.Length, cancellationToken ) ) > 0 )
+									// Append if resuming, otherwise create new.
+									var fileMode = ( canResume && totalReadBytes > 0 ) ? FileMode.Append : FileMode.Create;
+
+									using( var fileStream = new FileStream( targetFullPath, fileMode, FileAccess.Write, FileShare.None ) )
 									{
-										if( maxFileSize.HasValue && totalReadBytes + bytesRead > maxFileSize.Value )
+										int bytesRead;
+										while( ( bytesRead = await contentStream.ReadAsync( buffer, 0, buffer.Length, cancellationToken ) ) > 0 )
 										{
-											try
+											if( maxFileSize.HasValue && totalReadBytes + bytesRead > maxFileSize.Value )
 											{
-												fileStream.Close();
-												if( File.Exists( targetFullPath ) )
-													File.Delete( targetFullPath );
+												try
+												{
+													fileStream.Close();
+													if( File.Exists( targetFullPath ) )
+														File.Delete( targetFullPath );
+												}
+												catch { }
+
+												return new SimpleResult() { Error = $"File size exceeds the maximum allowed size ({maxFileSize.Value} bytes)." };
 											}
-											catch { }
 
-											return new SimpleResult() { Error = $"File size exceeds the maximum allowed size ({maxFileSize.Value} bytes)." };
+											await fileStream.WriteAsync( buffer, 0, bytesRead, cancellationToken );
+											totalReadBytes += bytesRead;
+
+											// Connection is alive, reset the no-connection timer.
+											startNoConnectionTime = DateTime.UtcNow;
+
+											progressCallback?.Invoke( bytesRead, totalReadBytes, totalBytes );
 										}
-
-										await fileStream.WriteAsync( buffer, 0, bytesRead, cancellationToken );
-										totalReadBytes += bytesRead;
-
-										// Connection is alive, reset the no-connection timer.
-										startNoConnectionTime = DateTime.UtcNow;
-
-										progressCallback?.Invoke( bytesRead, totalReadBytes, totalBytes );
 									}
 								}
 							}
 						}
+
+						return new SimpleResult();
 					}
-
-					return new SimpleResult();
-				}
-				catch( Exception e )
-				{
-					if( e is OperationCanceledException && cancellationToken.IsCancellationRequested )
-						return new SimpleResult() { Error = e.Message };
-
-					if( !IsTransient( e, cancellationToken ) )
-						return new SimpleResult() { Error = e.Message };
-
-					// transient failure: try to restore connection and continue until maxNoConnectionTimeInSeconds exceeded
-					var noConnectionTime = ( DateTime.UtcNow - startNoConnectionTime ).TotalSeconds;
-					if( noConnectionTime > maxNoConnectionTimeInSeconds )
-						return new SimpleResult() { Error = e.Message };
-
-					// Re-check current file length (best effort) to continue from what was persisted.
-					if( canResume && File.Exists( targetFullPath ) )
+					catch( Exception e )
 					{
+						if( e is OperationCanceledException && cancellationToken.IsCancellationRequested )
+							return new SimpleResult() { Error = e.Message };
+
+						if( !IsTransient( e, cancellationToken ) )
+							return new SimpleResult() { Error = e.Message };
+
+						// transient failure: try to restore connection and continue until maxNoConnectionTimeInSeconds exceeded
+						var noConnectionTime = ( DateTime.UtcNow - startNoConnectionTime ).TotalSeconds;
+						if( noConnectionTime > maxNoConnectionTimeInSeconds )
+							return new SimpleResult() { Error = e.Message };
+
+						// Re-check current file length (best effort) to continue from what was persisted.
+						if( canResume && File.Exists( targetFullPath ) )
+						{
+							try
+							{
+								var len = new FileInfo( targetFullPath ).Length;
+								if( len >= 0 )
+									totalReadBytes = len;
+							}
+							catch
+							{
+								// keep current totalReadBytes
+							}
+						}
+						else
+						{
+							// if cannot resume, restart from scratch on next attempt
+							totalReadBytes = 0;
+						}
+
+						// small backoff
 						try
 						{
-							var len = new FileInfo( targetFullPath ).Length;
-							if( len >= 0 )
-								totalReadBytes = len;
+							await Task.Delay( 2000, cancellationToken );
 						}
 						catch
 						{
-							// keep current totalReadBytes
+							return new SimpleResult() { Error = e.Message };
 						}
 					}
-					else
-					{
-						// if cannot resume, restart from scratch on next attempt
-						totalReadBytes = 0;
-					}
-
-					// small backoff
-					try
-					{
-						await Task.Delay( 2000, cancellationToken );
-					}
-					catch
-					{
-						return new SimpleResult() { Error = e.Message };
-					}
 				}
+			}
+			catch( Exception e )
+			{
+				return new SimpleResult() { Error = e.Message };
 			}
 		}
 
