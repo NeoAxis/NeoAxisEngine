@@ -1741,6 +1741,19 @@ namespace NeoAxis.Networking
 							while( webSocketListener.IsListening )
 							{
 								var httpContext = await webSocketListener.GetContextAsync();
+
+								//!!!!
+								////check uri limits
+								//const int maxQueryLength = 1024;
+								//const int maxQueryParameters = 16;
+								//var request = httpContext.Request;
+								//if( ( request.Url.Query?.Length ?? 0 ) > maxQueryLength || request.QueryString.Count > maxQueryParameters )
+								//{
+								//	httpContext.Response.StatusCode = (int)HttpStatusCode.RequestUriTooLong;
+								//	httpContext.Response.Close();
+								//	continue;
+								//}
+
 								if( httpContext.Request.IsWebSocketRequest )
 								{
 									try
@@ -2314,7 +2327,7 @@ namespace NeoAxis.Networking
 				if( utcNow - udpListenerSettingsLastTimeUpdate > TimeSpan.FromSeconds( 0.1 ) )
 				{
 					udpListenerSettingsLastTimeUpdate = utcNow;
-				UpdateUdpMaxFragmentsCount_DisconnectTimeout_UpdateTime();
+					UpdateUdpMaxFragmentsCount_DisconnectTimeout_UpdateTime();
 				}
 				udpListener?.Server.PollEvents();
 			}

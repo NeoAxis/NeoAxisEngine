@@ -133,7 +133,7 @@ namespace NeoAxis
 		/// <summary>
 		/// Maximum pixel size of a character for limited device. This limit may be useful in case of big font size, which may consume a lot of memory.
 		/// </summary>
-		[DefaultValue( 32 )]
+		[DefaultValue( 64 )]//32 )]
 		[Category( "Optimization" )]
 		public Reference<int> BakingMaxCharacterSizeInPixelsLimitedDevice
 		{
@@ -142,7 +142,7 @@ namespace NeoAxis
 		}
 		/// <summary>Occurs when the <see cref="BakingMaxCharacterSizeInPixelsLimitedDevice"/> property value changes.</summary>
 		public event Action<FontComponent> BakingMaxCharacterSizeInPixelsLimitedDeviceChanged;
-		ReferenceField<int> _bakingMaxCharacterSizeInPixelsLimitedDevice = 32;
+		ReferenceField<int> _bakingMaxCharacterSizeInPixelsLimitedDevice = 64;// 32;
 
 
 		//TextureSizes textureSize = TextureSizes._512;

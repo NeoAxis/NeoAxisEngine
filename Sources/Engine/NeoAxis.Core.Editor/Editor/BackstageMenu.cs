@@ -601,6 +601,24 @@ namespace NeoAxis.Editor
 
 		void PackagingUpdate()
 		{
+			//update logs
+			if( packageBuildInstance != null )
+			{
+				var logs = packageBuildInstance != null ? packageBuildInstance.Logs : null;
+				kryptonLabelPackageLogs.Visible = !string.IsNullOrEmpty( logs );
+				kryptonTextBoxPackageLogs.Visible = !string.IsNullOrEmpty( logs );
+				if( kryptonTextBoxPackageLogs.Text != logs )
+				{
+					kryptonTextBoxPackageLogs.Text = logs;
+
+					//move caret to the end of the text
+					kryptonTextBoxPackageLogs.SelectionStart = kryptonTextBoxPackageLogs.Text.Length;
+					kryptonTextBoxPackageLogs.SelectionLength = 0;
+					//scroll to the caret position
+					kryptonTextBoxPackageLogs.ScrollToCaret();
+				}
+			}
+
 			//check ended
 			if( packageBuildInstance != null && ( packageBuildInstance.State != ProductBuildInstance.StateEnum.Building || packageBuildInstance.BuildFunctionFinished ) )
 			{
@@ -642,23 +660,23 @@ namespace NeoAxis.Editor
 			progressBarBuild.Visible = building;
 			kryptonButtonBuildCancel.Visible = building;
 
-			//update logs
-			if( packageBuildInstance != null )
-			{
-				var logs = packageBuildInstance != null ? packageBuildInstance.Logs : null;
-				kryptonLabelPackageLogs.Visible = !string.IsNullOrEmpty( logs );
-				kryptonTextBoxPackageLogs.Visible = !string.IsNullOrEmpty( logs );
-				if( kryptonTextBoxPackageLogs.Text != logs )
-				{
-					kryptonTextBoxPackageLogs.Text = logs;
+			////update logs
+			//if( packageBuildInstance != null )
+			//{
+			//	var logs = packageBuildInstance != null ? packageBuildInstance.Logs : null;
+			//	kryptonLabelPackageLogs.Visible = !string.IsNullOrEmpty( logs );
+			//	kryptonTextBoxPackageLogs.Visible = !string.IsNullOrEmpty( logs );
+			//	if( kryptonTextBoxPackageLogs.Text != logs )
+			//	{
+			//		kryptonTextBoxPackageLogs.Text = logs;
 
-					//move caret to the end of the text
-					kryptonTextBoxPackageLogs.SelectionStart = kryptonTextBoxPackageLogs.Text.Length;
-					kryptonTextBoxPackageLogs.SelectionLength = 0;
-					//scroll to the caret position
-					kryptonTextBoxPackageLogs.ScrollToCaret();
-				}
-			}
+			//		//move caret to the end of the text
+			//		kryptonTextBoxPackageLogs.SelectionStart = kryptonTextBoxPackageLogs.Text.Length;
+			//		kryptonTextBoxPackageLogs.SelectionLength = 0;
+			//		//scroll to the caret position
+			//		kryptonTextBoxPackageLogs.ScrollToCaret();
+			//	}
+			//}
 		}
 
 		bool CanPackageProject()

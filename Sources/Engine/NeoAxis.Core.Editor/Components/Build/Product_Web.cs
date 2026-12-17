@@ -167,7 +167,7 @@ namespace NeoAxis
 			if( CheckCancel( buildInstance ) )
 				return;
 
-			ShowSuccessScreenNotification();
+			ShowSuccessNotification(buildInstance);
 		}
 
 		void PatchCSharpProjects( ProductBuildInstance buildInstance )

@@ -19,7 +19,9 @@ namespace NeoAxis.Cloud
 		static ConcurrentBag<BasicServiceClient> autoUpdateInstances = new ConcurrentBag<BasicServiceClient>();
 		//static List<BasicServiceClient> instances;
 
-		static Thread autoUpdateInstancesThread;
+		static Task autoUpdateInstancesTask;
+		static object autoUpdateInstancesTaskLock = new object();
+		//static Thread autoUpdateInstancesThread;
 		//static bool autoUpdateInstancesThreadNeedExit;
 
 		bool autoUpdate;
@@ -191,11 +193,11 @@ namespace NeoAxis.Cloud
 		//	}
 		//}
 
-		static void AutoUpdateInstancesThreadFunction( object param )
+		static async Task AutoUpdateInstancesTaskAsync()
 		{
-			//maybe change to exit from thread when no instances
+			//maybe change to exit from task when no instances
 
-			//maybe use wait/trigger instead of Thread.Sleep
+			//maybe use wait/trigger instead of Task.Delay
 
 			while( true )
 			{
@@ -204,12 +206,32 @@ namespace NeoAxis.Cloud
 					var utcNow = DateTime.UtcNow;
 					foreach( var instance in autoUpdateInstances )
 						instance.Update( utcNow );
-					Thread.Sleep( 1 );
+					await Task.Delay( 1 );
 				}
 				else
-					Thread.Sleep( 10 );
+					await Task.Delay( 10 );
 			}
 		}
+
+		//static void AutoUpdateInstancesThreadFunction( object param )
+		//{
+		//	//maybe change to exit from thread when no instances
+
+		//	//maybe use wait/trigger instead of Thread.Sleep
+
+		//	while( true )
+		//	{
+		//		if( autoUpdateInstances.Count > 0 )
+		//		{
+		//			var utcNow = DateTime.UtcNow;
+		//			foreach( var instance in autoUpdateInstances )
+		//				instance.Update( utcNow );
+		//			Thread.Sleep( 1 );
+		//		}
+		//		else
+		//			Thread.Sleep( 10 );
+		//	}
+		//}
 
 		public bool AutoUpdate
 		{
@@ -319,19 +341,25 @@ namespace NeoAxis.Cloud
 				connectionNode?.Dispose();
 				connectionNode = null;
 
-
+				//initialize auto update
 				if( connectionSettings.AutoUpdate )
 				{
 					if( !autoUpdateInstances.Contains( this ) )
 					{
 						autoUpdateInstances.Add( this );
 
-						if( autoUpdateInstancesThread == null )
+						lock( autoUpdateInstancesTaskLock )
 						{
-							autoUpdateInstancesThread = new Thread( AutoUpdateInstancesThreadFunction );
-							autoUpdateInstancesThread.IsBackground = true;
-							autoUpdateInstancesThread.Start();
+							if( autoUpdateInstancesTask == null )
+								autoUpdateInstancesTask = Task.Run( AutoUpdateInstancesTaskAsync );
 						}
+
+						//if( autoUpdateInstancesThread == null )
+						//{
+						//	autoUpdateInstancesThread = new Thread( AutoUpdateInstancesThreadFunction );
+						//	autoUpdateInstancesThread.IsBackground = true;
+						//	autoUpdateInstancesThread.Start();
+						//}
 					}
 				}
 
@@ -340,20 +368,24 @@ namespace NeoAxis.Cloud
 				string password = null;
 				string verificationCode = null;
 
+				long projectID = 0;
+
 				if( connectionSettings.ConnectionType == ConnectionSettingsClass.ConnectionTypeEnum.Cloud )
 				{
 					if( string.IsNullOrEmpty( ServiceName ) )
 						return "ServiceName is not configured.";
 
-					var projectID = connectionSettings.ProjectID;
+					projectID = connectionSettings.ProjectID;
 					//get projectID from command line parameters or assembly file path
 					if( projectID == 0 )
 						projectID = CloudClientProcessUtility.ProjectID;
 					if( projectID == 0 )
 						return "ProjectID is not configured.";
 
+					var web = SystemSettings.Web;
+
 					//request access info from cloud. get access data from general manager
-					var requestCodeResult = await CloudServiceFunctions.AccessRequestServiceServerAsync( ServiceName, connectionSettings.UserRole, projectID, connectionSettings.Password, cancellationToken );
+					var requestCodeResult = await CloudServiceFunctions.AccessRequestServiceServerAsync( ServiceName, connectionSettings.UserRole, web, projectID, connectionSettings.Password, cancellationToken );
 					if( !string.IsNullOrEmpty( requestCodeResult.Error ) )
 						return "RequestService failed. " + requestCodeResult.Error;
 
@@ -387,14 +419,19 @@ namespace NeoAxis.Cloud
 					loginData.SetAttribute( "VerificationCode", verificationCode );
 				if( !string.IsNullOrEmpty( password ) )
 					loginData.SetAttribute( "Password", password );
+				//add ProjectID for proxy server to identify project
+				if( SystemSettings.Web && projectID != 0 )
+					loginData.SetAttribute( "ProjectID", projectID.ToString() );
+
 				OnBeforeConnect( node, loginData );
 				BeforeConnect?.Invoke( this, node, loginData );
 
-				//!!!!
-				var https = false;
-
+				var https = SystemSettings.Web ? true : false;
 				var serverPortWebSocket = connectionSettings.ConnectWebSocket ? serverPort : 0;
-				var serverPortUDP = connectionSettings.ConnectUDP ? serverPort + 1 : 0;
+
+				int serverPortUDP = 0;
+				if( !SystemSettings.Web )
+					serverPortUDP = connectionSettings.ConnectUDP ? serverPort + 1 : 0;
 
 				if( !node.BeginConnect( https, serverAddress, serverPortWebSocket, serverPortUDP, EngineInfo.Version, loginData.DumpToString(), out var error ) )
 				{

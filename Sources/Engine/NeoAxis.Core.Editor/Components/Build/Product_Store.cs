@@ -1969,7 +1969,7 @@ namespace NeoAxis
 				return;
 
 			if( !buildInstance.Run )
-				ShowSuccessScreenNotification();
+				ShowSuccessNotification( buildInstance );
 		}
 
 		[Browsable( false )]

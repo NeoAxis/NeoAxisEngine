@@ -316,7 +316,7 @@ namespace NeoAxis
 			if( CheckCancel( buildInstance ) )
 				return;
 
-			ShowSuccessScreenNotification();
+			ShowSuccessNotification( buildInstance );
 		}
 
 		[Browsable( false )]

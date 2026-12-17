@@ -104,7 +104,16 @@ namespace Project
 			{
 				ButtonExit.Click += ButtonExit_Click;
 				if( SystemSettings.CurrentPlatform == SystemSettings.Platform.Web )
+				{
 					ButtonExit.Enabled = false;
+
+					//move Scenes, Options buttons to the right
+					if( ButtonScenes != null && ButtonOptions != null )
+					{
+						ButtonScenes.Margin = ButtonOptions.Margin;
+						ButtonOptions.Margin = ButtonExit.Margin;
+					}
+				}
 			}
 
 			//play buttons

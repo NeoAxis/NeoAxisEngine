@@ -97,9 +97,10 @@ namespace NeoAxis.Cloud
 		/// </summary>
 		/// <param name="service"></param>
 		/// <param name="userRole">Developer, Player</param>
+		/// <param name="web">Indicates whether the request is for a web client.</param>
 		/// <param name="projectID"></param>
 		/// <returns></returns>
-		public static async Task<AccessRequestServiceResult> AccessRequestServiceServerAsync( string service, CloudUserRole userRole, long? projectID = null, string authToken = null, CancellationToken cancellationToken = default )
+		public static async Task<AccessRequestServiceResult> AccessRequestServiceServerAsync( string service, CloudUserRole userRole, bool web, long? projectID = null, string authToken = null, CancellationToken cancellationToken = default )
 		{
 			var command = new CloudServiceExecuteCommand();
 			command.FunctionName = "api/v1/access/request_server_access";
@@ -112,6 +113,8 @@ namespace NeoAxis.Cloud
 			var block = new TextBlock();
 			block.SetAttribute( "Service", service );
 			block.SetAttribute( "UserRole", userRole.ToString() );
+			if( web )
+				block.SetAttribute( "Web", web.ToString() );
 			if( projectID != null )
 				block.SetAttribute( "ProjectID", projectID.Value.ToString() );
 			command.ContentData = Encoding.UTF8.GetBytes( block.DumpToString() );

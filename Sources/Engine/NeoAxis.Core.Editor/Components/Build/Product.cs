@@ -441,9 +441,21 @@ namespace NeoAxis
 			return buildInstance.RequestCancel;
 		}
 
-		public void ShowSuccessScreenNotification()
+		public void ShowSuccessNotification( ProductBuildInstance buildInstance )
 		{
-			ScreenNotifications.Show( EditorLocalization.Translate( "Backstage", "The product was built successfully." ) );
+			var text = "The product was built successfully!";
+
+			ScreenNotifications.Show( EditorLocalization.Translate( "Backstage", text ) );
+
+			//add to build instance logs
+			if( buildInstance != null )
+			{
+				buildInstance.Logs += "\r\n------------------------------------------------------------\r\n";
+				buildInstance.Logs += text + "\r\n";
+			}
+
+			//write to log files
+			Log.InvisibleInfo( "Build: " + text );
 		}
 
 		protected override void OnMetadataGetMembersFilter( Metadata.GetMembersContext context, Metadata.Member member, ref bool skip )

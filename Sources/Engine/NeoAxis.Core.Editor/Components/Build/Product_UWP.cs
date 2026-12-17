@@ -440,7 +440,7 @@ namespace NeoAxis
 			if( CheckCancel( buildInstance ) )
 				return;
 
-			ShowSuccessScreenNotification();
+			ShowSuccessNotification( buildInstance );
 		}
 
 		//string GetComponentFolder()

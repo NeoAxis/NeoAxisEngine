@@ -1480,7 +1480,7 @@ namespace NeoAxis.Networking
 				if( utcNow - udpListenerSettingsLastTimeUpdate > TimeSpan.FromSeconds( 0.1 ) )
 				{
 					udpListenerSettingsLastTimeUpdate = utcNow;
-				UpdateUdpMaxFragmentsCount_DisconnectTimeout_UpdateTime();
+					UpdateUdpMaxFragmentsCount_DisconnectTimeout_UpdateTime();
 				}
 				udpListener?.Client.PollEvents();
 			}
@@ -1795,7 +1795,7 @@ namespace NeoAxis.Networking
 				interpolationCurrentFrame.Messages.Add( new ArraySegment<byte>( data, position, length ) );
 			}
 			else
-			service.ProcessReceivedMessage( reader, length, messageIdentifier );
+				service.ProcessReceivedMessage( reader, length, messageIdentifier );
 		}
 
 		public int DataMessagesReceivedCounter
