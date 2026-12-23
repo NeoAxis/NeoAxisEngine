@@ -1,6 +1,8 @@
 // Copyright 2006-2026 Ivan Efimov. All rights reserved.
 using System;
 using System.Collections.Generic;
+using System.Net;
+using System.Net.Sockets;
 using Microsoft.VisualBasic.FileIO;
 using NeoAxis;
 using NeoAxis.Networking;
@@ -113,7 +115,10 @@ namespace Project
 
 			var loginData = block.DumpToString();
 
-			if( !clientNode.BeginConnect( false, serverAddress, serverPort, serverPort + 1, EngineInfo.Version, loginData, out error ) )
+			//!!!!what about proxy server?
+
+			var https = NetworkUtility.IsDomainName( serverAddress );
+			if( !clientNode.BeginConnect( https, serverAddress, serverPort, serverPort + 1, EngineInfo.Version, loginData, out error ) )
 			{
 				Destroy();
 				return false;

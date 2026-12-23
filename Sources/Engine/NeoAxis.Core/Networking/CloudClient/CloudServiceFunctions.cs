@@ -86,8 +86,20 @@ namespace NeoAxis.Cloud
 
 		public class AccessRequestServiceResult
 		{
+			////public struct ServerInfo
+			////{
+			////	public string Address;
+			////	public int Port;
+			////}
+			////public ServerInfo[] Servers;
+
 			public string ServerAddress;
 			public int ServerPort;
+			public bool ServerUdpEnabled;
+
+			////public string ProxyServerAddress;
+			////public int ProxyServerPort;
+
 			public string VerificationCode;
 			public string Error;
 		}
@@ -124,10 +136,36 @@ namespace NeoAxis.Cloud
 				return new AccessRequestServiceResult() { Error = requestResult.Error };
 
 			var requestBlock = requestResult.Data;
+
+			////return new AccessRequestServiceResult()
+			////{
+			////	ServerAddress = requestBlock.GetAttribute( "ServerAddress" ),
+			////	ServerPort = int.Parse( requestBlock.GetAttribute( "ServerPort", "0" ) ),
+			////	ProxyServerAddress = requestBlock.GetAttribute( "ProxyServerAddress" ),
+			////	ProxyServerPort = int.Parse( requestBlock.GetAttribute( "ProxyServerPort", "0" ) ),
+			////	VerificationCode = requestBlock.GetAttribute( "VerificationCode" ),
+			////};
+
+			////var servers = new List<AccessRequestServiceResult.ServerInfo>();
+			////for( int n = 1; ; n++ )
+			////{
+			////	var serverAddress = requestBlock.GetAttribute( "ServerAddress" + ( n > 1 ? n.ToString() : "" ) );
+			////	if( serverAddress == "" )
+			////		break;
+			////	int.TryParse( requestBlock.GetAttribute( "ServerPort" + ( n > 1 ? n.ToString() : "" ) ), out var serverPort );
+			////	servers.Add( new AccessRequestServiceResult.ServerInfo() { Address = serverAddress, Port = serverPort } );
+			////}
+
+			////var result = new AccessRequestServiceResult();
+			////result.Servers = servers.ToArray();
+			////result.VerificationCode = requestBlock.GetAttribute( "VerificationCode" );
+			////return result;
+
 			return new AccessRequestServiceResult()
 			{
 				ServerAddress = requestBlock.GetAttribute( "ServerAddress" ),
 				ServerPort = int.Parse( requestBlock.GetAttribute( "ServerPort" ) ),
+				ServerUdpEnabled = bool.Parse( requestBlock.GetAttribute( "ServerUdpEnabled", "True" ) ),
 				VerificationCode = requestBlock.GetAttribute( "VerificationCode" ),
 			};
 		}

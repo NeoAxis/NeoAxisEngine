@@ -2,8 +2,10 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Net;
 using System.Net.Http;
 using System.Net.Http.Headers;
+using System.Net.Sockets;
 using System.Threading;
 using System.Threading.Tasks;
 
@@ -737,5 +739,22 @@ namespace NeoAxis
 		//		return await UploadFileByUrlWithoutAppendSupportAsync( GetHttpClient(), url, sourceFullPath, progressCallback, cancellationToken );
 		//}
 
+		public static bool IsDomainName( string input )
+		{
+			if( string.IsNullOrWhiteSpace( input ) )
+				return false;
+
+			var trimmed = input.Trim().TrimEnd( '.' );
+
+			// localhost / loopback / IP-address - not considered a valid domain
+			if( trimmed.Equals( "localhost", StringComparison.OrdinalIgnoreCase )
+				|| trimmed.Equals( "loopback", StringComparison.OrdinalIgnoreCase )
+				|| ( IPAddress.TryParse( trimmed, out IPAddress? ip )
+				&& ( ip.AddressFamily == AddressFamily.InterNetwork || ip.AddressFamily == AddressFamily.InterNetworkV6 ) ) )
+				return false;
+
+			// domain must contain at least one dot and be a valid DNS name
+			return trimmed.Contains( '.' ) && Uri.CheckHostName( trimmed ) == UriHostNameType.Dns;
+		}
 	}
 }

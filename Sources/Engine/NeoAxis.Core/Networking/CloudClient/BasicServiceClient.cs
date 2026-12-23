@@ -100,7 +100,7 @@ namespace NeoAxis.Cloud
 				return result;
 			}
 
-			public static ConnectionSettingsClass CreateCloud( CloudUserRole userRole, long projectID /*= 0*/, bool allowReconnect )
+			public static ConnectionSettingsClass CreateCloud( CloudUserRole userRole, long projectID, bool allowReconnect )
 			{
 				var result = new ConnectionSettingsClass();
 				result.ConnectionType = ConnectionTypeEnum.Cloud;
@@ -365,6 +365,7 @@ namespace NeoAxis.Cloud
 
 				string serverAddress;
 				int serverPort;
+				var serverUdpEnabled = true;
 				string password = null;
 				string verificationCode = null;
 
@@ -391,6 +392,7 @@ namespace NeoAxis.Cloud
 
 					serverAddress = requestCodeResult.ServerAddress;
 					serverPort = connectionSettings.ServerPort != 0 ? connectionSettings.ServerPort : requestCodeResult.ServerPort;
+					serverUdpEnabled = requestCodeResult.ServerUdpEnabled;
 					verificationCode = requestCodeResult.VerificationCode;
 				}
 				else
@@ -420,18 +422,15 @@ namespace NeoAxis.Cloud
 				if( !string.IsNullOrEmpty( password ) )
 					loginData.SetAttribute( "Password", password );
 				//add ProjectID for proxy server to identify project
-				if( SystemSettings.Web && projectID != 0 )
+				if( projectID != 0 )
 					loginData.SetAttribute( "ProjectID", projectID.ToString() );
 
 				OnBeforeConnect( node, loginData );
 				BeforeConnect?.Invoke( this, node, loginData );
 
-				var https = SystemSettings.Web ? true : false;
+				var https = NetworkUtility.IsDomainName( serverAddress );
 				var serverPortWebSocket = connectionSettings.ConnectWebSocket ? serverPort : 0;
-
-				int serverPortUDP = 0;
-				if( !SystemSettings.Web )
-					serverPortUDP = connectionSettings.ConnectUDP ? serverPort + 1 : 0;
+				var serverPortUDP = ( !SystemSettings.Web && connectionSettings.ConnectUDP && serverUdpEnabled ) ? serverPort + 1 : 0;
 
 				if( !node.BeginConnect( https, serverAddress, serverPortWebSocket, serverPortUDP, EngineInfo.Version, loginData.DumpToString(), out var error ) )
 				{

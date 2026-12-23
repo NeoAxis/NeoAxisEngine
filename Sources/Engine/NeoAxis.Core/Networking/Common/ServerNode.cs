@@ -1742,17 +1742,20 @@ namespace NeoAxis.Networking
 							{
 								var httpContext = await webSocketListener.GetContextAsync();
 
-								//!!!!
-								////check uri limits
-								//const int maxQueryLength = 1024;
-								//const int maxQueryParameters = 16;
-								//var request = httpContext.Request;
-								//if( ( request.Url.Query?.Length ?? 0 ) > maxQueryLength || request.QueryString.Count > maxQueryParameters )
-								//{
-								//	httpContext.Response.StatusCode = (int)HttpStatusCode.RequestUriTooLong;
-								//	httpContext.Response.Close();
-								//	continue;
-								//}
+								try
+								{
+									//check uri limits
+									const int maxQueryLength = 512;
+									const int maxQueryParameters = 16;
+									var request = httpContext.Request;
+									if( ( request.Url?.Query?.Length ?? 0 ) > maxQueryLength || request.QueryString.Count > maxQueryParameters )
+									{
+										httpContext.Response.StatusCode = (int)HttpStatusCode.RequestUriTooLong;
+										httpContext.Response.Close();
+										continue;
+									}
+								}
+								catch { }
 
 								if( httpContext.Request.IsWebSocketRequest )
 								{

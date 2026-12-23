@@ -217,28 +217,34 @@ namespace Project
 			{
 			case NetworkStatus.Disconnected:
 				{
-					//close connecting message
-					connectingWindowData?.Window.Dispose();
-					connectingWindowData = null;
+					EngineThreading.ExecuteFromMainThreadLater( delegate ()
+					{
+						//close connecting message
+						connectingWindowData?.Window.Dispose();
+						connectingWindowData = null;
 
-					//show error message
-					string text = "Unable to connect.";
-					if( !string.IsNullOrEmpty( sender.DisconnectionReason ) )
-						text += " " + sender.DisconnectionReason;
-					MessageBoxWindow.Show( this, text, "Error", EMessageBoxButtons.OK );
+						//show error message
+						string text = "Unable to connect.";
+						if( !string.IsNullOrEmpty( sender.DisconnectionReason ) )
+							text += " " + sender.DisconnectionReason;
+						MessageBoxWindow.Show( this, text, "Error", EMessageBoxButtons.OK );
 
-					//destroy the client
-					SimulationAppClient.Destroy();
+						//destroy the client
+						SimulationAppClient.Destroy();
+					} );
 				}
 				break;
 
 			case NetworkStatus.Connected:
 				{
-					//close connecting message
-					connectingWindowData?.Window.Dispose();
-					connectingWindowData = null;
+					EngineThreading.ExecuteFromMainThreadLater( delegate ()
+					{
+						//close connecting message
+						connectingWindowData?.Window.Dispose();
+						connectingWindowData = null;
 
-					//next, wait messages from the server (sync a scene)
+						//next, wait messages from the server (sync a scene)
+					} );
 				}
 				break;
 			}

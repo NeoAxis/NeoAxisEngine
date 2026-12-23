@@ -586,7 +586,26 @@ namespace CommandLineTools
 
 				var childBlock = block.Children[ 0 ];
 
-				var pathsParameter = childBlock.GetAttribute( "Paths" );
+				string pathsParameter;
+				if( childBlock.AttributeExists( "Paths" ) )
+					pathsParameter = childBlock.GetAttribute( "Paths" );
+				else
+				{
+					//default value
+					var lines = new string[]
+					{
+						"Assets",
+						@"exclude:Assets\Base\Build",
+						@"exclude:Assets\Base\Tools",
+						@"exclude:Assets\Base\Learning",
+						@"exclude:Assets\Base\Fonts\FlowGraphEditor.ttf",
+						@"exclude:Assets\Base\Fonts\FlowGraphEditor.ttf.settings"
+					};
+					pathsParameter = string.Join( "\r\n", lines );
+				}
+
+				//var pathsParameter = childBlock.GetAttribute( "Paths" );
+
 				//var selectedAssets = childBlock.GetAttribute( "SelectedAssets" );
 				//var excludedAssets = childBlock.GetAttribute( "ExcludedAssets" );
 

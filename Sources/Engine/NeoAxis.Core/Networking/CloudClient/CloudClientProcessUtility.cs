@@ -11,7 +11,7 @@ namespace NeoAxis.Cloud
 		static bool? initialized;
 		static long projectID;
 		static string appDirectory;
-		static string loginForSecureMode;
+		//static string loginForSecureMode;
 		static string verificationCodeForSecureMode;
 		static string projectCurrency;
 
@@ -74,9 +74,9 @@ namespace NeoAxis.Cloud
 				if( SystemSettings.CommandLineParameters.TryGetValue( "-appDirectory", out var appDirectory2 ) )
 					appDirectory = appDirectory2;
 
-				//get loginForSecureMode
-				if( SystemSettings.CommandLineParameters.TryGetValue( "-loginForSecureMode", out var loginForSecureMode2 ) )
-					loginForSecureMode = loginForSecureMode2;
+				////get loginForSecureMode
+				//if( SystemSettings.CommandLineParameters.TryGetValue( "-loginForSecureMode", out var loginForSecureMode2 ) )
+				//	loginForSecureMode = loginForSecureMode2;
 
 				//get verificationCodeForSecureMode
 				if( SystemSettings.CommandLineParameters.TryGetValue( "-verificationCodeForSecureMode", out var verificationCodeForSecureMode2 ) )
@@ -114,6 +114,7 @@ namespace NeoAxis.Cloud
 				Init();
 				return projectID;
 			}
+			set { projectID = value; }
 		}
 
 		public static string AppDirectory
@@ -125,14 +126,15 @@ namespace NeoAxis.Cloud
 			}
 		}
 
-		public static string LoginForSecureMode
-		{
-			get
-			{
-				Init();
-				return loginForSecureMode;
-			}
-		}
+		//public static string LoginForSecureMode
+		//{
+		//	get
+		//	{
+		//		Init();
+		//		return loginForSecureMode;
+		//	}
+		//	set { loginForSecureMode = value; }
+		//}
 
 		public static string VerificationCodeForSecureMode
 		{
@@ -141,6 +143,7 @@ namespace NeoAxis.Cloud
 				Init();
 				return verificationCodeForSecureMode;
 			}
+			set { verificationCodeForSecureMode = value; }
 		}
 
 		public static string ProjectCurrency

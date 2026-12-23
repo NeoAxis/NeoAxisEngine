@@ -535,10 +535,15 @@ namespace NeoAxis
 		/// </code>
 		/// </example>
 		[MethodImpl( (MethodImplOptions)512 )]
+		public static TextBlock Parse( string str, int maxBlocks, int maxAttributes, out string error )
+		{
+			var parser = new TextBlockParser( maxBlocks, maxAttributes );
+			return parser.Parse( str, out error );
+		}
+
 		public static TextBlock Parse( string str, out string error )
 		{
-			var parser = new TextBlockParser();
-			return parser.Parse( str, out error );
+			return Parse( str, int.MaxValue, int.MaxValue, out error );
 		}
 	}
 
@@ -546,6 +551,9 @@ namespace NeoAxis
 
 	class TextBlockParser
 	{
+		readonly int maxBlocks;
+		readonly int maxAttributes;
+
 		string streamString;
 		int streamStringLength;
 		int streamPosition;
@@ -555,6 +563,17 @@ namespace NeoAxis
 
 		StringBuilder lexStringBuilder;
 		bool lexStringBuilderInUse;
+
+		int blocksCount;
+		int attributesCount;
+
+		//////////////////////
+
+		public TextBlockParser( int maxBlocks, int maxAttributes )
+		{
+			this.maxBlocks = maxBlocks;
+			this.maxAttributes = maxAttributes;
+		}
 
 		bool StreamEOF
 		{
@@ -855,6 +874,13 @@ namespace NeoAxis
 
 				if( lex2 == "=" )
 				{
+					if(attributesCount >= maxAttributes )
+					{
+						Error( "The maximum number of attributes has been exceeded." );
+						return false;
+					}
+					attributesCount++;
+
 					string value = GetLexeme( true );
 					child.SetAttribute( lex, value );
 					continue;
@@ -862,6 +888,13 @@ namespace NeoAxis
 
 				if( lex2 == "{" )
 				{
+					if( blocksCount >= maxBlocks )
+					{
+						Error( "The maximum number of blocks has been exceeded." );
+						return false;
+					}
+					blocksCount++;
+
 					TextBlock c = child.AddChild( lex );
 					if( !LoadChild( c, false ) )
 						return false;
@@ -877,6 +910,13 @@ namespace NeoAxis
 
 				if( lex3 == "{" )
 				{
+					if( attributesCount >= maxAttributes )
+					{
+						Error( "The maximum number of attributes has been exceeded." );
+						return false;
+					}
+					attributesCount++;
+
 					TextBlock c = child.AddChild( lex, lex2 );
 					if( !LoadChild( c, false ) )
 						return false;
@@ -895,9 +935,16 @@ namespace NeoAxis
 			{
 				if( str == null )
 				{
-					errorString = "TextBlock: Parse: \"str\" is null.";
+					errorString = "\"str\" is null.";
 					return null;
 				}
+
+				if(blocksCount >= maxBlocks )
+				{
+					errorString = "The maximum number of blocks has been exceeded.";
+					return null;
+				}
+				blocksCount++;
 
 				streamString = str;
 				streamStringLength = streamString.Length;

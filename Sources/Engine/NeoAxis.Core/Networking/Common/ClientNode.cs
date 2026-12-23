@@ -70,6 +70,7 @@ namespace NeoAxis.Networking
 		bool clientConnectHttps;
 		string clientConnectHost = "";
 		int clientConnectPortWebSocket;
+		string clientConnectWelcomeBase64 = ""; //for reconnect via proxy server
 		string clientConnectAddressWebSocket = ""; //changed when reconnect
 		volatile ClientWebSocket webSocketClient;
 		int clientConnectPortUdp;
@@ -297,6 +298,8 @@ namespace NeoAxis.Networking
 				//return;
 
 				if( Owner.Disposed || Owner.backgroundTaskNeedExit || Owner.status == NetworkStatus.Disconnected )
+					return;
+				if( socketErrorCode == SocketError.NetworkUnreachable )
 					return;
 
 				var reason = $"UDP network error: {socketErrorCode}.";
@@ -705,6 +708,7 @@ namespace NeoAxis.Networking
 			clientConnectHttps = https;
 			clientConnectHost = host;
 			clientConnectPortWebSocket = portWebSocket;
+			clientConnectWelcomeBase64 = welcomeBase64;
 
 			//web socket client
 			if( portWebSocket != 0 )
@@ -775,7 +779,7 @@ namespace NeoAxis.Networking
 					client.ReconnectDelay = 2000;
 					client.MaxConnectAttempts = Math.Max( (int)( ConnectingMaxTimeInSeconds * 1000 / client.ReconnectDelay ), 1 );
 
-					if( !client.Start( portUdp ) )
+					if( !client.Start() ) // portUdp ) )
 						throw new Exception( "The UDP client is not started." );
 				}
 				catch( Exception e )
@@ -895,7 +899,7 @@ namespace NeoAxis.Networking
 					catch( Exception e )
 					{
 						if( string.IsNullOrEmpty( firstDisconnectionReason ) )
-							firstDisconnectionReason = "ConnectAsync exception: " + e.ToString(); //e.Message;
+							firstDisconnectionReason = "ConnectAsync exception: " + e.Message;
 
 						//check client disposed
 						if( Disposed || backgroundTaskNeedExit )
@@ -1092,7 +1096,8 @@ namespace NeoAxis.Networking
 							{
 								//Log.Info( "Request reconnect. Token: " + reconnectTokenFromServer );
 
-								clientConnectAddressWebSocket = $"ws://{clientConnectHost}:{clientConnectPortWebSocket}/service/?reconnect_token={reconnectTokenFromServer}";
+								var prefix = clientConnectHttps ? "wss" : "ws";
+								clientConnectAddressWebSocket = $"{prefix}://{clientConnectHost}:{clientConnectPortWebSocket}/service/?reconnect_token={reconnectTokenFromServer}&welcome={clientConnectWelcomeBase64}";
 
 								webSocketClient = new ClientWebSocket();
 

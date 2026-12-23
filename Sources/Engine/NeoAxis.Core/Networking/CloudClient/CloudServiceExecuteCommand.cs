@@ -319,21 +319,28 @@ namespace NeoAxis.Cloud
 
 				if( RequireUserLogin )
 				{
-					if( !string.IsNullOrEmpty( CloudClientProcessUtility.LoginForSecureMode ) )
+					if( !string.IsNullOrEmpty( CloudClientProcessUtility.VerificationCodeForSecureMode ) )
 					{
-						//for secure mode use login and verification code from command line
-						var email64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.LoginForSecureMode );
+						//for secure mode use verification code from command line
 						var projectID64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.ProjectID.ToString() );
 						var hash64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.VerificationCodeForSecureMode );
-						bearerToken = $"loginsecuremode.{email64}.{projectID64}.{hash64}";
-
-						////for secure mode use login and verification code from command line
-						//var email64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.LoginForSecureMode );
-						//var projectID64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.ProjectID.ToString() );
-						//var hash64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.VerificationCodeForSecureMode );
-						//url += $"?user={email64}&project_for_secure_mode={projectID64}&hash_code_for_secure_mode={hash64}";
-						//paramsAdded = true;
+						bearerToken = $"loginsecuremode.{projectID64}.{hash64}";
 					}
+					//if( !string.IsNullOrEmpty( CloudClientProcessUtility.LoginForSecureMode ) )
+					//{
+					//	//for secure mode use login and verification code from command line
+					//	var email64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.LoginForSecureMode );
+					//	var projectID64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.ProjectID.ToString() );
+					//	var hash64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.VerificationCodeForSecureMode );
+					//	bearerToken = $"loginsecuremode.{email64}.{projectID64}.{hash64}";
+
+					//	////for secure mode use login and verification code from command line
+					//	//var email64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.LoginForSecureMode );
+					//	//var projectID64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.ProjectID.ToString() );
+					//	//var hash64 = StringUtility.EncodeToBase64URL( CloudClientProcessUtility.VerificationCodeForSecureMode );
+					//	//url += $"?user={email64}&project_for_secure_mode={projectID64}&hash_code_for_secure_mode={hash64}";
+					//	//paramsAdded = true;
+					//}
 					else
 					{
 						if( !LoginUtility.GetCurrentLicense( out string email, out string hash ) )

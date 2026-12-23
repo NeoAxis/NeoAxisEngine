@@ -6,6 +6,7 @@ using System.Runtime.InteropServices;
 using System.Runtime.Versioning;
 using System.Threading;
 using System.Threading.Tasks;
+using NeoAxis.Cloud;
 
 [assembly: SupportedOSPlatform( "browser" )]
 namespace NeoAxis.Player.Web
@@ -20,6 +21,15 @@ namespace NeoAxis.Player.Web
 		{
 			System.Globalization.CultureInfo.DefaultThreadCurrentCulture = new System.Globalization.CultureInfo( "en-US" );
 			System.Globalization.CultureInfo.DefaultThreadCurrentUICulture = new System.Globalization.CultureInfo( "en-US" );
+
+			//login in web apps as secure mode. loginsecuremode bearer
+			if( args.Length >= 3 && args[ 0 ] == "loginsecuremode_projectid_code" )
+			{
+				long.TryParse( args[ 1 ], out var projectID );
+				var code = args[ 2 ];
+				CloudClientProcessUtility.ProjectID = projectID;
+				CloudClientProcessUtility.VerificationCodeForSecureMode = code;
+			}
 
 			if( Debugger.IsAttached )
 			{

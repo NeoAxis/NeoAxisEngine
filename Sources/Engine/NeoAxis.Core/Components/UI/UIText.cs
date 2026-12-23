@@ -101,7 +101,7 @@ namespace NeoAxis
 		ReferenceField<UIMeasureValueVector2> _offset = new UIMeasureValueVector2( UIMeasure.Units, 0, 0 );
 
 		/// <summary>
-		/// Word-wrap the text to fit within the controlвЂ™s width and support multiline mode.
+		/// Word-wrap the text to fit within the control's width and support multiline mode.
 		/// </summary>
 		[DefaultValue( false )]
 		[Serialize]
@@ -128,7 +128,7 @@ namespace NeoAxis
 		public event Action<UIText> VerticalIndentionChanged;
 		ReferenceField<UIMeasureValueDouble> _verticalIndention = new UIMeasureValueDouble( UIMeasure.Units, 0 );
 
-		////!!!!РІ РєР°РєРёС… РµРґРёРЅРёС†Р°С… СѓРєР°Р·С‹РІР°РµС‚СЃСЏ?
+		////!!!!в каких единицах указывается?
 		///// <summary>
 		///// Vertical space between the margin of control and the start of text.
 		///// </summary>
@@ -214,7 +214,7 @@ namespace NeoAxis
 		//public event Action<UIText> SupportLocalizationChanged;
 		//ReferenceField<bool> _supportLocalization = true;
 
-		//!!!!С‚СѓС‚?
+		//!!!!here?
 		/// <summary>
 		/// Restrict text to a rectangular region.
 		/// </summary>

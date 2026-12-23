@@ -157,7 +157,8 @@ namespace Project
 
 			var loginData = block.DumpToString();
 
-			if( !connectionNode.BeginConnect( false, serverAddress, serverPort, 0, EngineInfo.Version, loginData, out error ) )
+			var https = NetworkUtility.IsDomainName( serverAddress );
+			if( !connectionNode.BeginConnect( https, serverAddress, serverPort, 0, EngineInfo.Version, loginData, out error ) )
 			{
 				Destroy();
 				return false;
@@ -307,7 +308,7 @@ namespace Project
 		private static void EngineApp_Tick( float delta )
 		{
 			var utcNow = DateTime.UtcNow;
-				connectionNode?.Update( utcNow );
+			connectionNode?.Update( utcNow );
 
 			//var utcNow = DateTime.UtcNow;
 			//if( utcNow - updateLastTime > TimeSpan.FromSeconds( UpdateFrequency ) )
