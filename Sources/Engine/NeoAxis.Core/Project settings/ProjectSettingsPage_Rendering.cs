@@ -286,7 +286,7 @@ namespace NeoAxis
 		/// <summary>
 		/// The textures which are bigger than this value will be reduced during loading.
 		/// </summary>
-		[DefaultValue( 1024 )]
+		[DefaultValue( 4096 )] //1024
 		[Category( "Rendering: Limited Device" )]
 		[DisplayName( "Limit Texture Size" )]
 		public Reference<int> LimitTextureSizeLimitedDevice
@@ -296,7 +296,7 @@ namespace NeoAxis
 		}
 		/// <summary>Occurs when the <see cref="LimitTextureSizeLimitedDevice"/> property value changes.</summary>
 		public event Action<ProjectSettingsPage_Rendering> LimitTextureSizeLimitedDeviceChanged;
-		ReferenceField<int> _limitTextureSizeLimitedDevice = 1024;
+		ReferenceField<int> _limitTextureSizeLimitedDevice = 4096;//1024;
 
 
 		//public enum CompressVerticesEnum

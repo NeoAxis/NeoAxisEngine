@@ -1255,7 +1255,7 @@ namespace NeoAxis.Networking
 						if( welcome.Length > 300 )
 							throw new Exception( "The welcome message is more than 300 characters." );
 
-						var rootBlock = TextBlock.Parse( welcome, out var error );
+						var rootBlock = TextBlock.Parse( welcome, 10, 10, out var error );
 						if( !string.IsNullOrEmpty( error ) )
 							throw new Exception( error );
 
@@ -1899,7 +1899,7 @@ namespace NeoAxis.Networking
 											if( welcome.Length > 300 )
 												throw new Exception( "The welcome message is more than 300 characters." );
 
-											var rootBlock = TextBlock.Parse( welcome, out var error );
+											var rootBlock = TextBlock.Parse( welcome, 10, 10, out var error );
 											if( !string.IsNullOrEmpty( error ) )
 												throw new Exception( error );
 
