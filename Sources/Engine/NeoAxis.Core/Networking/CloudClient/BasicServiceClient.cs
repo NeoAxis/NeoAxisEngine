@@ -17,7 +17,6 @@ namespace NeoAxis.Cloud
 		public double UpdateFrequency { get; set; } = 1.0 / 30.0;
 
 		static List<BasicServiceClient> autoUpdateInstances = new List<BasicServiceClient>();
-		static object autoUpdateInstancesLock = new object();
 
 		static Task autoUpdateInstancesTask;
 		static object autoUpdateInstancesTaskLock = new object();
@@ -144,7 +143,7 @@ namespace NeoAxis.Cloud
 			while( true )
 			{
 				BasicServiceClient[] instances;
-				lock( autoUpdateInstancesLock )
+				lock( autoUpdateInstances )
 					instances = autoUpdateInstances.ToArray();
 
 				if( instances.Length > 0 )
@@ -156,6 +155,15 @@ namespace NeoAxis.Cloud
 				}
 				else
 					await Task.Delay( 10 );
+			}
+		}
+
+		public static int AutoUpdateInstancesCount
+		{
+			get
+			{
+				lock( autoUpdateInstances )
+					return autoUpdateInstances.Count;
 			}
 		}
 
@@ -231,7 +239,7 @@ namespace NeoAxis.Cloud
 
 			try
 			{
-				lock( autoUpdateInstancesLock )
+				lock( autoUpdateInstances )
 					autoUpdateInstances.Remove( this );
 			}
 			catch { }
@@ -256,7 +264,7 @@ namespace NeoAxis.Cloud
 				//initialize auto update
 				if( connectionSettings.AutoUpdate )
 				{
-					lock( autoUpdateInstancesLock )
+					lock( autoUpdateInstances )
 					{
 						if( !autoUpdateInstances.Contains( this ) )
 						{

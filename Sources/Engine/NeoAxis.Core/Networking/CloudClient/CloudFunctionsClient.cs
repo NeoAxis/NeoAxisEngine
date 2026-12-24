@@ -104,7 +104,15 @@ namespace NeoAxis.Cloud
 			{
 				var error = await instance.ReconnectAsync( cancellationToken );
 				if( !string.IsNullOrEmpty( error ) )
+				{
+					lock( instances )
+					{
+						instances.Remove( instance );
+						firstInstance = instances.Count > 0 ? instances[ 0 ] : null;
+					}
+
 					return new CreateResult() { Error = error };
+				}
 			}
 
 			return new CreateResult() { Client = instance };
