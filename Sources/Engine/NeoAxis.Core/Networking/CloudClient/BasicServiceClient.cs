@@ -16,13 +16,11 @@ namespace NeoAxis.Cloud
 	{
 		public double UpdateFrequency { get; set; } = 1.0 / 30.0;
 
-		static ConcurrentBag<BasicServiceClient> autoUpdateInstances = new ConcurrentBag<BasicServiceClient>();
-		//static List<BasicServiceClient> instances;
+		static List<BasicServiceClient> autoUpdateInstances = new List<BasicServiceClient>();
+		static object autoUpdateInstancesLock = new object();
 
 		static Task autoUpdateInstancesTask;
 		static object autoUpdateInstancesTaskLock = new object();
-		//static Thread autoUpdateInstancesThread;
-		//static bool autoUpdateInstancesThreadNeedExit;
 
 		bool autoUpdate;
 
@@ -133,65 +131,9 @@ namespace NeoAxis.Cloud
 
 		///////////////////////////////////////////////
 
-		//public class CreateResult
-		//{
-		//	public BasicServiceClient Client;
-		//	public string Error;
-		//}
-
-		///////////////////////////////////////////////
-
-		//static BasicServiceClient()
-		//{
-		//	instances = new List<TranslateClient>();
-		//}
-
-		//public static TranslateClient[] GetInstances()
-		//{
-		//	lock( instances )
-		//		return instances.ToArray();
-		//}
-
-		//public static async Task<CreateResult> CreateAsync( ConnectionSettingsClass connectionSettings, bool connect )
-		//{
-		//	var instance = new TranslateClient();
-		//	instance.connectionSettings = connectionSettings;
-
-		//	lock( instances )
-		//	{
-		//		instances.Add( instance );
-		//	}
-
-		//	if( connect )
-		//	{
-		//		var error = await instance.ReconnectAsync();
-		//		if( !string.IsNullOrEmpty( error ) )
-		//			return new CreateResult() { Error = error };
-		//	}
-
-		//	return new CreateResult() { Client = instance };
-		//}
-
 		protected BasicServiceClient()
 		{
 		}
-
-		//protected BasicServiceClient( bool autoUpdate )
-		//{
-		//	this.autoUpdate = autoUpdate;
-
-		//	if( autoUpdate )
-		//	{
-		//		autoUpdateInstances.Add( this );
-
-		//		if( autoUpdateInstancesThread == null )
-		//		{
-		//			autoUpdateInstancesThread = new Thread( AutoUpdateInstancesThreadFunction );
-		//			autoUpdateInstancesThread.IsBackground = true;
-		//			autoUpdateInstancesThread.Start();
-		//		}
-		//	}
-		//}
 
 		static async Task AutoUpdateInstancesTaskAsync()
 		{
@@ -201,37 +143,21 @@ namespace NeoAxis.Cloud
 
 			while( true )
 			{
-				if( autoUpdateInstances.Count > 0 )
+				BasicServiceClient[] instances;
+				lock( autoUpdateInstancesLock )
+					instances = autoUpdateInstances.ToArray();
+
+				if( instances.Length > 0 )
 				{
 					var utcNow = DateTime.UtcNow;
-					foreach( var instance in autoUpdateInstances )
-						instance.Update( utcNow );
+					for( int n = 0; n < instances.Length; n++ )
+						instances[ n ].Update( utcNow );
 					await Task.Delay( 1 );
 				}
 				else
 					await Task.Delay( 10 );
 			}
 		}
-
-		//static void AutoUpdateInstancesThreadFunction( object param )
-		//{
-		//	//maybe change to exit from thread when no instances
-
-		//	//maybe use wait/trigger instead of Thread.Sleep
-
-		//	while( true )
-		//	{
-		//		if( autoUpdateInstances.Count > 0 )
-		//		{
-		//			var utcNow = DateTime.UtcNow;
-		//			foreach( var instance in autoUpdateInstances )
-		//				instance.Update( utcNow );
-		//			Thread.Sleep( 1 );
-		//		}
-		//		else
-		//			Thread.Sleep( 10 );
-		//	}
-		//}
 
 		public bool AutoUpdate
 		{
@@ -294,36 +220,22 @@ namespace NeoAxis.Cloud
 			}
 		}
 
-		//public static void UpdateAll()
-		//{
-		//	foreach( var instance in GetInstances() )
-		//		instance.Update();
-		//}
-
 		protected virtual void OnDestroy() { }
 
 		public void Destroy()
 		{
 			OnDestroy();
 
-			//lock( instances )
-			//	instances.Remove( this );
-
 			connectionNode?.Dispose();
 			connectionNode = null;
 
 			try
 			{
-				autoUpdateInstances.TryTake( out _ );
+				lock( autoUpdateInstancesLock )
+					autoUpdateInstances.Remove( this );
 			}
 			catch { }
 		}
-
-		//public static void DestroyAll()
-		//{
-		//	foreach( var instance in GetInstances() )
-		//		instance.Destroy();
-		//}
 
 		public delegate void BeforeConnectDelegate( BasicServiceClient sender, BasicServiceNode node, TextBlock loginData );
 		public event BeforeConnectDelegate BeforeConnect;
@@ -344,22 +256,18 @@ namespace NeoAxis.Cloud
 				//initialize auto update
 				if( connectionSettings.AutoUpdate )
 				{
-					if( !autoUpdateInstances.Contains( this ) )
+					lock( autoUpdateInstancesLock )
 					{
-						autoUpdateInstances.Add( this );
-
-						lock( autoUpdateInstancesTaskLock )
+						if( !autoUpdateInstances.Contains( this ) )
 						{
-							if( autoUpdateInstancesTask == null )
-								autoUpdateInstancesTask = Task.Run( AutoUpdateInstancesTaskAsync );
-						}
+							autoUpdateInstances.Add( this );
 
-						//if( autoUpdateInstancesThread == null )
-						//{
-						//	autoUpdateInstancesThread = new Thread( AutoUpdateInstancesThreadFunction );
-						//	autoUpdateInstancesThread.IsBackground = true;
-						//	autoUpdateInstancesThread.Start();
-						//}
+							lock( autoUpdateInstancesTaskLock )
+							{
+								if( autoUpdateInstancesTask == null )
+									autoUpdateInstancesTask = Task.Run( AutoUpdateInstancesTaskAsync );
+							}
+						}
 					}
 				}
 
