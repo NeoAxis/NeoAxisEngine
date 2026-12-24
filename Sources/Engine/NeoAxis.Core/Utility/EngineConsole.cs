@@ -1067,8 +1067,11 @@ namespace NeoAxis
 
 		static void AddStandardCommands()
 		{
-			AddCommand( "Quit", ConsoleQuit, "Quit the application." );
-			AddCommand( "Exit", ConsoleQuit, "Quit the application." );
+			if( !SystemSettings.Web )
+			{
+				AddCommand( "Quit", ConsoleQuit, "Quit the application." );
+				AddCommand( "Exit", ConsoleQuit, "Quit the application." );
+			}
 			AddCommand( "Clear", ConsoleClear, "Clear the console." );
 			AddCommand( "Commands", ConsoleCommands, "Show the list of available commands." );
 			AddCommand( "WindowedMode", ConsoleWindowedMode );

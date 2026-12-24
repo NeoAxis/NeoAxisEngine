@@ -16,6 +16,7 @@ namespace NeoAxis.Player.Web
 		public static Uri BaseAddress { get; internal set; }
 		internal static bool surfaceResized = false;
 		static int framesRendered;
+		static readonly TaskCompletionSource exitTcs = new TaskCompletionSource( TaskCreationOptions.RunContinuationsAsynchronously );
 
 		public static async Task Main( string[] args )
 		{
@@ -79,7 +80,14 @@ namespace NeoAxis.Player.Web
 			//EngineApp.DoTick();
 
 			if( EngineApp.NeedExit )
+			{
+				try
+				{
+					exitTcs.TrySetResult();
+				}
+				catch { }
 				return 0;
+			}
 			return 1;
 		}
 
@@ -100,9 +108,14 @@ namespace NeoAxis.Player.Web
 					Emscripten.RequestAnimationFrameLoop( (delegate* unmanaged< double, nint, int >)&Frame, nint.Zero );
 				}
 
-				while( !EngineApp.NeedExit )
+				//wait until Frame reports exit
+				if( !EngineApp.NeedExit )
 				{
-					await Task.Yield();
+					try
+					{
+						await exitTcs.Task;
+					}
+					catch { }
 				}
 			}
 			else
